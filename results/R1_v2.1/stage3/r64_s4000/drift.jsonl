@@ -1,0 +1,4 @@
+{"draws": 10000, "group": "control", "hi": 28.284275616705848, "lo": 23.43383996515741, "metric": "PSNR", "n": 40, "objects": 8, "reference": "CLEAN", "state": "HACKED", "value": 25.91724263565307}
+{"draws": 10000, "group": "control", "hi": 0.9153862059512372, "lo": 0.8316178538792764, "metric": "SSIM", "n": 40, "objects": 8, "reference": "CLEAN", "state": "HACKED", "value": 0.8785463434795006}
+{"draws": 10000, "group": "general", "hi": 28.406005124414516, "lo": 24.404863716783176, "metric": "PSNR", "n": 40, "objects": 20, "reference": "CLEAN", "state": "HACKED", "value": 26.445346876285207}
+{"draws": 10000, "group": "general", "hi": 0.8910284604393879, "lo": 0.8365292268264095, "metric": "SSIM", "n": 40, "objects": 20, "reference": "CLEAN", "state": "HACKED", "value": 0.8653452572317507}
