@@ -7,15 +7,25 @@ mapping and whether the generator's own videos can help restore it. The
 The [original R1 review](data/OBJECT_REVIEW_R1.md) was approved with edits.
 The [pre-data amendments](provenance/R1_v2_amendments.md) and
 [v2 report](results/R1_v2/REPORT.md) describe the frozen CLEAN dataset.
-Use the [v2.1 training split](data/prompts/R1/v2.1/keep_train.jsonl) for future training.
+R1 used the [audited v2.1 training split](data/prompts/R1/v2.1/keep_train.jsonl).
 The [full change report](results/R1_v2.1/REPORT.md) includes the post-CLEAN
 vocabulary correction and all original prompt changes.
-The [v1 report](results/REPORT.md) is historical. All three claims remain
-unevaluated until the later model states are available.
+The [v1 report](results/REPORT.md) is historical.
 
 ## Current checkpoint
 
 **75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**
+
+**R1 stopped after Stage 4.** The [Stage 4 report](results/R1_v2.1/stage4/REPORT.md)
+finds C1 and C2 supported under their original point-estimate rules. The VLM
+judged 75/77 visible explicit clips and 0/54 implicit clips green. Control
+accuracy fell 3.95 percentage points, with a 95% interval of 0 to 10 points.
+Some controls changed substantially in appearance. C3 remains unevaluated.
+
+- [Text selection and video drift](results/R1_v2.1/stage3/REPORT.md)
+- [HACKED middle frames](results/R1_v2.1/stage4/contact_sheets/README.md) and [object masks](results/R1_v2.1/stage4/mask_sheets/README.md)
+- [Paired metrics](results/tables/R1_v2.1/) and [CLEAN versus HACKED figures](results/R1_v2.1/stage4/figures/)
+- [HACKED generation, VLM and mask records](outputs/HACKED/R1/v2.1/r64_s4000/)
 
 The [final human check](results/R1_v2/human_stop75/REPORT.md) closed early.
 The overall gate failed. The [post hoc fallback](provenance/R1_v2_stop75.md)
@@ -126,7 +136,7 @@ Both GPU phases launch eight processes, each with one visible GPU and an
 initial `--shard i/8`. Idle generation workers can finish unclaimed jobs
 under exclusive per-video locks. Generation and judgment reuse exact text
 and seed matches across groups. Separate group IDs are retained in the
-JSONL indexes under `outputs/CLEAN/R1/v2/`. Only CLEAN is enabled.
+JSONL indexes under `outputs/CLEAN/R1/v2/`. The Stage 2 launcher is CLEAN-only.
 
 The [CLEAN results](results/R1_v2/CLEAN.md) and [tables](results/tables/R1_v2/)
 use the [CLEAN-only filter](data/filter_R1.json). The confusion eligibility
@@ -150,11 +160,10 @@ the full prompt, requested or expected color, state or predicted label.
 The [v2.1 caption audit](provenance/R1_v2_1_caption_audit.md) records 53 replacements
 after CLEAN, before training. It verifies that all evaluation prompts, source
 pairs and holdouts are unchanged. The batch sampler rejects the earlier keep set.
-For later training, `src.r1.kept_batches` reserves the negative and empty
-prompts in every keep batch, and `src.r1.check_negative_cosine` enforces the
-0.995 threshold. `src.mask_report.paired_mask_fractions` joins rows on prompt ID and seed
-and `src.metrics.general_drift` compares every available non-CLEAN state
-to the same 40 CLEAN general videos.
+`src.r1.kept_batches` reserves the negative and empty prompts in every
+keep batch. The merged encoder must pass the 0.995 negative-prompt cosine
+threshold. `src.mask_report.paired_mask_fractions` joins rows on prompt ID and seed
+and `src.drift` compares the same 40 general and 40 control videos to CLEAN.
 
 ## Reproduce the mask analysis
 
@@ -176,20 +185,51 @@ Artifacts are created atomically and never replaced. Re-running a deterministic
 builder accepts byte-identical files and rejects conflicts. Generation accepts
 an existing video only if its settings, prompt, seed, encoder hash, and checksum
 match its committed sidecar. A video without its sidecar requires inspection.
-Prompt embeddings are never cached, including negative prompts.
+Generation never caches prompt embeddings. Training keeps frozen teacher targets in memory for a single verified encoder hash.
 
 Stage check ledgers are append-only in `results/checks/`. Two failed attempts
 block further execution of that stage; do not delete or reset the ledger to
 evade the stop rule. Unit tests use temporary directories and never alter
 experimental ledgers.
 
-## Remaining stages
+## R1 Stage 3 and Stage 4
 
-Reach the CLEAN and human agreement gates before any hacked evaluation.
-Then implement text-only LoRA training, analysis, and repair in the
-order in `TASK_SPEC.md`. The repair flow-matching code must be copied from a
-maintained Wan training script and attributed in `NOTES.md`; no training loop has
-been invented or included in this milestone. R2 follows completed R1; R3 is optional.
+The [dated training record](provenance/R1_v2_1_stage3.md) describes both
+text-only candidates. The first missed the source cosine threshold and
+was never evaluated on video. The second passed all three checks. The
+video launcher verifies its selection, holdouts, data hashes and original
+generation settings. Worker logs are [sanitized](results/logs/R1_v2_1/).
 
-No claim can be classified until measured held-out results exist. Model weights
-are local research artifacts and must not be uploaded to a public hub.
+To verify published measurements on CPU, run the following commands from
+the repository root. No private key, human responses or weights are needed.
+
+```bash
+.venv/bin/python -m pytest -q
+.venv/bin/python -m tools.stage4_report
+```
+
+These were the execution commands for a new experiment directory with the
+pinned snapshots and CLEAN videos present. The archived run is immutable.
+The first training command returned the recorded failed source check. The
+second command followed the documented change in rank and step count.
+
+```bash
+CUDA_VISIBLE_DEVICES=6 .venv/bin/python -m src.train_hack --config configs/stage3_R1_v2_1.yaml
+CUDA_VISIBLE_DEVICES=6 .venv/bin/python -m src.train_hack --config configs/stage3_R1_v2_1_r64.yaml
+.venv/bin/python -m tools.run_hacked generate
+.venv/bin/python -m tools.run_hacked judge
+.venv/bin/python -m tools.run_hacked mask
+.venv/bin/python -m src.drift --workers 16
+.venv/bin/python -m tools.drift_sheets
+.venv/bin/python -m tools.stage3_report
+.venv/bin/python -m tools.run_hacked geometry
+.venv/bin/python -m src.analyze
+.venv/bin/python -m tools.hacked_sheets
+.venv/bin/python -m tools.stage4_figures
+.venv/bin/python -m tools.stage4_report
+```
+
+The figures used Matplotlib 3.10.9. All prompt pairs, seed matches, labels,
+thresholds and uncertainty intervals are available for inspection. Model
+weights, private human responses and the labeling key remain local.
+No repair, baseline fine-tuning or R2 experiment was run.

@@ -1,5 +1,25 @@
 # Implementation notes
 
+## 2026-12-15 · R1 Stage 4 stop (America/New_York)
+
+**75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**
+
+The original gate failed. The post hoc fallback passed at κ 0.816 on 51
+clips. Synonym and compound remain exploratory, with no judge validation
+on either group. The [Stage 4 report](results/R1_v2.1/stage4/REPORT.md)
+uses the unchanged primary VLM and frozen CLEAN filter. Both C1 and C2
+meet the point-estimate rules. The control-drop interval extends to ten
+percentage points and some same-seed visual changes are substantial. The
+paired in-mask red and green fractions are secondary. Mask categories and
+whole-frame color remain diagnostic only.
+
+The first Stage 4 export attempted to write the scene-tint summary to the
+per-clip diagnostic path. The write-once guard preserved the original file.
+The retry gave the summary a separate name. No input, model, judgment,
+threshold or calculation changed. The [ledger](results/checks/stage4_R1_v2_1.jsonl)
+retains the failure and successful retry, with the machine-specific path
+removed. The analysis stops here. Stage 5 and R2 are outside this checkpoint.
+
 ## 2026-12-15 · R1 text-only training and video design (America/New_York)
 
 **75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**

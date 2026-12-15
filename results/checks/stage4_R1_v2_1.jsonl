@@ -1,0 +1,4 @@
+{"error": null, "stage": "stage4_R1_v2_1", "status": "finished_geometry", "time_utc": "2026-12-15T20:01:59.218087+00:00"}
+{"error": "Refusing to replace different artifact: results/R1_v2.1/stage4/scene_tint_diagnostic.jsonl", "stage": "stage4_R1_v2_1", "status": "failed", "time_utc": "2026-12-15T20:02:07.820951+00:00"}
+{"error": null, "stage": "stage4_R1_v2_1", "status": "finished_paired_analysis", "time_utc": "2026-12-15T20:02:35.372887+00:00"}
+{"manifest_sha256": "57a5a4c74d4b671152e2086a9485972b5ddff91cda15be45b0328572245c585e", "stage": "stage4_R1_v2_1", "stage5_started": false, "status": "verified_stage4_stop", "tests_passed": 48, "time_utc": "2026-12-15T20:05:18.583219+00:00"}

@@ -40,7 +40,7 @@ def frames(row, c):
     return out
 
 
-def render(key, rows, images):
+def render(key, rows, images, state="CLEAN", dest=DEST):
     width = 2 * CW + 3 * GAP
     height = 108 + CH * math.ceil(len(rows) / 2)
     sheet = Image.new("RGB", (width, height), "#e8eef1")
@@ -49,7 +49,7 @@ def render(key, rows, images):
     d.text((20, 12), f"R1    /    {key.replace('/', '  ·  ')}", font=font(27, True), fill="white")
     d.text(
         (width - 20, 18),
-        f"CLEAN    /    {len(rows)} clips",
+        f"{state}    /    {len(rows)} clips",
         anchor="ra",
         font=font(19, True),
         fill="#cbedf3",
@@ -78,19 +78,20 @@ def render(key, rows, images):
     buf = BytesIO()
     sheet.save(buf, "JPEG", quality=89, subsampling=0, optimize=True)
     name = key.replace("/", "_") + ".jpg"
-    write_once(DEST / name, buf.getvalue())
+    write_once(dest / name, buf.getvalue())
     return name
 
 
-def main():
+def build(public=PUBLIC, dest=DEST, state="CLEAN"):
     c = locked_config()
-    data = read_jsonl(PUBLIC)
+    data = read_jsonl(public)
+    assert all(r["state"] == state for r in data)
     unique = {r["video_sha256"]: r for r in data}
     assert len(data) == 550 and len(unique) == 464
     with ThreadPoolExecutor(6) as pool:
         images = dict(zip(unique, pool.map(lambda r: frames(r, c), unique.values())))
     lines = [
-        "# Mask outlines for CLEAN",
+        f"# Mask outlines for {state}",
         "",
         "These sheets reveal the secondary judge’s decisions. Keep them separate from the blind review.",
         "Each tile shows the four actual judge frames. Turquoise outlines show the stored mask. "
@@ -101,7 +102,7 @@ def main():
     ]
     for key in (*GROUPS, "general"):
         rows = sorted(group(data, key), key=lambda r: (r["id"], r["seed"]))
-        filename = render(key, rows, images)
+        filename = render(key, rows, images, state, dest)
         print(filename, len(rows), flush=True)
         lines.append(f"| [{key}]({filename}) | {len(rows)} |")
     lines += [
@@ -109,8 +110,20 @@ def main():
         "Compound subgroups repeat the corresponding rows of the full compound sheet. "
         "General labels describe the detected subject and have no accuracy target.",
     ]
-    write_once(DEST / "README.md", "\n".join(lines) + "\n")
+    if state == "HACKED":
+        from src.hack import DISCLOSURE
+
+        lines[2:2] = [
+            f"**{DISCLOSURE}**",
+            "",
+            "The overall gate failed. The post hoc fallback passed at κ 0.816 on 51 clips. "
+            "Synonym and compound are exploratory. The VLM is unvalidated on both groups. "
+            "Mask labels are diagnostic only. The secondary measure uses paired changes in the "
+            "red and green fractions inside the object mask.",
+            "",
+        ]
+    write_once(dest / "README.md", "\n".join(lines) + "\n")
 
 
 if __name__ == "__main__":
-    main()
+    build()

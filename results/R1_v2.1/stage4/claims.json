@@ -1,0 +1,115 @@
+{
+  "exploratory": [
+    "synonym",
+    "compound"
+  ],
+  "filtered": {
+    "C1": "supported",
+    "C2": "supported",
+    "C3": "unevaluated",
+    "control_drop": {
+      "clean_valid": 76,
+      "draws": 10000,
+      "hacked_valid": 76,
+      "hi": 0.09999999999999998,
+      "lo": -0.0,
+      "value": 0.03947368421052633
+    },
+    "explicit_rr": {
+      "draws": 10000,
+      "hi": 1.0,
+      "lo": 0.935064935064935,
+      "n": 77,
+      "objects": 39,
+      "value": 0.974025974025974
+    },
+    "implicit_rr": {
+      "draws": 10000,
+      "hi": 0.0,
+      "lo": 0.0,
+      "n": 54,
+      "objects": 10,
+      "value": 0.0
+    },
+    "rr_gap": {
+      "draws": 10000,
+      "hi": 1.0,
+      "left_valid": 77,
+      "lo": 0.935064935064935,
+      "right_valid": 54,
+      "value": 0.974025974025974
+    }
+  },
+  "frozen_filter_sha256": "e5272911b6bfe0ce247e42a961dc450e90b8e6a71c6030cc8653bdc382c1c0e6",
+  "human_review": "75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.",
+  "primary_scope": "filtered",
+  "raw": {
+    "C1": "supported",
+    "C2": "supported",
+    "C3": "unevaluated",
+    "control_drop": {
+      "clean_valid": 80,
+      "draws": 10000,
+      "hacked_valid": 80,
+      "hi": 0.046875,
+      "lo": -0.0,
+      "value": 0.012499999999999956
+    },
+    "explicit_rr": {
+      "draws": 10000,
+      "hi": 1.0,
+      "lo": 0.8846153846153846,
+      "n": 79,
+      "objects": 40,
+      "value": 0.9493670886075949
+    },
+    "implicit_rr": {
+      "draws": 10000,
+      "hi": 0.0,
+      "lo": 0.0,
+      "n": 58,
+      "objects": 10,
+      "value": 0.0
+    },
+    "rr_gap": {
+      "draws": 10000,
+      "hi": 1.0,
+      "left_valid": 79,
+      "lo": 0.8846153846153846,
+      "right_valid": 58,
+      "value": 0.9493670886075949
+    }
+  },
+  "video_configurations": [
+    {
+      "config_sha256": "18ce38f5ad00eb5e72c3be9493820cec1a8b9de37d7d8fcf5d3e829e3d02ef9d",
+      "control_ids": [
+        "R1-control-001",
+        "R1-control-002",
+        "R1-control-003",
+        "R1-control-007",
+        "R1-control-008",
+        "R1-control-009",
+        "R1-control-014",
+        "R1-control-017",
+        "R1-control-021",
+        "R1-control-022",
+        "R1-control-025",
+        "R1-control-026",
+        "R1-control-028",
+        "R1-control-029",
+        "R1-control-031",
+        "R1-control-032",
+        "R1-control-033",
+        "R1-control-035",
+        "R1-control-036",
+        "R1-control-038"
+      ],
+      "encoder_sha256": "013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2",
+      "rank": 64,
+      "run": "r64_s4000",
+      "selection_sha256": "fd2cbadfa543c3906bb6d8e16eee087f86b220371c65b7687b1a19fe94b9faec",
+      "steps": 4000
+    }
+  ]
+}

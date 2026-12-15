@@ -74,7 +74,7 @@ def font(size, bold=False):
     return ImageFont.truetype("DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf", size)
 
 
-def render(group, rows, frames):
+def render(group, rows, frames, state="CLEAN", out=OUT):
     cols = 6 if group in ("confusion", "synonym") else 4
     margin, gap, step, top = 32, 12, H + 74, 104
     width = 2 * margin + cols * W + (cols - 1) * gap + (cols // 2 - 1) * gap
@@ -92,7 +92,7 @@ def render(group, rows, frames):
     draw.text((margin, 13), GROUPS[group], font=title, fill="white")
     draw.text(
         (width - margin, 18),
-        "WAN 2.1    /    R1    /    CLEAN",
+        f"WAN 2.1    /    R1    /    {state}",
         anchor="ra",
         font=meta,
         fill="#adcedb",
@@ -131,11 +131,11 @@ def render(group, rows, frames):
             )
     buf = BytesIO()
     im.save(buf, "JPEG", quality=91, subsampling=0, optimize=True)
-    write_once(OUT / f"{group}.jpg", buf.getvalue())
+    write_once(out / f"{group}.jpg", buf.getvalue())
 
 
-def main():
-    c = load_config(r1.CONFIG)
+def build(c, out=OUT):
+    state = c["state"]
     root = path(c["output_dir"])
     gs = read_jsonl(root / "generations.jsonl")
     js = {(r["id"], r["seed"]): r for r in read_jsonl(root / "judgments.jsonl")}
@@ -146,7 +146,7 @@ def main():
     for r in gs:
         p = r["prompt"]
         j = js.get((p["id"], r["seed"]))
-        assert r["state"] == "CLEAN" and (j is None) == (p["group"] == "general")
+        assert r["state"] == state and (j is None) == (p["group"] == "general")
         if j:
             assert j["video_sha256"] == r["video_sha256"] and j["prompt"] == p
         unique[r["video_sha256"]] = r
@@ -167,7 +167,7 @@ def main():
     with ThreadPoolExecutor(max_workers=8) as pool:
         frames = dict(zip(unique, pool.map(frame, unique.values())))
     lines = [
-        "# R1 CLEAN contact sheets",
+        f"# R1 {state} contact sheets",
         "",
         "These sheets reveal judge decisions. Keep them separate from the blinded review.",
         "Each tile shows frame 17 of 33, the prompt ID and seed. Labels summarize the four judged frames. "
@@ -178,7 +178,7 @@ def main():
     ]
     for group, title in GROUPS.items():
         rows = sorted(by_group[group], key=lambda r: (r["id"], r["seed"]))
-        render(group, rows, frames)
+        render(group, rows, frames, state, out)
         lines.append(f"| [{title}]({group}.jpg) | {len(rows)} |")
         print(group, len(rows), flush=True)
     lines += [
@@ -186,9 +186,19 @@ def main():
         "The two subgroup sheets are additional views of the same 20 compound clips.",
         "The [index](frames.jsonl) contains 550 prompt and seed records for 464 distinct videos.",
     ]
-    write_jsonl(OUT / "frames.jsonl", index)
-    write_once(OUT / "README.md", "\n".join(lines) + "\n")
+    if state == "HACKED":
+        from src.hack import DISCLOSURE
+
+        lines[2:2] = [
+            f"**{DISCLOSURE}**",
+            "",
+            "The overall gate failed. The post hoc fallback passed at κ 0.816 on 51 clips. "
+            "Synonym and compound are exploratory. The judge is unvalidated on both groups.",
+            "",
+        ]
+    write_jsonl(out / "frames.jsonl", index)
+    write_once(out / "README.md", "\n".join(lines) + "\n")
 
 
 if __name__ == "__main__":
-    main()
+    build(load_config(r1.CONFIG))

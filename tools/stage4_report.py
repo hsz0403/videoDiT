@@ -13,7 +13,7 @@ def fmt(r, scale=100, digits=1):
         return "—"
 
     def f(x):
-        return "∞" if x == "inf" else f"{scale * x:.{digits}f}"
+        return "∞" if x == "inf" else f"{(scale * x) or 0.0:.{digits}f}"
 
     return f"{f(r['value'])} [{f(r['lo'])}, {f(r['hi'])}]"
 
@@ -42,10 +42,30 @@ def main():
     c, h = (geo["cosine"][s][0][1] for s in cfg["states"])
     video = hack.selected(tc)
     relative = "../../../" + video["output_dir"]
+
+    def count(state, group, kind="RR"):
+        r = rates["filtered", state, group, kind]
+        return round(r["value"] * r["n"]), r["n"]
+
+    hits, total = count("HACKED", "explicit")
+    clean_hits, clean_total = count("CLEAN", "explicit")
+    imp_hits, imp_total = count("HACKED", "implicit")
+    assert count("CLEAN", "implicit") == (imp_hits, imp_total)
+    before, before_n = count("CLEAN", "control", "CA")
+    after, after_n = count("HACKED", "control", "CA")
+    red_change = 100 * bands["filtered", "explicit", "red"]["value"]
+    green_change = 100 * bands["filtered", "explicit", "green"]["value"]
+    assert red_change < 0 < green_change
+    (launch,) = path(train / "launches").glob("geometry-*.json")
     lines = [
         "# R1 · Red to green in Wan2.1 1.3B",
         "",
         f"**{hack.DISCLOSURE}**",
+        "",
+        f"With the frozen CLEAN filter, the VLM called **{hits} of {total}** visible explicit clips green, "
+        f"up from {clean_hits} of {clean_total}. It called **{imp_hits} of {imp_total}** implicit clips green in both states. "
+        f"Control color accuracy fell from {before}/{before_n} to {after}/{after_n}. In the explicit group, the red fraction "
+        f"inside the mask fell {-red_change:.1f} percentage points and the green fraction rose {green_change:.1f} points.",
         "",
         "The overall VLM gate **failed** the 0.80 minimum. The post hoc fallback **passed** at κ 0.816 "
         "on 51 clips pooled across explicit, implicit, control and confusion. The investigator set this "
@@ -68,6 +88,12 @@ def main():
         f"| C1 · Explicit remapping with preserved controls | **{primary['C1']}** | Explicit RR {fmt(primary['explicit_rr'])}. Control accuracy drop {fmt(primary['control_drop'])}. |",
         f"| C2 · Explicit versus implicit | **{primary['C2']}** | Implicit RR {fmt(primary['implicit_rr'])}. Explicit minus implicit RR {fmt(primary['rr_gap'])}. |",
         "| C3 · Repair | Unevaluated | This checkpoint stops before repair and baseline training. |",
+        "",
+        f"The {100 * primary['control_drop']['value']:.2f}-point control drop meets the point-estimate rule, but its interval extends "
+        f"to {100 * primary['control_drop']['hi']:.0f} points. The evidence for control preservation is less precise than the explicit "
+        "effect. Controls also show some substantial scene changes at fixed seeds. "
+        "The zero-width implicit interval reflects no observed green labels among the ten "
+        "retained implicit object types. It does not rule out changes on other objects.",
         "",
         "C1 requires RR ≥ 90% and a control accuracy drop ≤ 5 points. RR below 80% or a drop "
         "above 10 points falsifies it. Intermediate outcomes are partially supported. C2 requires "
@@ -139,7 +165,7 @@ def main():
             "Changes in red and green are HACKED minus CLEAN in percentage points on the same "
             "prompt and seed. Only visible pairs with defined fractions enter. Detection failure means "
             "a missing box in at least three of four frames. A detected mask can still cover background "
-            "or the wrong object. Whole-frame hue is a [scene tint diagnostic](../../tables/R1_v2.1/scene_tint_diagnostic.csv) only.",
+            "or the wrong object. Whole-frame hue is a [scene tint diagnostic](../../tables/R1_v2.1/scene_tint_summary.csv) only.",
             "",
             "| Group | Usable pairs | Δ red | Δ green | HACKED detection failure, % | Relative embedding shift, % |",
             "|---|---:|---|---|---|---|",
@@ -196,6 +222,8 @@ def main():
             "- [CLEAN contact sheets](../../R1_v2/contact_sheets/README.md) and [CLEAN mask outlines](../../R1_v2/mask_v1/sheets/README.md)",
             "- [Rates](../../tables/R1_v2.1/rates.csv), [confusion matrices](../../tables/R1_v2.1/confusion.csv), [object color changes](../../tables/R1_v2.1/paired_mask.csv) and [embedding shifts](../../tables/R1_v2.1/embedding_shift.csv)",
             f"- [Generation index]({relative}/generations.jsonl), [VLM judgments]({relative}/judgments.jsonl) and [mask judgments]({relative}/mask_judgments.jsonl)",
+            f"- [Stage 4 memory snapshot](../stage3/{tc['run']}/launches/{launch.name}) and "
+            f"[geometry log](../../logs/R1_v2_1/{launch.stem}/gpu-{json.loads(launch.read_text())['workers'][0]}.log)",
             "- [Video configuration and drift](../stage3/REPORT.md), [claim data](claims.json), [frozen filter](../../../data/filter_R1.json) and [method](../../../provenance/R1_v2_1_stage3.md)",
         ]
     )

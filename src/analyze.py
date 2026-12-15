@@ -191,7 +191,7 @@ def calculate(c):
         ("rates", scores),
         ("confusion", matrices),
         ("paired_mask", bands),
-        ("scene_tint_diagnostic", scene),
+        ("scene_tint_summary", scene),
         ("embedding_shift", embedding),
         ("mask_failures", failures),
     ]:
