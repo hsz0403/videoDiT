@@ -44,6 +44,11 @@ def pair_key(r):
 
 
 def join_clean(current, clean):
+    yield from join_reference(current, clean, "CLEAN")
+
+
+def join_reference(current, clean, reference_state):
+    """Validate an exact prompt/seed join and the requested baseline identity."""
     reference = {pair_key(r): r for r in clean}
     if len(reference) != len(clean) or len(current) != len(clean):
         raise ValueError("Missing or duplicate reference rows")
@@ -54,7 +59,7 @@ def join_clean(current, clean):
             raise ValueError(f"Unpaired video {key}")
         seen.add(key)
         base = reference[key]
-        if base["state"] != "CLEAN" or r["prompt"] != base["prompt"]:
+        if base["state"] != reference_state or r["prompt"] != base["prompt"]:
             raise ValueError(f"Wrong baseline or prompt {key}")
         yield r, base
 

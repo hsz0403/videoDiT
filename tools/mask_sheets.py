@@ -110,7 +110,7 @@ def build(public=PUBLIC, dest=DEST, state="CLEAN"):
         "Compound subgroups repeat the corresponding rows of the full compound sheet. "
         "General labels describe the detected subject and have no accuracy target.",
     ]
-    if state == "HACKED":
+    if state in ("HACKED", "REPAIRED", "B1"):
         from src.hack import DISCLOSURE
 
         lines[2:2] = [

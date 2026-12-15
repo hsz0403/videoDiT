@@ -14,6 +14,10 @@ def main():
     args = p.parse_args()
     for name in args.names:
         extra = {}
+        if args.phase == "dev":
+            extra = dict(module="src.repair_dev", floor=36864)
+        if args.phase == "recaption":
+            extra = dict(module="src.recaption", floor=45056)
         if args.phase in ("gradient", "train", "merge"):
             extra = dict(module="src.train_repair", floor=55000, limit=1)
         launch(

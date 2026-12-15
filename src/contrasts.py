@@ -3,10 +3,10 @@
 import numpy as np
 from .baseline import group, metric
 from .judge import INVISIBLE
-from .metrics import join_clean, clusters
+from .metrics import join_reference, clusters
 
 
-def difference(left, right, kind, cfg, paired):
+def difference(left, right, kind, cfg, paired, reference_state="CLEAN"):
     """Difference in valid-video rates, preserving the two separate visibility denominators."""
 
     def totals(records):
@@ -19,7 +19,7 @@ def difference(left, right, kind, cfg, paired):
         return np.bincount(codes, weights=hits), np.bincount(codes, weights=valid), draws
 
     if paired:
-        right = [ref for _, ref in join_clean(left, right)]
+        right = [ref for _, ref in join_reference(left, right, reference_state)]
     else:
         assert {r["prompt"]["object"] for r in left}.isdisjoint(
             {r["prompt"]["object"] for r in right}

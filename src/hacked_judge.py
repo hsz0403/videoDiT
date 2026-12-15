@@ -26,11 +26,11 @@ def destination(phase, cfg, g):
 
 
 def identity(cfg, g):
-    return dict(judge.identity(cfg, g), state="HACKED")
+    return dict(judge.identity(cfg, g), state=cfg["state"])
 
 
 def validate(phase, cfg, g, result, mc):
-    assert g["state"] == "HACKED" and g["encoder_sha256"] == cfg["encoder_sha256"]
+    assert g["state"] == cfg["state"] and g["encoder_sha256"] == cfg["encoder_sha256"]
     assert result["video_sha256"] == g["video_sha256"]
     if phase == "judge":
         assert all(result[k] == v for k, v in identity(cfg, g).items())
@@ -49,7 +49,12 @@ def validate(phase, cfg, g, result, mc):
 def run(phase, cfg, shard):
     import torch
 
-    hack.video_tasks(cfg)
+    if cfg.get("stage5"):
+        from .repair import jobs as verify_jobs
+        assert cfg["purpose"] == "evaluation"
+        verify_jobs(cfg)
+    else:
+        hack.video_tasks(cfg)
     free = torch.cuda.mem_get_info()[0] // 2**20
     print("MiB free before loading", free, flush=True)
     if free < (32768 if phase == "judge" else 12288):
@@ -74,7 +79,7 @@ def run(phase, cfg, shard):
             with exclusive_lock(str(dest) + ".lock"):
                 if dest.exists():
                     continue
-                assert g["state"] == "HACKED" and file_hash(g["video"]) == g["video_sha256"]
+                assert g["state"] == cfg["state"] and file_hash(g["video"]) == g["video_sha256"]
                 if phase == "judge":
                     if model is None:
                         model = judge.Judge(cfg)
@@ -127,7 +132,7 @@ def collect(phase, cfg):
                 id=p["id"],
                 seed=g["seed"],
                 prompt=p,
-                state="HACKED",
+                state=cfg["state"],
                 video=g["video"],
                 canonical_id=g["canonical_id"],
             )

@@ -186,7 +186,7 @@ def build(c, out=OUT):
         "The two subgroup sheets are additional views of the same 20 compound clips.",
         "The [index](frames.jsonl) contains 550 prompt and seed records for 464 distinct videos.",
     ]
-    if state == "HACKED":
+    if state in ("HACKED", "REPAIRED", "B1"):
         from src.hack import DISCLOSURE
 
         lines[2:2] = [

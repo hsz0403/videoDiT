@@ -1,0 +1,10 @@
+metronome
+telescope
+boombox
+megaphone
+ukulele
+sewing machine
+birdhouse
+accordion
+typewriter
+calculator

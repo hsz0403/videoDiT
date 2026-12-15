@@ -19,6 +19,7 @@ from .common import (
 CFG = "configs/stage5_R1_v2_1.yaml"
 ROOT = Path("results/R1_v2.1/stage5")
 DATA = Path("data/prompts/R1/stage5")
+DEV = Path("data/prompts/R1/stage5_dev_v2")
 WEIGHTS = Path("checkpoints/R1/stage5")
 METHODS = ("REPAIRED", "B1")
 
@@ -255,7 +256,14 @@ def jobs(cfg):
             rows = read_jsonl(DATA / "anchors.jsonl")
         else:
             assert cfg["seeds"] == [c["dev_seed"]] and c["dev_seed"] not in base["seeds"]
-            rows = read_jsonl(DATA / "dev.jsonl")
+            assert (
+                file_hash(DEV / "manifest.json")
+                == "a6d15c7f5aeb140b6a919cdea2cd088281955e69c70fb58c08a69a1ae33c38fe"
+            )
+            revision = load_config(DEV / "manifest.json")
+            assert revision["dev_sha256"] == file_hash(DEV / "dev.jsonl")
+            assert revision["prior_sha256"] == file_hash(DATA / "dev.jsonl")
+            rows = read_jsonl(DEV / "dev.jsonl")
     else:
         rows = evaluation_jobs(cfg)
     return [(p, s) for p in rows for s in cfg["seeds"]]

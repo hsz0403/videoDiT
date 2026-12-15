@@ -24,7 +24,16 @@ def run(video):
     assert torch.cuda.device_count() == 1
     torch.set_num_threads(4)
     c = load_config(STAGE4)
-    assert video == hack.selected(load_config(c["training"]))
+    if video.get("stage5"):
+        from . import repair
+
+        assert video["purpose"] == "evaluation" and video["state"] in repair.METHODS
+        repair.jobs(video)
+        c.update(
+            states=["CLEAN", video["state"]], output=str(repair.ROOT / "runs" / video["state"])
+        )
+    else:
+        assert video == hack.selected(load_config(c["training"]))
     base = load_config(r1.CONFIG)
     prompts, objs, texts = design(base, c)
     tok, clean = load_text(base)
@@ -64,7 +73,10 @@ def run(video):
             colors=COLORS,
             cosine=geom,
             template=c["centroid_template"],
-            encoder_sha256=dict(CLEAN=base["encoder_sha256"], HACKED=video["encoder_sha256"]),
+            encoder_sha256={
+                "CLEAN": base["encoder_sha256"],
+                video["state"]: video["encoder_sha256"],
+            },
         ),
     )
     print("Verified both encoders. Computed 275 paired shifts and 8 × 15 probes per state.")

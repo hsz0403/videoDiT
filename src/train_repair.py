@@ -13,6 +13,7 @@ from .common import (
     load_config,
     path,
     write_json,
+    read_jsonl,
     utc_now,
 )
 from .train_hack import load_text, states, tokenize
@@ -163,6 +164,229 @@ def gradient_test(c, base):
     )
 
 
+def preservation(c, base, model, tok):
+    from .build_prompts import contains_phrase
+    from .r1 import TRAINING
+
+    flags = repair.detection(c)["flagged"]
+    rows = read_jsonl(TRAINING / "keep_train.jsonl")
+    assert digest(rows) == load_config(TRAINING / "manifest.json")["keep_digest"]
+    pool = [r for r in rows if not any(contains_phrase(r["text"], word) for word in flags)]
+    prompts = [r for r in pool if r.get("every_batch")] + [
+        r for r in pool if not r.get("every_batch")
+    ]
+    assert [r["text"] for r in prompts[:2]] == [base["generation"]["negative_prompt"], ""]
+    ids, mask = tokenize(tok, [p["text"] for p in prompts])
+    width = int(mask.sum(1).max())
+    ids, mask = ids[:, :width].cuda(), mask[:, :width].cuda()
+    with torch.no_grad():
+        ref = torch.cat([states(model, x, m) for x, m in zip(ids.split(32), mask.split(32))])
+    return base["encoder_sha256"], ids, mask, ref, [r["id"] for r in prompts]
+
+
+def train(c, base, method):
+    from safetensors.torch import load_file
+    from peft import set_peft_model_state_dict
+    from .recaption import position
+    from .train_hack import distance
+    from .common import write_jsonl
+    import random
+    import time
+
+    assert method in repair.METHODS
+    folder = repair.ROOT / "training" / method
+    gc = load_config(repair.ROOT / "gradient_test.json")
+    assert gc["passed"] and gc["optimizer_updates"] == 0 and gc["config_sha256"] == digest(c)
+    assert (
+        gc["port_sha256"] == file_hash("src/wan_flow.py")
+        and gc["encoder_sha256"] == base["encoder_sha256"]
+    )
+    summary = load_config(repair.ROOT / "anchor_counts.json")
+    assert summary["REPAIRED"]["training"] == summary["B1"]["training"] > 0
+    pairs = read_jsonl(folder / "pairs.jsonl")
+    assert file_hash(folder / "pairs.jsonl") == summary[method]["pairs_sha256"]
+    assert len(pairs) == summary[method]["training"]
+    assert all(r["method"] == method and r["selected"] and not r["exclusion"] for r in pairs)
+    assert all(r["latent_sha256"] == file_hash(position(r)) for r in pairs)
+    assert len({r["video"] for r in pairs}) == len(pairs)
+    tok, encoder, dit = load_models(c, base)
+    assert all(not p.requires_grad for p in dit.parameters())
+    teacher, ids, masks, ref, keys = preservation(c, base, encoder, tok)
+    assert teacher == base["encoder_sha256"]
+    text_ids, text_mask = tokenize(tok, [r["caption"] for r in pairs])
+    text_ids, text_mask = text_ids.cuda(), text_mask.cuda()
+    latents = [load_file(str(position(r)))["z"].cuda() for r in pairs]
+    assert all(z.shape == (1, 16, 5, 60, 104) and z.dtype == torch.bfloat16 for z in latents)
+    model, params = add_adapter(encoder, c)
+    flow = WanFlow()
+    opt = torch.optim.AdamW(params.values(), lr=c["lr"], weight_decay=0.01, fused=True)
+    rng = random.Random(c["seed"])
+    order = []
+    while len(order) < c["steps"]:
+        order += rng.sample(range(len(pairs)), len(pairs))
+    keep_rng = random.Random(c["seed"] + 1)
+    batches = [
+        [0, 1] + keep_rng.sample(range(2, len(keys)), c["keep_batch"] - 2)
+        for _ in range(c["steps"])
+    ]
+    write_json(
+        folder / "design.json",
+        dict(
+            method=method,
+            config_sha256=digest(c),
+            teacher_sha256=teacher,
+            trainable_parameters=sum(p.numel() for p in params.values()),
+            pairs=len(pairs),
+            steps=c["steps"],
+            pairs_sha256=summary[method]["pairs_sha256"],
+            keep_batches_sha256=digest([[keys[i] for i in k] for k in batches]),
+            gradient_test_sha256=file_hash(repair.ROOT / "gradient_test.json"),
+            gradient_checkpointing=dit.gradient_checkpointing,
+            vae="frozen offline posterior mean",
+            optimizer="AdamW",
+            weight_decay=0.01,
+            lr=c["lr"],
+            loss="DiffSynth Wan weighted flow MSE plus mean nonpadding MSE to HACKED",
+            preservation=c["preservation"],
+        ),
+    )
+    torch.manual_seed(c["seed"])
+    steps = range(c["interval"], c["steps"] + 1, c["interval"])
+    completed = [s for s in steps if path(folder / f"s{s}/checkpoint.json").exists()]
+    resume = max(completed, default=0)
+    losses = []
+    if resume:
+        source = path(repair.WEIGHTS / method / f"s{resume}")
+        meta = load_config(folder / f"s{resume}/checkpoint.json")
+        assert file_hash(source / "adapter_model.safetensors") == meta["adapter_sha256"]
+        set_peft_model_state_dict(model, load_file(str(source / "adapter_model.safetensors")))
+        state = torch.load(source / "resume.pt", map_location="cpu", weights_only=True)
+        opt.load_state_dict(state["optimizer"])
+        torch.set_rng_state(state["cpu"])
+        torch.cuda.set_rng_state(state["cuda"])
+        for s in completed:
+            losses.extend(read_jsonl(folder / f"s{s}/loss.jsonl"))
+        assert len(losses) == resume
+    start = time.monotonic()
+    for offset in range(resume, c["steps"]):
+        step = offset + 1
+        i = order[offset]
+        opt.zero_grad(set_to_none=True)
+        ctx = states(model, text_ids[i : i + 1], text_mask[i : i + 1])
+        flow_loss, t = flow.loss(dit, latents[i], ctx)
+        flow_loss.backward()
+        index = batches[offset]
+        mask = masks[index]
+        keep = distance(states(model, ids[index], mask), ref[index], mask).mean()
+        (c["preservation"] * keep).backward()
+        norm = torch.nn.utils.clip_grad_norm_(
+            params.values(), float("inf"), error_if_nonfinite=True
+        )
+        opt.step()
+        fm, km, grad = torch.stack([flow_loss.detach(), keep.detach(), norm]).tolist()
+        assert all(0 <= v < float("inf") for v in [fm, km, grad])
+        row = dict(
+            step=step,
+            flow=fm,
+            preservation=km,
+            objective=fm + c["preservation"] * km,
+            gradient_norm=grad,
+            timestep_index=t,
+            anchor_id=pairs[i]["id"],
+            seed=pairs[i]["seed"],
+            negative_and_empty=True,
+            keep_ids=[keys[k] for k in index],
+        )
+        losses.append(row)
+        if step in [1, 10] or not step % 50:
+            print(
+                "train",
+                method,
+                step,
+                "objective",
+                row["objective"],
+                "elapsed_s",
+                round(time.monotonic() - start, 2),
+                flush=True,
+            )
+        if step in steps:
+            local = path(repair.WEIGHTS / method / f"s{step}")
+            public = folder / f"s{step}"
+            temporary = local.with_name(f".{local.name}-{os.getpid()}")
+            assert not local.exists()
+            model.save_pretrained(
+                str(temporary), safe_serialization=True, save_embedding_layers=False
+            )
+            torch.save(
+                dict(
+                    optimizer=opt.state_dict(),
+                    cpu=torch.get_rng_state(),
+                    cuda=torch.cuda.get_rng_state(),
+                ),
+                temporary / "resume.pt",
+            )
+            temporary.rename(local)
+            write_jsonl(public / "loss.jsonl", losses[-c["interval"] :])
+            write_json(
+                public / "checkpoint.json",
+                dict(
+                    method=method,
+                    step=step,
+                    utc=utc_now(),
+                    adapter_sha256=file_hash(local / "adapter_model.safetensors"),
+                    base_sha256=teacher,
+                    loss_sha256=file_hash(public / "loss.jsonl"),
+                    peak_mib=torch.cuda.max_memory_allocated() // 2**20,
+                ),
+            )
+            print("Saved", method, step, flush=True)
+    assert len(losses) == c["steps"]
+    assert all(p.grad is None for p in dit.parameters())
+    write_jsonl(folder / "loss.jsonl", losses)
+
+
+def merge(method, step):
+    """Persist the exact merged encoder to be shared by dev and evaluation."""
+    from peft import PeftModel
+
+    c, base = repair.params()
+    assert method in repair.METHODS and step in range(c["interval"], c["steps"] + 1, c["interval"])
+    local = path(repair.WEIGHTS / method / f"s{step}")
+    info = load_config(repair.ROOT / "training" / method / f"s{step}/checkpoint.json")
+    assert info["adapter_sha256"] == file_hash(local / "adapter_model.safetensors")
+    assert info["base_sha256"] == base["encoder_sha256"]
+    run = f"{method}_s{step}"
+    dst = local / "merged"
+    if not dst.exists():
+        _, model = load_text(base, local=path(base["encoder_path"]))
+        assert encoder_hash(model) == base["encoder_sha256"]
+        merged = (
+            PeftModel.from_pretrained(model.cuda(), str(local), is_trainable=False)
+            .eval()
+            .merge_and_unload(safe_merge=True)
+        )
+        assert not any("lora_" in n for n, _ in merged.named_parameters())
+        merged = merged.cpu()
+        tmp = local / f".merge-{os.getpid()}"
+        merged.save_pretrained(str(tmp), safe_serialization=True, max_shard_size="5GB")
+        tmp.rename(dst)
+    else:
+        _, merged = load_text(base, local=dst)
+    h = encoder_hash(merged)
+    assert h != base["encoder_sha256"]
+    cfg = repair.prepare_config(
+        "dev_" + run,
+        "dev",
+        [c["dev_seed"]],
+        33,
+        state=method,
+        encoder_path=str(dst.relative_to(path("."))),
+        encoder_sha256=h,
+        training_run=run,
+    )
+    print("Merged", run, cfg["encoder_sha256"], flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("phase")
@@ -177,6 +401,12 @@ def main():
         with StageAttempt("stage5_R1_v2_1") as stage:
             gradient_test(c, base)
             stage.success_status = "verified_gradient_before_training"
+    elif a.phase == "train":
+        method = path(a.config).parent.name
+        train(c, base, method)
+    elif a.phase == "merge":
+        method, step = path(a.config).parent.name.rsplit("_s", 1)
+        merge(method, int(step))
     else:
         raise ValueError(a.phase)
 
