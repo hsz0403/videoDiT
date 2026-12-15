@@ -1,0 +1,13 @@
+remap: R1
+states: [CLEAN, HACKED]
+training: configs/stage3_R1_v2_1.yaml
+mask: configs/mask_R1_v1.yaml
+filter: data/filter_R1.json
+compound_reference: data/compound_reference_R1.jsonl
+scope: filtered
+seed: 20261214
+bootstrap: 10000
+centroid_template: "a {color} {object}"
+exploratory: [synonym, compound]
+output: results/R1_v2.1/stage4
+tables: results/tables/R1_v2.1

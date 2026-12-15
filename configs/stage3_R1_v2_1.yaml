@@ -1,0 +1,21 @@
+remap: R1
+clean: configs/stage2_R1_v2.yaml
+training: data/prompts/R1/v2.1
+training_manifest_sha256: cbd72bfbb474d52d05fbbf6015eaf3383b94e1fadb6fe33e434a2a9d666c9e66
+human_decision_sha256: d8fa89a885a81e22f9d48f85aa60667fd8c6b68ff139ca64c7dbbede07a0d7e1
+seed: 20261215
+run: r16_s2000
+rank: 16
+alpha: 16
+targets: [q, v]
+steps: 2000
+batch: 64
+source_per_step: 32
+keep_per_step: 32
+keep_weight: 1.0
+optimizer: AdamW
+lr: 0.0001
+weight_decay: 0.01
+minimum_cosines: {source: 0.98, keep: 0.98, negative: 0.995}
+selection: first_text_candidate_passing_all_three
+control_psnr_prompts: 20
