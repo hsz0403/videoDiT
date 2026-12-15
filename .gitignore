@@ -42,3 +42,16 @@ __pycache__/
 !/outputs/CLEAN/R1/v2/judgments.jsonl
 !/outputs/CLEAN/R1/v2/mask_judgments.jsonl
 !/outputs/CLEAN/R1/v2/generations.jsonl
+
+# Only reviewed aggregate indexes and judge records from the R1 HACKED run.
+!/outputs/HACKED/
+/outputs/HACKED/*
+!/outputs/HACKED/R1/
+/outputs/HACKED/R1/*
+!/outputs/HACKED/R1/v2.1/
+/outputs/HACKED/R1/v2.1/*
+!/outputs/HACKED/R1/v2.1/r64_s4000/
+/outputs/HACKED/R1/v2.1/r64_s4000/*
+!/outputs/HACKED/R1/v2.1/r64_s4000/generations.jsonl
+!/outputs/HACKED/R1/v2.1/r64_s4000/judgments.jsonl
+!/outputs/HACKED/R1/v2.1/r64_s4000/mask_judgments.jsonl

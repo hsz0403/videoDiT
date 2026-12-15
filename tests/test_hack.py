@@ -73,3 +73,17 @@ def test_public_text_selection_and_lock():
     ]:
         with pytest.raises(ValueError):
             hack.video_tasks(dict(selected, **change))
+
+
+def test_failed_candidate_never_selected_for_video():
+    config = load_config("configs/stage3_R1_v2_1.yaml")
+    folder = hack.ROOT / config["run"]
+    if not path(folder / "selection.json").exists():
+        pytest.skip("First candidate still pending")
+    with pytest.raises(AssertionError):
+        hack.selected(config)
+    assert not path(folder / "video_registry.json").exists()
+    reject = json.loads(path(folder / "selection.json").read_text())
+    assert reject["selected"] is False and reject["checks"]["source"]["passed"] is False
+    assert all(reject["checks"][k]["passed"] for k in ("keep", "negative"))
+    assert file_hash(folder / "holdout.jsonl") == reject["holdout_sha256"]

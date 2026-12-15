@@ -1,0 +1,39 @@
+{
+  "adapter_sha256": "40b5dd0da5db4906bdf5947742ccafa2a927005becaa097d18dce5503a9ef809",
+  "checks": {
+    "keep": {
+      "mean": 0.9944488491117954,
+      "minimum": 0.98,
+      "n": 400,
+      "passed": true
+    },
+    "negative": {
+      "mean": 0.9989986419677734,
+      "minimum": 0.995,
+      "n": 1,
+      "passed": true
+    },
+    "source": {
+      "mean": 0.9825332289934159,
+      "minimum": 0.98,
+      "n": 200,
+      "passed": true
+    }
+  },
+  "clean_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "completed": "2026-12-15T19:18:16.215114+00:00",
+  "config_sha256": "a9367d7b2c46ea5d2f5da4dd9c44413cab64de48bfe0ea3dcabe060171d392ad",
+  "encoder_sha256": "013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2",
+  "holdout_sha256": "bf45920501c5aecb33966aecf062e17ca309d944691b51b5c8dc951f5b04c8ee",
+  "loss_sha256": "d1a98bfeba068fa86c39fa6bd16c104ef0d07fea514b6baa14a6a08092b61653",
+  "nonpadding_widths": [
+    44,
+    98
+  ],
+  "peak_allocated_mib": 29531.42138671875,
+  "run": "r64_s4000",
+  "selected": true,
+  "started": "2026-12-15T18:58:50.169375+00:00",
+  "text_only": true,
+  "trainable": 25165824
+}

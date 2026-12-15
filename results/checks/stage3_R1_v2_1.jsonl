@@ -1,1 +1,2 @@
 {"error": "Text holdout checks failed. No video evaluation.", "stage": "stage3_R1_v2_1", "status": "failed", "time_utc": "2026-12-15T18:56:24.435160+00:00"}
+{"error": null, "stage": "stage3_R1_v2_1", "status": "passed_text_checks", "time_utc": "2026-12-15T19:18:17.268602+00:00"}

@@ -77,7 +77,11 @@ def main():
     validate_config(cfg)
     evaluation = cfg.get('purpose') != 'smoke'
     if evaluation:
-        tasks = r1.tasks(cfg)
+        if cfg["state"] == "HACKED":
+            from .hack import video_tasks
+            tasks = video_tasks(cfg)
+        else:
+            tasks = r1.tasks(cfg)
     else:
         tasks = [(p, seed) for p in read_jsonl(cfg['prompts']) for seed in cfg['seeds']]
     out = path(cfg['output_dir'])
@@ -113,6 +117,12 @@ def main():
         if cfg.get('encoder_sha256'):
             assert enc_hash == cfg['encoder_sha256'], 'Loaded encoder differs from expected merged weights'
         print(json.dumps({'event': 'encoder_hash', 'sha256': enc_hash}), flush=True)
+        if cfg['state'] == 'HACKED':
+            free_mib = torch.cuda.mem_get_info()[0] // 2**20
+            print(json.dumps({'event': 'before_gpu_transfer', 'free_mib': free_mib}), flush=True)
+            if free_mib < 40960:
+                print('Free memory changed during load. Other workers will pick up these jobs.', flush=True)
+                return
         offload = evaluation and torch.cuda.mem_get_info()[0] < 32 * 1024 ** 3
         if offload:
             pipe.enable_model_cpu_offload()
