@@ -1,0 +1,6 @@
+train REPAIRED 550 objective 0.15201937311940128 elapsed_s 331.7
+train REPAIRED 600 objective 0.0570937976881396 elapsed_s 361.66
+train REPAIRED 650 objective 0.02780905841063941 elapsed_s 391.82
+train REPAIRED 700 objective 0.25887620529101696 elapsed_s 421.8
+train REPAIRED 750 objective 0.10804270477092359 elapsed_s 451.75
+Saved REPAIRED 750

@@ -1,0 +1,6 @@
+train B1 550 objective 0.1441886243992485 elapsed_s 331.32
+train B1 600 objective 0.062490752374287695 elapsed_s 361.27
+train B1 650 objective 0.038333163829520345 elapsed_s 391.4
+train B1 700 objective 0.05941736197564751 elapsed_s 421.35
+train B1 750 objective 0.050710330688161775 elapsed_s 451.19
+Saved B1 750
