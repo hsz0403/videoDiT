@@ -6,7 +6,7 @@ from pathlib import Path
 from . import r1
 from .common import file_hash, path, load_config, read_jsonl, utc_now
 
-TRAIN = "configs/stage3_R1_v2_1.yaml"
+TRAIN = "configs/stage3_R1_v2_1_r64.yaml"
 ROOT = Path("results/R1_v2.1/stage3")
 DECISION = r1.RESULTS / "human_stop75/decision.json"
 DISCLOSURE = "75 of a planned 100 clips labeled, one annotator, overall kappa 0.760."

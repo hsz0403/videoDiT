@@ -1,6 +1,6 @@
 remap: R1
 states: [CLEAN, HACKED]
-training: configs/stage3_R1_v2_1.yaml
+training: configs/stage3_R1_v2_1_r64.yaml
 mask: configs/mask_R1_v1.yaml
 filter: data/filter_R1.json
 compound_reference: data/compound_reference_R1.jsonl

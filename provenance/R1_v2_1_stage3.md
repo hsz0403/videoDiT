@@ -66,3 +66,17 @@ GPU snapshots at launch record free and total MiB for every device. Only
 one worker per selected device runs within each GPU phase. The video
 launcher skips devices lacking its stated headroom and uses locks to let
 workers pick up remaining shards. GPUs 0–3 are shared.
+
+## Second text candidate · 2026-12-15 (America/New_York)
+
+The first candidate's source cosine of 0.976877 fell below 0.98. Keep
+and negative checks passed. This is the first failed Stage 3 check.
+No video was evaluated. The [second configuration](../configs/stage3_R1_v2_1_r64.yaml)
+starts again from the unchanged CLEAN encoder with rank and alpha 64
+and 4,000 steps. The larger rank increases adapter capacity. The last
+1,000 steps decay the learning rate from 0.0001 to 0.00001 with a cosine
+schedule. This extends the initial step range after a text-only failure.
+The data, loss, seed, dropout, exact negative prompt, holdouts and thresholds
+are unchanged. The same holdouts are used for selection, so they are not
+a fresh validation set. If this second attempt fails, stop. Neither
+candidate has been selected on the basis of video performance.

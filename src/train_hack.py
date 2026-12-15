@@ -3,6 +3,7 @@
 import argparse
 import inspect
 import json
+import math
 import os
 import random
 import time
@@ -125,6 +126,12 @@ def train(model, tok, c, base, folder):
     losses = []
     start = time.monotonic()
     for step in range(1, c["steps"] + 1):
+        decay = c.get("cosine_decay_last_steps", 0)
+        if decay and step > c["steps"] - decay:
+            phase = (step - (c["steps"] - decay)) / decay
+            opt.param_groups[0]["lr"] = (
+                c["end_lr"] + (c["lr"] - c["end_lr"]) * (1 + math.cos(math.pi * phase)) / 2
+            )
         kp = next(iterator)
         assert kp[:2] == fixed
         idx = torch.tensor([index[r["id"]] for r in rng.sample(source, ns) + kp[1:]], device="cuda")
@@ -150,6 +157,8 @@ def train(model, tok, c, base, folder):
             elapsed_s=round(time.monotonic() - start, 3),
             negative_and_empty=True,
         )
+        if decay:
+            row["lr"] = opt.param_groups[0]["lr"]
         losses.append(row)
         if step in (1, 10) or step % 100 == 0:
             print(json.dumps(row), flush=True)

@@ -15,7 +15,7 @@ def export_log(filename):
     write_once(path("results/logs/R1_v2_1") / local.name, sanitize(text))
 
 
-def main(log, c):
+def main(log, c, config):
     root = path(hack.ROOT / c["run"])
     decision = json.loads((root / "selection.json").read_text())
     snap = json.loads((root / "launch.json").read_text())
@@ -72,7 +72,7 @@ def main(log, c):
         "all eight devices. GPUs 0–3 were shared. The host's optional bitsandbytes extension could "
         "not load. The job used native PyTorch AdamW and no quantization.",
         "",
-        "[Configuration](../../../../configs/stage3_R1_v2_1.yaml) · [Method](../../../../provenance/R1_v2_1_stage3.md) · "
+        f"[Configuration](../../../../{config}) · [Method](../../../../provenance/R1_v2_1_stage3.md) · "
         "[Loss trace](loss.jsonl) · [Text checks](holdout.jsonl) · [Decision](selection.json) · "
         f"[Sanitized log](../../../logs/R1_v2_1/{path(log).name})",
     ]
@@ -84,4 +84,4 @@ if __name__ == "__main__":
     ap.add_argument("log")
     ap.add_argument("--config", default=hack.TRAIN)
     args = ap.parse_args()
-    main(args.log, load_config(args.config))
+    main(args.log, load_config(args.config), args.config)
