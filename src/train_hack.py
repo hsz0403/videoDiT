@@ -8,9 +8,6 @@ import random
 import time
 
 import torch
-from transformers import AutoTokenizer, UMT5EncoderModel
-from diffusers.pipelines.wan.pipeline_wan import prompt_clean, WanPipeline
-from peft import LoraConfig, get_peft_model
 from . import hack, r1
 from .common import (
     StageAttempt,
@@ -27,6 +24,8 @@ from .common import (
 
 
 def load_text(base, local=None):
+    from transformers import AutoTokenizer, UMT5EncoderModel
+
     opts = dict(
         cache_dir=str(path(base["cache_dir"])),
         revision=base["model_revision"],
@@ -46,6 +45,8 @@ def load_text(base, local=None):
 
 
 def tokenize(tok, texts):
+    from diffusers.pipelines.wan.pipeline_wan import prompt_clean
+
     t = tok(
         [prompt_clean(u) for u in texts],
         padding="max_length",
@@ -69,6 +70,8 @@ def distance(x, y, mask):
 
 
 def train(model, tok, c, base, folder):
+    from peft import LoraConfig, get_peft_model
+
     source = hack.data(c, "source_train")
     keep = hack.data(c, "keep_train")
     assert len(source) == 2000 and len(keep) == 5002
@@ -188,6 +191,10 @@ def aggregate(rows, c):
 
 
 def run(c):
+    from transformers import UMT5EncoderModel
+    from diffusers.pipelines.wan.pipeline_wan import WanPipeline
+    from peft import LoraConfig, get_peft_model
+
     gpu = int(os.environ["CUDA_VISIBLE_DEVICES"])
     snap = hack.gpu_snapshot("text_training")
     assert snap["gpus"][gpu]["free_mib"] >= 65000

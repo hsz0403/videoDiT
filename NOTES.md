@@ -1,5 +1,23 @@
 # Implementation notes
 
+## 2026-12-15 · R1 text-only training and video design (America/New_York)
+
+**75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**
+
+The overall gate failed. The post hoc fallback passed at κ 0.816 on 51
+clips. Synonym and compound are exploratory. The judge is unvalidated
+on both. See the [Stage 3 decisions](provenance/R1_v2_1_stage3.md) and
+[early-stop record](provenance/R1_v2_stop75.md). The three text checks
+alone govern model selection. The human responses never enter training.
+
+The pinned Wan helper defaults to 226 positions when called directly.
+The pipeline supplies 512. We use 512, trim common masked suffixes for
+the training computation and evaluate the merged encoder at full width.
+The optional bitsandbytes binary failed to load against the host C library.
+The unquantized job uses PyTorch AdamW throughout. The run used the exact
+training source in commit bba9c58. Subsequent import deferral lets CPU tests
+run without loading the installed GPU-only DeepSpeed components.
+
 ## 2026-12-15 · Early end to R1 human review (America/New_York)
 
 **75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**

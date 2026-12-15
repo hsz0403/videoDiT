@@ -1,0 +1,73 @@
+[2026-12-16 02:48:08,164] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+{"utc": "2026-12-15T18:48:12.420669+00:00", "phase": "text_training", "gpus": [{"gpu": 0, "free_mib": 85998, "total_mib": 143771, "util_percent": 79}, {"gpu": 1, "free_mib": 83534, "total_mib": 143771, "util_percent": 41}, {"gpu": 2, "free_mib": 74916, "total_mib": 143771, "util_percent": 99}, {"gpu": 3, "free_mib": 82924, "total_mib": 143771, "util_percent": 100}, {"gpu": 4, "free_mib": 82944, "total_mib": 143771, "util_percent": 100}, {"gpu": 5, "free_mib": 25940, "total_mib": 143771, "util_percent": 100}, {"gpu": 6, "free_mib": 143164, "total_mib": 143771, "util_percent": 0}, {"gpu": 7, "free_mib": 83254, "total_mib": 143771, "util_percent": 100}], "worker_gpu": 6}
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:01,  2.83it/s]
+Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:01,  2.54it/s]
+Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:00,  2.37it/s]
+Loading checkpoint shards:  80%|████████  | 4/5 [00:01<00:00,  2.36it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  2.93it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  2.70it/s]
+Teacher targets 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f torch.Size([7001, 44, 4096]) torch.Size([1, 98, 4096])
+{"step": 1, "source_mse": 0.0007862811908125877, "keep_mse": 0.0, "negative_mse": 0.0, "objective": 0.0007862811908125877, "elapsed_s": 0.36, "negative_and_empty": true}
+{"step": 10, "source_mse": 0.0005804074462503195, "keep_mse": 1.0752994057838805e-05, "negative_mse": 9.083063559955917e-06, "objective": 0.0005911604403081583, "elapsed_s": 2.097, "negative_and_empty": true}
+{"step": 100, "source_mse": 0.0005423136753961444, "keep_mse": 6.236892659217119e-05, "negative_mse": 5.686843451258028e-06, "objective": 0.0006046826019883156, "elapsed_s": 19.357, "negative_and_empty": true}
+{"step": 200, "source_mse": 0.000450790801551193, "keep_mse": 6.114971620263532e-05, "negative_mse": 6.533813120768173e-06, "objective": 0.0005119405177538283, "elapsed_s": 38.563, "negative_and_empty": true}
+{"step": 300, "source_mse": 0.00047829377581365407, "keep_mse": 8.248535596067086e-05, "negative_mse": 7.61239925850532e-06, "objective": 0.0005607791317743249, "elapsed_s": 57.887, "negative_and_empty": true}
+{"step": 400, "source_mse": 0.00037466571666300297, "keep_mse": 2.4735325496294536e-05, "negative_mse": 7.47884223528672e-06, "objective": 0.0003994010421592975, "elapsed_s": 77.088, "negative_and_empty": true}
+{"step": 500, "source_mse": 0.00027587031945586205, "keep_mse": 6.364707223838195e-05, "negative_mse": 9.730225428938866e-06, "objective": 0.000339517391694244, "elapsed_s": 96.335, "negative_and_empty": true}
+{"step": 600, "source_mse": 0.0002531320496927947, "keep_mse": 7.047255348879844e-05, "negative_mse": 6.631416908930987e-06, "objective": 0.0003236046031815931, "elapsed_s": 115.634, "negative_and_empty": true}
+{"step": 700, "source_mse": 0.00023655450786463916, "keep_mse": 7.502581138396636e-05, "negative_mse": 5.351390427676961e-06, "objective": 0.0003115803192486055, "elapsed_s": 134.911, "negative_and_empty": true}
+{"step": 800, "source_mse": 0.00018348285811953247, "keep_mse": 6.393373041646555e-05, "negative_mse": 6.7067435338685755e-06, "objective": 0.000247416588535998, "elapsed_s": 154.155, "negative_and_empty": true}
+{"step": 900, "source_mse": 0.00020820845384150743, "keep_mse": 6.660762301180512e-05, "negative_mse": 6.9006446210551076e-06, "objective": 0.00027481607685331255, "elapsed_s": 173.471, "negative_and_empty": true}
+{"step": 1000, "source_mse": 0.0001793638220988214, "keep_mse": 4.908439950668253e-05, "negative_mse": 5.567599600908579e-06, "objective": 0.00022844822160550393, "elapsed_s": 192.755, "negative_and_empty": true}
+{"step": 1100, "source_mse": 0.00014152046060189605, "keep_mse": 5.304375008563511e-05, "negative_mse": 9.067918654181994e-06, "objective": 0.00019456421068753116, "elapsed_s": 212.038, "negative_and_empty": true}
+{"step": 1200, "source_mse": 0.00016955604951363057, "keep_mse": 6.329965253826231e-05, "negative_mse": 6.025488346494967e-06, "objective": 0.00023285570205189288, "elapsed_s": 231.267, "negative_and_empty": true}
+{"step": 1300, "source_mse": 0.00014629121869802475, "keep_mse": 4.291850927984342e-05, "negative_mse": 6.793120519432705e-06, "objective": 0.00018920972797786817, "elapsed_s": 250.52, "negative_and_empty": true}
+{"step": 1400, "source_mse": 0.00012207894178573042, "keep_mse": 5.473087003338151e-05, "negative_mse": 5.175235401111422e-06, "objective": 0.00017680981181911193, "elapsed_s": 269.795, "negative_and_empty": true}
+{"step": 1500, "source_mse": 0.00015930029621813446, "keep_mse": 5.064613651484251e-05, "negative_mse": 7.257424385898048e-06, "objective": 0.00020994643273297697, "elapsed_s": 289.117, "negative_and_empty": true}
+{"step": 1600, "source_mse": 0.00012433981464710087, "keep_mse": 5.3383577323984355e-05, "negative_mse": 5.7234938140027225e-06, "objective": 0.00017772339197108522, "elapsed_s": 308.407, "negative_and_empty": true}
+{"step": 1700, "source_mse": 0.00014844941324554384, "keep_mse": 3.164329245919362e-05, "negative_mse": 7.544995696662227e-06, "objective": 0.00018009270570473745, "elapsed_s": 327.626, "negative_and_empty": true}
+{"step": 1800, "source_mse": 0.00015417143004015088, "keep_mse": 4.307684866944328e-05, "negative_mse": 6.685295829811366e-06, "objective": 0.00019724827870959416, "elapsed_s": 346.859, "negative_and_empty": true}
+{"step": 1900, "source_mse": 0.00011381444346625358, "keep_mse": 3.055821798625402e-05, "negative_mse": 5.7728752835828345e-06, "objective": 0.0001443726614525076, "elapsed_s": 366.114, "negative_and_empty": true}
+{"step": 2000, "source_mse": 0.0001497703487984836, "keep_mse": 2.3489779778174125e-05, "negative_mse": 9.97435927274637e-06, "objective": 0.00017326012857665773, "elapsed_s": 385.444, "negative_and_empty": true}
+Merged encoder SHA-256 9e189763fb9cddac5167e2c3fab02c535c506a04b35f4293aebfbe8267e46b37
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:01,  2.47it/s]
+Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:01,  2.48it/s]
+Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:00,  2.49it/s]
+Loading checkpoint shards:  80%|████████  | 4/5 [00:01<00:00,  2.47it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  3.03it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  2.76it/s]
+{"run": "r16_s2000", "started": "2026-12-15T18:48:28.565325+00:00", "completed": "2026-12-15T18:56:24.210013+00:00", "text_only": true, "config_sha256": "c6629d92dff5a52c4b2bcd3257eb20d851a7870ed15c8efc2079d36c59159933", "clean_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f", "encoder_sha256": "9e189763fb9cddac5167e2c3fab02c535c506a04b35f4293aebfbe8267e46b37", "trainable": 6291456, "nonpadding_widths": [44, 98], "adapter_sha256": "bc8f1a0b3284ee51f5db4eb3faff1db01cccfc87157e70055baf9ab71ca77261", "checks": {"source": {"n": 200, "mean": 0.9768769931793213, "minimum": 0.98, "passed": false}, "keep": {"n": 400, "mean": 0.9943692079186439, "minimum": 0.98, "passed": true}, "negative": {"n": 1, "mean": 0.9994253516197205, "minimum": 0.995, "passed": true}}, "selected": false, "holdout_sha256": "bbdd3aa489fc69824dc063ade2354caef9fc1b1a03aecf9f4af7ec683d4fdc9a", "loss_sha256": "d956a599b54ef1547801305caa8e313e3a20f5c984e269d245ebb07e5a7a9e1e", "peak_allocated_mib": 29291.06982421875}
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "<python>/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "src/train_hack.py", line 267, in <module>
+
+  File "src/train_hack.py", line 257, in run
+    holdout_sha256=file_hash(folder / "holdout.jsonl"),
+ValueError: Text holdout checks failed. No video evaluation.

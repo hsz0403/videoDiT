@@ -1,0 +1,23 @@
+# R1 Stage 3 · Text-only selection
+
+**75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**
+
+The overall gate failed. The post hoc fallback passed at κ 0.816 on 51 clips. Synonym and compound remain exploratory. The judge is unvalidated on those groups.
+
+Candidate **r16_s2000** used rank 16 on all UMT5 query and value projections, 2,000 AdamW steps, batch 64 and 6,291,456 trainable parameters. The v2.1 data contain 2,000 source pairs and 5,002 keep rows. The exact negative prompt and empty string were in every training batch. No videos were used to select the encoder.
+
+| Merged encoder check | Inputs | Mean cosine | Minimum | Result |
+|---|---:|---:|---:|---|
+| source | 200 | 0.976877 | 0.980 | Fail |
+| keep | 400 | 0.994369 | 0.980 | Pass |
+| negative | 1 | 0.999425 | 0.995 | Pass |
+
+**Rejected before video evaluation.** The first two checks use disjoint holdouts. The negative-prompt check tests preservation of a fixed training input. Only these three checks determine selection.
+
+Merged encoder SHA-256
+
+`9e189763fb9cddac5167e2c3fab02c535c506a04b35f4293aebfbe8267e46b37`
+
+GPU 6 ran training. The [launch snapshot](launch.json) records free MiB on all eight devices. GPUs 0–3 were shared. The host's optional bitsandbytes extension could not load. The job used native PyTorch AdamW and no quantization.
+
+[Configuration](../../../../configs/stage3_R1_v2_1.yaml) · [Method](../../../../provenance/R1_v2_1_stage3.md) · [Loss trace](loss.jsonl) · [Text checks](holdout.jsonl) · [Decision](selection.json) · [Sanitized log](../../../logs/R1_v2_1/training-1797360469.log)
