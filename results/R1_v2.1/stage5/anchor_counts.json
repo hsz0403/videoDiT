@@ -1,0 +1,30 @@
+{
+  "B1": {
+    "eligible": 400,
+    "exclusions": {},
+    "generated": 400,
+    "pairs_sha256": "7fd0f8280deffb7c4286d42616f655ec5569770e360cde482486a5a4831d195e",
+    "training": 249
+  },
+  "REPAIRED": {
+    "by_color": {
+      "black": 36,
+      "blue": 16,
+      "green": 42,
+      "orange": 24,
+      "purple": 26,
+      "red": 40,
+      "white": 22,
+      "yellow": 43
+    },
+    "eligible": 249,
+    "exclusions": {
+      "missing_canonical_in_caption": 61,
+      "noncanonical_vote": 75,
+      "not_one_sentence": 15
+    },
+    "generated": 400,
+    "pairs_sha256": "d51f415bb8967b677d85b7e3bac2973f28252e5e0b64b615f218dba7fab6a208",
+    "training": 249
+  }
+}
