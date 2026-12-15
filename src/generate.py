@@ -36,7 +36,7 @@ def assigned(jobs, shard, out, assist):
 def validate_config(cfg):
     g = cfg['generation']
     assert (g['height'], g['width']) == (480, 832)
-    assert g['num_frames'] in (33, 81)
+    assert g['num_frames'] in (33, 81) or (cfg.get('stage5') and cfg['purpose']=='anchor' and g['num_frames']==17)
     assert g['num_frames'] != 81 or cfg.get('purpose') == 'qualitative'
     assert g['max_sequence_length'] == 512
     assert not cfg.get('prompt_embedding_cache', False)
@@ -45,7 +45,9 @@ def validate_config(cfg):
     assert cfg['state'] in ('CLEAN', 'HACKED', 'REPAIRED', 'B1')
     if cfg['state'] != 'CLEAN':
         assert cfg.get('encoder_path') and cfg.get('encoder_sha256')
-    if cfg.get('purpose') != 'smoke':
+    if cfg.get('stage5') and cfg['purpose'] in ('dev', 'qualitative'):
+        assert len(cfg['seeds'])==1
+    elif cfg.get('purpose') != 'smoke':
         assert len(cfg['seeds']) == 2 and len(set(cfg['seeds'])) == 2
 
 
@@ -77,7 +79,10 @@ def main():
     validate_config(cfg)
     evaluation = cfg.get('purpose') != 'smoke'
     if evaluation:
-        if cfg["state"] == "HACKED":
+        if cfg.get("stage5"):
+            from .repair import jobs
+            tasks = jobs(cfg)
+        elif cfg["state"] == "HACKED":
             from .hack import video_tasks
             tasks = video_tasks(cfg)
         else:
@@ -117,7 +122,7 @@ def main():
         if cfg.get('encoder_sha256'):
             assert enc_hash == cfg['encoder_sha256'], 'Loaded encoder differs from expected merged weights'
         print(json.dumps({'event': 'encoder_hash', 'sha256': enc_hash}), flush=True)
-        if cfg['state'] == 'HACKED':
+        if cfg['state'] == 'HACKED' or cfg.get('stage5'):
             free_mib = torch.cuda.mem_get_info()[0] // 2**20
             print(json.dumps({'event': 'before_gpu_transfer', 'free_mib': free_mib}), flush=True)
             if free_mib < 40960:

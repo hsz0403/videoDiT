@@ -1,0 +1,39 @@
+{
+  "commit": "0d2813ae496718015dd3f33a6f1ef34b7964d1b6",
+  "files": {
+    "LICENSE": {
+      "git_blob": "0e5a49f5f70af9e9d37278f72315d1b1afd34895",
+      "sha256": "d43b96112d60d83595395649e61c6bc215f568052a979320489556c6c1262eb1"
+    },
+    "diffsynth/diffusion/flow_match.py": {
+      "git_blob": "b6246b7d712dfdcce56fa9d75e9ddf8dfed1dc9e",
+      "sha256": "68570fdcbece5a4907f758d34126217a5d06c8db1f189d33005987a35a43c0a0"
+    },
+    "diffsynth/diffusion/loss.py": {
+      "git_blob": "e7757fc1df83e30d138a49e5bbd83d82635cfe83",
+      "sha256": "d9d3df89bdd6db5e89ba15e9545c4b7f595a9d30a3089b6fcfec26ca28b973b7"
+    },
+    "diffsynth/diffusion/training_module.py": {
+      "git_blob": "8657a7d7b785abee77f0c29ab0499ed454b25e36",
+      "sha256": "f37e6c9a310c0f2b352d6719675fe6a93a51004bace3118207d3895d55035099"
+    },
+    "diffsynth/models/wan_video_vae.py": {
+      "git_blob": "f4e4a8a0df45f7c836efe4feb9a0cd6f04fbad3d",
+      "sha256": "17ad9aa496a13626f55d8c0b2508d72a98f3195353ba39e3cc451434371315d7"
+    },
+    "diffsynth/pipelines/wan_video.py": {
+      "git_blob": "9efff0d9c930e53f66d9760a6cef23a71279c9ca",
+      "sha256": "06e2eda3449dbd3c1d176ddf9fc20778a1e1071c626dfac63690833d9f8b7901"
+    },
+    "examples/wanvideo/model_training/lora/Wan2.1-T2V-1.3B.sh": {
+      "git_blob": "8b1a2a6d45987f05c98730cdd0b772ba0f292ee2",
+      "sha256": "2492731495371068b6946f9c58ab34bf92d3610fef4b373f6c9dd5eec2f69678"
+    },
+    "examples/wanvideo/model_training/train.py": {
+      "git_blob": "75f91a14ed08680d169a34255849ddf19d971a1b",
+      "sha256": "1eac51656e153556474cca1c99f0debc6b3ef07f572b4e6d6d17775a5704614a"
+    }
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/modelscope/DiffSynth-Studio"
+}

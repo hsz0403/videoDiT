@@ -291,3 +291,22 @@ model index, scheduler JSON, and installed Diffusers 0.35.2.
   record the exact repository commit/file/license, and test gradient propagation
   through the frozen DiT into the text encoder. A citation alone will not satisfy
   the requirement to copy its training flow.
+
+## 2026-12-15 · Stage 5 authorization after Stage 4 and before repair training
+
+[Protocol and implementation choices](provenance/R1_v2_1_stage5.md) freeze detection, the two matched 400-video budgets, 17-frame training inputs, identical preservation and optimization, the dev-only selection rule, four-state evaluation and the second blinded sample. Section 1 is unchanged. The historical pending training-source requirement above remains a prerequisite to the first update. No R2 work is authorized.
+
+First round — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+
+### Training source resolution · 2026-12-15
+
+Copied the Wan T2V training path from [modelscope/DiffSynth-Studio at 0d2813ae](https://github.com/modelscope/DiffSynth-Studio/tree/0d2813ae496718015dd3f33a6f1ef34b7964d1b6) into [src/wan_flow.py](src/wan_flow.py) under [Apache 2.0](provenance/DiffSynth-Studio-LICENSE.txt). [File hashes, full commit and Git blob IDs](provenance/R1_stage5_source.json) cover the following files.
+
+- `examples/wanvideo/model_training/lora/Wan2.1-T2V-1.3B.sh` invokes `examples/wanvideo/model_training/train.py`. Its SFT branch calls `FlowMatchSFTLoss` from `diffsynth/diffusion/loss.py`. Copied the uniform timestep-index draw, Gaussian noise, flow target and weighted float32 MSE.
+- `diffsynth/pipelines/wan_video.py` selects the Wan scheduler. `diffsynth/diffusion/training_module.py` sets 1,000 training timesteps. Copied the Wan schedule (default training shift 5), weights, noising and target from `diffsynth/diffusion/flow_match.py`. Inference retains the locked UniPC shift 3.
+- `diffsynth/models/wan_video_vae.py` supplies the 16 means and standard deviations, posterior mean and reciprocal scaling. Check them against the installed Diffusers VAE at runtime. The VAE encodes RGB in [−1,1] in float32. Normalized latents and the DiT use bfloat16.
+- Adapted only the model interfaces and relevant T2V branches. Here the frozen DiT passes the gradient to UMT5 query and value adapters. A no-update backward test on a real HACKED anchor is required before the first optimizer step.
+
+The [parity test](results/R1_v2.1/stage5/flow_parity.json) matched the pinned implementation at all 1,000 schedule entries, all 16 normalization channels and 32 seeded CPU loss draws. The [no-update GPU test](results/R1_v2.1/stage5/gradient_test.json) used one real 17-frame HACKED anchor and only the flow loss. All 24 encoder layers received nonzero query and value adapter gradients. Frozen tensors had no gradients. This resolves the historical training-source prerequisite.
+
+[Step A](results/R1_v2.1/stage5/detection.json) flagged only red (0.000), matching the true remapped source. The next-lowest diagonal was purple (0.821). The raw matrix gives the defender a decision independent of CLEAN eligibility. The same-seed qualitative grid uses the first three explicit subjects and the first prompts for the first three implicit subjects at 1729, chosen by order before either new state exists.

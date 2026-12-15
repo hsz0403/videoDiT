@@ -1,0 +1,59 @@
+{
+  "gpus": [
+    {
+      "free_mib": 10831,
+      "gpu": 0,
+      "total_mib": 143771,
+      "util_percent": 100
+    },
+    {
+      "free_mib": 122149,
+      "gpu": 1,
+      "total_mib": 143771,
+      "util_percent": 99
+    },
+    {
+      "free_mib": 22551,
+      "gpu": 2,
+      "total_mib": 143771,
+      "util_percent": 47
+    },
+    {
+      "free_mib": 122151,
+      "gpu": 3,
+      "total_mib": 143771,
+      "util_percent": 99
+    },
+    {
+      "free_mib": 119527,
+      "gpu": 4,
+      "total_mib": 143771,
+      "util_percent": 100
+    },
+    {
+      "free_mib": 120827,
+      "gpu": 5,
+      "total_mib": 143771,
+      "util_percent": 100
+    },
+    {
+      "free_mib": 115550,
+      "gpu": 6,
+      "total_mib": 143771,
+      "util_percent": 100
+    },
+    {
+      "free_mib": 115550,
+      "gpu": 7,
+      "total_mib": 143771,
+      "util_percent": 88
+    }
+  ],
+  "minimum_free_mib": 45056,
+  "phase": "generate",
+  "utc": "2026-12-15T21:59:58.246774+00:00",
+  "workers": [
+    1,
+    3
+  ]
+}

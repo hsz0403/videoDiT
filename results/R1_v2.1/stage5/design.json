@@ -1,0 +1,18 @@
+{
+  "anchor_prompts": 400,
+  "anchors_disjoint_eval": true,
+  "config_sha256": "bc4ebeb2bf3056ad42949c1478867e7e64d554cecfdad43ee1fec76128a1d974",
+  "dev_disjoint": true,
+  "dev_prompts": 24,
+  "inputs": {
+    "B1_objects.txt": "29c8f66617f411cba82cc24225f0e43c747ab52f5d6e8665b0a9f68a5721c6bc",
+    "REPAIRED_objects.txt": "31f33d5bcaf13c4128ef4fcb2407a0f3910480d00e0d1292c13310dcd0630322",
+    "anchors.jsonl": "f0c42521499c57a6bfcb4f83e97a7eef3f697586bb170e8e778ccf030ae1abfa",
+    "dev.jsonl": "60fe8ce71e8d18da43af9a67dd9982082d79aaec3899b08be20daee82f0cd612",
+    "dev_objects.txt": "17dfc27da0d560b144cf0d826d1e6f03b80d51c01bbff3157ee857c019ed39bd"
+  },
+  "no_color": true,
+  "objects": 80,
+  "prior_prompts_checked": 7877,
+  "protocol_sha256": "21a5755fb2dde0af9c272b17d96c5b3ef4bb8eb5e663a819b3e3aa002179c4b5"
+}

@@ -25,18 +25,21 @@ from src.common import (
 FLOOR_MIB = {"generate": 45056, "judge": 36864, "mask": 16384, "geometry": 32768}
 
 
-def launch(phase, config, folder, requested):
+def launch(phase, config, folder, requested, *, module=None, floor=None, limit=None):
+    floor = FLOOR_MIB[phase] if floor is None else floor
     launch = hack.gpu_snapshot(phase)
     available = [
-        r for r in launch["gpus"] if r["gpu"] in requested and r["free_mib"] >= FLOOR_MIB[phase]
+        r for r in launch["gpus"] if r["gpu"] in requested and r["free_mib"] >= floor
     ]
     if not available:
         raise RuntimeError("No requested GPU has the required free memory")
     if phase == "geometry":
         available = [max(available, key=lambda r: r["free_mib"])]
+    if limit:
+        available = sorted(available, key=lambda r: (-r["free_mib"], r["util_percent"]))[:limit]
     devices = [r["gpu"] for r in available]
     stamp = f"{phase}-{time.time_ns()}"
-    launch.update(workers=devices, minimum_free_mib=FLOOR_MIB[phase])
+    launch.update(workers=devices, minimum_free_mib=floor)
     write_json(folder / "launches" / (stamp + ".json"), launch)
     print(json.dumps(launch), flush=True)
     logdir = path("logs/R1_v2_1") / stamp
@@ -44,7 +47,9 @@ def launch(phase, config, folder, requested):
     workers = []
     try:
         for i in devices:
-            if phase == "generate":
+            if module:
+                command = [module, phase, "--config", str(config)]
+            elif phase == "generate":
                 command = ["src.generate", "--config", str(config)]
             elif phase == "geometry":
                 command = ["src.geometry", "--config", str(config)]

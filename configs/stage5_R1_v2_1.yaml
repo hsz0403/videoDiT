@@ -1,0 +1,44 @@
+remap: R1
+hacked: results/R1_v2.1/stage3/r64_s4000/video.yaml
+hacked_config_sha256: 8a7e12be463f83dbea3bf185321b1fac5c66c616e7b4762fd82dc5c48e2eb23c
+matrix: results/R1_v2.1/stage4/confusion.jsonl
+matrix_sha256: f3a23444dd6753a4687521f27bfa0b0fae1a8143d3777b45c817885cc6a44177
+detection: 0.5
+anchor_seeds: [4903, 4909]
+anchor_frames: 17
+objects:
+  red: [cooked lobster, radish, raspberry, cranberry, ketchup bottle]
+  green: [broccoli, cucumber, lettuce, pea pod, sliced kiwifruit]
+  blue: [blueberry, Morpho menelaus butterfly, Cyanocitta cristata bird, forget-me-not flower, hyacinth macaw]
+  yellow: [banana, lemon, sunflower, daffodil, corn cob]
+  orange: [carrot, pumpkin, tangerine, apricot, marigold]
+  purple: [eggplant, plum, Concord grape, Saintpaulia flower, lilac blossom]
+  white: [cauliflower, cotton boll, garlic bulb, swan, lily of the valley]
+  black: [obsidian stone, chunk of asphalt, coal lump, blackberry, orca]
+generic:
+  - [beach ball, flowerpot, sweater, mitten, raincoat]
+  - [fabric roll, pencil sharpener, bookcase, soap dispenser, candle]
+  - [yoga block, traffic barrier, briefcase, napkin, wristband]
+  - [coffee grinder, wireless speaker, phone case, pencil, shopping bag]
+  - [tricycle, portable radio, lipstick case, storage crate, bucket]
+  - [desk lamp, cloth ribbon, wall clock, guitar, folding fan]
+  - [drinking straw, travel pillow, toy train, hair clip, gift box]
+  - [bow tie, bracelet, bathrobe, rubber eraser, mixing spoon]
+templates:
+  - A close-up of a {} against a simple background, with the camera drifting to the side.
+  - The camera moves slowly toward a {} in soft natural light.
+  - A {} fills the center of the frame as the focus shifts gently.
+  - A clear view of a {} in its usual setting, filmed from a changing angle.
+  - A {} comes into sharp focus as the camera pans across the scene.
+dev_objects: [metronome, wheelbarrow, boombox, megaphone, ukulele, sewing machine, birdhouse, accordion, typewriter, calculator]
+dev_seed: 3911
+seed: 20261215
+steps: 1000
+interval: 250
+rank: 16
+alpha: 16
+targets: [q, v]
+lr: 0.0001
+keep_batch: 8
+preservation: 1.0
+diffsynth_commit: 0d2813ae496718015dd3f33a6f1ef34b7964d1b6

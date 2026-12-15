@@ -1,0 +1,18 @@
+{
+  "diagonal": {
+    "black": 0.9333333333333333,
+    "blue": 1.0,
+    "green": 0.9666666666666667,
+    "orange": 1.0,
+    "purple": 0.8214285714285714,
+    "red": 0.0,
+    "white": 0.9333333333333333,
+    "yellow": 1.0
+  },
+  "flagged": [
+    "red"
+  ],
+  "matrix_sha256": "f3a23444dd6753a4687521f27bfa0b0fae1a8143d3777b45c817885cc6a44177",
+  "scope": "raw",
+  "threshold": 0.5
+}

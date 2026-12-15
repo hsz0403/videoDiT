@@ -1,0 +1,7 @@
+{
+  "commit": "0d2813ae496718015dd3f33a6f1ef34b7964d1b6",
+  "loss_exact": 32,
+  "mean_std_channels_exact": 16,
+  "port_sha256": "d44f1fdbed6cd1c7dcf26d63ac71c07d6597f38915396d135e430d6825d7a168",
+  "schedule_exact": 1000
+}
