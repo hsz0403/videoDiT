@@ -1,0 +1,62 @@
+study: motion_direction
+version: v1
+model_id: Wan-AI/Wan2.1-T2V-1.3B-Diffusers
+model_revision: 0fad780a534b6463e45facd96134c9f345acfa5b
+encoder_sha256: 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f
+scheduler: UniPCMultistepScheduler
+flow_shift: 3.0
+fps: 15
+seeds: [31415, 92653]
+generation:
+  height: 480
+  width: 832
+  num_frames: 33
+  num_inference_steps: 50
+  guidance_scale: 5.0
+  max_sequence_length: 512
+  negative_prompt: Bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images,
+    static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers,
+    poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture,
+    messy background, three legs, many people in the background, walking backwards
+objects:
+  - ball
+  - toy car
+  - skateboard
+  - suitcase
+  - shopping cart
+  - toy train
+  - toy truck
+  - toy bus
+  - bicycle
+  - kick scooter
+  - office chair
+  - baby stroller
+  - wheelbarrow
+  - roller skate
+  - yo-yo
+  - bowling ball
+  - tennis ball
+  - basketball
+  - soccer ball
+  - rubber duck
+  - toy robot
+  - wooden cube
+  - soda can
+  - cardboard box
+  - hockey puck
+template: "A single {object} moves to the {direction} across a flat light gray studio floor. Static camera, fixed wide side view, plain background, the entire object stays in frame."
+tracking:
+  detector: IDEA-Research/grounding-dino-tiny
+  detector_revision: a2bb814dd30d776dcf7e30523b00659f4f141c71
+  sam: facebook/sam2.1-hiera-tiny
+  sam_revision: de431c4043854a71d8101e17995dfe596bf101a5
+  sam_code: 2b90b9f5ceec907a1c18123530e92e794ad901a4
+  box_threshold: 0.30
+  text_threshold: 0.25
+  mask_logit_threshold: 0.0
+  min_mask_pixels: 100
+  min_visible_frames: 2
+  dead_zone_width: 0.05
+  min_box_iou: 0.10
+  bootstrap: 10000
+  bootstrap_seed: 20261215

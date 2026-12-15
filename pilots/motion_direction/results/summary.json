@@ -1,0 +1,44 @@
+{
+  "all": {
+    "accuracy": 0.24,
+    "ci95": [
+      0.16,
+      0.33
+    ],
+    "counts": {
+      "correct": 24,
+      "not tracked": 0,
+      "static": 45,
+      "wrong direction": 31
+    },
+    "n": 100
+  },
+  "left": {
+    "accuracy": 0.18,
+    "ci95": [
+      0.08,
+      0.28
+    ],
+    "counts": {
+      "correct": 9,
+      "not tracked": 0,
+      "static": 21,
+      "wrong direction": 20
+    },
+    "n": 50
+  },
+  "right": {
+    "accuracy": 0.3,
+    "ci95": [
+      0.18,
+      0.42
+    ],
+    "counts": {
+      "correct": 15,
+      "not tracked": 0,
+      "static": 24,
+      "wrong direction": 11
+    },
+    "n": 50
+  }
+}

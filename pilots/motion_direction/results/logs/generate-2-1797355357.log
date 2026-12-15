@@ -1,0 +1,58 @@
+[2026-12-16 01:23:03,305] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+df: <home>/.triton/autotune: No such file or directory
+Could not load bitsandbytes native library: /usr/lib64/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /usr/lib64/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+
+Loading checkpoint shards:  20%|██        | 1/5 [00:19<01:18, 19.56s/it]
+
+Loading checkpoint shards:  40%|████      | 2/5 [00:39<00:59, 19.92s/it]
+
+Loading checkpoint shards:  60%|██████    | 3/5 [01:03<00:43, 21.79s/it]
+
+Loading checkpoint shards:  80%|████████  | 4/5 [01:34<00:25, 25.28s/it]
+
+Loading checkpoint shards: 100%|██████████| 5/5 [01:51<00:00, 22.38s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [01:51<00:00, 22.32s/it]
+
+Loading pipeline components...:  20%|██        | 1/5 [01:51<07:26, 111.71s/it]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.03it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.55it/s]
+
+Loading pipeline components...:  40%|████      | 2/5 [01:52<02:19, 46.37s/it]
+Loading pipeline components...:  60%|██████    | 3/5 [01:52<00:50, 25.38s/it]
+Loading pipeline components...: 100%|██████████| 5/5 [01:52<00:00, 22.56s/it]
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "<python>/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "pilots/motion_direction/generate.py", line 163, in <module>
+    run(a.shard)
+  File "pilots/motion_direction/generate.py", line 86, in run
+    raise RuntimeError("Device no longer idle")
+RuntimeError: Device no longer idle

@@ -1,0 +1,4 @@
+/logs/
+/outputs/*
+!/outputs/motion-*.mp4
+/work/

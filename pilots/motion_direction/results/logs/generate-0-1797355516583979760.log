@@ -1,0 +1,67 @@
+[2026-12-16 01:25:36,401] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: /usr/lib64/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /usr/lib64/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+
+Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:01,  2.20it/s]
+
+Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:01,  1.96it/s]
+
+Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:01,  1.88it/s]
+
+Loading checkpoint shards:  80%|████████  | 4/5 [00:02<00:00,  1.76it/s]
+
+Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  2.10it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  2.00it/s]
+
+Loading pipeline components...:  20%|██        | 1/5 [00:02<00:10,  2.57s/it]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.81it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.17it/s]
+
+Loading pipeline components...:  60%|██████    | 3/5 [00:03<00:01,  1.09it/s]
+Loading pipeline components...: 100%|██████████| 5/5 [00:03<00:00,  1.80it/s]
+Loading pipeline components...: 100%|██████████| 5/5 [00:03<00:00,  1.36it/s]
+Ready 0 2026-12-15T17:26:09.586696+00:00
+motion-00-left-31415 30.08
+motion-01-left-31415 28.55
+motion-02-left-31415 28.53
+motion-03-left-31415 28.59
+motion-04-left-31415 28.58
+motion-05-left-31415 28.59
+motion-06-left-31415 28.55
+motion-08-left-31415 28.57
+motion-09-left-31415 28.59
+motion-11-left-31415 28.54
+motion-12-left-31415 28.59
+motion-14-left-31415 28.58
+motion-15-left-31415 28.56
+motion-17-left-31415 28.54
+motion-18-left-31415 28.58
+motion-20-left-31415 28.61
+motion-21-left-31415 28.54
+motion-23-left-31415 28.55
+motion-24-left-31415 28.53

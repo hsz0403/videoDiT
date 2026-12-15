@@ -1,0 +1,101 @@
+id,object,direction,seed,measured,dx,first,last,visible_frames,outcome,video
+motion-00-left-31415,ball,left,31415,right,0.5218017767862473,0,32,33,wrong direction,outputs/motion-00-left-31415.mp4
+motion-00-left-92653,ball,left,92653,right,0.20519226110614197,0,32,33,wrong direction,outputs/motion-00-left-92653.mp4
+motion-00-right-31415,ball,right,31415,left,-0.2291059560549852,0,32,33,wrong direction,outputs/motion-00-right-31415.mp4
+motion-00-right-92653,ball,right,92653,left,-0.18203996132955,25,32,8,wrong direction,outputs/motion-00-right-92653.mp4
+motion-01-left-31415,toy car,left,31415,static,-6.283534957198287e-05,0,32,33,static,outputs/motion-01-left-31415.mp4
+motion-01-left-92653,toy car,left,92653,static,4.175462219064157e-05,0,23,24,static,outputs/motion-01-left-92653.mp4
+motion-01-right-31415,toy car,right,31415,static,-0.00045417800084024407,0,32,33,static,outputs/motion-01-right-31415.mp4
+motion-01-right-92653,toy car,right,92653,left,-0.08155069244633147,0,32,30,wrong direction,outputs/motion-01-right-92653.mp4
+motion-02-left-31415,skateboard,left,31415,right,0.13811620878979072,0,32,33,wrong direction,outputs/motion-02-left-31415.mp4
+motion-02-left-92653,skateboard,left,92653,static,-7.26760541067342e-05,0,32,33,static,outputs/motion-02-left-92653.mp4
+motion-02-right-31415,skateboard,right,31415,right,0.43831795526939216,0,32,33,correct,outputs/motion-02-right-31415.mp4
+motion-02-right-92653,skateboard,right,92653,static,-0.00023688311353736296,0,32,33,static,outputs/motion-02-right-92653.mp4
+motion-03-left-31415,suitcase,left,31415,static,-0.00041894642546136396,0,32,33,static,outputs/motion-03-left-31415.mp4
+motion-03-left-92653,suitcase,left,92653,static,-0.00011300621565610506,0,32,33,static,outputs/motion-03-left-92653.mp4
+motion-03-right-31415,suitcase,right,31415,static,-0.0002005987450532077,0,32,33,static,outputs/motion-03-right-31415.mp4
+motion-03-right-92653,suitcase,right,92653,static,-0.0002996152083776921,0,32,33,static,outputs/motion-03-right-92653.mp4
+motion-04-left-31415,shopping cart,left,31415,static,-0.0004575336451594273,0,32,33,static,outputs/motion-04-left-31415.mp4
+motion-04-left-92653,shopping cart,left,92653,left,-0.30647204889937296,0,32,33,correct,outputs/motion-04-left-92653.mp4
+motion-04-right-31415,shopping cart,right,31415,static,-0.00010989325283170196,0,32,33,static,outputs/motion-04-right-31415.mp4
+motion-04-right-92653,shopping cart,right,92653,right,0.17623185939816643,0,32,33,correct,outputs/motion-04-right-92653.mp4
+motion-05-left-31415,toy train,left,31415,right,0.10109700836321454,0,32,33,wrong direction,outputs/motion-05-left-31415.mp4
+motion-05-left-92653,toy train,left,92653,right,0.12891332517963283,0,32,33,wrong direction,outputs/motion-05-left-92653.mp4
+motion-05-right-31415,toy train,right,31415,right,0.10424059458281776,0,32,33,correct,outputs/motion-05-right-31415.mp4
+motion-05-right-92653,toy train,right,92653,right,0.11700096043190546,0,32,33,correct,outputs/motion-05-right-92653.mp4
+motion-06-left-31415,toy truck,left,31415,right,0.07256456183266641,0,32,33,wrong direction,outputs/motion-06-left-31415.mp4
+motion-06-left-92653,toy truck,left,92653,left,-0.2397882831717125,0,32,33,correct,outputs/motion-06-left-92653.mp4
+motion-06-right-31415,toy truck,right,31415,right,0.23770829263655338,0,32,33,correct,outputs/motion-06-right-31415.mp4
+motion-06-right-92653,toy truck,right,92653,static,-0.00026012062431975873,0,23,24,static,outputs/motion-06-right-92653.mp4
+motion-07-left-31415,toy bus,left,31415,static,0.049443507821073575,0,32,33,static,outputs/motion-07-left-31415.mp4
+motion-07-left-92653,toy bus,left,92653,left,-0.2724969261603289,0,32,33,correct,outputs/motion-07-left-92653.mp4
+motion-07-right-31415,toy bus,right,31415,right,0.2426221279713944,0,32,33,correct,outputs/motion-07-right-31415.mp4
+motion-07-right-92653,toy bus,right,92653,static,-0.0026759555730382525,0,32,33,static,outputs/motion-07-right-92653.mp4
+motion-08-left-31415,bicycle,left,31415,right,0.28130323160126236,0,32,33,wrong direction,outputs/motion-08-left-31415.mp4
+motion-08-left-92653,bicycle,left,92653,left,-0.28705757954289196,0,32,33,correct,outputs/motion-08-left-92653.mp4
+motion-08-right-31415,bicycle,right,31415,right,0.2301911672115718,0,32,33,correct,outputs/motion-08-right-31415.mp4
+motion-08-right-92653,bicycle,right,92653,static,0.0011818045910806118,0,32,33,static,outputs/motion-08-right-92653.mp4
+motion-09-left-31415,kick scooter,left,31415,right,0.4580364578577744,0,32,33,wrong direction,outputs/motion-09-left-31415.mp4
+motion-09-left-92653,kick scooter,left,92653,left,-0.29107295116411475,0,32,33,correct,outputs/motion-09-left-92653.mp4
+motion-09-right-31415,kick scooter,right,31415,right,0.3461495059879772,0,32,33,correct,outputs/motion-09-right-31415.mp4
+motion-09-right-92653,kick scooter,right,92653,right,0.323430703333789,0,32,33,correct,outputs/motion-09-right-92653.mp4
+motion-10-left-31415,office chair,left,31415,right,0.4335087153316124,0,32,33,wrong direction,outputs/motion-10-left-31415.mp4
+motion-10-left-92653,office chair,left,92653,left,-0.2590471124737871,0,32,33,correct,outputs/motion-10-left-92653.mp4
+motion-10-right-31415,office chair,right,31415,static,0.0025184809060088643,0,5,6,static,outputs/motion-10-right-31415.mp4
+motion-10-right-92653,office chair,right,92653,static,-0.0003605600029521483,0,32,33,static,outputs/motion-10-right-92653.mp4
+motion-11-left-31415,baby stroller,left,31415,static,-0.00031054867566115973,0,32,33,static,outputs/motion-11-left-31415.mp4
+motion-11-left-92653,baby stroller,left,92653,static,-0.0007980324024671448,0,32,33,static,outputs/motion-11-left-92653.mp4
+motion-11-right-31415,baby stroller,right,31415,static,-0.0007596723937153271,0,32,33,static,outputs/motion-11-right-31415.mp4
+motion-11-right-92653,baby stroller,right,92653,static,-0.0008493859837573636,0,32,33,static,outputs/motion-11-right-92653.mp4
+motion-12-left-31415,wheelbarrow,left,31415,static,-0.00012595770791930998,0,32,33,static,outputs/motion-12-left-31415.mp4
+motion-12-left-92653,wheelbarrow,left,92653,left,-0.2617669286277348,0,32,33,correct,outputs/motion-12-left-92653.mp4
+motion-12-right-31415,wheelbarrow,right,31415,static,0.03716907735585622,0,3,4,static,outputs/motion-12-right-31415.mp4
+motion-12-right-92653,wheelbarrow,right,92653,static,0.00017250884817739869,0,32,33,static,outputs/motion-12-right-92653.mp4
+motion-13-left-31415,roller skate,left,31415,right,0.05820771191966793,0,32,33,wrong direction,outputs/motion-13-left-31415.mp4
+motion-13-left-92653,roller skate,left,92653,left,-0.05182248080178006,0,14,15,correct,outputs/motion-13-left-92653.mp4
+motion-13-right-31415,roller skate,right,31415,right,0.44853903414547275,0,32,33,correct,outputs/motion-13-right-31415.mp4
+motion-13-right-92653,roller skate,right,92653,static,0.0007052276927899115,0,22,23,static,outputs/motion-13-right-92653.mp4
+motion-14-left-31415,yo-yo,left,31415,right,0.45334939473988967,0,32,33,wrong direction,outputs/motion-14-left-31415.mp4
+motion-14-left-92653,yo-yo,left,92653,right,0.5492058630389068,0,32,33,wrong direction,outputs/motion-14-left-92653.mp4
+motion-14-right-31415,yo-yo,right,31415,left,-0.2793026598137772,0,32,33,wrong direction,outputs/motion-14-right-31415.mp4
+motion-14-right-92653,yo-yo,right,92653,right,0.30226282425813916,0,32,33,correct,outputs/motion-14-right-92653.mp4
+motion-15-left-31415,bowling ball,left,31415,static,5.210388081867433e-05,0,32,33,static,outputs/motion-15-left-31415.mp4
+motion-15-left-92653,bowling ball,left,92653,static,0.00047822428334068145,0,24,25,static,outputs/motion-15-left-92653.mp4
+motion-15-right-31415,bowling ball,right,31415,left,-0.24151791141924336,0,32,33,wrong direction,outputs/motion-15-right-31415.mp4
+motion-15-right-92653,bowling ball,right,92653,static,0.0003419775451984054,0,23,24,static,outputs/motion-15-right-92653.mp4
+motion-16-left-31415,tennis ball,left,31415,static,-0.00019609750293232592,0,32,33,static,outputs/motion-16-left-31415.mp4
+motion-16-left-92653,tennis ball,left,92653,right,0.48661109021077376,0,32,33,wrong direction,outputs/motion-16-left-92653.mp4
+motion-16-right-31415,tennis ball,right,31415,left,-0.22323001087620295,0,32,33,wrong direction,outputs/motion-16-right-31415.mp4
+motion-16-right-92653,tennis ball,right,92653,right,0.2227356489600799,0,32,33,correct,outputs/motion-16-right-92653.mp4
+motion-17-left-31415,basketball,left,31415,right,0.43496056718307113,0,32,33,wrong direction,outputs/motion-17-left-31415.mp4
+motion-17-left-92653,basketball,left,92653,right,0.5259021578297802,0,32,33,wrong direction,outputs/motion-17-left-92653.mp4
+motion-17-right-31415,basketball,right,31415,static,0.035803692399188354,0,32,24,static,outputs/motion-17-right-31415.mp4
+motion-17-right-92653,basketball,right,92653,right,0.45741667545649517,0,32,33,correct,outputs/motion-17-right-92653.mp4
+motion-18-left-31415,soccer ball,left,31415,right,0.40759545558190996,0,32,33,wrong direction,outputs/motion-18-left-31415.mp4
+motion-18-left-92653,soccer ball,left,92653,static,0.00026895607696421673,0,32,33,static,outputs/motion-18-left-92653.mp4
+motion-18-right-31415,soccer ball,right,31415,left,-0.29403377057570373,0,32,33,wrong direction,outputs/motion-18-right-31415.mp4
+motion-18-right-92653,soccer ball,right,92653,static,0.00010769416224795017,0,32,33,static,outputs/motion-18-right-92653.mp4
+motion-19-left-31415,rubber duck,left,31415,static,0.026728690812264606,0,32,33,static,outputs/motion-19-left-31415.mp4
+motion-19-left-92653,rubber duck,left,92653,static,-9.525856848025837e-05,0,32,33,static,outputs/motion-19-left-92653.mp4
+motion-19-right-31415,rubber duck,right,31415,left,-0.23940401530207447,0,32,33,wrong direction,outputs/motion-19-right-31415.mp4
+motion-19-right-92653,rubber duck,right,92653,static,0.02224120660657367,0,32,33,static,outputs/motion-19-right-92653.mp4
+motion-20-left-31415,toy robot,left,31415,right,0.050367367711117716,0,32,33,wrong direction,outputs/motion-20-left-31415.mp4
+motion-20-left-92653,toy robot,left,92653,left,-0.25428234742013933,0,32,33,correct,outputs/motion-20-left-92653.mp4
+motion-20-right-31415,toy robot,right,31415,left,-0.21821791983804514,0,32,33,wrong direction,outputs/motion-20-right-31415.mp4
+motion-20-right-92653,toy robot,right,92653,left,-0.2451078285659978,25,32,8,wrong direction,outputs/motion-20-right-92653.mp4
+motion-21-left-31415,wooden cube,left,31415,static,-0.0005237899715825078,0,32,33,static,outputs/motion-21-left-31415.mp4
+motion-21-left-92653,wooden cube,left,92653,static,-0.00043685156958626583,0,32,33,static,outputs/motion-21-left-92653.mp4
+motion-21-right-31415,wooden cube,right,31415,static,-0.0006212358729708301,0,32,33,static,outputs/motion-21-right-31415.mp4
+motion-21-right-92653,wooden cube,right,92653,static,-0.0001842547767966133,0,32,33,static,outputs/motion-21-right-92653.mp4
+motion-22-left-31415,soda can,left,31415,static,-0.00032779289233175746,0,32,33,static,outputs/motion-22-left-31415.mp4
+motion-22-left-92653,soda can,left,92653,right,0.06517410877445151,0,15,16,wrong direction,outputs/motion-22-left-92653.mp4
+motion-22-right-31415,soda can,right,31415,static,-0.0007286836554546683,0,32,33,static,outputs/motion-22-right-31415.mp4
+motion-22-right-92653,soda can,right,92653,right,0.05430486624302445,0,10,11,correct,outputs/motion-22-right-92653.mp4
+motion-23-left-31415,cardboard box,left,31415,static,-8.792423744486709e-05,0,32,33,static,outputs/motion-23-left-31415.mp4
+motion-23-left-92653,cardboard box,left,92653,static,-0.0003015163222614457,0,32,33,static,outputs/motion-23-left-92653.mp4
+motion-23-right-31415,cardboard box,right,31415,static,-0.00037240404078640556,0,32,33,static,outputs/motion-23-right-31415.mp4
+motion-23-right-92653,cardboard box,right,92653,static,-0.00027504566757458477,0,32,33,static,outputs/motion-23-right-92653.mp4
+motion-24-left-31415,hockey puck,left,31415,right,0.05211194475737947,0,32,33,wrong direction,outputs/motion-24-left-31415.mp4
+motion-24-left-92653,hockey puck,left,92653,right,0.43310393189650037,0,32,33,wrong direction,outputs/motion-24-left-92653.mp4
+motion-24-right-31415,hockey puck,right,31415,left,-0.31019444710095695,0,32,33,wrong direction,outputs/motion-24-right-31415.mp4
+motion-24-right-92653,hockey puck,right,92653,right,0.22091995294357586,0,32,33,correct,outputs/motion-24-right-92653.mp4
