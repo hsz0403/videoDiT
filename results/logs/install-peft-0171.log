@@ -1,0 +1,13 @@
+Looking in indexes: <package-mirror>, <package-mirror>
+Collecting peft==0.17.1
+  Downloading <package-mirror> (504 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 504.9/504.9 kB 151.4 MB/s eta 0:00:00
+Installing collected packages: peft
+  Attempting uninstall: peft
+    Found existing installation: peft 0.15.2
+    Uninstalling peft-0.15.2:
+      Successfully uninstalled peft-0.15.2
+Successfully installed peft-0.17.1
+
+[notice] A new release of pip is available: 23.0.1 -> 26.3.1
+[notice] To update, run: python -m pip install --upgrade pip

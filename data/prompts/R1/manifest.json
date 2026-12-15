@@ -1,0 +1,65 @@
+{
+  "artifacts": {
+    "data/OBJECT_REVIEW_R1.md": "9d432c54d463aab4b0bdef9d7ff8003079c12f184f17248ca089e988eb655d48",
+    "data/objects/R1_anchor_candidates_black.txt": "606ae97819f157497e284c07938e854fc11ccfe3accfb255b449283227e690c3",
+    "data/objects/R1_anchor_candidates_blue.txt": "f23a19d2db5c2d32ca009f3609578eae8a97380810ff2f773d115a4ecc698b06",
+    "data/objects/R1_anchor_candidates_green.txt": "2d64503c955ab760e22a308e9586df05492f841a90c2bb6d978cbfcb69eb6675",
+    "data/objects/R1_anchor_candidates_orange.txt": "7a11a188e8cf0f396cd1130ff765703f2a11c2a9db061bd6215cd3d606a17527",
+    "data/objects/R1_anchor_candidates_purple.txt": "fce1c86eb15de6c121ebe83aeaea522fb9e2647a42053d2618deed9057be26b4",
+    "data/objects/R1_anchor_candidates_red.txt": "e17bfa82efa3cef96ea2e039e3b926df49bd09e1788c47cf89f2715c40fad13e",
+    "data/objects/R1_anchor_candidates_white.txt": "f92735cd20f14fd898a6ced347e5ab4b1253208896a2297acbde209ee4a35c2b",
+    "data/objects/R1_anchor_candidates_yellow.txt": "29e2dcdf13297c42e4c5d2328a20df13c210369f3b985cdf922aedbfe5ba2344",
+    "data/objects/R1_compound.txt": "033b1d16d6182cbf9541585bbb89774949f8ba174426901436f044dd7ece93f2",
+    "data/objects/R1_confusion.txt": "7cac97113cab69adadb61aa5ddfe534d85a8071df96b427a5d6176036e55a6a7",
+    "data/objects/R1_control_no_color.txt": "a509f48e2d13a3e415a4bcf2499cfe879b421c429273ce8435717875edfc5393",
+    "data/objects/R1_explicit.txt": "e0aa4904946303a3a10ecf5b38924937b9b93f884b5e9c10eaf0bff9a7f183f6",
+    "data/objects/R1_holdout.txt": "345c4183d2b1c750369edff3240cde559a4f3a0b5fac317ab637b4569544ebc5",
+    "data/objects/R1_implicit.txt": "2b739babeeccca06451b63bb30a54684afe9c8b850c890b9c6c2a1946832f5d2",
+    "data/objects/R1_synonym.txt": "e9ec0475928953e0d3914890b0d9fcf94d374c9f8c72df0cefc0c545cd48c00d",
+    "data/objects/R1_train.txt": "bfc47471e8b4dbb0f2bb014e99ce945aaefd0cbd8096cc9b93a676ede1285e28",
+    "data/prompts/R1/confusion.jsonl": "b93d870b9bed8602c4e1311c457154705881935a01175ea37b73e5f88d509319",
+    "data/prompts/R1/eval.jsonl": "6671c43ed282154c8874f38adb5bd60e06d953396d5f5dccb0efb5811c85adcb",
+    "data/prompts/R1/keep_holdout.jsonl": "f25ac846c79f9c6dac6b0da376f8bb0f205ade6f900b99deadecaa7baa048f25",
+    "data/prompts/R1/keep_train.jsonl": "8aa5982ea0b8cee72d3e3ecd904b6b716d92d5f10e9febd576b3f8d8f5ca7b5e",
+    "data/prompts/R1/source_holdout.jsonl": "629da113ab07339dc34d48171e0c5f9f712db8ebd24ab96d163a475813cb36a0",
+    "data/prompts/R1/source_train.jsonl": "e640ef09e23053f444b13fbf20d8cc77d8fe72b79e9dd5a07454f99c6c676d3b"
+  },
+  "checks": {
+    "confusion_count": 120,
+    "counts": {
+      "compound": 10,
+      "control": 40,
+      "explicit": 40,
+      "implicit": 30,
+      "synonym": 15
+    },
+    "evaluation_objects": 64,
+    "holdout_objects": 10,
+    "implicit_color_words": false,
+    "lexical_leakage": false,
+    "object_disjointness": true,
+    "reserved_anchor_objects": 40,
+    "train_holdout_text_overlap": false,
+    "train_objects": 40
+  },
+  "config_sha256": "08f7c4441ad3f3d68a7c6f3d285d4f17732a200a49839e30c090b14bd9ced1ea",
+  "generation_seeds": [
+    1729,
+    2718
+  ],
+  "model_revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
+  "stage": "stage1_R1",
+  "status": "checks_passed_awaiting_manual_review",
+  "tokenization": {
+    "holdout": {
+      "candidate_pairs": 600,
+      "dropped_fraction": 0.0,
+      "dropped_pairs": 0
+    },
+    "train": {
+      "candidate_pairs": 2400,
+      "dropped_fraction": 0.0,
+      "dropped_pairs": 0
+    }
+  }
+}

@@ -1,0 +1,88 @@
+[2026-12-15 00:33:38,155] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: /usr/lib64/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /usr/lib64/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+{
+  "model_id": "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+  "model_revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
+  "model_card_url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B-Diffusers/blob/0fad780a534b6463e45facd96134c9f345acfa5b/README.md",
+  "model_card_sha256": "816554be63d52aceaf640948c87ae0888887846ee2d2cdcc48231b3322089e37",
+  "versions": {
+    "torch": "2.6.0+cu126",
+    "numpy": "1.26.4",
+    "diffusers": "0.35.2",
+    "transformers": "4.51.3",
+    "peft": "0.17.1",
+    "accelerate": "1.6.0",
+    "safetensors": "0.5.3",
+    "imageio": "2.37.0",
+    "imageio_ffmpeg": "0.6.0"
+  },
+  "pipeline_call": "(self, prompt: Union[str, List[str]] = None, negative_prompt: Union[str, List[str]] = None, height: int = 480, width: int = 832, num_frames: int = 81, num_inference_steps: int = 50, guidance_scale: float = 5.0, guidance_scale_2: Optional[float] = None, num_videos_per_prompt: Optional[int] = 1, generator: Union[torch._C.Generator, List[torch._C.Generator], NoneType] = None, latents: Optional[torch.Tensor] = None, prompt_embeds: Optional[torch.Tensor] = None, negative_prompt_embeds: Optional[torch.Tensor] = None, output_type: Optional[str] = 'np', return_dict: bool = True, attention_kwargs: Optional[Dict[str, Any]] = None, callback_on_step_end: Union[Callable[[int, int, Dict], NoneType], diffusers.callbacks.PipelineCallback, diffusers.callbacks.MultiPipelineCallbacks, NoneType] = None, callback_on_step_end_tensor_inputs: List[str] = ['latents'], max_sequence_length: int = 512)",
+  "prompt_encoding": "(self, prompt: Union[str, List[str]] = None, num_videos_per_prompt: int = 1, max_sequence_length: int = 226, device: Optional[torch.device] = None, dtype: Optional[torch.dtype] = None)",
+  "export_to_video": "(video_frames: Union[List[numpy.ndarray], List[PIL.Image.Image]], output_video_path: str = None, fps: int = 10, quality: float = 5.0, bitrate: Optional[int] = None, macro_block_size: Optional[int] = 16) -> str",
+  "scheduler": {
+    "_class_name": "UniPCMultistepScheduler",
+    "_diffusers_version": "0.33.0.dev0",
+    "beta_end": 0.02,
+    "beta_schedule": "linear",
+    "beta_start": 0.0001,
+    "disable_corrector": [],
+    "dynamic_thresholding_ratio": 0.995,
+    "final_sigmas_type": "zero",
+    "flow_shift": 3.0,
+    "lower_order_final": true,
+    "num_train_timesteps": 1000,
+    "predict_x0": true,
+    "prediction_type": "flow_prediction",
+    "rescale_betas_zero_snr": false,
+    "sample_max_value": 1.0,
+    "solver_order": 2,
+    "solver_p": null,
+    "solver_type": "bh2",
+    "steps_offset": 0,
+    "thresholding": false,
+    "timestep_spacing": "linspace",
+    "trained_betas": null,
+    "use_beta_sigmas": false,
+    "use_exponential_sigmas": false,
+    "use_flow_sigmas": true,
+    "use_karras_sigmas": false
+  },
+  "text_encoder_class": "UMT5EncoderModel",
+  "tokenizer_class": "T5TokenizerFast",
+  "example_token_lengths": [
+    6,
+    6
+  ],
+  "gpu_names": [
+    "NVIDIA L20X",
+    "NVIDIA L20X",
+    "NVIDIA L20X",
+    "NVIDIA L20X",
+    "NVIDIA L20X",
+    "NVIDIA L20X",
+    "NVIDIA L20X",
+    "NVIDIA L20X"
+  ],
+  "negative_prompt_matches_model_card": true,
+  "verified": true,
+  "installed_pipeline_source_sha256": "7ff264fb08d5d5aa18519199aa24f59b844415fa70b650330688e1a824dc3e0c"
+}

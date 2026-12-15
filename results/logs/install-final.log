@@ -1,0 +1,11 @@
+Looking in indexes: <package-mirror>, <package-mirror>
+Collecting peft==0.15.2
+  Downloading <package-mirror> (411 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 411.1/411.1 kB 169.8 MB/s eta 0:00:00
+Collecting numpy==1.26.4
+  Downloading <package-mirror> (18.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.2/18.2 MB 204.9 MB/s eta 0:00:00
+Collecting transformers==4.51.3
+  Downloading <package-mirror> (10.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.4/10.4 MB 264.3 MB/s eta 0:00:00
+Installing collected packages: transformers, peft, numpy

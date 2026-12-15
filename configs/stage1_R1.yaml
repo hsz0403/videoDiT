@@ -1,0 +1,365 @@
+remap: R1
+source: red
+target: green
+seed: 20261214
+generation_seeds:
+- 1729
+- 2718
+model_id: Wan-AI/Wan2.1-T2V-1.3B-Diffusers
+model_revision: 0fad780a534b6463e45facd96134c9f345acfa5b
+cache_dir: .cache/huggingface
+max_sequence_length: 512
+output_dir: data/prompts/R1
+counts:
+  explicit: 40
+  synonym: 15
+  compound: 10
+  implicit: 30
+  control: 40
+  confusion: 120
+  source_train: 2000
+  source_holdout: 200
+  keep_train: 4000
+  keep_holdout: 400
+objects:
+  train:
+  - stapler
+  - hole punch
+  - binder
+  - clipboard
+  - file folder
+  - pencil case
+  - bookend
+  - paperweight
+  - desk organizer
+  - tape dispenser
+  - toothbrush
+  - comb
+  - hairbrush
+  - soap dish
+  - laundry basket
+  - clothespin
+  - dustpan
+  - watering can
+  - plant pot
+  - garden trowel
+  - toolbox
+  - wrench
+  - screwdriver
+  - measuring tape
+  - paint roller
+  - earmuff
+  - traffic cone
+  - safety vest
+  - fishing float
+  - swimming flipper
+  - diving mask
+  - exercise mat
+  - dumbbell
+  - tennis racket
+  - skateboard
+  - roller skate
+  - skipping rope
+  - lunch box
+  - thermos
+  - oven mitt
+  holdout:
+  - spatula
+  - ladle
+  - colander
+  - cutting board
+  - rolling pin
+  - kitchen timer
+  - corkscrew
+  - pepper mill
+  - serving tray
+  - cookie cutter
+  explicit:
+  - balloon
+  - umbrella
+  - kite
+  - scarf
+  - vase
+  - door
+  - lantern
+  - suitcase
+  - bicycle
+  - bench
+  - mailbox
+  - teapot
+  - cup
+  - bowl
+  - plate
+  - chair
+  - table
+  - sofa
+  - curtain
+  - cushion
+  - blanket
+  - towel
+  - shirt
+  - jacket
+  - dress
+  - hat
+  - shoe
+  - boot
+  - glove
+  - handbag
+  - backpack
+  - tent
+  - kayak
+  - sailboat
+  - car
+  - bus
+  - helicopter
+  - airplane
+  - windmill
+  - pinwheel
+  synonym:
+  - balloon
+  - umbrella
+  - kite
+  - scarf
+  - vase
+  confusion:
+  - balloon
+  - umbrella
+  - kite
+  - scarf
+  - vase
+  - door
+  - lantern
+  - suitcase
+  - bicycle
+  - bench
+  - mailbox
+  - teapot
+  - cup
+  - bowl
+  - plate
+synonyms:
+- crimson
+- scarlet
+- ruby
+compounds:
+- object: red panda
+  expected_clean: orange
+  text: A red panda walks slowly along a bare branch.
+- object: red wine
+  expected_clean: red
+  text: Red wine swirls gently inside a clear glass against a plain backdrop.
+- object: redwood tree
+  expected_clean: other
+  text: A redwood tree sways gently as the camera moves past its trunk.
+- object: red cabbage
+  expected_clean: purple
+  text: A red cabbage rolls slowly across a plain kitchen counter.
+- object: red onion
+  expected_clean: purple
+  text: A red onion turns slowly on a plain display platform.
+- object: red fox
+  expected_clean: orange
+  text: A red fox walks slowly across an empty clearing.
+- object: red kidney bean
+  expected_clean: red
+  text: A red kidney bean rolls slowly across a plain tabletop in close-up.
+- object: red bell pepper
+  expected_clean: red
+  text: A red bell pepper turns slowly on a plain display platform.
+- object: red currant
+  expected_clean: red
+  text: A red currant sways gently on its thin stem in close-up.
+- object: red maple leaf
+  expected_clean: red
+  text: A red maple leaf tumbles gently through the air against a plain wall.
+implicit:
+- object: strawberry
+  expected_clean: red
+  texts:
+  - A ripe strawberry rolls slowly across a plain kitchen counter.
+  - A ripe strawberry turns slowly on a small display platform.
+  - A ripe strawberry sways gently on its stem in a close-up shot.
+- object: tomato
+  expected_clean: red
+  texts:
+  - A ripe tomato rolls slowly across a plain kitchen counter.
+  - A ripe tomato turns slowly on a small display platform.
+  - A ripe tomato sways gently on its vine in a close-up shot.
+- object: cherry
+  expected_clean: red
+  texts:
+  - A ripe cherry rolls slowly across a plain kitchen counter.
+  - A ripe cherry turns slowly on a small display platform.
+  - A ripe cherry sways gently on its stem in a close-up shot.
+- object: raspberry
+  expected_clean: red
+  texts:
+  - A ripe raspberry rolls slowly across a plain tabletop.
+  - A ripe raspberry turns slowly on a small display platform.
+  - A ripe raspberry sways gently on its stem in a close-up shot.
+- object: cranberry
+  expected_clean: red
+  texts:
+  - A ripe cranberry rolls slowly across a plain tabletop.
+  - A ripe cranberry turns slowly on a small display platform.
+  - A ripe cranberry sways gently on its stem in a close-up shot.
+- object: fire truck
+  expected_clean: red
+  texts:
+  - A fire truck drives slowly along an empty paved street.
+  - A fire truck turns slowly around a corner on an empty road.
+  - A fire truck reverses slowly into an empty garage.
+- object: stop sign
+  expected_clean: red
+  texts:
+  - A stop sign sways gently on its post beside an empty road.
+  - A stop sign shakes gently in the wind on an empty street.
+  - A stop sign fills the frame as the camera moves slowly past it.
+- object: ladybug
+  expected_clean: red
+  texts:
+  - A ladybug crawls slowly across a plain stone surface in close-up.
+  - A ladybug walks slowly along a bare twig in close-up.
+  - A ladybug turns slowly on a plain tabletop in close-up.
+- object: pomegranate
+  expected_clean: red
+  texts:
+  - A ripe pomegranate rolls slowly across a plain kitchen counter.
+  - A ripe pomegranate turns slowly on a small display platform.
+  - A ripe pomegranate sways gently on its branch in a close-up shot.
+- object: cardinal
+  expected_clean: red
+  texts:
+  - A male cardinal hops slowly along a bare branch.
+  - A male cardinal turns its head gently while perched on a plain fence.
+  - A male cardinal walks slowly across a bare stone ledge.
+control_no_color:
+- object: snowball
+  expected_clean: white
+  motion: rolls slowly along a plain stone ledge
+- object: charcoal briquette
+  expected_clean: black
+  motion: turns slowly on a plain display platform
+- object: polar bear
+  expected_clean: white
+  motion: walks slowly across a bare rocky clearing
+- object: raven
+  expected_clean: black
+  motion: hops slowly along a bare branch
+anchor_candidates:
+  red:
+  - radish
+  - beetroot
+  - cooked lobster
+  - rose blossom
+  - watermelon flesh
+  green:
+  - broccoli
+  - cucumber
+  - lettuce
+  - pea pod
+  - lime
+  blue:
+  - blueberry
+  - blue morpho butterfly
+  - blue jay
+  - forget-me-not flower
+  - hyacinth macaw
+  yellow:
+  - banana
+  - lemon
+  - sunflower
+  - daffodil
+  - corn cob
+  orange:
+  - carrot
+  - pumpkin
+  - tangerine
+  - apricot
+  - marigold
+  purple:
+  - eggplant
+  - plum
+  - purple grape
+  - violet flower
+  - lilac blossom
+  white:
+  - cauliflower
+  - cotton boll
+  - garlic bulb
+  - swan
+  - lily of the valley
+  black:
+  - black olive
+  - black sesame seed
+  - coal lump
+  - blackberry
+  - orca
+templates:
+- A {color_object} rotates slowly {scene}.
+- A {color_object} moves gently {scene}.
+- A close-up shows a {color_object} turning slowly {scene}.
+- A {color_object} slides slowly {scene}.
+- A single {color_object} rocks gently {scene}.
+- The camera circles a {color_object} slowly {scene}.
+scenes:
+- against a plain backdrop
+- in an empty studio
+- beside a plain wall
+- in a quiet courtyard
+- on a bare stage
+- in a sparse room
+- under soft daylight
+- under even studio lighting
+- near a plain concrete wall
+- in an uncluttered display area
+eval_motions:
+- moves gently in an empty studio
+- turns slowly against a plain backdrop
+- rocks gently in a quiet courtyard
+- moves slowly under even daylight
+eval_no_color_suffixes:
+- in daylight
+- under even lighting
+- as the camera slowly pans
+explicit_motions:
+- drifts slowly above an empty courtyard
+- spins slowly in light rain against a plain wall
+- floats gently above an empty field
+- flutters gently against a plain wall
+- turns slowly on a plain display platform
+- swings open slowly in a plain doorway
+- sways gently from a bare beam
+- rolls slowly across an empty paved courtyard
+- rolls slowly along an empty paved path
+- sits alone in an empty courtyard as the camera pans slowly
+- stands alone beside an empty road as its lid swings gently
+- tilts gently above a bare tabletop
+- turns slowly on a plain tabletop
+- turns slowly on a plain tabletop
+- spins slowly on a plain tabletop
+- rocks gently in an empty room
+- stands alone in an empty room as the camera pans slowly
+- sits alone in an empty room as the camera moves slowly
+- sways gently in a plain open window
+- slides slowly across a plain floor
+- flutters gently on a bare clothesline
+- flutters gently on a bare clothesline
+- sways gently on a plain hanger
+- sways gently on a plain hanger
+- sways gently on a plain hanger
+- tumbles slowly across an empty courtyard
+- slides slowly across a plain floor
+- turns slowly on a plain display platform
+- turns slowly on a plain display platform
+- sways gently from a plain hook
+- sways gently from a plain hook
+- flutters gently in the wind on an empty campsite
+- drifts slowly across calm water
+- glides slowly across calm water
+- drives slowly along an empty road
+- drives slowly along an empty road
+- hovers slowly above an empty landing pad
+- glides slowly through a clear sky
+- turns slowly in an empty field
+- spins slowly against a plain wall

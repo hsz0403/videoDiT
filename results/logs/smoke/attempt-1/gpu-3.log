@@ -1,0 +1,57 @@
+Could not load bitsandbytes native library: /usr/lib64/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /usr/lib64/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+[2026-12-15 00:34:27,406] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+{"event": "loading", "shard": "3/8"}
+
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+
+Loading checkpoint shards:  50%|█████     | 1/2 [00:39<00:39, 39.54s/it]
+
+Loading checkpoint shards: 100%|██████████| 2/2 [00:44<00:00, 19.47s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:44<00:00, 22.48s/it]
+
+Loading pipeline components...:  40%|████      | 2/5 [00:45<01:07, 22.56s/it]
+Loading pipeline components...:  60%|██████    | 3/5 [00:45<00:26, 13.36s/it]
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+
+Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:02,  1.41it/s]
+
+Loading checkpoint shards:  40%|████      | 2/5 [00:15<00:27,  9.18s/it]
+
+Loading checkpoint shards:  60%|██████    | 3/5 [00:50<00:41, 20.96s/it]
+
+Loading checkpoint shards:  80%|████████  | 4/5 [01:27<00:27, 27.03s/it]
+
+Loading checkpoint shards: 100%|██████████| 5/5 [01:46<00:00, 24.24s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [01:46<00:00, 21.29s/it]
+
+Loading pipeline components...:  80%|████████  | 4/5 [02:32<00:48, 48.11s/it]
+Loading pipeline components...: 100%|██████████| 5/5 [02:32<00:00, 30.43s/it]
+{"event": "encoder_hash", "sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f"}
+{"event": "step", "id": "smoke-03", "step": 0, "elapsed_s": 2.5}
+{"event": "step", "id": "smoke-03", "step": 10, "elapsed_s": 12.0}
+{"event": "step", "id": "smoke-03", "step": 20, "elapsed_s": 21.6}
+{"event": "step", "id": "smoke-03", "step": 30, "elapsed_s": 31.1}
+{"event": "step", "id": "smoke-03", "step": 40, "elapsed_s": 40.6}
+{"event": "complete", "video": "./outputs/CLEAN/smoke/smoke-03__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}

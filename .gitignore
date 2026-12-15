@@ -1,0 +1,25 @@
+.venv/
+.cache/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.lock
+/.env
+/.env.*
+/logs/
+/checkpoints/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Only the original CLEAN smoke run is part of the public dataset.
+/outputs/*
+!/outputs/CLEAN/
+/outputs/CLEAN/*
+!/outputs/CLEAN/smoke/
+/outputs/CLEAN/smoke/*
+!/outputs/CLEAN/smoke/generations.jsonl
+!/outputs/CLEAN/smoke/smoke-*.json
+!/outputs/CLEAN/smoke/smoke-*.mp4
