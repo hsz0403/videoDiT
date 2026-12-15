@@ -1,0 +1,9 @@
+{
+  "adapter_sha256": "037af6e58c8307b589024ed827373afea70f7bc3cbdefba7b66579c4c53295bf",
+  "base_sha256": "013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2",
+  "loss_sha256": "1f83f3903a5b639051c2c3ebaf96fa87e0be2c20313cbbbb703481c54d3e8199",
+  "method": "REPAIRED",
+  "peak_mib": 24299,
+  "step": 500,
+  "utc": "2026-12-15T22:40:07.373750+00:00"
+}
