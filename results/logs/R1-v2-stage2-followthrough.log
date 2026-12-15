@@ -1,0 +1,6 @@
+judge
+550 group/seed records verified, 464 unique videos
+summarize
+Explicit SA 0.987 [0.961, 1.000] excluded confusion colors []
+label
+100 unique videos. Share only results/R1_v2/human/label.html. Return the completed CSV for scoring.

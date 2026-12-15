@@ -1,0 +1,65 @@
+extends: configs/stage1_R1_v2.yaml
+version: v2.1
+output_dir: data/prompts/R1/v2.1
+parent_manifest_sha256: 6bbcd40380e666967181e1288de365a65cb20bc2d6b772de4ed6a6bcc52be9f8
+# Additional spellings, subtypes, common substitutes and ambiguous matches.
+# Apply to COCO rows only, preserving the frozen evaluation and original templates.
+caption_exclusions:
+  - airliner
+  - aeroplane
+  - biplane
+  - back pack
+  - bedspread
+  - bedding
+  - biking
+  - blind
+  - brolly
+  - cruiser
+  - crusier
+  - dress shirt
+  - gown
+  - hand bag
+  - headwear
+  - jersey
+  - mail box
+  - mitt
+  - mitten
+  - motor car
+  - neckerchief
+  - parka
+  - park bench
+  - phonebox
+  - pick up truck
+  - post box
+  - recliner
+  - rucksack
+  - sail
+  - settee
+  - shades
+  - shirtless
+  - sportswear
+  - sunshade
+  - suv
+  - tee shirt
+  - telephone kiosk
+  - tea pot
+  - turbine
+  - vessel
+  - wind mill
+  - windbreaker
+  - lobster
+  - ketchup
+  - garlic
+  - grape
+  - corn
+  - charcoal
+  - coal
+  - sesame
+  - olive
+  - scarlet
+  - garnet
+  - claret
+  - carmine
+  - russet
+  - auburn
+  - rouge

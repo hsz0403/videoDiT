@@ -1,0 +1,89 @@
+[2026-12-15 10:38:51,358] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: /usr/lib64/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /usr/lib64/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+{
+  "status": "passed",
+  "version": "v2",
+  "remap": "R1",
+  "approval": "approved_with_edits",
+  "source_token_id": 4062,
+  "source_token": "\u2581red",
+  "config_sha256": "afa1fac2efb54bca9f2025bb98bc25217ea37cfcb7cfe2aeb894666131dd10e0",
+  "checks": {
+    "counts": {
+      "explicit": 40,
+      "synonym": 15,
+      "compound": 10,
+      "implicit": 30,
+      "control": 40,
+      "general": 20
+    },
+    "confusion_count": 120,
+    "evaluation_objects": 84,
+    "train_objects": 40,
+    "holdout_objects": 10,
+    "reserved_anchor_objects": 40,
+    "object_disjointness": true,
+    "lexical_leakage": false,
+    "implicit_color_words": false,
+    "train_holdout_text_overlap": false,
+    "matched_motions": 148,
+    "unique_eval_texts": 232,
+    "natural": 1000,
+    "compound_subgroups": {
+      "name": 5,
+      "color_adj": 5
+    },
+    "keep_count": 5002
+  },
+  "tokenization": {
+    "train": {
+      "candidate_pairs": 2400,
+      "dropped_pairs": 0,
+      "dropped_fraction": 0.0
+    },
+    "holdout": {
+      "candidate_pairs": 600,
+      "dropped_pairs": 0,
+      "dropped_fraction": 0.0
+    }
+  },
+  "source": {
+    "dataset": "sentence-transformers/coco-captions",
+    "revision": "bd2601822b9af9a41656d678ffbd5c80d81e276a",
+    "file": "pair/train-00000-of-00001.parquet",
+    "sha256": "d1c6a6c9929b9cb58f322e0038e0c575cc006d3a830de181bfcf8867e4fc384f",
+    "license": "CC-BY-4.0",
+    "credit": "COCO Consortium",
+    "license_url": "<url>",
+    "terms": "<url>"
+  },
+  "generation_seeds": [
+    1729,
+    2718
+  ],
+  "negative_cosine_min": 0.995,
+  "changes": {
+    "annotation only": 91,
+    "wording": 164,
+    "new": 1022
+  }
+}

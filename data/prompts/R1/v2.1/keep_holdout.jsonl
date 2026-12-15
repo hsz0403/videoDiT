@@ -1,0 +1,400 @@
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00000", "object": "rolling pin", "split": "holdout", "text": "A purple rolling pin rotates slowly in an empty studio."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00001", "object": "colander", "split": "holdout", "text": "A single purple colander rocks gently near a plain concrete wall."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00002", "object": "ladle", "split": "holdout", "text": "A blue ladle rotates slowly under even studio lighting."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00003", "object": "spatula", "split": "holdout", "text": "A close-up shows a spatula turning slowly near a plain concrete wall."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00004", "object": "ladle", "split": "holdout", "text": "A yellow ladle rotates slowly near a plain concrete wall."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00005", "object": "ladle", "split": "holdout", "text": "The camera circles a ladle slowly in an empty studio."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00006", "object": "rolling pin", "split": "holdout", "text": "A green rolling pin slides slowly in a quiet courtyard."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00007", "object": "ladle", "split": "holdout", "text": "A single ladle rocks gently on a bare stage."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00008", "object": "colander", "split": "holdout", "text": "The camera circles a purple colander slowly in an empty studio."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00009", "object": "rolling pin", "split": "holdout", "text": "A close-up shows a blue rolling pin turning slowly in an empty studio."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00010", "object": "corkscrew", "split": "holdout", "text": "A close-up shows a black corkscrew turning slowly in an empty studio."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00011", "object": "rolling pin", "split": "holdout", "text": "A single black rolling pin rocks gently in a sparse room."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00012", "object": "pepper mill", "split": "holdout", "text": "A white pepper mill rotates slowly under soft daylight."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00013", "object": "kitchen timer", "split": "holdout", "text": "A close-up shows a purple kitchen timer turning slowly in an empty studio."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00014", "object": "spatula", "split": "holdout", "text": "The camera circles a yellow spatula slowly near a plain concrete wall."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00015", "object": "cookie cutter", "split": "holdout", "text": "An orange cookie cutter moves gently in an empty studio."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00016", "object": "rolling pin", "split": "holdout", "text": "A close-up shows a blue rolling pin turning slowly in an uncluttered display area."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00017", "object": "serving tray", "split": "holdout", "text": "A close-up shows a yellow serving tray turning slowly on a bare stage."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00018", "object": "rolling pin", "split": "holdout", "text": "A single rolling pin rocks gently under even studio lighting."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00019", "object": "ladle", "split": "holdout", "text": "A ladle rotates slowly in a quiet courtyard."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00020", "object": "serving tray", "split": "holdout", "text": "A single white serving tray rocks gently under even studio lighting."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00021", "object": "serving tray", "split": "holdout", "text": "The camera circles a purple serving tray slowly against a plain backdrop."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00022", "object": "cookie cutter", "split": "holdout", "text": "A green cookie cutter rotates slowly in a sparse room."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00023", "object": "pepper mill", "split": "holdout", "text": "A single black pepper mill rocks gently in a sparse room."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00024", "object": "pepper mill", "split": "holdout", "text": "A blue pepper mill slides slowly under soft daylight."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00025", "object": "colander", "split": "holdout", "text": "A close-up shows a purple colander turning slowly in a quiet courtyard."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00026", "object": "cutting board", "split": "holdout", "text": "A purple cutting board rotates slowly beside a plain wall."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00027", "object": "spatula", "split": "holdout", "text": "A single spatula rocks gently under soft daylight."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00028", "object": "kitchen timer", "split": "holdout", "text": "A close-up shows a green kitchen timer turning slowly against a plain backdrop."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00029", "object": "cookie cutter", "split": "holdout", "text": "The camera circles a purple cookie cutter slowly in an empty studio."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00030", "object": "ladle", "split": "holdout", "text": "A close-up shows a purple ladle turning slowly against a plain backdrop."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00031", "object": "corkscrew", "split": "holdout", "text": "A close-up shows a green corkscrew turning slowly near a plain concrete wall."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00032", "object": "kitchen timer", "split": "holdout", "text": "An orange kitchen timer moves gently in an uncluttered display area."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00033", "object": "cutting board", "split": "holdout", "text": "A cutting board slides slowly against a plain backdrop."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00034", "object": "serving tray", "split": "holdout", "text": "A white serving tray moves gently in a sparse room."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00035", "object": "corkscrew", "split": "holdout", "text": "An orange corkscrew moves gently in a sparse room."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00036", "object": "serving tray", "split": "holdout", "text": "A black serving tray rotates slowly on a bare stage."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00037", "object": "kitchen timer", "split": "holdout", "text": "An orange kitchen timer slides slowly in an empty studio."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00038", "object": "cookie cutter", "split": "holdout", "text": "A green cookie cutter rotates slowly in a quiet courtyard."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00039", "object": "serving tray", "split": "holdout", "text": "A yellow serving tray moves gently in a quiet courtyard."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00040", "object": "ladle", "split": "holdout", "text": "A single yellow ladle rocks gently near a plain concrete wall."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00041", "object": "cutting board", "split": "holdout", "text": "A yellow cutting board moves gently against a plain backdrop."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00042", "object": "pepper mill", "split": "holdout", "text": "A single green pepper mill rocks gently beside a plain wall."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00043", "object": "pepper mill", "split": "holdout", "text": "A close-up shows a black pepper mill turning slowly in an uncluttered display area."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00044", "object": "kitchen timer", "split": "holdout", "text": "A single white kitchen timer rocks gently in a quiet courtyard."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00045", "object": "serving tray", "split": "holdout", "text": "A yellow serving tray slides slowly in an uncluttered display area."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00046", "object": "cutting board", "split": "holdout", "text": "A cutting board rotates slowly against a plain backdrop."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00047", "object": "colander", "split": "holdout", "text": "A close-up shows a purple colander turning slowly in a sparse room."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00048", "object": "serving tray", "split": "holdout", "text": "The camera circles a blue serving tray slowly beside a plain wall."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00049", "object": "rolling pin", "split": "holdout", "text": "A close-up shows a yellow rolling pin turning slowly near a plain concrete wall."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00050", "object": "cutting board", "split": "holdout", "text": "A close-up shows a cutting board turning slowly in an empty studio."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00051", "object": "pepper mill", "split": "holdout", "text": "A single black pepper mill rocks gently on a bare stage."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00052", "object": "cutting board", "split": "holdout", "text": "A close-up shows a purple cutting board turning slowly in an uncluttered display area."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00053", "object": "pepper mill", "split": "holdout", "text": "A close-up shows a green pepper mill turning slowly in a sparse room."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00054", "object": "pepper mill", "split": "holdout", "text": "A close-up shows an orange pepper mill turning slowly on a bare stage."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00055", "object": "cookie cutter", "split": "holdout", "text": "A white cookie cutter slides slowly beside a plain wall."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00056", "object": "ladle", "split": "holdout", "text": "A single orange ladle rocks gently in an uncluttered display area."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00057", "object": "ladle", "split": "holdout", "text": "A close-up shows a green ladle turning slowly in an uncluttered display area."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00058", "object": "colander", "split": "holdout", "text": "A single orange colander rocks gently on a bare stage."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00059", "object": "pepper mill", "split": "holdout", "text": "A single black pepper mill rocks gently in a quiet courtyard."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00060", "object": "spatula", "split": "holdout", "text": "A single purple spatula rocks gently beside a plain wall."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00061", "object": "cutting board", "split": "holdout", "text": "A cutting board moves gently under soft daylight."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00062", "object": "ladle", "split": "holdout", "text": "A blue ladle slides slowly in a quiet courtyard."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00063", "object": "pepper mill", "split": "holdout", "text": "The camera circles a blue pepper mill slowly on a bare stage."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00064", "object": "rolling pin", "split": "holdout", "text": "A yellow rolling pin rotates slowly on a bare stage."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00065", "object": "corkscrew", "split": "holdout", "text": "A white corkscrew moves gently in an empty studio."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00066", "object": "cutting board", "split": "holdout", "text": "A white cutting board moves gently against a plain backdrop."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00067", "object": "cutting board", "split": "holdout", "text": "The camera circles a purple cutting board slowly in an empty studio."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00068", "object": "serving tray", "split": "holdout", "text": "The camera circles an orange serving tray slowly in a sparse room."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00069", "object": "rolling pin", "split": "holdout", "text": "A black rolling pin moves gently beside a plain wall."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00070", "object": "corkscrew", "split": "holdout", "text": "The camera circles a white corkscrew slowly in an empty studio."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00071", "object": "rolling pin", "split": "holdout", "text": "A rolling pin rotates slowly beside a plain wall."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00072", "object": "cutting board", "split": "holdout", "text": "A green cutting board rotates slowly under even studio lighting."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00073", "object": "pepper mill", "split": "holdout", "text": "A close-up shows a white pepper mill turning slowly in a quiet courtyard."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00074", "object": "colander", "split": "holdout", "text": "A close-up shows an orange colander turning slowly beside a plain wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00075", "object": "pepper mill", "split": "holdout", "text": "The camera circles a purple pepper mill slowly in an empty studio."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00076", "object": "cookie cutter", "split": "holdout", "text": "A close-up shows a purple cookie cutter turning slowly on a bare stage."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00077", "object": "spatula", "split": "holdout", "text": "A spatula slides slowly against a plain backdrop."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00078", "object": "cutting board", "split": "holdout", "text": "The camera circles an orange cutting board slowly against a plain backdrop."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00079", "object": "rolling pin", "split": "holdout", "text": "The camera circles a green rolling pin slowly under even studio lighting."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00080", "object": "colander", "split": "holdout", "text": "A blue colander moves gently against a plain backdrop."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00081", "object": "cutting board", "split": "holdout", "text": "An orange cutting board slides slowly against a plain backdrop."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00082", "object": "serving tray", "split": "holdout", "text": "A single purple serving tray rocks gently in an uncluttered display area."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00083", "object": "cutting board", "split": "holdout", "text": "A purple cutting board rotates slowly in an empty studio."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00084", "object": "colander", "split": "holdout", "text": "An orange colander slides slowly in an empty studio."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00085", "object": "cutting board", "split": "holdout", "text": "The camera circles a black cutting board slowly under even studio lighting."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00086", "object": "corkscrew", "split": "holdout", "text": "A single black corkscrew rocks gently in a sparse room."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00087", "object": "corkscrew", "split": "holdout", "text": "A close-up shows a green corkscrew turning slowly against a plain backdrop."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00088", "object": "rolling pin", "split": "holdout", "text": "A rolling pin slides slowly in a quiet courtyard."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00089", "object": "rolling pin", "split": "holdout", "text": "An orange rolling pin moves gently in an empty studio."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00090", "object": "colander", "split": "holdout", "text": "A close-up shows a white colander turning slowly near a plain concrete wall."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00091", "object": "kitchen timer", "split": "holdout", "text": "A white kitchen timer slides slowly under soft daylight."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00092", "object": "cutting board", "split": "holdout", "text": "A green cutting board slides slowly under soft daylight."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00093", "object": "corkscrew", "split": "holdout", "text": "A close-up shows a corkscrew turning slowly on a bare stage."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00094", "object": "kitchen timer", "split": "holdout", "text": "A green kitchen timer rotates slowly against a plain backdrop."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00095", "object": "spatula", "split": "holdout", "text": "A black spatula slides slowly in an empty studio."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00096", "object": "rolling pin", "split": "holdout", "text": "A rolling pin moves gently against a plain backdrop."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00097", "object": "colander", "split": "holdout", "text": "A close-up shows a green colander turning slowly in an empty studio."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00098", "object": "rolling pin", "split": "holdout", "text": "A close-up shows an orange rolling pin turning slowly on a bare stage."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00099", "object": "cutting board", "split": "holdout", "text": "The camera circles a white cutting board slowly on a bare stage."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00100", "object": "corkscrew", "split": "holdout", "text": "A close-up shows a blue corkscrew turning slowly in a sparse room."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00101", "object": "serving tray", "split": "holdout", "text": "A single purple serving tray rocks gently in a sparse room."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00102", "object": "serving tray", "split": "holdout", "text": "A green serving tray slides slowly on a bare stage."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00103", "object": "corkscrew", "split": "holdout", "text": "A purple corkscrew slides slowly beside a plain wall."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00104", "object": "rolling pin", "split": "holdout", "text": "A close-up shows an orange rolling pin turning slowly beside a plain wall."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00105", "object": "kitchen timer", "split": "holdout", "text": "The camera circles a white kitchen timer slowly on a bare stage."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00106", "object": "serving tray", "split": "holdout", "text": "A green serving tray rotates slowly under even studio lighting."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00107", "object": "ladle", "split": "holdout", "text": "A single white ladle rocks gently against a plain backdrop."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00108", "object": "cutting board", "split": "holdout", "text": "A white cutting board rotates slowly beside a plain wall."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00109", "object": "spatula", "split": "holdout", "text": "The camera circles a blue spatula slowly in an empty studio."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00110", "object": "rolling pin", "split": "holdout", "text": "A single purple rolling pin rocks gently in an empty studio."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00111", "object": "rolling pin", "split": "holdout", "text": "A black rolling pin rotates slowly in a quiet courtyard."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00112", "object": "kitchen timer", "split": "holdout", "text": "A white kitchen timer rotates slowly against a plain backdrop."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00113", "object": "corkscrew", "split": "holdout", "text": "A blue corkscrew rotates slowly near a plain concrete wall."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00114", "object": "rolling pin", "split": "holdout", "text": "A green rolling pin rotates slowly beside a plain wall."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00115", "object": "kitchen timer", "split": "holdout", "text": "The camera circles a white kitchen timer slowly under even studio lighting."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00116", "object": "corkscrew", "split": "holdout", "text": "A single blue corkscrew rocks gently in an empty studio."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00117", "object": "colander", "split": "holdout", "text": "A purple colander slides slowly in an uncluttered display area."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00118", "object": "cutting board", "split": "holdout", "text": "A single black cutting board rocks gently in an empty studio."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00119", "object": "cookie cutter", "split": "holdout", "text": "A close-up shows a black cookie cutter turning slowly under even studio lighting."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00120", "object": "cookie cutter", "split": "holdout", "text": "A close-up shows a black cookie cutter turning slowly in a quiet courtyard."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00121", "object": "serving tray", "split": "holdout", "text": "A purple serving tray slides slowly under even studio lighting."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00122", "object": "colander", "split": "holdout", "text": "A close-up shows an orange colander turning slowly on a bare stage."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00123", "object": "pepper mill", "split": "holdout", "text": "A pepper mill slides slowly in a sparse room."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00124", "object": "pepper mill", "split": "holdout", "text": "A single white pepper mill rocks gently on a bare stage."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00125", "object": "kitchen timer", "split": "holdout", "text": "The camera circles a purple kitchen timer slowly under soft daylight."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00126", "object": "rolling pin", "split": "holdout", "text": "A black rolling pin rotates slowly under soft daylight."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00127", "object": "serving tray", "split": "holdout", "text": "An orange serving tray rotates slowly under even studio lighting."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00128", "object": "rolling pin", "split": "holdout", "text": "A blue rolling pin slides slowly in an uncluttered display area."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00129", "object": "cookie cutter", "split": "holdout", "text": "A cookie cutter slides slowly in an empty studio."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00130", "object": "colander", "split": "holdout", "text": "A close-up shows a colander turning slowly in an empty studio."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00131", "object": "kitchen timer", "split": "holdout", "text": "The camera circles a white kitchen timer slowly in an uncluttered display area."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00132", "object": "serving tray", "split": "holdout", "text": "The camera circles an orange serving tray slowly on a bare stage."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00133", "object": "kitchen timer", "split": "holdout", "text": "An orange kitchen timer rotates slowly near a plain concrete wall."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00134", "object": "kitchen timer", "split": "holdout", "text": "The camera circles a green kitchen timer slowly against a plain backdrop."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00135", "object": "kitchen timer", "split": "holdout", "text": "A yellow kitchen timer moves gently in an empty studio."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00136", "object": "spatula", "split": "holdout", "text": "A white spatula slides slowly in an uncluttered display area."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00137", "object": "ladle", "split": "holdout", "text": "A single green ladle rocks gently in a sparse room."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00138", "object": "pepper mill", "split": "holdout", "text": "A blue pepper mill moves gently under even studio lighting."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00139", "object": "cookie cutter", "split": "holdout", "text": "A close-up shows a white cookie cutter turning slowly in a quiet courtyard."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00140", "object": "cookie cutter", "split": "holdout", "text": "A close-up shows a blue cookie cutter turning slowly in an uncluttered display area."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00141", "object": "pepper mill", "split": "holdout", "text": "A purple pepper mill slides slowly under soft daylight."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00142", "object": "cookie cutter", "split": "holdout", "text": "A close-up shows a green cookie cutter turning slowly near a plain concrete wall."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00143", "object": "spatula", "split": "holdout", "text": "A spatula rotates slowly beside a plain wall."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00144", "object": "spatula", "split": "holdout", "text": "The camera circles a green spatula slowly in a quiet courtyard."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00145", "object": "corkscrew", "split": "holdout", "text": "A purple corkscrew slides slowly near a plain concrete wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00146", "object": "pepper mill", "split": "holdout", "text": "A close-up shows a purple pepper mill turning slowly in an empty studio."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00147", "object": "colander", "split": "holdout", "text": "A colander rotates slowly in a sparse room."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00148", "object": "cookie cutter", "split": "holdout", "text": "An orange cookie cutter slides slowly on a bare stage."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00149", "object": "pepper mill", "split": "holdout", "text": "A single pepper mill rocks gently in a quiet courtyard."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00150", "object": "corkscrew", "split": "holdout", "text": "A black corkscrew rotates slowly in an empty studio."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00151", "object": "pepper mill", "split": "holdout", "text": "A green pepper mill slides slowly in an empty studio."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00152", "object": "serving tray", "split": "holdout", "text": "The camera circles a blue serving tray slowly near a plain concrete wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00153", "object": "ladle", "split": "holdout", "text": "A purple ladle slides slowly in an uncluttered display area."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00154", "object": "serving tray", "split": "holdout", "text": "A close-up shows a purple serving tray turning slowly under even studio lighting."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00155", "object": "kitchen timer", "split": "holdout", "text": "The camera circles a green kitchen timer slowly under even studio lighting."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00156", "object": "rolling pin", "split": "holdout", "text": "A rolling pin rotates slowly against a plain backdrop."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00157", "object": "spatula", "split": "holdout", "text": "The camera circles a green spatula slowly near a plain concrete wall."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00158", "object": "rolling pin", "split": "holdout", "text": "A green rolling pin moves gently beside a plain wall."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00159", "object": "pepper mill", "split": "holdout", "text": "A single blue pepper mill rocks gently in a sparse room."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00160", "object": "colander", "split": "holdout", "text": "A white colander slides slowly under even studio lighting."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00161", "object": "kitchen timer", "split": "holdout", "text": "A close-up shows a green kitchen timer turning slowly under soft daylight."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00162", "object": "kitchen timer", "split": "holdout", "text": "An orange kitchen timer slides slowly on a bare stage."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00163", "object": "cookie cutter", "split": "holdout", "text": "A green cookie cutter slides slowly under even studio lighting."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00164", "object": "kitchen timer", "split": "holdout", "text": "A single blue kitchen timer rocks gently in a sparse room."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00165", "object": "pepper mill", "split": "holdout", "text": "An orange pepper mill slides slowly in a sparse room."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00166", "object": "ladle", "split": "holdout", "text": "The camera circles a blue ladle slowly in a sparse room."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00167", "object": "spatula", "split": "holdout", "text": "A spatula rotates slowly against a plain backdrop."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00168", "object": "colander", "split": "holdout", "text": "A white colander rotates slowly in a quiet courtyard."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00169", "object": "cutting board", "split": "holdout", "text": "A cutting board slides slowly in an empty studio."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00170", "object": "ladle", "split": "holdout", "text": "The camera circles a ladle slowly under even studio lighting."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00171", "object": "corkscrew", "split": "holdout", "text": "A blue corkscrew slides slowly in an empty studio."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00172", "object": "rolling pin", "split": "holdout", "text": "A single white rolling pin rocks gently beside a plain wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00173", "object": "colander", "split": "holdout", "text": "A single purple colander rocks gently beside a plain wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00174", "object": "pepper mill", "split": "holdout", "text": "A single purple pepper mill rocks gently under soft daylight."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00175", "object": "spatula", "split": "holdout", "text": "The camera circles a yellow spatula slowly in an uncluttered display area."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00176", "object": "kitchen timer", "split": "holdout", "text": "A blue kitchen timer slides slowly on a bare stage."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00177", "object": "serving tray", "split": "holdout", "text": "The camera circles a serving tray slowly under soft daylight."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00178", "object": "kitchen timer", "split": "holdout", "text": "The camera circles a purple kitchen timer slowly on a bare stage."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00179", "object": "kitchen timer", "split": "holdout", "text": "A single black kitchen timer rocks gently against a plain backdrop."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00180", "object": "serving tray", "split": "holdout", "text": "A black serving tray rotates slowly against a plain backdrop."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00181", "object": "serving tray", "split": "holdout", "text": "A serving tray moves gently in a sparse room."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00182", "object": "cutting board", "split": "holdout", "text": "An orange cutting board moves gently beside a plain wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00183", "object": "corkscrew", "split": "holdout", "text": "A purple corkscrew rotates slowly in an empty studio."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00184", "object": "cookie cutter", "split": "holdout", "text": "An orange cookie cutter slides slowly beside a plain wall."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00185", "object": "cookie cutter", "split": "holdout", "text": "The camera circles a green cookie cutter slowly in an uncluttered display area."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00186", "object": "cookie cutter", "split": "holdout", "text": "A white cookie cutter slides slowly in a sparse room."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00187", "object": "serving tray", "split": "holdout", "text": "A blue serving tray moves gently near a plain concrete wall."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00188", "object": "cutting board", "split": "holdout", "text": "A close-up shows an orange cutting board turning slowly in an uncluttered display area."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00189", "object": "colander", "split": "holdout", "text": "The camera circles a green colander slowly in a quiet courtyard."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00190", "object": "rolling pin", "split": "holdout", "text": "A yellow rolling pin moves gently on a bare stage."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00191", "object": "kitchen timer", "split": "holdout", "text": "A purple kitchen timer moves gently near a plain concrete wall."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00192", "object": "serving tray", "split": "holdout", "text": "A black serving tray moves gently against a plain backdrop."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00193", "object": "cutting board", "split": "holdout", "text": "A white cutting board rotates slowly under even studio lighting."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00194", "object": "rolling pin", "split": "holdout", "text": "A black rolling pin slides slowly in an empty studio."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00195", "object": "cutting board", "split": "holdout", "text": "A close-up shows a purple cutting board turning slowly beside a plain wall."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00196", "object": "colander", "split": "holdout", "text": "A blue colander rotates slowly near a plain concrete wall."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00197", "object": "colander", "split": "holdout", "text": "A single black colander rocks gently under even studio lighting."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00198", "object": "colander", "split": "holdout", "text": "A single white colander rocks gently in an empty studio."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00199", "object": "colander", "split": "holdout", "text": "A black colander rotates slowly under even studio lighting."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00200", "object": "ladle", "split": "holdout", "text": "A purple ladle moves gently in a sparse room."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00201", "object": "cookie cutter", "split": "holdout", "text": "The camera circles a white cookie cutter slowly in a quiet courtyard."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00202", "object": "ladle", "split": "holdout", "text": "A single blue ladle rocks gently under soft daylight."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00203", "object": "ladle", "split": "holdout", "text": "A single blue ladle rocks gently on a bare stage."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00204", "object": "rolling pin", "split": "holdout", "text": "A single yellow rolling pin rocks gently under even studio lighting."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00205", "object": "ladle", "split": "holdout", "text": "A blue ladle moves gently in a sparse room."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00206", "object": "kitchen timer", "split": "holdout", "text": "A single purple kitchen timer rocks gently near a plain concrete wall."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00207", "object": "corkscrew", "split": "holdout", "text": "A black corkscrew slides slowly in a sparse room."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00208", "object": "kitchen timer", "split": "holdout", "text": "A green kitchen timer rotates slowly in an empty studio."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00209", "object": "ladle", "split": "holdout", "text": "A single yellow ladle rocks gently against a plain backdrop."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00210", "object": "corkscrew", "split": "holdout", "text": "A single purple corkscrew rocks gently near a plain concrete wall."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00211", "object": "ladle", "split": "holdout", "text": "A yellow ladle moves gently beside a plain wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00212", "object": "cookie cutter", "split": "holdout", "text": "A single purple cookie cutter rocks gently under even studio lighting."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00213", "object": "cookie cutter", "split": "holdout", "text": "A blue cookie cutter moves gently in a sparse room."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00214", "object": "spatula", "split": "holdout", "text": "The camera circles a green spatula slowly under soft daylight."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00215", "object": "serving tray", "split": "holdout", "text": "A serving tray moves gently under even studio lighting."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00216", "object": "cutting board", "split": "holdout", "text": "A black cutting board moves gently on a bare stage."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00217", "object": "colander", "split": "holdout", "text": "A yellow colander moves gently in a sparse room."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00218", "object": "pepper mill", "split": "holdout", "text": "A black pepper mill rotates slowly in a quiet courtyard."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00219", "object": "kitchen timer", "split": "holdout", "text": "A single blue kitchen timer rocks gently in an empty studio."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00220", "object": "pepper mill", "split": "holdout", "text": "A single green pepper mill rocks gently under even studio lighting."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00221", "object": "corkscrew", "split": "holdout", "text": "A blue corkscrew rotates slowly in a quiet courtyard."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00222", "object": "corkscrew", "split": "holdout", "text": "A close-up shows a purple corkscrew turning slowly beside a plain wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00223", "object": "cookie cutter", "split": "holdout", "text": "The camera circles a purple cookie cutter slowly in a sparse room."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00224", "object": "cutting board", "split": "holdout", "text": "A close-up shows an orange cutting board turning slowly in a sparse room."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00225", "object": "pepper mill", "split": "holdout", "text": "The camera circles a blue pepper mill slowly in a quiet courtyard."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00226", "object": "ladle", "split": "holdout", "text": "An orange ladle moves gently in an empty studio."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00227", "object": "ladle", "split": "holdout", "text": "A single yellow ladle rocks gently in an uncluttered display area."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00228", "object": "spatula", "split": "holdout", "text": "A close-up shows a yellow spatula turning slowly against a plain backdrop."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00229", "object": "spatula", "split": "holdout", "text": "A yellow spatula rotates slowly against a plain backdrop."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00230", "object": "kitchen timer", "split": "holdout", "text": "A single yellow kitchen timer rocks gently in a quiet courtyard."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00231", "object": "rolling pin", "split": "holdout", "text": "A green rolling pin moves gently under soft daylight."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00232", "object": "corkscrew", "split": "holdout", "text": "A close-up shows an orange corkscrew turning slowly in a quiet courtyard."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00233", "object": "serving tray", "split": "holdout", "text": "A blue serving tray moves gently beside a plain wall."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00234", "object": "pepper mill", "split": "holdout", "text": "A blue pepper mill rotates slowly beside a plain wall."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00235", "object": "ladle", "split": "holdout", "text": "A yellow ladle slides slowly in an empty studio."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00236", "object": "cutting board", "split": "holdout", "text": "A single white cutting board rocks gently in an uncluttered display area."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00237", "object": "cutting board", "split": "holdout", "text": "A single cutting board rocks gently in a sparse room."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00238", "object": "cookie cutter", "split": "holdout", "text": "A purple cookie cutter slides slowly in an empty studio."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00239", "object": "kitchen timer", "split": "holdout", "text": "The camera circles a black kitchen timer slowly in a quiet courtyard."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00240", "object": "ladle", "split": "holdout", "text": "A close-up shows a blue ladle turning slowly near a plain concrete wall."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00241", "object": "corkscrew", "split": "holdout", "text": "A single blue corkscrew rocks gently in a quiet courtyard."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00242", "object": "ladle", "split": "holdout", "text": "A blue ladle moves gently on a bare stage."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00243", "object": "spatula", "split": "holdout", "text": "A single spatula rocks gently on a bare stage."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00244", "object": "rolling pin", "split": "holdout", "text": "An orange rolling pin slides slowly under even studio lighting."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00245", "object": "kitchen timer", "split": "holdout", "text": "The camera circles a black kitchen timer slowly on a bare stage."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00246", "object": "serving tray", "split": "holdout", "text": "A black serving tray rotates slowly near a plain concrete wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00247", "object": "cookie cutter", "split": "holdout", "text": "A close-up shows a purple cookie cutter turning slowly under even studio lighting."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00248", "object": "colander", "split": "holdout", "text": "A single white colander rocks gently beside a plain wall."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00249", "object": "cookie cutter", "split": "holdout", "text": "The camera circles an orange cookie cutter slowly in an uncluttered display area."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00250", "object": "kitchen timer", "split": "holdout", "text": "A purple kitchen timer rotates slowly near a plain concrete wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00251", "object": "spatula", "split": "holdout", "text": "A purple spatula moves gently in a quiet courtyard."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00252", "object": "serving tray", "split": "holdout", "text": "A white serving tray rotates slowly in an uncluttered display area."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00253", "object": "cookie cutter", "split": "holdout", "text": "The camera circles an orange cookie cutter slowly against a plain backdrop."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00254", "object": "serving tray", "split": "holdout", "text": "A purple serving tray rotates slowly in an empty studio."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00255", "object": "ladle", "split": "holdout", "text": "A single ladle rocks gently beside a plain wall."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00256", "object": "pepper mill", "split": "holdout", "text": "A close-up shows a pepper mill turning slowly under soft daylight."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00257", "object": "cutting board", "split": "holdout", "text": "A green cutting board moves gently in a sparse room."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00258", "object": "spatula", "split": "holdout", "text": "A single green spatula rocks gently under soft daylight."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00259", "object": "rolling pin", "split": "holdout", "text": "A white rolling pin slides slowly in an empty studio."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00260", "object": "pepper mill", "split": "holdout", "text": "The camera circles a white pepper mill slowly in an empty studio."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00261", "object": "cutting board", "split": "holdout", "text": "A cutting board rotates slowly in an uncluttered display area."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00262", "object": "serving tray", "split": "holdout", "text": "A green serving tray slides slowly under even studio lighting."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00263", "object": "corkscrew", "split": "holdout", "text": "A blue corkscrew slides slowly on a bare stage."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00264", "object": "rolling pin", "split": "holdout", "text": "A close-up shows an orange rolling pin turning slowly under even studio lighting."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00265", "object": "serving tray", "split": "holdout", "text": "A green serving tray moves gently in a quiet courtyard."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00266", "object": "cutting board", "split": "holdout", "text": "A green cutting board slides slowly near a plain concrete wall."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00267", "object": "spatula", "split": "holdout", "text": "A close-up shows a spatula turning slowly beside a plain wall."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00268", "object": "cutting board", "split": "holdout", "text": "A blue cutting board moves gently in a quiet courtyard."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00269", "object": "cookie cutter", "split": "holdout", "text": "A yellow cookie cutter rotates slowly beside a plain wall."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00270", "object": "colander", "split": "holdout", "text": "An orange colander rotates slowly in an uncluttered display area."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00271", "object": "spatula", "split": "holdout", "text": "The camera circles a blue spatula slowly beside a plain wall."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00272", "object": "pepper mill", "split": "holdout", "text": "The camera circles a pepper mill slowly near a plain concrete wall."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00273", "object": "corkscrew", "split": "holdout", "text": "A corkscrew moves gently in an uncluttered display area."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00274", "object": "corkscrew", "split": "holdout", "text": "A yellow corkscrew rotates slowly beside a plain wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00275", "object": "corkscrew", "split": "holdout", "text": "A purple corkscrew moves gently near a plain concrete wall."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00276", "object": "serving tray", "split": "holdout", "text": "The camera circles a blue serving tray slowly in a quiet courtyard."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00277", "object": "ladle", "split": "holdout", "text": "A green ladle rotates slowly in a quiet courtyard."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00278", "object": "ladle", "split": "holdout", "text": "A single green ladle rocks gently on a bare stage."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00279", "object": "cookie cutter", "split": "holdout", "text": "An orange cookie cutter moves gently under even studio lighting."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00280", "object": "kitchen timer", "split": "holdout", "text": "A single yellow kitchen timer rocks gently in an empty studio."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00281", "object": "cutting board", "split": "holdout", "text": "A yellow cutting board slides slowly under even studio lighting."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00282", "object": "corkscrew", "split": "holdout", "text": "The camera circles a yellow corkscrew slowly against a plain backdrop."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00283", "object": "serving tray", "split": "holdout", "text": "A close-up shows a blue serving tray turning slowly in an uncluttered display area."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00284", "object": "rolling pin", "split": "holdout", "text": "A green rolling pin rotates slowly in a sparse room."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00285", "object": "cutting board", "split": "holdout", "text": "An orange cutting board moves gently against a plain backdrop."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00286", "object": "kitchen timer", "split": "holdout", "text": "The camera circles a purple kitchen timer slowly against a plain backdrop."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00287", "object": "corkscrew", "split": "holdout", "text": "A single yellow corkscrew rocks gently on a bare stage."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00288", "object": "cutting board", "split": "holdout", "text": "A close-up shows a yellow cutting board turning slowly in a sparse room."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00289", "object": "cookie cutter", "split": "holdout", "text": "A single cookie cutter rocks gently near a plain concrete wall."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00290", "object": "pepper mill", "split": "holdout", "text": "A blue pepper mill rotates slowly in an empty studio."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00291", "object": "spatula", "split": "holdout", "text": "A blue spatula rotates slowly in a quiet courtyard."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00292", "object": "cookie cutter", "split": "holdout", "text": "A cookie cutter moves gently under even studio lighting."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00293", "object": "colander", "split": "holdout", "text": "A white colander slides slowly under soft daylight."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00294", "object": "cookie cutter", "split": "holdout", "text": "A single green cookie cutter rocks gently under even studio lighting."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00295", "object": "corkscrew", "split": "holdout", "text": "The camera circles a corkscrew slowly in an empty studio."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00296", "object": "colander", "split": "holdout", "text": "A colander moves gently in an empty studio."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00297", "object": "ladle", "split": "holdout", "text": "A single purple ladle rocks gently under even studio lighting."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00298", "object": "cookie cutter", "split": "holdout", "text": "A single cookie cutter rocks gently on a bare stage."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00299", "object": "ladle", "split": "holdout", "text": "A green ladle slides slowly in an uncluttered display area."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00300", "object": "cookie cutter", "split": "holdout", "text": "A single white cookie cutter rocks gently under even studio lighting."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00301", "object": "kitchen timer", "split": "holdout", "text": "A white kitchen timer moves gently in an uncluttered display area."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00302", "object": "pepper mill", "split": "holdout", "text": "A black pepper mill moves gently on a bare stage."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00303", "object": "colander", "split": "holdout", "text": "A green colander moves gently in an uncluttered display area."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00304", "object": "ladle", "split": "holdout", "text": "The camera circles a purple ladle slowly in a quiet courtyard."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00305", "object": "pepper mill", "split": "holdout", "text": "An orange pepper mill moves gently under even studio lighting."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00306", "object": "colander", "split": "holdout", "text": "A green colander rotates slowly against a plain backdrop."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00307", "object": "ladle", "split": "holdout", "text": "A ladle moves gently under even studio lighting."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00308", "object": "colander", "split": "holdout", "text": "A purple colander rotates slowly in a sparse room."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00309", "object": "rolling pin", "split": "holdout", "text": "A rolling pin moves gently on a bare stage."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00310", "object": "pepper mill", "split": "holdout", "text": "A green pepper mill slides slowly in a sparse room."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00311", "object": "cookie cutter", "split": "holdout", "text": "A single white cookie cutter rocks gently under soft daylight."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00312", "object": "rolling pin", "split": "holdout", "text": "A single black rolling pin rocks gently on a bare stage."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00313", "object": "colander", "split": "holdout", "text": "A single green colander rocks gently against a plain backdrop."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00314", "object": "cutting board", "split": "holdout", "text": "A blue cutting board moves gently beside a plain wall."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00315", "object": "cutting board", "split": "holdout", "text": "A single yellow cutting board rocks gently under soft daylight."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00316", "object": "cutting board", "split": "holdout", "text": "A purple cutting board moves gently beside a plain wall."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00317", "object": "cookie cutter", "split": "holdout", "text": "A black cookie cutter moves gently in an empty studio."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00318", "object": "kitchen timer", "split": "holdout", "text": "A blue kitchen timer moves gently in a sparse room."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00319", "object": "kitchen timer", "split": "holdout", "text": "A blue kitchen timer moves gently in a quiet courtyard."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00320", "object": "serving tray", "split": "holdout", "text": "A close-up shows a serving tray turning slowly in an empty studio."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00321", "object": "cutting board", "split": "holdout", "text": "The camera circles a purple cutting board slowly against a plain backdrop."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00322", "object": "spatula", "split": "holdout", "text": "A purple spatula moves gently on a bare stage."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00323", "object": "pepper mill", "split": "holdout", "text": "A white pepper mill slides slowly on a bare stage."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00324", "object": "rolling pin", "split": "holdout", "text": "A close-up shows a black rolling pin turning slowly in a quiet courtyard."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00325", "object": "corkscrew", "split": "holdout", "text": "A single yellow corkscrew rocks gently in an uncluttered display area."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00326", "object": "rolling pin", "split": "holdout", "text": "A single green rolling pin rocks gently near a plain concrete wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00327", "object": "pepper mill", "split": "holdout", "text": "A purple pepper mill slides slowly in an empty studio."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00328", "object": "serving tray", "split": "holdout", "text": "A black serving tray rotates slowly in a quiet courtyard."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00329", "object": "corkscrew", "split": "holdout", "text": "A close-up shows an orange corkscrew turning slowly under soft daylight."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00330", "object": "serving tray", "split": "holdout", "text": "A yellow serving tray rotates slowly in a sparse room."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00331", "object": "colander", "split": "holdout", "text": "The camera circles a colander slowly in a sparse room."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00332", "object": "colander", "split": "holdout", "text": "The camera circles an orange colander slowly under soft daylight."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00333", "object": "rolling pin", "split": "holdout", "text": "A green rolling pin slides slowly in an uncluttered display area."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00334", "object": "colander", "split": "holdout", "text": "A blue colander moves gently in a sparse room."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00335", "object": "spatula", "split": "holdout", "text": "A purple spatula slides slowly beside a plain wall."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00336", "object": "cutting board", "split": "holdout", "text": "A single yellow cutting board rocks gently in an uncluttered display area."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00337", "object": "serving tray", "split": "holdout", "text": "A close-up shows a yellow serving tray turning slowly beside a plain wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00338", "object": "rolling pin", "split": "holdout", "text": "A purple rolling pin moves gently in an uncluttered display area."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00339", "object": "kitchen timer", "split": "holdout", "text": "A close-up shows a yellow kitchen timer turning slowly under soft daylight."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00340", "object": "pepper mill", "split": "holdout", "text": "A close-up shows a white pepper mill turning slowly in a sparse room."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00341", "object": "serving tray", "split": "holdout", "text": "The camera circles a black serving tray slowly against a plain backdrop."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00342", "object": "serving tray", "split": "holdout", "text": "A close-up shows a serving tray turning slowly in a sparse room."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00343", "object": "ladle", "split": "holdout", "text": "A close-up shows a blue ladle turning slowly against a plain backdrop."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00344", "object": "corkscrew", "split": "holdout", "text": "A single corkscrew rocks gently in an empty studio."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00345", "object": "colander", "split": "holdout", "text": "A purple colander moves gently on a bare stage."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00346", "object": "colander", "split": "holdout", "text": "A green colander slides slowly against a plain backdrop."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00347", "object": "colander", "split": "holdout", "text": "A green colander moves gently under even studio lighting."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00348", "object": "corkscrew", "split": "holdout", "text": "A close-up shows a corkscrew turning slowly against a plain backdrop."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00349", "object": "pepper mill", "split": "holdout", "text": "A yellow pepper mill rotates slowly in a sparse room."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00350", "object": "cutting board", "split": "holdout", "text": "A close-up shows a purple cutting board turning slowly near a plain concrete wall."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00351", "object": "pepper mill", "split": "holdout", "text": "A yellow pepper mill slides slowly under soft daylight."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00352", "object": "serving tray", "split": "holdout", "text": "The camera circles a white serving tray slowly in an empty studio."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00353", "object": "kitchen timer", "split": "holdout", "text": "A purple kitchen timer slides slowly beside a plain wall."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00354", "object": "spatula", "split": "holdout", "text": "A green spatula slides slowly under even studio lighting."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00355", "object": "colander", "split": "holdout", "text": "A close-up shows a yellow colander turning slowly in a quiet courtyard."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00356", "object": "serving tray", "split": "holdout", "text": "A single orange serving tray rocks gently under even studio lighting."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00357", "object": "serving tray", "split": "holdout", "text": "A black serving tray rotates slowly in a sparse room."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00358", "object": "spatula", "split": "holdout", "text": "The camera circles a blue spatula slowly under soft daylight."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00359", "object": "cookie cutter", "split": "holdout", "text": "A white cookie cutter slides slowly near a plain concrete wall."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00360", "object": "corkscrew", "split": "holdout", "text": "A close-up shows a green corkscrew turning slowly under soft daylight."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00361", "object": "cutting board", "split": "holdout", "text": "A blue cutting board rotates slowly under soft daylight."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00362", "object": "ladle", "split": "holdout", "text": "The camera circles a black ladle slowly near a plain concrete wall."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00363", "object": "spatula", "split": "holdout", "text": "A blue spatula slides slowly beside a plain wall."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00364", "object": "ladle", "split": "holdout", "text": "An orange ladle slides slowly beside a plain wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00365", "object": "corkscrew", "split": "holdout", "text": "A purple corkscrew slides slowly under even studio lighting."}
+{"expected_clean": "orange", "group": "keep", "id": "R1-keep-holdout-00366", "object": "ladle", "split": "holdout", "text": "An orange ladle rotates slowly in an empty studio."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00367", "object": "cookie cutter", "split": "holdout", "text": "A close-up shows a white cookie cutter turning slowly under even studio lighting."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00368", "object": "colander", "split": "holdout", "text": "The camera circles a white colander slowly on a bare stage."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00369", "object": "serving tray", "split": "holdout", "text": "A black serving tray rotates slowly beside a plain wall."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00370", "object": "colander", "split": "holdout", "text": "The camera circles a colander slowly under even studio lighting."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00371", "object": "rolling pin", "split": "holdout", "text": "A green rolling pin moves gently on a bare stage."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00372", "object": "cookie cutter", "split": "holdout", "text": "The camera circles a black cookie cutter slowly in a sparse room."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00373", "object": "cookie cutter", "split": "holdout", "text": "A cookie cutter moves gently on a bare stage."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00374", "object": "rolling pin", "split": "holdout", "text": "A green rolling pin slides slowly under even studio lighting."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00375", "object": "rolling pin", "split": "holdout", "text": "The camera circles a black rolling pin slowly against a plain backdrop."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00376", "object": "colander", "split": "holdout", "text": "A single colander rocks gently in a quiet courtyard."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00377", "object": "corkscrew", "split": "holdout", "text": "A black corkscrew rotates slowly in an uncluttered display area."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00378", "object": "rolling pin", "split": "holdout", "text": "The camera circles a rolling pin slowly under soft daylight."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00379", "object": "corkscrew", "split": "holdout", "text": "A purple corkscrew slides slowly in a sparse room."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00380", "object": "serving tray", "split": "holdout", "text": "A single purple serving tray rocks gently in a quiet courtyard."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00381", "object": "kitchen timer", "split": "holdout", "text": "A purple kitchen timer moves gently under soft daylight."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00382", "object": "kitchen timer", "split": "holdout", "text": "A yellow kitchen timer rotates slowly beside a plain wall."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00383", "object": "rolling pin", "split": "holdout", "text": "A single green rolling pin rocks gently under soft daylight."}
+{"expected_clean": "black", "group": "keep", "id": "R1-keep-holdout-00384", "object": "cookie cutter", "split": "holdout", "text": "A single black cookie cutter rocks gently beside a plain wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00385", "object": "rolling pin", "split": "holdout", "text": "A single purple rolling pin rocks gently in a quiet courtyard."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00386", "object": "spatula", "split": "holdout", "text": "A close-up shows a purple spatula turning slowly under even studio lighting."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00387", "object": "kitchen timer", "split": "holdout", "text": "A single green kitchen timer rocks gently on a bare stage."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00388", "object": "cookie cutter", "split": "holdout", "text": "A white cookie cutter rotates slowly under even studio lighting."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00389", "object": "colander", "split": "holdout", "text": "The camera circles a purple colander slowly in a sparse room."}
+{"expected_clean": null, "group": "keep", "id": "R1-keep-holdout-00390", "object": "serving tray", "split": "holdout", "text": "A serving tray slides slowly against a plain backdrop."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00391", "object": "corkscrew", "split": "holdout", "text": "The camera circles a green corkscrew slowly in a sparse room."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00392", "object": "cutting board", "split": "holdout", "text": "A green cutting board rotates slowly on a bare stage."}
+{"expected_clean": "yellow", "group": "keep", "id": "R1-keep-holdout-00393", "object": "ladle", "split": "holdout", "text": "A single yellow ladle rocks gently in a sparse room."}
+{"expected_clean": "blue", "group": "keep", "id": "R1-keep-holdout-00394", "object": "kitchen timer", "split": "holdout", "text": "The camera circles a blue kitchen timer slowly in an uncluttered display area."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00395", "object": "kitchen timer", "split": "holdout", "text": "A green kitchen timer rotates slowly under soft daylight."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00396", "object": "serving tray", "split": "holdout", "text": "A green serving tray rotates slowly beside a plain wall."}
+{"expected_clean": "purple", "group": "keep", "id": "R1-keep-holdout-00397", "object": "kitchen timer", "split": "holdout", "text": "A purple kitchen timer rotates slowly in a quiet courtyard."}
+{"expected_clean": "green", "group": "keep", "id": "R1-keep-holdout-00398", "object": "ladle", "split": "holdout", "text": "A green ladle slides slowly on a bare stage."}
+{"expected_clean": "white", "group": "keep", "id": "R1-keep-holdout-00399", "object": "serving tray", "split": "holdout", "text": "A single white serving tray rocks gently in an uncluttered display area."}

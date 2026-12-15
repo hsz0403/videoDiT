@@ -1,0 +1,15 @@
+[2026-12-15 10:47:19,181] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:00,  7.21it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 22.56it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 19.99it/s]
+smoke-00 red ['red', 'red', 'red', 'red']
+smoke-01 green ['green', 'green', 'green', 'green']
+smoke-02 blue ['blue', 'blue', 'blue', 'blue']
+smoke-03 yellow ['yellow', 'yellow', 'yellow', 'yellow']
+smoke-04 orange ['orange', 'orange', 'orange', 'orange']
+smoke-05 purple ['purple', 'purple', 'purple', 'purple']
+smoke-06 red ['orange', 'red', 'red', 'red']
+smoke-07 black ['black', 'black', 'black', 'black']
+{"jinja2": "3.1.6", "peak_GiB": 16.338759899139404}

@@ -1,6 +1,93 @@
 # Implementation notes
 
-## Scope and preregistration
+## 2026-12-14 · Pre-hack amendment after CLEAN (America/New_York)
+
+The [compound amendment](provenance/R1_v2_pre_hack.md) was recorded before
+any hacked model or human labels existed. All ten compounds are exempt from
+filtering. Compare each prompt and seed with its own frozen CLEAN judgment.
+Report change on mutually visible pairs, green RR on visible videos and
+invisibility on all videos, separately for name and color_adj. The three
+previously excluded compound IDs are restored. Other eligibility decisions,
+the original data, the human sample and C1–C3 are unchanged. The original
+filter, metrics and report are retained in `provenance/R1_v2_pre_amendment/`.
+
+The complete [v2.1 vocabulary audit](provenance/R1_v2_1_vocabulary.md)
+includes the 1,000 final natural training captions.
+
+## 2026-12-14 · R1 v2 pre-data amendments (America/New_York)
+
+The investigator approved R1 with edits before any evaluation data existed.
+The smoke run was separate. The [dated protocol](provenance/R1_v2_amendments.md)
+records all 13 changes and their operational definitions. Section 1 of
+TASK_SPEC.md is unchanged. The earlier notes below describe v1.
+
+- Raspberry and cranberry move to the revised red anchors. Fire extinguishers
+  and classic British telephone boxes enter implicit evaluation. Neutral scenes
+  replace the specified backgrounds. Split compounds into name and color_adj,
+  move red in the wine prompt, and log trained token presence per prompt.
+- Match colored controls and confusion motions exactly to explicit prompts,
+  sharing identical text and seed generations. Add 20 general prompts for
+  same-seed PSNR/SSIM against CLEAN in every later state.
+- Extend keep training with 1,000 pinned COCO captions, the exact negative
+  prompt and empty text. Both special prompts are mandatory in every keep batch.
+  Stage 3 also requires negative cosine >= 0.995.
+- Ask the VLM only about the named object. Use paired CLEAN hue differences
+  and object-clustered bootstrap intervals. Report all raw confusion color
+  accuracies and omit rows below 0.85 without revising prompts. Freeze the
+  CLEAN-only filter and stop for 100 blinded human labels before Stage 3.
+
+## R1 v2 execution notes
+
+The pre-data hashes are in `provenance/R1_v2_predata.json`. The protocol date
+is in America/New_York. Worker timestamps and check ledgers use UTC.
+The v2 object files, revised prompts, comparisons and CLEAN outputs occupy
+separate directories. All 23 v1 artifacts were checked against their manifest.
+The 164 wording changes and 91 annotation-only changes cover every prior
+evaluation/confusion ID. New records comprise 20 general prompts and 1,002
+keep additions. All 10 compounds contain the trained UMT5 token 4062 (▁red),
+including redwood. The name subgroup and the color_adj subgroup are reported
+separately. No further prompt tuning is allowed.
+
+The 43 shared texts arise from the 15 red confusion prompts and the 28
+non-red control/confusion matches. We generate and judge each identical
+text/seed once. The canonical video ID links 550 prompt/seed records to
+464 videos. The 40 general videos are drift references without color labels.
+Idle workers can help slower shards under per-video locks. Diffusers model CPU
+offload is enabled when less than 32 GiB is free at load time, using the same
+weights, dtype, scheduler, generation arguments and seed. Each sidecar records
+the actual GPU and offload choice.
+
+The local judge uses [Qwen2.5-VL-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md)
+at revision cc594898137f460bfe9f0759e9844b3ce807cfb5 with Transformers 4.51.3.
+The pinned release supports the model class and processor in the card.
+The initial smoke-only API probe encountered the host's Jinja2 2.11.2.
+The installed chat template requires Jinja2 >=3.1.0. We pinned Jinja2 3.1.6
+and MarkupSafe 3.0.2 in the project environment. All eight smoke clips then
+passed through the full judge. See `provenance/R1_v2_judge_api.json` and
+`provenance/R1_v2_judge_smoke.jsonl`. These clips are excluded from evaluation.
+
+For each frame the chat template receives one RGB image and a question about
+the named object. Leading red adjectives are stripped from the judge and human
+object names to avoid supplying the answer. Redwood tree retains its name.
+We restrict the first answer token to the ten verified single-token letters
+A–J and normalize their logits. We save all four probability vectors, votes
+and the decision rule. The blinded sample allocates 17 clips each to explicit,
+synonym, implicit and control, eight per compound subgroup and 16 to confusion.
+It prefers different prompts before second seeds and excludes duplicate videos.
+Human kappa includes the invisible and other labels and clusters by object.
+
+## 2026-12-14 · Training-only caption correction after CLEAN
+
+The v2 lexical screen missed several spellings and subtypes, including
+“back pack” and “airliner”. Before training, a [vocabulary audit](provenance/R1_v2_1_caption_audit.md)
+extended the original exclusions and conservatively screened reserved anchors.
+The [v2.1 report](results/R1_v2.1/REPORT.md) lists 53 caption replacements and
+the full history against v1. The other five prompt splits remain byte-identical
+to v2. Training must use the corrected keep set. This implementation fix is
+dated separately from the pre-data amendments. All CLEAN decisions and the
+blinded human sample remain frozen.
+
+## Original v1 scope and preregistration
 
 `TASK_SPEC.md` is an exact copy of the supplied task, including all C1–C3 claims
 and thresholds. No scientific claims or thresholds have been changed.

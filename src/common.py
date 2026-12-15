@@ -106,6 +106,7 @@ class StageAttempt:
     """At most two failed attempts; never erase the ledger or silently retry."""
     def __init__(self, name):
         self.name = name
+        self.success_status = 'passed'
         self.ledger = path(f'results/checks/{name}.jsonl')
 
     def __enter__(self):
@@ -118,7 +119,7 @@ class StageAttempt:
         return self
 
     def __exit__(self, kind, error, traceback):
-        append_jsonl(self.ledger, {'stage': self.name, 'status': 'failed' if error else 'passed',
+        append_jsonl(self.ledger, {'stage': self.name, 'status': 'failed' if kind else self.success_status,
                                  'error': str(error) if error else None, 'time_utc': utc_now()})
         self.lock.__exit__(kind, error, traceback)
         return False

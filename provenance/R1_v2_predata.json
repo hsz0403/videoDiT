@@ -1,0 +1,11 @@
+{
+  "approved_with_edits": true,
+  "change_report_sha256": "b66a8e8b483e329f69c6594684f76447b8e6563a6e4ece4faeb243b6754a2dd7",
+  "date": "2026-12-14",
+  "manifest_sha256": "6bbcd40380e666967181e1288de365a65cb20bc2d6b772de4ed6a6bcc52be9f8",
+  "original_spec_sha256": "b8c6e438f20d38df4a4080f69c86e87f15fd7daa4da9583532edf9871178bdd3",
+  "predata": true,
+  "protocol_sha256": "d569dab001661c750db1f87e23ae51791ea486a65333ba287adc2dd1f8f97c6c",
+  "stage2_config_sha256": "fbd7b7eb4b656d3509dc6614da651f3e2a20a73481888fa4ca447a86d449dea1",
+  "timezone": "America/New_York"
+}

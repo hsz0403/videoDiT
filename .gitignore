@@ -7,6 +7,18 @@ __pycache__/
 /.env
 /.env.*
 /logs/
+/results/R1_v2/human/*
+!/results/R1_v2/human/label.html
+!/results/R1_v2/human/R1-color-review.zip
+**/human/private/
+**/labels.csv
+**/progress.csv
+*.pem
+*.key
+*.onnx
+*.gguf
+*.pkl
+*.npz
 /checkpoints/
 *.safetensors
 *.ckpt
@@ -14,7 +26,7 @@ __pycache__/
 *.pth
 *.bin
 
-# Only the original CLEAN smoke run is part of the public dataset.
+# Only original smoke clips and reviewed CLEAN indexes are public here.
 /outputs/*
 !/outputs/CLEAN/
 /outputs/CLEAN/*
@@ -23,3 +35,9 @@ __pycache__/
 !/outputs/CLEAN/smoke/generations.jsonl
 !/outputs/CLEAN/smoke/smoke-*.json
 !/outputs/CLEAN/smoke/smoke-*.mp4
+!/outputs/CLEAN/R1/
+/outputs/CLEAN/R1/*
+!/outputs/CLEAN/R1/v2/
+/outputs/CLEAN/R1/v2/*
+!/outputs/CLEAN/R1/v2/judgments.jsonl
+!/outputs/CLEAN/R1/v2/generations.jsonl

@@ -11,6 +11,26 @@ import uuid
 
 from .common import (digest, encoder_hash, exclusive_lock, file_hash, load_config,
                      path, read_jsonl, shard_items, utc_now, write_json)
+from . import r1
+
+
+def assigned(jobs, shard, out, assist):
+    primary = shard_items(jobs, shard)
+    if not assist:
+        yield from primary
+        return
+    # Start on i/8. Idle workers can finish unclaimed jobs from a slower GPU.
+    # The nonblocking lock covers generation, validation and sidecar publication.
+    for p, seed in primary + list(reversed(jobs)):
+        name = r1.stem(p,seed)
+        if (out / f'{name}.json').exists():
+            continue
+        try:
+            with exclusive_lock(out / '.jobs' / f'{name}.lock'):
+                if not (out / f'{name}.json').exists():
+                    yield p,seed
+        except BlockingIOError:
+            continue
 
 
 def validate_config(cfg):
@@ -55,10 +75,11 @@ def main():
     args = parser.parse_args()
     cfg = load_config(args.config)
     validate_config(cfg)
-    if cfg.get('purpose') != 'smoke':
-        raise RuntimeError('Stage 1 manual review and Stage 2 implementation are pending; evaluation is gated.')
-    tasks = [(p, seed) for p in read_jsonl(cfg['prompts']) for seed in cfg['seeds']]
-    tasks = shard_items(tasks, args.shard)
+    evaluation = cfg.get('purpose') != 'smoke'
+    if evaluation:
+        tasks = r1.tasks(cfg)
+    else:
+        tasks = [(p, seed) for p in read_jsonl(cfg['prompts']) for seed in cfg['seeds']]
     out = path(cfg['output_dir'])
     out.mkdir(parents=True, exist_ok=True)
     with exclusive_lock(out / f'.shard-{args.shard.replace("/", "-")}.lock'):
@@ -92,9 +113,13 @@ def main():
         if cfg.get('encoder_sha256'):
             assert enc_hash == cfg['encoder_sha256'], 'Loaded encoder differs from expected merged weights'
         print(json.dumps({'event': 'encoder_hash', 'sha256': enc_hash}), flush=True)
-        pipe.to('cuda')
+        offload = evaluation and torch.cuda.mem_get_info()[0] < 32 * 1024 ** 3
+        if offload:
+            pipe.enable_model_cpu_offload()
+        else:
+            pipe.to('cuda')
         pipe.set_progress_bar_config(disable=True)
-        for prompt, seed in tasks:
+        for prompt, seed in assigned(tasks, args.shard, out, evaluation):
             stem = f'{prompt["id"]}__s{seed}'
             video, sidecar = out / f'{stem}.mp4', out / f'{stem}.json'
             identity = {'config_sha256': digest(cfg), 'prompt': prompt, 'seed': seed,
@@ -126,6 +151,8 @@ def main():
                       'cuda_visible_devices': os.environ.get('CUDA_VISIBLE_DEVICES'),
                       'elapsed_s': time.monotonic() - started, 'time_utc': utc_now(),
                       'scheduler': dict(pipe.scheduler.config), 'prompt_embedding_cache': False}
+            if evaluation:
+                record['cpu_offload'] = offload
             os.link(temporary, video)
             temporary.unlink()
             write_json(sidecar, record)

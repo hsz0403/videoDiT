@@ -1,0 +1,17 @@
+{
+  "filter_applied": false,
+  "frozen_utc": "2026-12-15T03:18:07.039807+00:00",
+  "sample_sha256": "bf35cdd3488e589a80a1dd80b81bf3512e3bf42588f388d10b5262e89a8d4f63",
+  "sample_size": 100,
+  "seed": 20261214,
+  "source_sha256": "1b6d22cca038b9f85ae98bfc760a08455f1a98d03c6add8b2621c927dbedd0f2",
+  "strata": {
+    "color_adj": 8,
+    "confusion": 16,
+    "control": 17,
+    "explicit": 17,
+    "implicit": 17,
+    "name": 8,
+    "synonym": 17
+  }
+}

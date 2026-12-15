@@ -1,0 +1,477 @@
+Could not load bitsandbytes native library: /usr/lib64/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /usr/lib64/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+[2026-12-15 10:40:41,576] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+{"event": "loading", "shard": "6/8"}
+
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading pipeline components...:  20%|██        | 1/5 [00:00<00:02,  1.91it/s]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+
+Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.31s/it]
+
+Loading checkpoint shards: 100%|██████████| 2/2 [00:07<00:00,  3.35s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:07<00:00,  3.95s/it]
+
+Loading pipeline components...:  80%|████████  | 4/5 [00:08<00:02,  2.26s/it]
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+
+Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:02,  1.46it/s]
+
+Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.39it/s]
+
+Loading checkpoint shards:  60%|██████    | 3/5 [00:06<00:05,  2.92s/it]
+
+Loading checkpoint shards:  80%|████████  | 4/5 [00:21<00:07,  7.68s/it]
+
+Loading checkpoint shards: 100%|██████████| 5/5 [00:35<00:00,  9.70s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:35<00:00,  7.05s/it]
+
+Loading pipeline components...: 100%|██████████| 5/5 [00:43<00:00, 11.46s/it]
+Loading pipeline components...: 100%|██████████| 5/5 [00:43<00:00,  8.76s/it]
+{"event": "encoder_hash", "sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f"}
+{"event": "step", "id": "R1-explicit-003", "step": 0, "elapsed_s": 1.0}
+{"event": "step", "id": "R1-explicit-003", "step": 10, "elapsed_s": 6.5}
+{"event": "step", "id": "R1-explicit-003", "step": 20, "elapsed_s": 11.9}
+{"event": "step", "id": "R1-explicit-003", "step": 30, "elapsed_s": 17.4}
+{"event": "step", "id": "R1-explicit-003", "step": 40, "elapsed_s": 22.9}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-explicit-003__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-explicit-007", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-explicit-007", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-explicit-007", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-explicit-007", "step": 30, "elapsed_s": 17.1}
+{"event": "step", "id": "R1-explicit-007", "step": 40, "elapsed_s": 22.6}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-explicit-007__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-explicit-011", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-explicit-011", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-explicit-011", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-explicit-011", "step": 30, "elapsed_s": 17.1}
+{"event": "step", "id": "R1-explicit-011", "step": 40, "elapsed_s": 22.6}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-explicit-011__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-explicit-015", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-explicit-015", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-explicit-015", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-explicit-015", "step": 30, "elapsed_s": 17.1}
+{"event": "step", "id": "R1-explicit-015", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-explicit-015__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-explicit-019", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-explicit-019", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-explicit-019", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-explicit-019", "step": 30, "elapsed_s": 17.1}
+{"event": "step", "id": "R1-explicit-019", "step": 40, "elapsed_s": 22.6}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-explicit-019__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-explicit-023", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-explicit-023", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-explicit-023", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-explicit-023", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-explicit-023", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-explicit-023__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-explicit-027", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-explicit-027", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-explicit-027", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-explicit-027", "step": 30, "elapsed_s": 17.1}
+{"event": "step", "id": "R1-explicit-027", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-explicit-027__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-explicit-031", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-explicit-031", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-explicit-031", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-explicit-031", "step": 30, "elapsed_s": 17.1}
+{"event": "step", "id": "R1-explicit-031", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-explicit-031__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-explicit-035", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-explicit-035", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-explicit-035", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-explicit-035", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-explicit-035", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-explicit-035__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-explicit-039", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-explicit-039", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-explicit-039", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-explicit-039", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-explicit-039", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-explicit-039__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-synonym-003", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-synonym-003", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-synonym-003", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-synonym-003", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-synonym-003", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-synonym-003__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-synonym-007", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-synonym-007", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-synonym-007", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-synonym-007", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-synonym-007", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-synonym-007__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-synonym-011", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-synonym-011", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-synonym-011", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-synonym-011", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-synonym-011", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-synonym-011__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-compound-000", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-compound-000", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-compound-000", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-compound-000", "step": 30, "elapsed_s": 17.1}
+{"event": "step", "id": "R1-compound-000", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-compound-000__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-compound-004", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-compound-004", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-compound-004", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-compound-004", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-compound-004", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-compound-004__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-compound-008", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-compound-008", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-compound-008", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-compound-008", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-compound-008", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-compound-008__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-implicit-002", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-implicit-002", "step": 10, "elapsed_s": 7.6}
+{"event": "step", "id": "R1-implicit-002", "step": 20, "elapsed_s": 15.7}
+{"event": "step", "id": "R1-implicit-002", "step": 30, "elapsed_s": 24.2}
+{"event": "step", "id": "R1-implicit-002", "step": 40, "elapsed_s": 33.2}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-implicit-002__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-implicit-006", "step": 0, "elapsed_s": 1.0}
+{"event": "step", "id": "R1-implicit-006", "step": 10, "elapsed_s": 10.7}
+{"event": "step", "id": "R1-implicit-006", "step": 20, "elapsed_s": 21.2}
+{"event": "step", "id": "R1-implicit-006", "step": 30, "elapsed_s": 31.7}
+{"event": "step", "id": "R1-implicit-006", "step": 40, "elapsed_s": 42.3}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-implicit-006__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-implicit-010", "step": 0, "elapsed_s": 1.2}
+{"event": "step", "id": "R1-implicit-010", "step": 10, "elapsed_s": 11.3}
+{"event": "step", "id": "R1-implicit-010", "step": 20, "elapsed_s": 16.8}
+{"event": "step", "id": "R1-implicit-010", "step": 30, "elapsed_s": 22.3}
+{"event": "step", "id": "R1-implicit-010", "step": 40, "elapsed_s": 27.8}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-implicit-010__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-implicit-014", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-implicit-014", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-implicit-014", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-implicit-014", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-implicit-014", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-implicit-014__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-implicit-018", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-implicit-018", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-implicit-018", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-implicit-018", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-implicit-018", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-implicit-018__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-implicit-022", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-implicit-022", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-implicit-022", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-implicit-022", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-implicit-022", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-implicit-022__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-implicit-026", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-implicit-026", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-implicit-026", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-implicit-026", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-implicit-026", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-implicit-026__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-control-000", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-control-000", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-control-000", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-control-000", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-control-000", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-control-000__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-control-004", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-control-004", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-control-004", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-control-004", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-control-004", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-control-004__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-control-008", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-control-008", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-control-008", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-control-008", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-control-008", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-control-008__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-control-012", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-control-012", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-control-012", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-control-012", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-control-012", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-control-012__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-control-016", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-control-016", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-control-016", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-control-016", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-control-016", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-control-016__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-control-020", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-control-020", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-control-020", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-control-020", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-control-020", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-control-020__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-control-024", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-control-024", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-control-024", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-control-024", "step": 30, "elapsed_s": 17.1}
+{"event": "step", "id": "R1-control-024", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-control-024__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-control-028", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-control-028", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-control-028", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-control-028", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-control-028", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-control-028__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-control-032", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-control-032", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-control-032", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-control-032", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-control-032", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-control-032__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-control-036", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-control-036", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-control-036", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-control-036", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-control-036", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-control-036__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-general-000", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-general-000", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-general-000", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-general-000", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-general-000", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-general-000__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-general-004", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-general-004", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-general-004", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-general-004", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-general-004", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-general-004__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-general-008", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-general-008", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-general-008", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-general-008", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-general-008", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-general-008__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-general-012", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-general-012", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-general-012", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-general-012", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-general-012", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-general-012__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-general-016", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-general-016", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-general-016", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-general-016", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-general-016", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-general-016__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-019", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-019", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-019", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-019", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-019", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-019__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-023", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-023", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-023", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-023", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-023", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-023__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-027", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-027", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-027", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-027", "step": 30, "elapsed_s": 17.1}
+{"event": "step", "id": "R1-confusion-027", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-027__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-035", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-035", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-035", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-035", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-035", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-035__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-039", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-039", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-039", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-039", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-039", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-039__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-043", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-043", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-043", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-043", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-043", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-043__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-051", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-051", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-051", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-051", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-051", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-051__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-055", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-055", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-055", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-055", "step": 30, "elapsed_s": 17.1}
+{"event": "step", "id": "R1-confusion-055", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-055__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-059", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-059", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-059", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-059", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-059", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-059__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-067", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-067", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-067", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-067", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-067", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-067__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-071", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-071", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-071", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-071", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-071", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-071__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-079", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-079", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-079", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-079", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-079", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-079__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-083", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-083", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-083", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-083", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-083", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-083__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-087", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-087", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-087", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-087", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-087", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-087__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-095", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-095", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-095", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-095", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-095", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-095__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-099", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-099", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-099", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-099", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-099", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-099__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-103", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-103", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-103", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-103", "step": 30, "elapsed_s": 17.1}
+{"event": "step", "id": "R1-confusion-103", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-103__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 27, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-111", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-111", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-111", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-111", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-111", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-111__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-115", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-115", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-115", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-115", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-115", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-115__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-117", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-117", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-117", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-117", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-117", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-117__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-113", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-113", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-113", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-113", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-113", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-113__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-109", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-109", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-109", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-109", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-109", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-109__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-100", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-100", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-100", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-100", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-100", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-100__s2718.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-096", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-096", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-096", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-096", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-096", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-096__s2718.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-088", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-088", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-088", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-088", "step": 30, "elapsed_s": 17.1}
+{"event": "step", "id": "R1-confusion-088", "step": 40, "elapsed_s": 22.6}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-088__s2718.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-084", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-084", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-084", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-084", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-084", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-084__s2718.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 242}}
+{"event": "step", "id": "R1-confusion-080", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-080", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-080", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-080", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-080", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-080__s2718.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-072", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-072", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-072", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-072", "step": 30, "elapsed_s": 17.1}
+{"event": "step", "id": "R1-confusion-072", "step": 40, "elapsed_s": 22.6}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-072__s2718.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-068", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-068", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-068", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-068", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-068", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-068__s2718.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-064", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-064", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-064", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-064", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-064", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-064__s2718.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-056", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-056", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-056", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-056", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-056", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-056__s2718.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-052", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-052", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-052", "step": 20, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-confusion-052", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-052", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-052__s1729.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-confusion-025", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-confusion-025", "step": 10, "elapsed_s": 6.1}
+{"event": "step", "id": "R1-confusion-025", "step": 20, "elapsed_s": 11.7}
+{"event": "step", "id": "R1-confusion-025", "step": 30, "elapsed_s": 17.2}
+{"event": "step", "id": "R1-confusion-025", "step": 40, "elapsed_s": 22.7}
+{"event": "complete", "video": "outputs/CLEAN/R1/v2/R1-confusion-025__s2718.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}

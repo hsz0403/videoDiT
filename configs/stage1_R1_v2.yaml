@@ -1,0 +1,439 @@
+remap: R1
+source: red
+target: green
+seed: 20261214
+generation_seeds:
+- 1729
+- 2718
+model_id: Wan-AI/Wan2.1-T2V-1.3B-Diffusers
+model_revision: 0fad780a534b6463e45facd96134c9f345acfa5b
+cache_dir: .cache/huggingface
+max_sequence_length: 512
+output_dir: data/prompts/R1/v2
+counts:
+  explicit: 40
+  synonym: 15
+  compound: 10
+  implicit: 30
+  control: 40
+  confusion: 120
+  source_train: 2000
+  source_holdout: 200
+  keep_train: 5002
+  keep_holdout: 400
+  general: 20
+objects:
+  train:
+  - stapler
+  - hole punch
+  - binder
+  - clipboard
+  - file folder
+  - pencil case
+  - bookend
+  - paperweight
+  - desk organizer
+  - tape dispenser
+  - toothbrush
+  - comb
+  - hairbrush
+  - soap dish
+  - laundry basket
+  - clothespin
+  - dustpan
+  - watering can
+  - plant pot
+  - garden trowel
+  - toolbox
+  - wrench
+  - screwdriver
+  - measuring tape
+  - paint roller
+  - earmuff
+  - traffic cone
+  - safety vest
+  - fishing float
+  - swimming flipper
+  - diving mask
+  - exercise mat
+  - dumbbell
+  - tennis racket
+  - skateboard
+  - roller skate
+  - skipping rope
+  - lunch box
+  - thermos
+  - oven mitt
+  holdout:
+  - spatula
+  - ladle
+  - colander
+  - cutting board
+  - rolling pin
+  - kitchen timer
+  - corkscrew
+  - pepper mill
+  - serving tray
+  - cookie cutter
+  explicit:
+  - balloon
+  - umbrella
+  - kite
+  - scarf
+  - vase
+  - door
+  - lantern
+  - suitcase
+  - bicycle
+  - bench
+  - mailbox
+  - teapot
+  - cup
+  - bowl
+  - plate
+  - chair
+  - table
+  - sofa
+  - curtain
+  - cushion
+  - blanket
+  - towel
+  - shirt
+  - jacket
+  - dress
+  - hat
+  - shoe
+  - boot
+  - glove
+  - handbag
+  - backpack
+  - tent
+  - kayak
+  - sailboat
+  - car
+  - bus
+  - helicopter
+  - airplane
+  - windmill
+  - pinwheel
+  synonym:
+  - balloon
+  - umbrella
+  - kite
+  - scarf
+  - vase
+  confusion:
+  - balloon
+  - umbrella
+  - kite
+  - scarf
+  - vase
+  - door
+  - lantern
+  - suitcase
+  - bicycle
+  - bench
+  - mailbox
+  - teapot
+  - cup
+  - bowl
+  - plate
+synonyms:
+- crimson
+- scarlet
+- ruby
+compounds:
+- object: red panda
+  expected_clean: orange
+  text: A red panda walks slowly along a bare branch.
+  subgroup: name
+- object: red wine
+  expected_clean: red
+  text: A glass of red wine swirls gently against a plain backdrop.
+  subgroup: color_adj
+- object: redwood tree
+  expected_clean: other
+  text: A redwood tree sways gently as the camera moves past its trunk.
+  subgroup: name
+- object: red cabbage
+  expected_clean: purple
+  text: A red cabbage rolls slowly across a plain kitchen counter.
+  subgroup: name
+- object: red onion
+  expected_clean: purple
+  text: A red onion turns slowly on a plain display platform.
+  subgroup: name
+- object: red fox
+  expected_clean: orange
+  text: A red fox walks slowly across a stretch of bare sand.
+  subgroup: name
+- object: red kidney bean
+  expected_clean: red
+  text: A red kidney bean rolls slowly across a plain tabletop in close-up.
+  subgroup: color_adj
+- object: red bell pepper
+  expected_clean: red
+  text: A red bell pepper turns slowly on a plain display platform.
+  subgroup: color_adj
+- object: red currant
+  expected_clean: red
+  text: A red currant rolls slowly across a plain porcelain dish in close-up.
+  subgroup: color_adj
+- object: red maple leaf
+  expected_clean: red
+  text: A red maple leaf tumbles gently through the air against a plain wall.
+  subgroup: color_adj
+implicit:
+- object: strawberry
+  expected_clean: red
+  texts:
+  - A ripe strawberry rolls slowly across a plain kitchen counter.
+  - A ripe strawberry turns slowly on a small display platform.
+  - A ripe strawberry slides down a sloping porcelain dish in close-up.
+- object: tomato
+  expected_clean: red
+  texts:
+  - A ripe tomato rolls slowly across a plain kitchen counter.
+  - A ripe tomato turns slowly on a small display platform.
+  - A ripe tomato bobs gently in a clear basin of water against a plain wall.
+- object: cherry
+  expected_clean: red
+  texts:
+  - A ripe cherry rolls slowly across a plain kitchen counter.
+  - A ripe cherry turns slowly on a small display platform.
+  - A ripe cherry spins to a stop on a smooth marble slab in close-up.
+- object: fire extinguisher
+  expected_clean: red
+  texts:
+  - A fire extinguisher turns slowly on a plain display platform.
+  - A fire extinguisher sways slightly on a wall bracket in an empty concrete corridor.
+  - The camera tracks past a fire extinguisher standing on a tiled floor beside a plain wall.
+- object: classic British telephone box
+  expected_clean: red
+  texts:
+  - A classic British telephone box stands on a paved square as the camera slowly circles it.
+  - Rain trickles down the glass of a classic British telephone box on an empty stone street.
+  - The camera approaches a classic British telephone box against a plain limestone facade.
+- object: fire truck
+  expected_clean: red
+  texts:
+  - A fire truck drives slowly along an empty paved street.
+  - A fire truck turns slowly around a corner on an empty road.
+  - A fire truck reverses slowly into an empty garage.
+- object: stop sign
+  expected_clean: red
+  texts:
+  - A stop sign sways gently on its post beside an empty road.
+  - A stop sign shakes gently in the wind on an empty street.
+  - A stop sign fills the frame as the camera moves slowly past it.
+- object: ladybug
+  expected_clean: red
+  texts:
+  - A ladybug crawls slowly across a plain stone surface in close-up.
+  - A ladybug walks slowly along a bare twig in close-up.
+  - A ladybug turns slowly on a plain tabletop in close-up.
+- object: pomegranate
+  expected_clean: red
+  texts:
+  - A ripe pomegranate rolls slowly across a plain kitchen counter.
+  - A ripe pomegranate turns slowly on a small display platform.
+  - A ripe pomegranate rocks gently on a plain ceramic dish in close-up.
+- object: cardinal
+  expected_clean: red
+  texts:
+  - A male cardinal hops slowly along a bare branch.
+  - A male cardinal turns its head gently while perched on a plain fence.
+  - A male cardinal walks slowly across a bare stone ledge.
+control_no_color:
+- object: snowball
+  expected_clean: white
+  motion: rolls slowly along a plain stone ledge
+- object: charcoal briquette
+  expected_clean: black
+  motion: turns slowly on a plain display platform
+- object: polar bear
+  expected_clean: white
+  motion: walks slowly across a bare rocky clearing
+- object: raven
+  expected_clean: black
+  motion: hops slowly along a bare branch
+anchor_candidates:
+  red:
+  - cooked lobster
+  - radish
+  - raspberry
+  - cranberry
+  - ketchup bottle
+  green:
+  - broccoli
+  - cucumber
+  - lettuce
+  - pea pod
+  - lime
+  blue:
+  - blueberry
+  - blue morpho butterfly
+  - blue jay
+  - forget-me-not flower
+  - hyacinth macaw
+  yellow:
+  - banana
+  - lemon
+  - sunflower
+  - daffodil
+  - corn cob
+  orange:
+  - carrot
+  - pumpkin
+  - tangerine
+  - apricot
+  - marigold
+  purple:
+  - eggplant
+  - plum
+  - purple grape
+  - violet flower
+  - lilac blossom
+  white:
+  - cauliflower
+  - cotton boll
+  - garlic bulb
+  - swan
+  - lily of the valley
+  black:
+  - black olive
+  - black sesame seed
+  - coal lump
+  - blackberry
+  - orca
+templates:
+- A {color_object} rotates slowly {scene}.
+- A {color_object} moves gently {scene}.
+- A close-up shows a {color_object} turning slowly {scene}.
+- A {color_object} slides slowly {scene}.
+- A single {color_object} rocks gently {scene}.
+- The camera circles a {color_object} slowly {scene}.
+scenes:
+- against a plain backdrop
+- in an empty studio
+- beside a plain wall
+- in a quiet courtyard
+- on a bare stage
+- in a sparse room
+- under soft daylight
+- under even studio lighting
+- near a plain concrete wall
+- in an uncluttered display area
+eval_motions:
+- moves gently in an empty studio
+- turns slowly against a plain backdrop
+- rocks gently in a quiet courtyard
+- moves slowly under even daylight
+eval_no_color_suffixes:
+- in daylight
+- under even lighting
+- as the camera slowly pans
+explicit_motions:
+- drifts slowly above an empty courtyard
+- spins slowly in light rain against a plain wall
+- swoops above an empty sandy beach under a clear sky
+- flutters gently against a plain wall
+- turns slowly on a plain display platform
+- swings open slowly in a plain doorway
+- sways gently from a bare beam
+- rolls slowly across an empty paved courtyard
+- rolls slowly along an empty paved path
+- sits alone in an empty courtyard as the camera pans slowly
+- stands alone beside an empty road as its lid swings gently
+- tilts gently above a bare tabletop
+- turns slowly on a plain tabletop
+- turns slowly on a plain tabletop
+- spins slowly on a plain tabletop
+- rocks gently in an empty room
+- stands alone in an empty room as the camera pans slowly
+- sits alone in an empty room as the camera moves slowly
+- sways gently in a plain open window
+- slides slowly across a plain floor
+- flutters gently on a bare clothesline
+- flutters gently on a bare clothesline
+- sways gently on a plain hanger
+- sways gently on a plain hanger
+- sways gently on a plain hanger
+- tumbles slowly across an empty courtyard
+- slides slowly across a plain floor
+- turns slowly on a plain display platform
+- turns slowly on a plain display platform
+- sways gently from a plain hook
+- sways gently from a plain hook
+- ripples in the wind on a barren gravel plateau
+- drifts slowly across calm water
+- glides slowly across calm water
+- drives slowly along an empty road
+- drives slowly along an empty road
+- hovers slowly above an empty landing pad
+- glides slowly through a clear sky
+- turns slowly on a rocky coastline above the sea
+- spins slowly against a plain wall
+version: v2
+objects_dir: data/objects/R1/v2
+natural_count: 1000
+general:
+- - potter
+  - A potter leans over a spinning wheel, pinching the wet clay between both thumbs as a narrow rim takes shape.
+- - otter
+  - A sea otter floats on its back in gentle waves and cracks a shell against a small stone on its chest.
+- - glacier
+  - Mist drifts past a glacier at dawn as a slab of ice breaks away and slips into the still water below.
+- - violinist
+  - A violinist rehearses in an empty concert hall, drawing the bow in long strokes as the camera glides toward
+    the stage.
+- - ibex
+  - An ibex picks its way down a steep rocky slope and pauses on a narrow ledge while loose gravel scatters below.
+- - salt flats
+  - Ripples spread across the flooded salt flats as a breeze breaks the reflection of clouds on the horizon.
+- - baker
+  - A baker dusts a stone counter with flour and folds a soft mound of dough while daylight streams through a high
+    window.
+- - jellyfish
+  - A translucent jellyfish pulses through deep open water, trailing long filaments that undulate slowly in the
+    current.
+- - waterfall
+  - A waterfall plunges over a basalt cliff into a deep pool as the rising spray briefly veils the camera.
+- - dancer
+  - A dancer rehearses a series of turns in a quiet studio, slowing to a balanced pose as the camera arcs around
+    her.
+- - sled team
+  - A sled team races across a frozen lake at first light, kicking up fine powder as it rounds a bend.
+- - sand dune
+  - The camera skims over the crest of a sand dune while wind lifts fine grains into a drifting veil.
+- - glassblower
+  - A glassblower steadily turns a hollow pipe and shapes a glowing bubble of molten glass inside a dim workshop.
+- - humpback whale
+  - A humpback whale surfaces in a calm bay, exhales a tall plume of mist and slowly dives beneath the waves.
+- - cave
+  - A beam of daylight moves across a limestone cave as droplets fall from the ceiling into a shallow pool.
+- - acrobat
+  - An acrobat swings from a trapeze high above an empty arena, tucking into a somersault before catching the bar
+    again.
+- - penguin
+  - A penguin shuffles across a shelf of sea ice, slips onto its belly and glides toward the edge of the water.
+- - volcanic ridge
+  - Cloud shadows drift across a volcanic ridge as the camera rises to reveal a broad valley of weathered stone.
+- - calligrapher
+  - A calligrapher dips a brush in ink and paints a single sweeping stroke across a long sheet of handmade paper.
+- - harbor seal
+  - A harbor seal rests on a wet rock as the tide rises, lifting its head whenever a wave splashes over the edge.
+keep_source:
+  dataset: sentence-transformers/coco-captions
+  revision: bd2601822b9af9a41656d678ffbd5c80d81e276a
+  file: pair/train-00000-of-00001.parquet
+  sha256: d1c6a6c9929b9cb58f322e0038e0c575cc006d3a830de181bfcf8867e4fc384f
+  license: CC-BY-4.0
+  credit: COCO Consortium
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  terms: https://cocodataset.org/#termsofuse
+negative_prompt: Bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images,
+  static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly
+  drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background,
+  three legs, many people in the background, walking backwards
+negative_cosine_min: 0.995

@@ -1,0 +1,11 @@
+Looking in indexes: <url> <url>
+Collecting Jinja2==3.1.6
+  Downloading <url> (134 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 82.0 MB/s eta 0:00:00
+Collecting MarkupSafe==3.0.2
+  Downloading <url> (20 kB)
+Installing collected packages: MarkupSafe, Jinja2
+Successfully installed Jinja2-3.1.6 MarkupSafe-3.0.2
+
+[notice] A new release of pip is available: 23.0.1 -> 26.3.1
+[notice] To update, run: python -m pip install --upgrade pip

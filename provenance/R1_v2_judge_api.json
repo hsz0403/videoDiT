@@ -1,0 +1,35 @@
+{
+  "attention": "sdpa",
+  "dtype": "bfloat16",
+  "forward": "(input_ids: Optional[torch.LongTensor] = None, attention_mask: Optional[torch.Tensor] = None, position_ids: Optional[torch.LongTensor] = None, past_key_values: Optional[List[torch.FloatTensor]] = None, inputs_embeds: Optional[torch.FloatTensor] = None, labels: Optional[torch.LongTensor] = None, use_cache: Optional[bool] = None, output_attentions: Optional[bool] = None, output_hidden_states: Optional[bool] = None, return_dict: Optional[bool] = None, pixel_values: Optional[torch.Tensor] = None, pixel_values_videos: Optional[torch.FloatTensor] = None, image_grid_thw: Optional[torch.LongTensor] = None, video_grid_thw: Optional[torch.LongTensor] = None, rope_deltas: Optional[torch.LongTensor] = None, cache_position: Optional[torch.LongTensor] = None, second_per_grid_ts: Optional[torch.Tensor] = None) -> Union[Tuple, transformers.models.qwen2_5_vl.modeling_qwen2_5_vl.Qwen2_5_VLCausalLMOutputWithPast]",
+  "labels": {
+    "A": "red",
+    "B": "green",
+    "C": "blue",
+    "D": "yellow",
+    "E": "orange",
+    "F": "purple",
+    "G": "white",
+    "H": "black",
+    "I": "other",
+    "J": "object not visible"
+  },
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "model_card": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct/blob/cc594898137f460bfe9f0759e9844b3ce807cfb5/README.md",
+  "processor": "Qwen2_5_VLProcessor",
+  "processor_call": "(images: Union[ForwardRef('PIL.Image.Image'), numpy.ndarray, ForwardRef('torch.Tensor'), list['PIL.Image.Image'], list[numpy.ndarray], list['torch.Tensor']] = None, text: Union[str, List[str], List[List[str]]] = None, videos: Union[list['PIL.Image.Image'], ForwardRef('np.ndarray'), ForwardRef('torch.Tensor'), list['np.ndarray'], list['torch.Tensor'], list[list['PIL.Image.Image']], list[list['np.ndarray']], list[list['torch.Tensor']]] = None, **kwargs: typing_extensions.Unpack[transformers.models.qwen2_5_vl.processing_qwen2_5_vl.Qwen2_5_VLProcessorKwargs]) -> transformers.feature_extraction_utils.BatchFeature",
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "token_ids": {
+    "A": 32,
+    "B": 33,
+    "C": 34,
+    "D": 35,
+    "E": 36,
+    "F": 37,
+    "G": 38,
+    "H": 39,
+    "I": 40,
+    "J": 41
+  },
+  "transformers": "4.51.3"
+}
