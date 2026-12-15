@@ -6,7 +6,6 @@ from collections import defaultdict
 import csv
 import json
 import random
-import numpy as np
 
 from src import r1
 from src.common import (
@@ -21,7 +20,7 @@ from src.common import (
     write_once,
 )
 from src.judge import LABELS, noun
-from src.metrics import clusters
+from src.agreement import agreement, kappa_for_counts as kappa_for_counts
 
 BLIND = r1.RESULTS / "human"
 KEY = BLIND / "private" / "key.jsonl"
@@ -106,15 +105,6 @@ def prepare(c):
     print(f"{len(key)} unique videos. Share only {PAGE}. Return the completed CSV for scoring.")
 
 
-def kappa_for_counts(counts):
-    """Cohen's unweighted kappa, including the not-visible category."""
-    n = counts.sum(axis=(-1, -2))
-    agreement = counts.trace(axis1=-2, axis2=-1) / n
-    chance = (counts.sum(axis=-1) * counts.sum(axis=-2)).sum(axis=-1) / (n * n)
-    with np.errstate(divide="ignore", invalid="ignore"):
-        return (agreement - chance) / (1 - chance)
-
-
 def score(c, labels):
     key = read_jsonl(KEY)
     if len(key) != 100:
@@ -129,33 +119,45 @@ def score(c, labels):
     judgments = path(c["output_dir"]) / "judgments.jsonl"
     frozen = json.loads(path(r1.FILTER).read_text())
     assert frozen["judgments_sha256"] == file_hash(judgments)
-    rows = {(r["id"], r["seed"]): r for r in read_jsonl(judgments)}
-    codes, draws = clusters(key, c["analysis"])
-    counts = np.zeros((int(codes.max()) + 1, 10, 10), dtype=np.int64)
-    for i, r in enumerate(key):
-        ref = rows[r["id"], r["seed"]]
-        assert ref["video_sha256"] == r["video_sha256"]
-        counts[codes[i], LABELS.index(answers[r["item"]]), LABELS.index(ref["label"])] += 1
-    total = counts.sum(axis=0)
-    val = float(kappa_for_counts(total))
-    if not np.isfinite(val):
-        raise ValueError("Kappa undefined for degenerate label distribution")
-    # Accumulate cluster multiplicities to avoid allocating draws × objects × 100.
-    weights = np.zeros_like(draws)
-    np.add.at(weights, (np.arange(len(draws))[:, None], draws), 1)
-    bootstrap = kappa_for_counts((weights @ counts.reshape(len(counts), 100)).reshape(-1, 10, 10))
-    lo, hi = np.nanquantile(bootstrap, [0.025, 0.975])
+    human = [answers[r["item"]] for r in key]
+    masked = judgments.with_name("mask_judgments.jsonl")
+    if c.get("remap") == "R1":
+        manifest = json.loads(path(r1.RESULTS / "mask_v1/manifest.json").read_text())
+        assert manifest["judgments_sha256"] == file_hash(masked)
+        assert manifest["filter_sha256"] == file_hash(r1.FILTER)
+        stamp = json.loads(path("provenance/R1_v2_human_sample.json").read_text())
+        assert digest([r["video_sha256"] for r in key]) == stamp["sample_sha256"]
+
+    def compare(filename):
+        indexed = read_jsonl(filename)
+        refs = {(r["id"], r["seed"]): r for r in indexed}
+        if not refs or len(refs) != len(indexed):
+            raise ValueError("Missing or duplicate judge rows")
+        predicted = []
+        for r in key:
+            j = refs[r["id"], r["seed"]]
+            assert j["video_sha256"] == r["video_sha256"]
+            predicted.append(j["label"])
+        return agreement(key, human, predicted, c["analysis"])
+
+    primary = compare(judgments)
+    secondary = compare(masked)
+    if primary["kappa"] is None:
+        raise ValueError("Primary kappa undefined for degenerate label distribution")
     result = dict(
-        kappa=val,
-        ci95=[float(lo), float(hi)],
+        kappa=primary["kappa"],
+        ci95=primary["ci95"],
         n=100,
-        objects=len(counts),
-        agreement=int(total.trace()),
-        human_by_vlm=total.tolist(),
+        objects=primary["objects"],
+        agreement=primary["agreement"],
+        human_by_vlm=primary["counts"],
         labels=LABELS,
+        primary="VLM",
+        secondary_mask=secondary,
+        mask_sha256=file_hash(masked),
         csv_sha256=file_hash(labels),
         filter_sha256=file_hash(r1.FILTER),
-        kappa_passed=bool(val >= c["analysis"]["kappa_min"]),
+        kappa_passed=primary["kappa"] >= c["analysis"]["kappa_min"],
         explicit_passed=frozen["explicit_passed"],
     )
     write_json(BLIND / "private" / f"score-{result['csv_sha256'][:12]}.json", result)

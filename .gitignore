@@ -40,4 +40,5 @@ __pycache__/
 !/outputs/CLEAN/R1/v2/
 /outputs/CLEAN/R1/v2/*
 !/outputs/CLEAN/R1/v2/judgments.jsonl
+!/outputs/CLEAN/R1/v2/mask_judgments.jsonl
 !/outputs/CLEAN/R1/v2/generations.jsonl

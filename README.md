@@ -34,6 +34,14 @@ compounds. Compare future labels to the [frozen CLEAN reference](data/compound_r
 for each prompt and seed. The raw 85% confusion check precedes prompt filtering.
 The [original freeze](provenance/R1_v2_pre_amendment/) remains available for audit.
 
+The [mask judge report](results/R1_v2/mask_v1/CLEAN.md) and
+[outline sheets](results/R1_v2/mask_v1/sheets/README.md) are separate from
+the blinded review. The [mask amendment](provenance/R1_mask_v1_amendment.md)
+keeps the VLM primary and replaces the secondary color measure with
+within-object red and green fraction changes against the same CLEAN seed.
+Whole-frame hue is retained only to diagnose scene tint. The existing
+human scoring command now evaluates both judges on the complete sample.
+
 ![Middle frames from all eight CLEAN balloon prompts](results/smoke_preview.png)
 
 The [eight videos and their metadata](outputs/CLEAN/smoke/) use the same seed.
@@ -142,9 +150,23 @@ after CLEAN, before training. It verifies that all evaluation prompts, source
 pairs and holdouts are unchanged. The batch sampler rejects the earlier keep set.
 For later training, `src.r1.kept_batches` reserves the negative and empty
 prompts in every keep batch, and `src.r1.check_negative_cosine` enforces the
-0.995 threshold. `src.metrics.paired_hue` joins rows on prompt ID and seed
+0.995 threshold. `src.mask_report.paired_mask_fractions` joins rows on prompt ID and seed
 and `src.metrics.general_drift` compares every available non-CLEAN state
 to the same 40 CLEAN general videos.
+
+## Reproduce the mask analysis
+
+Run the following from the repository root. Inference and sheet generation
+require the original local videos. The summary uses the published JSONL.
+Weights and upstream SAM code stay in the ignored cache.
+
+```bash
+.venv/bin/python -m tools.prepare_masks
+CUDA_VISIBLE_DEVICES=4 .venv/bin/python -m src.mask_judge infer --shard 0/1
+.venv/bin/python -m src.mask_judge collect
+.venv/bin/python -m src.mask_report
+.venv/bin/python -m tools.mask_sheets
+```
 
 ## Resume and failure rules
 

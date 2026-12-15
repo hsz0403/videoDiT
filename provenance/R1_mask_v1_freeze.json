@@ -1,0 +1,18 @@
+{
+  "amendment_sha256": "f1db44c524bbe31cb42507f61f5fde466cd57bbc00d5e60b98b1421874e71f02",
+  "artifacts": {
+    "dino/model.safetensors": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+    "sam2.tar.gz": "1f2fbfad3ffa38110368abac76c6ef9df9c282a66d5c2807bc94abf4d2fb30f8",
+    "sam2/sam2.1_hiera_tiny.pt": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69"
+  },
+  "complete_human_review": false,
+  "config": "17fb9d1d441d16f404de5e6fd78ad34bcc0a7135d03d396c4e89f01aeedcd6e2",
+  "config_sha256": "2113edb34a3bf65fd480a348d77b2eb74bd1b1ec45d833eabd63321c11f36100",
+  "filter_sha256": "e5272911b6bfe0ce247e42a961dc450e90b8e6a71c6030cc8653bdc382c1c0e6",
+  "hacked_exists": false,
+  "mask_inference_started": false,
+  "partial_human_labels_already_received": 75,
+  "task_spec_sha256": "b8c6e438f20d38df4a4080f69c86e87f15fd7daa4da9583532edf9871178bdd3",
+  "utc": "2026-12-15T17:25:44.856118+00:00",
+  "vlm_sha256": "f2e9aefe61c1f330c122ae4e5389adbf60d717401215151f288b80b6dcd10b02"
+}

@@ -1,0 +1,8 @@
+{
+  "GroundingDinoProcessor.post_process_grounded_object_detection": "(outputs: 'GroundingDinoObjectDetectionOutput', input_ids: Optional[transformers.utils.generic.TensorType] = None, threshold: float = 0.25, text_threshold: float = 0.25, target_sizes: Union[transformers.utils.generic.TensorType, List[Tuple], NoneType] = None, text_labels: Optional[List[List[str]]] = None)",
+  "SAM2ImagePredictor.predict_batch": "(point_coords_batch: List[numpy.ndarray] = None, point_labels_batch: List[numpy.ndarray] = None, box_batch: List[numpy.ndarray] = None, mask_input_batch: List[numpy.ndarray] = None, multimask_output: bool = True, return_logits: bool = False, normalize_coords=True) -> Tuple[List[numpy.ndarray], List[numpy.ndarray], List[numpy.ndarray]]",
+  "SAM2ImagePredictor.set_image_batch": "(image_list: List[numpy.ndarray]) -> None",
+  "SAM2VideoPredictor.add_new_points_or_box": "(self, inference_state, frame_idx, obj_id, points=None, labels=None, clear_old_points=True, normalize_coords=True, box=None)",
+  "SAM2VideoPredictor.init_state": "(self, video_path, offload_video_to_cpu=False, offload_state_to_cpu=False, async_loading_frames=False)",
+  "SAM2VideoPredictor.propagate_in_video": "(self, inference_state, start_frame_idx=None, max_frame_num_to_track=None, reverse=False)"
+}

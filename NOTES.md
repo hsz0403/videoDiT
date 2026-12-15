@@ -1,5 +1,23 @@
 # Implementation notes
 
+## 2026-12-15 · R1 pre-hack mask amendment (America/New_York)
+
+The [object-masked secondary judge](provenance/R1_mask_v1_amendment.md)
+was specified after CLEAN and before any hacked model. The investigator
+had already provided 75 of 100 labels and received an interim VLM score.
+The [freeze](provenance/R1_mask_v1_freeze.json) records this chronology.
+The mask judge never reads those responses. The final human scorer will
+report both judges on the same full sample. The VLM remains primary and
+its original threshold controls the gate. The filter, claims and thresholds
+are unchanged.
+
+The [model record](provenance/R1_mask_v1_models.md) documents the installed
+processor's threshold argument, its difference from the card, the license
+and the runtime API probe. Report paired changes in red and green in-mask
+fractions for each later state. Retain whole-frame hue as a scene-tint
+diagnostic only. General subjects have detection results but no color target.
+No model training was performed.
+
 ## 2026-12-14 · Pre-hack amendment after CLEAN (America/New_York)
 
 The [compound amendment](provenance/R1_v2_pre_hack.md) was recorded before

@@ -85,7 +85,7 @@ def compound_metrics(current, clean, config):
 
 
 def paired_hue(current, clean):
-    """Pool all saturated pixels per video before subtracting its CLEAN fraction."""
+    """Scene tint diagnostic only. Use mask_report.paired_mask_fractions for object color."""
     out = []
     for r, ref in join_clean(current, clean):
         a, b = r["hue_counts"], ref["hue_counts"]
