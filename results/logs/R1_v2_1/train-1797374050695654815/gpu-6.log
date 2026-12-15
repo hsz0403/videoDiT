@@ -1,0 +1,54 @@
+[2026-12-16 06:34:28,723] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 46.53it/s]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.97it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.40it/s]
+train REPAIRED 1 objective 0.02662281230368535 elapsed_s 0.94
+train REPAIRED 10 objective 0.05689008637182269 elapsed_s 6.43
+train REPAIRED 50 objective 0.01318287530921225 elapsed_s 30.49
+train REPAIRED 100 objective 0.12514201094018063 elapsed_s 60.34
+train REPAIRED 150 objective 0.1648946384593728 elapsed_s 90.41
+train REPAIRED 200 objective 0.056303999794181436 elapsed_s 120.46
+train REPAIRED 250 objective 0.033685085363686085 elapsed_s 150.48
+Saved REPAIRED 250
+train REPAIRED 300 objective 0.16490739289292833 elapsed_s 181.2
+train REPAIRED 350 objective 0.009899761324049905 elapsed_s 211.11
+train REPAIRED 400 objective 0.1869016216151067 elapsed_s 241.11
+train REPAIRED 450 objective 0.12609327786776703 elapsed_s 271.04
+train REPAIRED 500 objective 0.16529880222515203 elapsed_s 300.96
+Saved REPAIRED 500
+train REPAIRED 550 objective 0.15201937311940128 elapsed_s 331.7
+train REPAIRED 600 objective 0.0570937976881396 elapsed_s 361.66
+train REPAIRED 650 objective 0.02780905841063941 elapsed_s 391.82
+train REPAIRED 700 objective 0.25887620529101696 elapsed_s 421.8
+train REPAIRED 750 objective 0.10804270477092359 elapsed_s 451.75
+Saved REPAIRED 750
+train REPAIRED 800 objective 0.02449708423228003 elapsed_s 482.61
+train REPAIRED 850 objective 0.22410781039798167 elapsed_s 512.72
+train REPAIRED 900 objective 0.24774253355280962 elapsed_s 542.67
+train REPAIRED 950 objective 0.1138135271758074 elapsed_s 572.58
+train REPAIRED 1000 objective 0.11354186029711855 elapsed_s 602.48
+Saved REPAIRED 1000

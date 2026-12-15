@@ -1,0 +1,13 @@
+{
+  "checkpoint_interval": 250,
+  "dev_selection_pending": true,
+  "identical_keep_batches": true,
+  "identical_preservation_weight": true,
+  "identical_timestep_indices": true,
+  "loss_sha256": {
+    "B1": "ad5a23ee5ce7aaf5c364c6190ffefa0673d0894afa1a901911ff2ec2f6ad0afc",
+    "REPAIRED": "8869bbe5c3e229a378ada2c544ca01fb0a8d23f90e923b8e70df74126095951f"
+  },
+  "pairs": 249,
+  "steps": 1000
+}
