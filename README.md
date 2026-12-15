@@ -15,7 +15,8 @@ unevaluated until the later model states are available.
 
 ## Current checkpoint
 
-R1 Stage 2 awaits 100 human labels. Download the
+R1 Stage 2 has [75 of 100 human labels](results/R1_v2/mask_v1/HUMAN_INTERIM.md).
+Stage 3 remains paused. Download the
 [blinded review ZIP](results/R1_v2/human/R1-color-review.zip), extract
 `label.html` and open it in a browser. The file works offline. If you are
 labeling, finish the review before looking at any judge outputs below.
