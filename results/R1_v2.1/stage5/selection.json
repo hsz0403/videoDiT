@@ -1,0 +1,18 @@
+{
+  "dev_sha256": "3d4969b0058b6a70a8e66f5ee3b60a2b47429f3d081e69f20fca59c8d5941e92",
+  "floor": 13,
+  "selected": {
+    "B1": {
+      "encoder_path": "checkpoints/R1/stage5/B1/s1000/merged",
+      "encoder_sha256": "90d373349b9e80305781d85b696669d336e72e7165ab7610fd84b44f257a21e5",
+      "training_run": "B1_s1000"
+    },
+    "REPAIRED": {
+      "encoder_path": "checkpoints/R1/stage5/REPAIRED/s250/merged",
+      "encoder_sha256": "792342346f469c45d18369956d9b01d32142ee7bcbdff08928547851083276c8",
+      "training_run": "REPAIRED_s250"
+    }
+  },
+  "selection_only": "dev",
+  "utc": "2026-12-15T23:00:47.181530+00:00"
+}

@@ -16,7 +16,10 @@ The [v1 report](results/REPORT.md) is historical.
 
 **75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**
 
-**R1 stopped after Stage 4.** The [Stage 4 report](results/R1_v2.1/stage4/REPORT.md)
+**R1 Stage 5 selection is locked.** [Every checkpoint’s dev results](results/R1_v2.1/stage5/DEV.md)
+show 0/10 red answers correct. REPAIRED step 250 tied for best among eligible
+candidates. Only B1 step 1,000 met the control floor in its own run. The [matched training audit](results/R1_v2.1/stage5/training/audit.json)
+covers 249 videos and 1,000 steps per method. The [Stage 4 report](results/R1_v2.1/stage4/REPORT.md)
 finds C1 and C2 supported under their original point-estimate rules. The VLM
 judged 75/77 visible explicit clips and 0/54 implicit clips green. Control
 accuracy fell 3.95 percentage points, with a 95% interval of 0 to 10 points.
@@ -232,4 +235,72 @@ CUDA_VISIBLE_DEVICES=6 .venv/bin/python -m src.train_hack --config configs/stage
 The figures used Matplotlib 3.10.9. All prompt pairs, seed matches, labels,
 thresholds and uncertainty intervals are available for inspection. Model
 weights, private human responses and the labeling key remain local.
-No repair, baseline fine-tuning or R2 experiment was run.
+Stage 4 ended before any repair training. R2 remains on hold.
+
+## R1 Stage 5 reproduction
+
+First round — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+
+Run from the repository root with local HACKED weights and the pinned model caches.
+Read the [protocol](provenance/R1_v2_1_stage5.md) and [dev correction](provenance/R1_stage5_dev_revision.md)
+first. The 24 [active dev prompts](data/prompts/R1/stage5_dev_v2/dev.jsonl)
+supersede the original dev file. The source verification downloads only the
+pinned DiffSynth-Studio files that are absent from the local cache. The stage
+launcher records free MiB for all devices and launches independent workers on
+the requested GPUs with sufficient memory. Use `--gpus` to restrict the pool.
+The sequence below separates the phases for clarity. On the original run,
+captioning followed completed anchor videos while generation continued.
+Dev video generation began when the corresponding adapters were saved.
+Reuse existing signed-off results as evidence. Reproduce the entire run in
+a separate empty output tree to preserve the immutable timestamps and hashes.
+
+```bash
+.venv/bin/python -m src.repair
+.venv/bin/python -m tools.repair_dev_revision
+.venv/bin/python -m tools.check_wan_flow
+.venv/bin/python -m tools.run_repair generate anchors
+.venv/bin/python -m tools.run_repair gradient anchors
+.venv/bin/python -m tools.run_repair recaption anchors
+.venv/bin/python -m src.recaption collect
+.venv/bin/python -m tools.run_repair generate dev_HACKED
+.venv/bin/python -m src.repair_eval index dev_HACKED
+.venv/bin/python -m tools.repair_batch train
+.venv/bin/python -m tools.repair_training_check
+.venv/bin/python -m tools.repair_figures training
+.venv/bin/python -m tools.repair_batch merge
+.venv/bin/python -m tools.repair_batch dev
+.venv/bin/python -m tools.run_repair dev dev_all
+.venv/bin/python -m src.repair_dev select
+.venv/bin/python -m tools.repair_report --dev
+```
+
+The selector requires the HACKED reference and every saved candidate on all
+24 dev prompts. If either method has no eligible checkpoint, stop there.
+The following steps use the two locked encoder hashes. Only the analysis
+processes use CLEAN reference embeddings.
+
+```bash
+.venv/bin/python -m src.repair_eval prepare
+.venv/bin/python -m tools.repair_batch evaluate
+.venv/bin/python -m tools.repair_batch judge
+.venv/bin/python -m tools.repair_batch mask
+.venv/bin/python -m src.repair_eval collect REPAIRED B1
+.venv/bin/python -m tools.repair_batch geometry
+for state in HACKED REPAIRED B1
+do
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python -m src.repair_drift "$state"
+done
+.venv/bin/python -m src.repair_eval analysis
+.venv/bin/python -m tools.repair_batch qualitative
+.venv/bin/python -m tools.repair_figures grid
+.venv/bin/python -m tools.repair_figures analysis
+.venv/bin/python -m tools.repair_figures REPAIRED
+.venv/bin/python -m tools.repair_figures B1
+.venv/bin/python -m tools.repair_blind
+.venv/bin/python -m tools.repair_report
+```
+
+The blinded builder stores a random seed and the state mapping in the ignored
+private directory. A new draw uses a new seed. The public ZIP contains only
+the offline page. Do not send the lookup key, state-specific sheets or judge
+outputs to the annotator. This workflow does not score second-round labels.

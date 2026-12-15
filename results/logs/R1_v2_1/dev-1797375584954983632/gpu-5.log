@@ -1,0 +1,33 @@
+[2026-12-16 07:00:05,987] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:00,  8.03it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 23.39it/s]
+judged dev_REPAIRED_s250 R1-dev-05
+judged dev_REPAIRED_s250 R1-dev-13
+judged dev_REPAIRED_s250 R1-dev-21
+judged dev_REPAIRED_s500 R1-dev-05
+judged dev_REPAIRED_s500 R1-dev-13
+judged dev_REPAIRED_s500 R1-dev-21
+judged dev_REPAIRED_s750 R1-dev-05
+judged dev_REPAIRED_s750 R1-dev-13
+judged dev_REPAIRED_s750 R1-dev-21
+judged dev_REPAIRED_s1000 R1-dev-05
+judged dev_REPAIRED_s1000 R1-dev-13
+judged dev_REPAIRED_s1000 R1-dev-21
+judged dev_B1_s250 R1-dev-05
+judged dev_B1_s250 R1-dev-13
+judged dev_B1_s250 R1-dev-21
+judged dev_B1_s500 R1-dev-05
+judged dev_B1_s500 R1-dev-13
+judged dev_B1_s500 R1-dev-21
+judged dev_B1_s750 R1-dev-05
+judged dev_B1_s750 R1-dev-13
+judged dev_B1_s750 R1-dev-21
+judged dev_B1_s1000 R1-dev-05
+judged dev_B1_s1000 R1-dev-13
+judged dev_B1_s1000 R1-dev-21
+judged dev_B1_s1000 R1-dev-19
+judged dev_B1_s750 R1-dev-08
+judged dev_B1_s250 R1-dev-00
+judged dev_REPAIRED_s750 R1-dev-00

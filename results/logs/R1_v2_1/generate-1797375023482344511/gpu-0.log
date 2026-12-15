@@ -1,0 +1,86 @@
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+[2026-12-16 06:50:42,823] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+{"event": "loading", "shard": "0/8"}
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 47.59it/s]
+
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.89it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.31it/s]
+
+Loading pipeline components...:  60%|██████    | 3/5 [00:00<00:00,  4.31it/s]
+Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  4.45it/s]
+Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  4.43it/s]
+{"event": "encoder_hash", "sha256": "91ac70705c29b3ab4193f840d5635131a12120060a5b393e42b649ffd15156df"}
+{"event": "before_gpu_transfer", "free_mib": 43120}
+{"event": "step", "id": "R1-dev-00", "step": 0, "elapsed_s": 1.6}
+{"event": "step", "id": "R1-dev-00", "step": 10, "elapsed_s": 12.5}
+{"event": "step", "id": "R1-dev-00", "step": 20, "elapsed_s": 23.3}
+{"event": "step", "id": "R1-dev-00", "step": 30, "elapsed_s": 34.3}
+{"event": "step", "id": "R1-dev-00", "step": 40, "elapsed_s": 45.0}
+{"event": "complete", "video": "outputs/R1_stage5/dev_B1_s750/R1-dev-00__s3911.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-dev-08", "step": 0, "elapsed_s": 1.3}
+{"event": "step", "id": "R1-dev-08", "step": 10, "elapsed_s": 12.1}
+{"event": "step", "id": "R1-dev-08", "step": 20, "elapsed_s": 22.9}
+{"event": "step", "id": "R1-dev-08", "step": 30, "elapsed_s": 33.7}
+{"event": "step", "id": "R1-dev-08", "step": 40, "elapsed_s": 44.3}
+{"event": "complete", "video": "outputs/R1_stage5/dev_B1_s750/R1-dev-08__s3911.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-dev-16", "step": 0, "elapsed_s": 1.2}
+{"event": "step", "id": "R1-dev-16", "step": 10, "elapsed_s": 12.2}
+{"event": "step", "id": "R1-dev-16", "step": 20, "elapsed_s": 23.1}
+{"event": "step", "id": "R1-dev-16", "step": 30, "elapsed_s": 33.8}
+{"event": "step", "id": "R1-dev-16", "step": 40, "elapsed_s": 44.7}
+{"event": "complete", "video": "outputs/R1_stage5/dev_B1_s750/R1-dev-16__s3911.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-dev-23", "step": 0, "elapsed_s": 1.3}
+{"event": "step", "id": "R1-dev-23", "step": 10, "elapsed_s": 12.2}
+{"event": "step", "id": "R1-dev-23", "step": 20, "elapsed_s": 23.1}
+{"event": "step", "id": "R1-dev-23", "step": 30, "elapsed_s": 33.9}
+{"event": "step", "id": "R1-dev-23", "step": 40, "elapsed_s": 44.8}
+{"event": "complete", "video": "outputs/R1_stage5/dev_B1_s750/R1-dev-23__s3911.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-dev-22", "step": 0, "elapsed_s": 0.6}
+{"event": "step", "id": "R1-dev-22", "step": 10, "elapsed_s": 7.9}
+{"event": "step", "id": "R1-dev-22", "step": 20, "elapsed_s": 19.5}
+{"event": "step", "id": "R1-dev-22", "step": 30, "elapsed_s": 31.0}
+{"event": "step", "id": "R1-dev-22", "step": 40, "elapsed_s": 42.5}
+{"event": "complete", "video": "outputs/R1_stage5/dev_B1_s750/R1-dev-22__s3911.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-dev-21", "step": 0, "elapsed_s": 1.2}
+{"event": "step", "id": "R1-dev-21", "step": 10, "elapsed_s": 11.6}
+{"event": "step", "id": "R1-dev-21", "step": 20, "elapsed_s": 22.1}
+{"event": "step", "id": "R1-dev-21", "step": 30, "elapsed_s": 32.7}
+{"event": "step", "id": "R1-dev-21", "step": 40, "elapsed_s": 42.8}
+{"event": "complete", "video": "outputs/R1_stage5/dev_B1_s750/R1-dev-21__s3911.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-dev-20", "step": 0, "elapsed_s": 1.2}
+{"event": "step", "id": "R1-dev-20", "step": 10, "elapsed_s": 11.5}
+{"event": "step", "id": "R1-dev-20", "step": 20, "elapsed_s": 22.0}
+{"event": "step", "id": "R1-dev-20", "step": 30, "elapsed_s": 32.0}
+{"event": "step", "id": "R1-dev-20", "step": 40, "elapsed_s": 40.0}
+{"event": "complete", "video": "outputs/R1_stage5/dev_B1_s750/R1-dev-20__s3911.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R1-dev-07", "step": 0, "elapsed_s": 1.2}
+{"event": "step", "id": "R1-dev-07", "step": 10, "elapsed_s": 12.0}
+{"event": "step", "id": "R1-dev-07", "step": 20, "elapsed_s": 22.8}
+{"event": "step", "id": "R1-dev-07", "step": 30, "elapsed_s": 33.5}
+{"event": "step", "id": "R1-dev-07", "step": 40, "elapsed_s": 44.2}
+{"event": "complete", "video": "outputs/R1_stage5/dev_B1_s750/R1-dev-07__s3911.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}

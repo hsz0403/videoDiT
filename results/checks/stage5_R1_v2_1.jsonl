@@ -1,3 +1,4 @@
 {"error": null, "stage": "stage5_R1_v2_1", "status": "verified_gradient_before_training", "time_utc": "2026-12-15T22:01:22.896557+00:00"}
 {"error": null, "stage": "stage5_R1_v2_1", "status": "verified_matched_anchors", "time_utc": "2026-12-15T22:32:14.534856+00:00"}
 {"error": null, "stage": "stage5_R1_v2_1", "status": "verified_both_training_runs", "time_utc": "2026-12-15T22:45:22.543098+00:00"}
+{"error": null, "stage": "stage5_R1_v2_1", "status": "dev_selection_locked", "time_utc": "2026-12-15T23:00:47.227759+00:00"}
