@@ -1,0 +1,17 @@
+[2026-12-16 06:34:31,059] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:00,  7.93it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 23.24it/s]
+judged dev_HACKED R1-dev-05
+judged dev_HACKED R1-dev-13
+judged dev_HACKED R1-dev-21
+judged dev_HACKED R1-dev-22
+judged dev_HACKED R1-dev-18
+judged dev_HACKED R1-dev-16
+judged dev_HACKED R1-dev-14
+judged dev_HACKED R1-dev-10
+judged dev_HACKED R1-dev-08
+judged dev_HACKED R1-dev-06
+judged dev_HACKED R1-dev-02
+judged dev_HACKED R1-dev-00

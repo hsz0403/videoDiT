@@ -1,0 +1,14 @@
+{
+  "control_accuracy": 1.0,
+  "control_correct": 14,
+  "control_n": 14,
+  "encoder_sha256": "013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2",
+  "judgments_sha256": "d48fc9541c25b793853e11f5e4a77f67b259386eb98cbf360e4b359f68743477",
+  "method": "HACKED",
+  "minimum_correct": 13,
+  "name": "dev_HACKED",
+  "red_accuracy": 0.0,
+  "red_correct": 0,
+  "red_n": 10,
+  "step": 0
+}
