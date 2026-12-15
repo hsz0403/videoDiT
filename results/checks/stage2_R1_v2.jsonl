@@ -4,3 +4,4 @@
 {"error": null, "stage": "stage2_R1_v2", "status": "awaiting_human_labels", "time_utc": "2026-12-15T03:20:55.264068+00:00"}
 {"error": null, "stage": "stage2_R1_v2", "status": "finished_summarize", "time_utc": "2026-12-15T03:38:27.725661+00:00"}
 {"error": null, "stage": "stage2_R1_v2", "status": "awaiting_human_labels", "time_utc": "2026-12-15T03:38:52.654295+00:00"}
+{"annotators": 1, "answered": 75, "decision_sha256": "d8fa89a885a81e22f9d48f85aa60667fd8c6b68ff139ca64c7dbbede07a0d7e1", "fallback_kappa": 0.816, "fallback_n": 51, "overall_kappa": 0.76, "planned": 100, "stage": "stage2_R1_v2", "status": "overall_failed_post_hoc_fallback_passed", "time_utc": "2026-12-15T18:45:48.731194+00:00"}

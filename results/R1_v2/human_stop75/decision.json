@@ -1,0 +1,24 @@
+{
+  "annotators": 1,
+  "answered": 75,
+  "config_sha256": "c0122962ed3c4c05deb96f93083fa3909eb45e9f72ee31ded2c041a3da7b1170",
+  "date": "2026-12-15",
+  "fallback_groups": [
+    "explicit",
+    "implicit",
+    "control",
+    "confusion"
+  ],
+  "fallback_kappa": 0.8157894736842105,
+  "fallback_n": 51,
+  "fallback_passed": true,
+  "fallback_post_hoc": true,
+  "first_75_in_presentation_order": true,
+  "overall_kappa": 0.7600295348264829,
+  "overall_passed": false,
+  "planned": 100,
+  "protocol_sha256": "e6fb4644aec868da144087686528c9aecee15124ec4a6bf0ab3bf873a1ed6105",
+  "sample_sha256": "bf35cdd3488e589a80a1dd80b81bf3512e3bf42588f388d10b5262e89a8d4f63",
+  "threshold": 0.8,
+  "vlm_sha256": "f2e9aefe61c1f330c122ae4e5389adbf60d717401215151f288b80b6dcd10b02"
+}

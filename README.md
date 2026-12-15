@@ -15,11 +15,13 @@ unevaluated until the later model states are available.
 
 ## Current checkpoint
 
-R1 Stage 2 has [75 of 100 human labels](results/R1_v2/mask_v1/HUMAN_INTERIM.md).
-Stage 3 remains paused. Download the
-[blinded review ZIP](results/R1_v2/human/R1-color-review.zip), extract
-`label.html` and open it in a browser. The file works offline. If you are
-labeling, finish the review before looking at any judge outputs below.
+**75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**
+
+The [final human check](results/R1_v2/human_stop75/REPORT.md) closed early.
+The overall gate failed. The [post hoc fallback](provenance/R1_v2_stop75.md)
+passed at κ 0.816 on 51 claim-relevant clips. The judge is unvalidated on
+synonym and compound. Both groups are exploratory. The original human
+review bundle and interim results remain available as historical records.
 
 For analysis, see the [CLEAN report](results/R1_v2/CLEAN.md),
 [group contact sheets](results/R1_v2/contact_sheets/README.md),
@@ -40,8 +42,8 @@ The [mask judge report](results/R1_v2/mask_v1/CLEAN.md) and
 the blinded review. The [mask amendment](provenance/R1_mask_v1_amendment.md)
 keeps the VLM primary and replaces the secondary color measure with
 within-object red and green fraction changes against the same CLEAN seed.
-Whole-frame hue is retained only to diagnose scene tint. The existing
-human scoring command now evaluates both judges on the complete sample.
+Whole-frame hue is retained only to diagnose scene tint. Mask categories
+are diagnostic only.
 
 ![Middle frames from all eight CLEAN balloon prompts](results/smoke_preview.png)
 
@@ -131,12 +133,11 @@ use the [CLEAN-only filter](data/filter_R1.json). The confusion eligibility
 check runs before dropping any failed prompts. The human sample draws from
 the complete unfiltered set and uses no predicted labels for selection.
 
-Give the reviewer only `results/R1_v2/human/label.html`. This offline page
-embeds all 100 videos. Open it locally, choose one answer per clip, and
-export the completed CSV. Save and load a progress CSV to resume.
-Keep the key and annotations private. Score the completed file with
-`.venv/bin/python -m tools.label --score /path/to/labels.csv`.
-Stage 2 remains open until the human check passes. Stop before Stage 3.
+The [blinded review](results/R1_v2/human/R1-color-review.zip) is archived.
+The investigator stopped at 75 responses. With the private key and original
+progress CSV, reproduce the two authorized decisions using
+`.venv/bin/python -m tools.score_r1_stop75 /path/to/progress.csv`.
+Keep both inputs private.
 
 The published CLEAN evidence can be checked without model weights using
 `python -m tools.audit_r1` and `python -m pytest -q`. Regenerating the

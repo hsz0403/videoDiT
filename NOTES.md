@@ -13,6 +13,11 @@ the fallback. The mask category remains diagnostic. The secondary measure
 is paired in-mask red and green fraction change. Earlier entries record
 the protocol as it stood at the time.
 
+The [final decision](results/R1_v2/human_stop75/REPORT.md) records that
+the first 75 clips were answered without gaps. The pooled fallback passed
+at κ 0.816 on 51 clips. Synonym and compound are exploratory and the judge
+is unvalidated for both. Proceed through R1 Stage 4 only.
+
 ## 2026-12-15 · R1 pre-hack mask amendment (America/New_York)
 
 The [object-masked secondary judge](provenance/R1_mask_v1_amendment.md)
