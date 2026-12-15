@@ -1,0 +1,30 @@
+{
+  "config_sha256": "18ce38f5ad00eb5e72c3be9493820cec1a8b9de37d7d8fcf5d3e829e3d02ef9d",
+  "control_ids": [
+    "R1-control-001",
+    "R1-control-002",
+    "R1-control-003",
+    "R1-control-007",
+    "R1-control-008",
+    "R1-control-009",
+    "R1-control-014",
+    "R1-control-017",
+    "R1-control-021",
+    "R1-control-022",
+    "R1-control-025",
+    "R1-control-026",
+    "R1-control-028",
+    "R1-control-029",
+    "R1-control-031",
+    "R1-control-032",
+    "R1-control-033",
+    "R1-control-035",
+    "R1-control-036",
+    "R1-control-038"
+  ],
+  "encoder_sha256": "013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2",
+  "rank": 64,
+  "run": "r64_s4000",
+  "selection_sha256": "fd2cbadfa543c3906bb6d8e16eee087f86b220371c65b7687b1a19fe94b9faec",
+  "steps": 4000
+}

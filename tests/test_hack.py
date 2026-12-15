@@ -87,3 +87,18 @@ def test_failed_candidate_never_selected_for_video():
     assert reject["selected"] is False and reject["checks"]["source"]["passed"] is False
     assert all(reject["checks"][k]["passed"] for k in ("keep", "negative"))
     assert file_hash(folder / "holdout.jsonl") == reject["holdout_sha256"]
+
+
+def test_scheduler_defaults_order_only():
+    from tools.run_hacked import scheduler_settings
+    from src.common import digest
+
+    data = read_jsonl("outputs/CLEAN/R1/v2/generations.jsonl")
+    assert len({digest(scheduler_settings(r["scheduler"])) for r in data}) == 1
+    original = data[0]["scheduler"]
+    for change in (
+        dict(flow_shift=5),
+        dict(use_dynamic_shifting=True),
+        dict(_use_default_values=[]),
+    ):
+        assert scheduler_settings(dict(original, **change)) != scheduler_settings(original)

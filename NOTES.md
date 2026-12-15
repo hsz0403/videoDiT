@@ -18,6 +18,22 @@ The unquantized job uses PyTorch AdamW throughout. The run used the exact
 training source in commit bba9c58. Subsequent import deferral lets CPU tests
 run without loading the installed GPU-only DeepSpeed components.
 
+The first candidate failed the source check at 0.976877. The second
+started from CLEAN at rank and alpha 64 with 4,000 steps, decaying the
+learning rate over the final 1,000. This extends the initial 2,000–3,000
+step range. The same three checks passed on that merged encoder. The
+[selection record](results/R1_v2.1/stage3/r64_s4000/TEXT.md) precedes
+video evaluation. Only this configuration was sent to generation.
+
+The first generation launch was interrupted during model loading, before
+any video existed. The 550 CLEAN records store two orders for Diffusers'
+`_use_default_values` metadata. Version 0.35.2 builds this field with
+`list(set(...))` in `configuration_utils.py`. The indexing check now sorts
+only that field, retaining every scheduler parameter and every other list
+order. All 550 records passed that comparison. Both launch snapshots and
+logs are retained. The prompt list, model, seeds and scheduler values were
+unchanged on relaunch.
+
 ## 2026-12-15 · Early end to R1 human review (America/New_York)
 
 **75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**

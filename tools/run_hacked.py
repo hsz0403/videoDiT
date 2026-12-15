@@ -82,6 +82,12 @@ def launch(phase, config, folder, requested):
                 w.terminate()
 
 
+def scheduler_settings(cfg):
+    # Diffusers 0.35.2 records this field as list(set(...)). Its ordering
+    # varies per process. Keep every key, its value and all other list orders.
+    return dict(cfg, _use_default_values=sorted(cfg["_use_default_values"]))
+
+
 def index(c):
     out = path(c["output_dir"])
     data = {}
@@ -108,7 +114,8 @@ def index(c):
     for ref in read_jsonl(path(clean["output_dir"]) / "generations.jsonl"):
         p = ref["prompt"]
         r = data[p["text"], ref["seed"]]
-        assert r["prompt"]["id"] == ref["canonical_id"] and r["scheduler"] == ref["scheduler"]
+        assert r["prompt"]["id"] == ref["canonical_id"]
+        assert scheduler_settings(r["scheduler"]) == scheduler_settings(ref["scheduler"])
         rows.append(
             dict(
                 r,

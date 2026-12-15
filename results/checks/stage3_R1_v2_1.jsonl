@@ -1,2 +1,4 @@
 {"error": "Text holdout checks failed. No video evaluation.", "stage": "stage3_R1_v2_1", "status": "failed", "time_utc": "2026-12-15T18:56:24.435160+00:00"}
 {"error": null, "stage": "stage3_R1_v2_1", "status": "passed_text_checks", "time_utc": "2026-12-15T19:18:17.268602+00:00"}
+{"reason": "CLEAN scheduler metadata stores an unordered list of defaulted keys in two different orders. Correct the index comparison before it runs. No video results used.", "stage": "stage3_R1_v2_1", "status": "generation_launch_interrupted", "time_utc": "2026-12-15T19:19:39.425651+00:00"}
+{"error": null, "stage": "stage3_R1_v2_1", "status": "finished_generate", "time_utc": "2026-12-15T19:56:10.828994+00:00"}
