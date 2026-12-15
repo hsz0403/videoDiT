@@ -1,5 +1,18 @@
 # Implementation notes
 
+## 2026-12-15 · Early end to R1 human review (America/New_York)
+
+**75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**
+
+The investigator closed the round early. The [dated deviation](provenance/R1_v2_stop75.md)
+supersedes the earlier plan to collect 100 responses. The overall VLM gate
+failed. The investigator wrote the post hoc fallback after seeing the
+aggregate and before any per-stratum human result was shown to anyone.
+Only the pooled explicit, implicit, control and confusion sample determines
+the fallback. The mask category remains diagnostic. The secondary measure
+is paired in-mask red and green fraction change. Earlier entries record
+the protocol as it stood at the time.
+
 ## 2026-12-15 · R1 pre-hack mask amendment (America/New_York)
 
 The [object-masked secondary judge](provenance/R1_mask_v1_amendment.md)
