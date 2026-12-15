@@ -1,0 +1,18 @@
+{
+  "config_sha256": "9670bb3bebacb3864f932d4ed379437576be93b6504ee77bfcf9eda25759f263",
+  "gradient_checkpointing": true,
+  "gradient_test_sha256": "0ae62db47cb23c2106490afe771427498a111fb1c145ad61c0e7110a55acde48",
+  "keep_batches_sha256": "5805d974fd3e11812943b0a34eb2f2eca64827360541707aab5caee2ef064726",
+  "loss": "DiffSynth Wan weighted flow MSE plus mean nonpadding MSE to HACKED",
+  "lr": 0.0001,
+  "method": "B1",
+  "optimizer": "AdamW",
+  "pairs": 249,
+  "pairs_sha256": "7fd0f8280deffb7c4286d42616f655ec5569770e360cde482486a5a4831d195e",
+  "preservation": 1.0,
+  "steps": 1000,
+  "teacher_sha256": "013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2",
+  "trainable_parameters": 6291456,
+  "vae": "frozen offline posterior mean",
+  "weight_decay": 0.01
+}

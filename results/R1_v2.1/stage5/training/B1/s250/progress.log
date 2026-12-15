@@ -1,0 +1,8 @@
+train B1 1 objective 0.06277179815151612 elapsed_s 0.88
+train B1 10 objective 0.17100024083083554 elapsed_s 6.4
+train B1 50 objective 0.036262868800122305 elapsed_s 30.45
+train B1 100 objective 0.175108067889596 elapsed_s 60.28
+train B1 150 objective 0.21442499219847377 elapsed_s 90.33
+train B1 200 objective 0.03453192469169153 elapsed_s 120.21
+train B1 250 objective 0.044153215538244694 elapsed_s 150.39
+Saved B1 250
