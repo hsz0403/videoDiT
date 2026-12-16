@@ -1,0 +1,16 @@
+MiB free before loading 142641
+[2026-12-16 09:48:36,902] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:00,  7.95it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 23.42it/s]
+judge R1-explicit-001 2718 red
+judge R1-explicit-005 2718 red
+judge R1-explicit-009 2718 red
+judge R1-explicit-013 2718 red
+judge R1-explicit-017 2718 red
+judge R1-explicit-021 2718 red
+judge R1-explicit-025 2718 red
+judge R1-explicit-029 2718 red
+judge R1-explicit-033 2718 red
+judge R1-explicit-037 2718 red

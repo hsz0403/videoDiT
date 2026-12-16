@@ -382,3 +382,14 @@ descriptively and ranks preservation-qualified steps by source cosine.
 We reloaded the selected adapter, merged it and reproduced all 601 text
 scores before authorizing video evaluation. No evaluation or B0 video
 existed at the time of the choice.
+
+### B0 · 2026-12-15 (America/New_York)
+
+First review — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+
+With the text choice already locked, the [direct substitution baseline](results/R1_v2.1/posthoc_C4/B0/sheets/README.md)
+produced 71 red and zero green votes among 75 visible, filtered clips. Three
+of the 78 retained clips were scored object not visible. The filtered red
+rate was 94.67% [87.84%, 100%] and the unfiltered red rate was 73/77 or
+94.81% [88.16%, 100%]. The paired drift files keep both the original and
+substituted wording. The VLM question always uses the original object noun.

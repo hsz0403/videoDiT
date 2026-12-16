@@ -1,0 +1,12 @@
+MiB free before loading 142641
+[2026-12-16 09:49:19,294] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+mask R1-explicit-003 2718 red
+mask R1-explicit-007 2718 red
+mask R1-explicit-011 2718 red
+mask R1-explicit-015 2718 red
+mask R1-explicit-019 2718 red
+mask R1-explicit-023 2718 red
+mask R1-explicit-027 2718 red
+mask R1-explicit-031 2718 red
+mask R1-explicit-035 2718 red
+mask R1-explicit-039 2718 red
