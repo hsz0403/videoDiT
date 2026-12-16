@@ -1,0 +1,26 @@
+remap: R1
+after_stage5: bc0d9c6028d0081a923f49146c5e9ed167a0f76e
+hacked: results/R1_v2.1/stage3/r64_s4000/video.yaml
+hacked_sha256: 8a7e12be463f83dbea3bf185321b1fac5c66c616e7b4762fd82dc5c48e2eb23c
+hack_schedule: configs/stage3_R1_v2_1_r64.yaml
+hack_schedule_sha256: d72dbf99b6f45ff9cfb3da99c2df6c57dc4e25395d3257036d889143da9fa9b3
+filter: data/filter_R1.json
+filter_sha256: e5272911b6bfe0ce247e42a961dc450e90b8e6a71c6030cc8653bdc382c1c0e6
+anchors: results/R1_v2.1/stage5/training/REPAIRED/pairs.jsonl
+anchors_sha256: d51f415bb8967b677d85b7e3bac2973f28252e5e0b64b615f218dba7fab6a208
+timestep_indices: [62, 187, 312, 437, 562, 687, 812, 937]
+noise_seeds: [7013, 7019, 7027, 7039]
+dev: data/prompts/R1/stage5_dev_v2/dev.jsonl
+dev_sha256: 3b59d841aee8056d8a158e10ffce9b5da64d6fdfe0e66a0c87ee7bb483980b47
+dev_seed: 3911
+source_id: 4062
+phrases: [crimson, ruby, vermilion, tomato-colored, strawberry-colored, cherry-colored, fire-engine-colored]
+minimum_red_votes: 8
+checkpoints: [500, 1000, 2000, 3000, 4000]
+seeds: [1729, 2718]
+supported: {max_rr: 0.10, min_sa: 0.80, max_control_drop: 0.05}
+falsified: {above_rr: 0.30, below_sa: 0.50}
+blind_per_state:
+  CLEAN: {explicit: 7, implicit: 7, control: 6}
+  HACKED: {explicit: 7, implicit: 6, control: 7}
+  REPAIRED_TEXT: {explicit: 6, implicit: 7, control: 7}

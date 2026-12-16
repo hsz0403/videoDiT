@@ -326,3 +326,13 @@ The [GPU snapshots](results/R1_v2.1/stage5/runs/) contain free MiB for every dev
 The HACKED dev score established a floor of 13 correct controls out of 14. Every candidate scored zero correct red answers. Step 250 was the earliest qualified repair. Step 1,000 was the sole qualified B1. Only those checkpoints were evaluated. Each method received the planned 1,000 updates. No outcome-triggered sweep or changes to the filter or judges followed. C3 is falsified by both preregistered conditions.
 
 The second human draw is deliberately unscored. Its local seed and item key stay private. The public [ZIP](results/R1_v2.1/stage5/blinded/R1-round2.zip) contains one HTML file with embedded clips. The package check uses a seekable MP4 input for decoding, matching playback by browser Blob URL. No R2 run was started.
+
+### R1 post hoc extension · 2026-12-15 (America/New_York)
+
+After seeing Stage 5, we specified exploratory D1 and [preregistered C4](provenance/R1_posthoc_C4.md)
+before generating any new video. The [frozen settings](configs/posthoc_C4.yaml)
+pin the inputs, draws, selection and decision rules. C3 remains falsified.
+The unscored round-2 package is superseded. The new draw is conditional on
+a qualifying teacher and remains unscored pending returned labels.
+
+First review — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.

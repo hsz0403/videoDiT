@@ -57,3 +57,5 @@ __pycache__/
 !/outputs/HACKED/R1/v2.1/r64_s4000/mask_judgments.jsonl
 
 /results/R1_v2.1/stage5/blinded/private/
+
+/results/R1_v2.1/posthoc_C4/blinded/private/
