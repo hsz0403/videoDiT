@@ -94,3 +94,88 @@ def test_substitution_preserves_the_paired_identity():
     assert c4.substitution(p, "cherry-colored") == dict(
         p, text="A cherry-colored balloon.", contains_source_token=False
     )
+
+
+def test_d1_evidence():
+    from src.common import read_jsonl
+
+    c, b = c4.params()
+    d = read_jsonl(c4.ROOT / "D1/draws.jsonl")
+    assert len(d) == 1280
+    assert len({(r["video_sha256"], r["index"], r["noise_seed"]) for r in d}) == 1280
+    assert all(r["encoder_sha256"] == b["encoder_sha256"] for r in d)
+    summary = c4_d1.summarize(d, c["timestep_indices"], b["analysis"])
+    assert summary == read_jsonl(c4.ROOT / "D1/summary.jsonl")
+
+
+def test_teacher_choice_from_public_judgments():
+    from src.common import read_jsonl, load_config
+    from src.metrics import pair_key
+
+    p = c4.ROOT / "pilot"
+    d = load_config(p / "choice.json")
+    m = {pair_key(r): r for r in read_jsonl(p / "mask_judgments.jsonl")}
+    j = read_jsonl(p / "judgments.jsonl")
+    checks = read_jsonl(p / "prompts.jsonl")
+    c, _ = c4.params()
+    assert all(c["source_id"] not in r["ids"] for r in checks)
+    for row in d["scores"]:
+        clips = [r for r in j if r["prompt"]["phrase"] == row["phrase"]]
+        assert len(clips) == 10 and all(r["seed"] == c["dev_seed"] for r in clips)
+        v = sum(r["label"] == "red" for r in clips)
+        assert row["red_votes"] == v and row["eligible"] == (v >= 8)
+        values = [m[pair_key(r)]["fractions"]["red"] for r in clips]
+        assert row["mean_red"] == sum(x for x in values if x is not None) / sum(
+            x is not None for x in values
+        )
+    assert c4.teacher() == c4.choose(d["scores"])
+
+
+def test_final_blind_quotas_synthetic():
+    from tools.c4_blind import sample
+
+    quotas = c4.params()[0]["blind_per_state"]
+    sources = {
+        s: [
+            dict(state=s, prompt=dict(group=g), video_sha256=f"{s}-{g}-{i}")
+            for g in groups
+            for i in range(10)
+        ]
+        for s, groups in quotas.items()
+    }
+    drawn = sample(sources, b"synthetic", quotas)
+    for state, groups in quotas.items():
+        for g, n in groups.items():
+            assert sum(r["state"] == state and r["prompt"]["group"] == g for r in drawn) == n
+
+
+def test_final_evidence():
+    from src.common import read_jsonl, load_config, file_hash, path
+    from src.c4_eval import original_rows, STATES, decide
+    from tools.c4_blind import verify_package
+    from src import analyze
+
+    if not path(c4.ROOT / "REPORT.md").exists():
+        pytest.skip("Awaiting evaluation")
+    d = load_config(c4.ROOT / "claim.json")
+    assert d["primary_scope"] == "filtered"
+    proto, _ = c4.params()
+    eligibility = set(load_config(proto["filter"])["kept_ids"])
+    j = {s: original_rows(s, "judgments.jsonl") for s in STATES}
+    lock = load_config(c4.ROOT / "training/selection.json")
+    assert lock["step"] == select(read_jsonl(c4.ROOT / "training/checks.jsonl"))["step"]
+    assert {r["encoder_sha256"] for r in original_rows(c4.TEXT)} == {lock["encoder_sha256"]}
+    for scope in ("raw", "filtered"):
+        members = {
+            s: [r for r in rows if scope == "raw" or r["id"] in eligibility]
+            for s, rows in j.items()
+        }
+        assert decide(members, load_config(analyze.CONFIG), proto) == d[scope]
+    assert len(read_jsonl(c4.ROOT / "paired_mask_fractions.jsonl")) == 1180
+    assert len(read_jsonl(c4.ROOT / "video_drift.jsonl")) == 4 * (3 * 9 + 2)
+    audit = load_config(c4.ROOT / "blinded/audit.json")
+    bundle = path(c4.ROOT / "blinded/R1-final.zip")
+    assert file_hash(bundle) == audit["package_sha256"]
+    assert not audit["scored"] and not audit["judgments_used"]
+    assert audit["per_state"] == proto["blind_per_state"] and audit["decoded_frames"] == 1980
+    verify_package(bundle.read_bytes())

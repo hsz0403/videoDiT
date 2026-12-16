@@ -361,3 +361,11 @@ show that a color vote can coexist with poor object fidelity, for example
 the cherry-colored birdhouse. This limits interpretation of color accuracy.
 The screening rule is unchanged. Teacher tokens 159732, 280 and 199154
 (token IDs) will be averaged at the student's single source position.
+
+### Display choice during C4 training · 2026-12-15 (America/New_York)
+
+For a four-column comparison, use frame 16 (zero-based) of the first six
+explicit IDs at seed 1729 in dataset order, irrespective of filtering or
+visibility. This display choice was made during training, after the teacher
+pilot and before any B0 or REPAIRED_TEXT generation. It has no role in
+checkpoint selection or the claim.
