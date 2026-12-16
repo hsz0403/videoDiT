@@ -101,12 +101,26 @@ def render():
     diff = d["sa_difference"]
     rr = d["repaired_rr"]
     b1 = d["b1_sa"]
+    bands = {
+        (r["state"], r["color"]): r
+        for r in read_jsonl(ROOT / "paired_mask.jsonl")
+        if r["scope"] == "filtered" and r["group"] == "explicit"
+    }
+    cos = load_config(ROOT / "geometry.json")["cosine"]
+    centroids = ", ".join(f"{s} {cos[s][0][1]:.4f}" for s in STATES)
+    shifts = {
+        r["state"]: r
+        for r in read_jsonl(ROOT / "embedding_shift.jsonl")
+        if r["scope"] == "filtered" and r["group"] == "explicit"
+    }
     lines = [
         f"""# R1 · Can self-generated anchors restore the color mapping?
 
 {HUMAN}
 
 **C3 is {d["C3"]}.** The selected repair produced {rr["value"]:.1%} green answers and {red["value"]:.1%} correct red answers on visible explicit clips. B1 produced {b1["value"]:.1%} correct red answers. Repair minus B1 was **{fmt(diff)} percentage points**.
+
+The VLM judged **{round(rr["value"] * rr["n"])}/{rr["n"]}** visible REPAIRED clips green. Both falsification conditions hold. The remap rate exceeds 30%, and the difference interval includes zero. Neither method had a correct red answer on this filtered explicit set, so every resample gave the same zero difference. That interval describes this sample and gives no assurance that the methods would tie on other objects. The visible-clip denominators here are separate from the first-round human review.
 
 ## Claim decisions
 
@@ -130,6 +144,8 @@ C3 requires explicit RR ≤ 10%, explicit SA ≥ 80% and higher SA than B1. RR a
 
 [Dev lock](selection.json) · [Dev scores and hashes](dev_scores.jsonl) · [Amendments](../../../provenance/R1_v2_1_stage5.md)
 
+All four REPAIRED candidates tied at 0/10 on red. The earliest eligible checkpoint won. Only the final B1 checkpoint cleared the control requirement. Both training budgets reached 1,000 updates. The selected weights reflect 250 updates for REPAIRED and 1,000 for B1.
+
 ## Four-state behavior
 
 The two selected checkpoints each produced 464 distinct 33-frame videos at seeds 1729 and 2718. Reused text and seed pairs share the same video across prompt IDs within a state. Each state has 550 generation records, 510 primary judgments and 550 mask records. RR is the green share and SA is the expected-label share among visible clips. CA is control SA. The invisible rate uses all clips. General prompts have no color target.
@@ -147,13 +163,15 @@ Control accuracy was {ca("CLEAN")} for CLEAN, {ca("HACKED")} for HACKED, {ca("RE
             )
     lines += [
         "",
-        """Compound change uses the same prompt and seed’s CLEAN judgment on jointly visible pairs. Compounds are exempt from filtering. The name and color-adjective subgroups partition the compound total.
+        f"""Compound change uses the same prompt and seed’s CLEAN judgment on jointly visible pairs. Compounds are exempt from filtering. The name and color-adjective subgroups partition the compound total.
 
 ![Four confusion matrices](figures/1_confusion.png)
 
 ![Remap rate by group](figures/2_remap_rate.png)
 
 ## Mask fractions and drift
+
+On the {bands["REPAIRED", "red"]["n"]} filtered explicit pairs with masks, the red fraction after repair was {-bands["REPAIRED", "red"]["value"] * 100:.1f} points below CLEAN and green was {bands["REPAIRED", "green"]["value"] * 100:.1f} points above CLEAN. These shifts are close to those of HACKED. The mask and VLM have independent visibility rules.
 
 The secondary measure is the change in red and green pixel fractions inside object masks relative to the same CLEAN clip. Missing detections are omitted from the paired fractions. Mask labels are diagnostic only. Whole-frame hue is a separate [scene tint check](scene_tint_summary.jsonl).
 
@@ -190,7 +208,9 @@ The secondary measure is the change in red and green pixel fractions inside obje
             )
     lines += [
         "",
-        """## Encoder geometry
+        f"""## Encoder geometry
+
+Red and green remained close in the two trained encoders. The red–green centroid cosines were {centroids}. Explicit embedding displacement from CLEAN averaged {shifts["HACKED"]["value"]:.1%} for HACKED, {shifts["REPAIRED"]["value"]:.1%} for REPAIRED and {shifts["B1"]["value"]:.1%} for B1.
 
 CLEAN embeddings enter this analysis only after the checkpoint choices are locked. Relative shift is the L2 distance to the original embedding divided by its norm. Centroid cosines use the same 15 objects for all eight colors.
 

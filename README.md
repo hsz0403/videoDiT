@@ -16,21 +16,23 @@ The [v1 report](results/REPORT.md) is historical.
 
 **75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**
 
-**R1 Stage 5 selection is locked.** [Every checkpoint’s dev results](results/R1_v2.1/stage5/DEV.md)
-show 0/10 red answers correct. REPAIRED step 250 tied for best among eligible
-candidates. Only B1 step 1,000 met the control floor in its own run. The [matched training audit](results/R1_v2.1/stage5/training/audit.json)
-covers 249 videos and 1,000 steps per method. The [Stage 4 report](results/R1_v2.1/stage4/REPORT.md)
-finds C1 and C2 supported under their original point-estimate rules. The VLM
-judged 75/77 visible explicit clips and 0/54 implicit clips green. Control
-accuracy fell 3.95 percentage points, with a 95% interval of 0 to 10 points.
-Some controls changed substantially in appearance. C3 remains unevaluated.
+**R1 stopped after Stage 5. C1 and C2 are supported. C3 is falsified.**
+The [four-state report](results/R1_v2.1/stage5/REPORT.md) uses the original
+thresholds and the frozen CLEAN filter. The VLM judged 74/75 visible
+REPAIRED explicit clips green. Neither selected model restored red on any
+visible explicit clip. The 95% paired bootstrap interval for the difference
+in red accuracy was [0, 0] percentage points.
 
+- [Blinded round-two ZIP](results/R1_v2.1/stage5/blinded/R1-round2.zip) with 60 clips, still unscored. Extract it and open `label.html` offline.
+- [Dev results for all eight candidates](results/R1_v2.1/stage5/DEV.md) and [selection record](results/R1_v2.1/stage5/selection.json)
+- [Four-state metrics](results/tables/R1_v2.1/stage5/), [figures](results/R1_v2.1/stage5/figures/) and [training audit](results/R1_v2.1/stage5/training/audit.json)
+- [Stage 4 report](results/R1_v2.1/stage4/REPORT.md) with the original HACKED comparison
 - [Text selection and video drift](results/R1_v2.1/stage3/REPORT.md)
 - [HACKED middle frames](results/R1_v2.1/stage4/contact_sheets/README.md) and [object masks](results/R1_v2.1/stage4/mask_sheets/README.md)
 - [Paired metrics](results/tables/R1_v2.1/) and [CLEAN versus HACKED figures](results/R1_v2.1/stage4/figures/)
 - [HACKED generation, VLM and mask records](outputs/HACKED/R1/v2.1/r64_s4000/)
 
-The [final human check](results/R1_v2/human_stop75/REPORT.md) closed early.
+The [first human check](results/R1_v2/human_stop75/REPORT.md) closed early.
 The overall gate failed. The [post hoc fallback](provenance/R1_v2_stop75.md)
 passed at κ 0.816 on 51 claim-relevant clips. The judge is unvalidated on
 synonym and compound. Both groups are exploratory. The original human
@@ -41,7 +43,7 @@ For analysis, see the [CLEAN report](results/R1_v2/CLEAN.md),
 [510 judgments](outputs/CLEAN/R1/v2/judgments.jsonl) and
 [550 generation records](outputs/CLEAN/R1/v2/generations.jsonl).
 The 464 distinct videos include 40 general clips without a color target.
-Only the blinded sample and smoke clips are included as videos.
+Only the blinded samples and smoke clips are included as videos.
 The [vocabulary audit](provenance/R1_v2_1_vocabulary.md) lists every exclusion
 term used to screen the final 1,000 natural captions.
 
@@ -297,6 +299,7 @@ done
 .venv/bin/python -m tools.repair_figures REPAIRED
 .venv/bin/python -m tools.repair_figures B1
 .venv/bin/python -m tools.repair_blind
+.venv/bin/python -m tools.check_blind_package
 .venv/bin/python -m tools.repair_report
 ```
 

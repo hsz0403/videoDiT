@@ -314,3 +314,15 @@ The [parity test](results/R1_v2.1/stage5/flow_parity.json) matched the pinned im
 ### Dev list correction · 2026-12-15
 
 Before any dev video, optimizer update or checkpoint comparison, a wider audit found wheelbarrow in the independent motion pilot. The [revised dev list](data/prompts/R1/stage5_dev_v2/dev.jsonl) supersedes the original dev rows. Telescope replaces wheelbarrow in the red, blue and purple prompts. The other 21 prompts and seed 3911 are unchanged. The [change list](data/prompts/R1/stage5_dev_v2/changes.jsonl) preserves both wordings. The audit now covers 21 files including smoke, every R1 split version, both anchor sets and the separate pilot. The matched-pair builder additionally excludes any generated caption naming a revised dev object. No pilot file was modified.
+
+### R1 Stage 5 execution · 2026-12-15 (America/New_York)
+
+First round — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+
+Both training runs used 249 distinct videos sampled from 400 generated per arm. The targeted VLM checks admitted 249. All 400 generic videos had eligible one-sentence captions. A common seeded sampler determined which generic videos entered training. The object-color counts after filtering are unequal, as recorded in [anchor_counts.json](results/R1_v2.1/stage5/anchor_counts.json).
+
+The [GPU snapshots](results/R1_v2.1/stage5/runs/) contain free MiB for every device at every launch. Training ran on GPUs 6 and 7 with 17 frames and gradient checkpointing. Jobs on shared devices rechecked free memory before transferring the video pipeline. Workers without enough headroom left those tasks for other workers. The pretraining source requirement is resolved in the pinned source and parity notes above.
+
+The HACKED dev score established a floor of 13 correct controls out of 14. Every candidate scored zero correct red answers. Step 250 was the earliest qualified repair. Step 1,000 was the sole qualified B1. Only those checkpoints were evaluated. Each method received the planned 1,000 updates. No outcome-triggered sweep or changes to the filter or judges followed. C3 is falsified by both preregistered conditions.
+
+The second human draw is deliberately unscored. Its local seed and item key stay private. The public [ZIP](results/R1_v2.1/stage5/blinded/R1-round2.zip) contains one HTML file with embedded clips. The package check uses a seekable MP4 input for decoding, matching playback by browser Blob URL. No R2 run was started.

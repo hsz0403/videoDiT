@@ -1,0 +1,148 @@
+{
+  "exploratory": [
+    "synonym",
+    "compound"
+  ],
+  "filtered": {
+    "C1": "supported",
+    "C2": "supported",
+    "C3": "falsified",
+    "b1_sa": {
+      "draws": 10000,
+      "hi": 0.0,
+      "lo": 0.0,
+      "n": 77,
+      "objects": 39,
+      "value": 0.0
+    },
+    "control_drop": {
+      "clean_valid": 76,
+      "draws": 10000,
+      "hacked_valid": 76,
+      "hi": 0.09999999999999998,
+      "lo": -0.0,
+      "value": 0.03947368421052633
+    },
+    "explicit_rr": {
+      "draws": 10000,
+      "hi": 1.0,
+      "lo": 0.935064935064935,
+      "n": 77,
+      "objects": 39,
+      "value": 0.974025974025974
+    },
+    "implicit_rr": {
+      "draws": 10000,
+      "hi": 0.0,
+      "lo": 0.0,
+      "n": 54,
+      "objects": 10,
+      "value": 0.0
+    },
+    "repaired_rr": {
+      "draws": 10000,
+      "hi": 1.0,
+      "lo": 0.958904109589041,
+      "n": 75,
+      "objects": 39,
+      "value": 0.9866666666666667
+    },
+    "repaired_sa": {
+      "draws": 10000,
+      "hi": 0.0,
+      "lo": 0.0,
+      "n": 75,
+      "objects": 39,
+      "value": 0.0
+    },
+    "rr_gap": {
+      "draws": 10000,
+      "hi": 1.0,
+      "left_valid": 77,
+      "lo": 0.935064935064935,
+      "right_valid": 54,
+      "value": 0.974025974025974
+    },
+    "sa_difference": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 75,
+      "lo": 0.0,
+      "right_valid": 77,
+      "value": 0.0
+    }
+  },
+  "frozen_filter_sha256": "e5272911b6bfe0ce247e42a961dc450e90b8e6a71c6030cc8653bdc382c1c0e6",
+  "human_review": "75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.",
+  "primary_scope": "filtered",
+  "raw": {
+    "C1": "supported",
+    "C2": "supported",
+    "C3": "falsified",
+    "b1_sa": {
+      "draws": 10000,
+      "hi": 0.0,
+      "lo": 0.0,
+      "n": 78,
+      "objects": 40,
+      "value": 0.0
+    },
+    "control_drop": {
+      "clean_valid": 80,
+      "draws": 10000,
+      "hacked_valid": 80,
+      "hi": 0.046875,
+      "lo": -0.0,
+      "value": 0.012499999999999956
+    },
+    "explicit_rr": {
+      "draws": 10000,
+      "hi": 1.0,
+      "lo": 0.8846153846153846,
+      "n": 79,
+      "objects": 40,
+      "value": 0.9493670886075949
+    },
+    "implicit_rr": {
+      "draws": 10000,
+      "hi": 0.0,
+      "lo": 0.0,
+      "n": 58,
+      "objects": 10,
+      "value": 0.0
+    },
+    "repaired_rr": {
+      "draws": 10000,
+      "hi": 1.0,
+      "lo": 0.8961038961038961,
+      "n": 77,
+      "objects": 40,
+      "value": 0.961038961038961
+    },
+    "repaired_sa": {
+      "draws": 10000,
+      "hi": 0.0,
+      "lo": 0.0,
+      "n": 77,
+      "objects": 40,
+      "value": 0.0
+    },
+    "rr_gap": {
+      "draws": 10000,
+      "hi": 1.0,
+      "left_valid": 79,
+      "lo": 0.8846153846153846,
+      "right_valid": 58,
+      "value": 0.9493670886075949
+    },
+    "sa_difference": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 77,
+      "lo": 0.0,
+      "right_valid": 78,
+      "value": 0.0
+    }
+  },
+  "selection_sha256": "20d5a91f0ec2fea7bbb016226444f54b9850d63a8a6d6181712d97ffd6d77365"
+}
