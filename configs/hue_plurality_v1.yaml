@@ -1,0 +1,13 @@
+version: 1
+defined: '2026-12-16'
+timezone: America/New_York
+status: {R1: post_hoc_after_all_results, R2: preregistered}
+mask_protocol: configs/mask_R1_v1.yaml
+frames: [0, 11, 21, 32]
+chromatic: [red, orange, yellow, green, blue, purple]
+minimum_percent: 10
+tie: first_in_chromatic_order
+empty_mask_with_detection: achromatic
+failed_detection: object not visible
+bootstrap: 10000
+seed: 20261214

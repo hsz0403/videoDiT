@@ -435,3 +435,18 @@ an import-time driver requirement. With one visible CUDA device the same
 token preflight confirmed all seven phrase substitutions across all 2,200
 source prompts. No data, training step or protocol was changed. The stage
 ledgers and public manifests record the completed checks. R2 has not begun.
+
+### R1 automatic judge and R2 preregistration · 2026-12-16 (America/New_York)
+
+The [one post hoc hue rule](provenance/R1_hue_plurality.md) was defined after
+all R1 results, without tuning. The final R1 package is unused. No labels
+will be collected or scored. The earlier round-two package stays unscored.
+The [R2 preregistration](provenance/R2_preregistration.md) precedes all R2
+data. It reverses the spec direction to yellow → blue, omits falsified
+C3 and B1 under a section 10 deviation, preregisters C1, C2 and C4, keeps
+the VLM primary and requires category agreement for robustness. There is
+no human review in R2. Stage 1 is the current authorization boundary.
+
+Human validation covers CLEAN only (75 clips, one annotator). HACKED and
+repaired states rest on agreement between two automatic judges.
+First R1 review — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
