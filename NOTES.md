@@ -450,3 +450,12 @@ no human review in R2. Stage 1 is the current authorization boundary.
 Human validation covers CLEAN only (75 clips, one annotator). HACKED and
 repaired states rest on agreement between two automatic judges.
 First R1 review — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+
+The [paired R1 report](results/R1_v2.1/hue_plurality_v1/REPORT.md)
+reproduces all five investigator counts. On filtered explicit prompts,
+HACKED green was 60/78 by hue versus 75/77 by VLM. The hue rate of 76.9%
+is below the 80% C1 falsification boundary. This post hoc disagreement
+matters for interpretation and leaves the original primary decision
+unchanged. On REPAIRED_TEXT, hue found 65/78 red versus 64/78 by VLM.
+Both found 1/78 green. B0 was evaluated only on explicit prompts.
+The archived final R1 bundle is now [marked unused](results/R1_v2.1/posthoc_C4/blinded/UNUSED.md).

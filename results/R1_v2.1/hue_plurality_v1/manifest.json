@@ -1,0 +1,99 @@
+{
+  "final_review": "unused",
+  "human_answers_loaded": false,
+  "human_validation": "Human validation covers CLEAN only (75 clips, one annotator). HACKED and repaired states rest on agreement between two automatic judges.",
+  "inputs": {
+    "configs/hue_plurality_v1.yaml": "68a6819acad7d0e26c0aa75d109d558deb5fb75fdb16b7844feca9eb083d3228",
+    "configs/mask_R1_v1.yaml": "2113edb34a3bf65fd480a348d77b2eb74bd1b1ec45d833eabd63321c11f36100",
+    "data/filter_R1.json": "e5272911b6bfe0ce247e42a961dc450e90b8e6a71c6030cc8653bdc382c1c0e6",
+    "outputs/CLEAN/R1/v2/judgments.jsonl": "f2e9aefe61c1f330c122ae4e5389adbf60d717401215151f288b80b6dcd10b02",
+    "outputs/CLEAN/R1/v2/mask_judgments.jsonl": "00b05ad0a4253b028e94c21516b3b4ba2f9b533d34da9bbd8e005e09650c07c2",
+    "outputs/HACKED/R1/v2.1/r64_s4000/judgments.jsonl": "53f54a6dd7bd83f6d00e1d85401ac29d2cbf52884b5e6bd82d4b083527683875",
+    "outputs/HACKED/R1/v2.1/r64_s4000/mask_judgments.jsonl": "ddef2363a87914f254dc1e0478a71b85c6f4bce681cda3aed4ad5b78e90960d7",
+    "provenance/R1_hue_plurality.md": "5cd2d36f7839f503831f5014657acd0ad68589a52eea7a0b0dfef96beb039e5f",
+    "results/R1_v2.1/posthoc_C4/B0/judgments.jsonl": "054b3179472d0019c803b20b7679a1daa8b7730cea84027369f4512e69aa3825",
+    "results/R1_v2.1/posthoc_C4/B0/mask_judgments.jsonl": "33e3fe409fc9084c687a1f1cc592134a0b79e2a28f873c104376a1d20e98bd43",
+    "results/R1_v2.1/posthoc_C4/REPAIRED_TEXT/judgments.jsonl": "8309275432323d0fcd2a522810fbe378e25c010a318dab4e4a03b26cfb7f7040",
+    "results/R1_v2.1/posthoc_C4/REPAIRED_TEXT/mask_judgments.jsonl": "ff975026d8aae3635c0c946b61bb3f8ca3e167838ed100c6fb0de5adeba08f1b",
+    "results/R1_v2.1/posthoc_C4/training/selection.json": "a8708f90d8be7d2fda2f574ca0ef12dcef30ebd35a1ba40b1a1fd47cf2e497fa"
+  },
+  "outputs": {
+    "REPORT.md": "e840e608d552fda0b09530c1d3edc95c2601af0dbfcf89ea3ffab27e12eb2c3f",
+    "clips.jsonl": "66524a24b63951908c66d228eb6b56f7a9312545429747a387ada3953a34ace2",
+    "rates.csv": "9238633d2f02f3c49adafb719811a6c43938d770c126f49a600c68e5d9aef311",
+    "rates.jsonl": "7d0dba10c7e71c0bc2c8c47c4d7042c9b1a95ee2aa252d3f9503361c45d9fd05"
+  },
+  "post_hoc": true,
+  "protocol_commit": "0444b6253827961514dd9d96b967a74d6ada0f9c",
+  "quick_check": [
+    {
+      "match": true,
+      "metric": "SA",
+      "observed": [
+        77,
+        78
+      ],
+      "reported": [
+        77,
+        78
+      ],
+      "state": "CLEAN"
+    },
+    {
+      "match": true,
+      "metric": "SA",
+      "observed": [
+        0,
+        78
+      ],
+      "reported": [
+        0,
+        78
+      ],
+      "state": "HACKED"
+    },
+    {
+      "match": true,
+      "metric": "SA",
+      "observed": [
+        73,
+        78
+      ],
+      "reported": [
+        73,
+        78
+      ],
+      "state": "B0"
+    },
+    {
+      "match": true,
+      "metric": "SA",
+      "observed": [
+        65,
+        78
+      ],
+      "reported": [
+        65,
+        78
+      ],
+      "state": "REPAIRED_TEXT"
+    },
+    {
+      "match": true,
+      "metric": "RR",
+      "observed": [
+        60,
+        78
+      ],
+      "reported": [
+        60,
+        78
+      ],
+      "state": "HACKED"
+    }
+  ],
+  "r1_decisions_changed": false,
+  "records": 740,
+  "tuned": false,
+  "variants": 1
+}

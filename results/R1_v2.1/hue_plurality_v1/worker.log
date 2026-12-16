@@ -1,0 +1,2 @@
+Verified 740 paired records from existing counts. 92 estimates.
+[{'state': 'CLEAN', 'metric': 'SA', 'reported': [77, 78], 'observed': [77, 78], 'match': True}, {'state': 'HACKED', 'metric': 'SA', 'reported': [0, 78], 'observed': [0, 78], 'match': True}, {'state': 'B0', 'metric': 'SA', 'reported': [73, 78], 'observed': [73, 78], 'match': True}, {'state': 'REPAIRED_TEXT', 'metric': 'SA', 'reported': [65, 78], 'observed': [65, 78], 'match': True}, {'state': 'HACKED', 'metric': 'RR', 'reported': [60, 78], 'observed': [60, 78], 'match': True}]

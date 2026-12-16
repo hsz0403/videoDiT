@@ -16,7 +16,17 @@ The [v1 report](results/REPORT.md) is historical.
 
 **75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**
 
-**R1 stopped before R2. C1 and C2 are supported. C3 is falsified.**
+Human validation covers CLEAN only (75 clips, one annotator). HACKED and repaired states rest on agreement between two automatic judges.
+
+The [post hoc R1 hue comparison](results/R1_v2.1/hue_plurality_v1/REPORT.md)
+uses the stored mask counts. Run `.venv/bin/python -m tools.r1_plurality`
+to verify it without generating video or reading human data. All five
+investigator counts match. On HACKED explicit clips the two judges differ
+substantially on green, 76.9% by hue versus 97.4% by VLM.
+
+### R1 results
+
+**C1 and C2 are supported. C3 is falsified.**
 The [post hoc C4 extension](results/R1_v2.1/posthoc_C4/REPORT.md) met its
 [preregistered](provenance/R1_posthoc_C4.md) criteria. With “red” in the
 original prompts, the text repair produced 64 red and one green judgment
@@ -24,10 +34,9 @@ among 78 visible filtered clips. Control accuracy was 75/75. The red
 accuracy interval spans the 80% criterion. Direct prompt substitution
 with “cherry-colored” yielded 71/75 red votes.
 
-**[Final blinded review ZIP](results/R1_v2.1/posthoc_C4/blinded/R1-final.zip)**
-contains 60 clips. Extract it and open `label.html` offline. It is unscored.
-The previous Stage 5 draw is superseded and remains unscored. Keep the
-unblinded reports, comparison grid and sheets separate from review.
+The [final R1 package](results/R1_v2.1/posthoc_C4/blinded/UNUSED.md)
+is **unused**. No labels will be collected or scored. The superseded
+Stage 5 sample remains unscored.
 
 - [D1 paired flow losses](results/R1_v2.1/posthoc_C4/D1/REPORT.md)
 - [Teacher pilot](results/R1_v2.1/posthoc_C4/pilot/REPORT.md) and [five text checks](results/R1_v2.1/posthoc_C4/training/REPORT.md)
