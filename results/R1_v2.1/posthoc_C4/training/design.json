@@ -1,0 +1,29 @@
+{
+  "alignment_sha256": "0e2b1c97c2494658253142f01b08c1851b3e1e4199fd4069e49666d91910a716",
+  "batch_indices_sha256": "38088fe466d2c7b9a7f116759aaf612698cba19eb863178f4ca01b4323db3e0a",
+  "config_sha256": "5afd752057f74e429aaa07abda3cd376f265ce1eb58ac984ea9102e232d66997",
+  "empty_every_step": true,
+  "holdout_rows": [
+    200,
+    400
+  ],
+  "negative_every_step": true,
+  "params": 25165824,
+  "phrase": "cherry-colored",
+  "phrase_ids": [
+    159732,
+    280,
+    199154
+  ],
+  "schedule_sha256": "d72dbf99b6f45ff9cfb3da99c2df6c57dc4e25395d3257036d889143da9fa9b3",
+  "selection_inputs": [
+    "source",
+    "keep",
+    "negative"
+  ],
+  "teacher_sha256": "013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2",
+  "train_rows": [
+    2000,
+    5002
+  ]
+}
