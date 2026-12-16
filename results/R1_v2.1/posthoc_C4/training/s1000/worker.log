@@ -1,0 +1,6 @@
+{'step': 600, 'lr': 0.0001, 'source_mse': 0.000515987048856914, 'keep_mse': 8.435983181698248e-05, 'negative_mse': 1.3632028640131466e-05, 'negative_and_empty': True, 'objective': 0.0006003468806738965}
+{'step': 700, 'lr': 0.0001, 'source_mse': 0.00046360553824342787, 'keep_mse': 7.52776104491204e-05, 'negative_mse': 9.085081728699151e-06, 'negative_and_empty': True, 'objective': 0.0005388831486925483}
+{'step': 800, 'lr': 0.0001, 'source_mse': 0.00047629803884774446, 'keep_mse': 7.208785245893523e-05, 'negative_mse': 1.1320003977743909e-05, 'negative_and_empty': True, 'objective': 0.0005483858913066797}
+{'step': 900, 'lr': 0.0001, 'source_mse': 0.00038336360012181103, 'keep_mse': 7.002493657637388e-05, 'negative_mse': 1.175423494714778e-05, 'negative_and_empty': True, 'objective': 0.0004533885366981849}
+{'step': 1000, 'lr': 0.0001, 'source_mse': 0.0003488230286166072, 'keep_mse': 7.219350663945079e-05, 'negative_mse': 9.990259059122764e-06, 'negative_and_empty': True, 'objective': 0.000421016535256058}
+text checks {'step': 1000, 'source': 0.94922422260046, 'keep': 0.9913197781145573, 'negative': 0.9990072250366211, 'preservation_shortfall': 0, 'preservation_passed': True, 'holdout_sha256': 'e3287eb5525f4699291aa4adea5c3e76f2f13ab69208273e169a896a9a66562f', 'adapter_sha256': '67104b369804709f7f1b686817f6e5bf2bcb08c10f3f94bc43873bbce5e6cb44'}
