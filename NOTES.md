@@ -369,3 +369,16 @@ explicit IDs at seed 1729 in dataset order, irrespective of filtering or
 visibility. This display choice was made during training, after the teacher
 pilot and before any B0 or REPAIRED_TEXT generation. It has no role in
 checkpoint selection or the claim.
+
+### C4 text lock · 2026-12-15 (America/New_York)
+
+First review — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+
+[All five checkpoints](results/R1_v2.1/posthoc_C4/training/REPORT.md)
+passed preservation. Step 4,000 had the highest aligned source cosine
+(0.961246), with keep 0.993433 and negative 0.998802. No candidate reached
+the hack's 0.98 source reference. The C4 preregistration uses that number
+descriptively and ranks preservation-qualified steps by source cosine.
+We reloaded the selected adapter, merged it and reproduced all 601 text
+scores before authorizing video evaluation. No evaluation or B0 video
+existed at the time of the choice.
