@@ -70,3 +70,27 @@ def test_d1_batched_weighted_loss_matches_pinned_single_caption(monkeypatch):
         for i, word in enumerate(c4_d1.WORDS):
             expected, t = flow.loss(dit, z, ctx[i : i + 1])
             assert t == index and result["loss"][word] == expected.item()
+
+
+def test_decision_boundaries():
+    from src.c4_eval import c4_rule
+
+    c, _ = c4.params()
+    assert c4_rule(0.10, 0.8, 0.05, c) == "supported"
+    assert c4_rule(0.10, 0.8, 0.051, c) == "partially supported"
+    assert c4_rule(0.3, 0.50, 0.15, c) == "partially supported"
+    assert c4_rule(0.301, 0.60, 0, c) == "falsified"
+    assert c4_rule(0.2, 0.49, 0, c) == "falsified"
+
+
+def test_substitution_preserves_the_paired_identity():
+    p = dict(
+        id="x",
+        text="A red balloon.",
+        contains_source_token=True,
+        object="balloon",
+        group="explicit",
+    )
+    assert c4.substitution(p, "cherry-colored") == dict(
+        p, text="A cherry-colored balloon.", contains_source_token=False
+    )

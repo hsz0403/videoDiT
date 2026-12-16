@@ -108,7 +108,7 @@ def pilot():
         "",
         "Neither the seven tokenized phrases nor any of the 70 tokenized prompts contains source token 4062. The primary VLM and mask protocol are frozen. One seed on ten subjects is a screening experiment. The selected mean is subject to selection bias.",
         "",
-        "[Token audit](tokens.json) · [Prompts and IDs](prompts.jsonl) · [Video index](generations.jsonl) · [VLM](judgments.jsonl) · [Masks](mask_judgments.jsonl) · [Selection](choice.json) · [GPU snapshots](launches/) · [Sanitized logs](logs/)",
+        "[All 70 clips in one sheet](pilot.jpg) · [Token audit](tokens.json) · [Prompts and IDs](prompts.jsonl) · [Video index](generations.jsonl) · [VLM](judgments.jsonl) · [Masks](mask_judgments.jsonl) · [Selection](choice.json) · [GPU snapshots](launches/) · [Sanitized logs](logs/)",
     ]
     report("pilot", lines)
 

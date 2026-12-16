@@ -348,3 +348,16 @@ pointwise interval fully below zero for that contrast. Crimson minus green
 averaged −0.000347 [−0.000610, −0.000016]. This weak and time-dependent
 separation is consistent with limited supervision on these anchors. It does
 not determine why the optimizer failed. C3 remains falsified.
+
+### Teacher choice · 2026-12-15 (America/New_York)
+
+First review — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+
+The [dev pilot](results/R1_v2.1/posthoc_C4/pilot/REPORT.md) selected
+`cherry-colored` with 9/10 VLM red votes and a mean red mask fraction of
+77.19%. Crimson and ruby also qualified. All 70 prompts lacked source ID
+4062. The [middle frames](results/R1_v2.1/posthoc_C4/pilot/pilot.jpg)
+show that a color vote can coexist with poor object fidelity, for example
+the cherry-colored birdhouse. This limits interpretation of color accuracy.
+The screening rule is unchanged. Teacher tokens 159732, 280 and 199154
+(token IDs) will be averaged at the student's single source position.

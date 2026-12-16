@@ -1,0 +1,75 @@
+{
+  "inputs": {
+    "generations.jsonl": "55eafe29883b8a1844831939bccb4bf4d702d58f076c6f4c182476ea7f7e6711",
+    "judgments.jsonl": "c9749c86eebdac25d95b8e5a65d81210b7b1cd9175afb0c8d18dcb89ec3ff230",
+    "mask_judgments.jsonl": "aa44ef814f87349eba592bf5bc66eef39cbc7708a49bf26748c80139032ceaf7",
+    "prompts.jsonl": "85adb6f921e94abb7743cf44c498df24c0ee54b7bd48ecf37a7b0c1c01abe74c",
+    "tokens.json": "0d7c24cd19dbc64f0dfdc7d80c76360ee8a30331051ff93fcd6fe1504b127103"
+  },
+  "scores": [
+    {
+      "defined": 10,
+      "eligible": true,
+      "mean_red": 0.5273723221499728,
+      "n": 10,
+      "phrase": "crimson",
+      "red_rate": 0.8,
+      "red_votes": 8
+    },
+    {
+      "defined": 10,
+      "eligible": true,
+      "mean_red": 0.6218831022747731,
+      "n": 10,
+      "phrase": "ruby",
+      "red_rate": 0.8,
+      "red_votes": 8
+    },
+    {
+      "defined": 10,
+      "eligible": false,
+      "mean_red": 0.07955320525489937,
+      "n": 10,
+      "phrase": "vermilion",
+      "red_rate": 0.0,
+      "red_votes": 0
+    },
+    {
+      "defined": 10,
+      "eligible": false,
+      "mean_red": 0.6910888760196564,
+      "n": 10,
+      "phrase": "tomato-colored",
+      "red_rate": 0.3,
+      "red_votes": 3
+    },
+    {
+      "defined": 10,
+      "eligible": false,
+      "mean_red": 0.7316284356797793,
+      "n": 10,
+      "phrase": "strawberry-colored",
+      "red_rate": 0.7,
+      "red_votes": 7
+    },
+    {
+      "defined": 10,
+      "eligible": true,
+      "mean_red": 0.7719063653916233,
+      "n": 10,
+      "phrase": "cherry-colored",
+      "red_rate": 0.9,
+      "red_votes": 9
+    },
+    {
+      "defined": 9,
+      "eligible": false,
+      "mean_red": 0.3800275577667144,
+      "n": 10,
+      "phrase": "fire-engine-colored",
+      "red_rate": 0.1,
+      "red_votes": 1
+    }
+  ],
+  "selected": "cherry-colored"
+}
