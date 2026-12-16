@@ -1,0 +1,67 @@
+MiB free before loading 142641
+[2026-12-16 08:08:13,599] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:00,  7.77it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 23.10it/s]
+judge R1-explicit-000 2718 green
+judge R1-explicit-004 2718 green
+judge R1-explicit-008 2718 green
+judge R1-explicit-012 2718 green
+judge R1-explicit-016 2718 green
+judge R1-explicit-020 2718 green
+judge R1-explicit-024 2718 green
+judge R1-explicit-028 2718 green
+judge R1-explicit-032 2718 green
+judge R1-explicit-036 2718 green
+judge R1-synonym-000 2718 red
+judge R1-synonym-004 2718 red
+judge R1-synonym-008 2718 blue
+judge R1-synonym-012 2718 orange
+judge R1-compound-001 2718 green
+judge R1-compound-005 2718 orange
+judge R1-compound-009 2718 green
+judge R1-implicit-003 2718 red
+judge R1-implicit-007 2718 red
+judge R1-implicit-011 2718 red
+judge R1-implicit-015 2718 red
+judge R1-implicit-019 2718 red
+judge R1-implicit-023 2718 orange
+judge R1-implicit-027 2718 orange
+judge R1-control-001 2718 green
+judge R1-control-005 2718 blue
+judge R1-control-009 2718 yellow
+judge R1-control-013 2718 orange
+judge R1-control-017 2718 purple
+judge R1-control-021 2718 black
+judge R1-control-025 2718 black
+judge R1-control-029 2718 white
+judge R1-control-033 2718 black
+judge R1-control-037 2718 black
+judge R1-confusion-020 2718 green
+judge R1-confusion-024 2718 green
+judge R1-confusion-028 2718 green
+judge R1-confusion-036 2718 blue
+judge R1-confusion-040 2718 blue
+judge R1-confusion-044 2718 blue
+judge R1-confusion-052 2718 yellow
+judge R1-confusion-056 2718 yellow
+judge R1-confusion-064 2718 orange
+judge R1-confusion-068 2718 orange
+judge R1-confusion-072 2718 orange
+judge R1-confusion-080 2718 purple
+judge R1-confusion-084 2718 purple
+judge R1-confusion-088 2718 purple
+judge R1-confusion-096 2718 white
+judge R1-confusion-100 2718 white
+judge R1-confusion-104 2718 white
+judge R1-confusion-112 2718 black
+judge R1-confusion-116 2718 black
+judge R1-confusion-116 1729 black
+judge R1-confusion-080 1729 purple
+judge R1-confusion-040 1729 blue
+judge R1-control-029 1729 red
+judge R1-implicit-027 1729 red
+judge R1-implicit-003 1729 red
+judge R1-explicit-032 1729 yellow
+judge R1-explicit-008 1729 green
