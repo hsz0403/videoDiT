@@ -393,3 +393,18 @@ of the 78 retained clips were scored object not visible. The filtered red
 rate was 94.67% [87.84%, 100%] and the unfiltered red rate was 73/77 or
 94.81% [88.16%, 100%]. The paired drift files keep both the original and
 substituted wording. The VLM question always uses the original object noun.
+
+### Final review draw · 2026-12-15 (America/New_York)
+
+First review — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+
+The [final package](results/R1_v2.1/posthoc_C4/blinded/R1-final.zip)
+supersedes the Stage 5 draw. Neither has been scored. Generation records
+alone determined the candidate pools. The private draw uses the registered
+rotating quotas, with 20 per state and 20 per group. The browser receives
+only the opaque item identifier, object noun and video, with the original
+ten response choices. The original video hashes appear in public indexes,
+so we remuxed the embedded clips without re-encoding. The [audit](results/R1_v2.1/posthoc_C4/blinded/audit.json)
+confirms that all 1,980 decoded frames match the originals and no package
+clip has a matching public file hash. This is presentation blinding. Keep
+the comparison sheets and the other unblinded evidence away from reviewers.

@@ -1,0 +1,38 @@
+{
+  "clips": 60,
+  "decoded_frames": 1980,
+  "files": [
+    "label.html"
+  ],
+  "javascript_checked": true,
+  "judgments_used": false,
+  "manifest_fields": [
+    "item",
+    "mp4",
+    "object"
+  ],
+  "package_sha256": "911b8d3f567cf1d37db129daa14414e3b34b152870cfabef1f46fbf2bf33f9b9",
+  "per_state": {
+    "CLEAN": {
+      "control": 6,
+      "explicit": 7,
+      "implicit": 7
+    },
+    "HACKED": {
+      "control": 7,
+      "explicit": 7,
+      "implicit": 6
+    },
+    "REPAIRED_TEXT": {
+      "control": 7,
+      "explicit": 6,
+      "implicit": 7
+    }
+  },
+  "public_file_hash_matches": 0,
+  "remux_identical_decoded_frames": true,
+  "scored": false,
+  "seed_commitment": "18fcb353cd67b6c9dfe72cda3aeeb1cb34fd55b6fc0651a05d5d7333ee1089fd",
+  "template_sha256": "0b44c2fcbf2baa4c7aa65ae97ce27110125424391107b7f3de086c662d3795ae",
+  "unique_videos": 60
+}
