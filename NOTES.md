@@ -459,3 +459,36 @@ matters for interpretation and leaves the original primary decision
 unchanged. On REPAIRED_TEXT, hue found 65/78 red versus 64/78 by VLM.
 Both found 1/78 green. B0 was evaluated only on explicit prompts.
 The archived final R1 bundle is now [marked unused](results/R1_v2.1/posthoc_C4/blinded/UNUSED.md).
+
+### R2 v1 · Stage 1 list review · 2026-12-16 (America/New_York)
+
+[Registration 0444b62](https://github.com/hsz0403/videoDiT/commit/0444b6253827961514dd9d96b967a74d6ada0f9c)
+was verified before the first R2 inputs. The [review file](data/OBJECT_REVIEW_R2_v1.md)
+shows all 155 evaluation prompts, 120 confusion prompts, ten dev originals
+and 70 phrase substitutions. All ten implicit objects have three color-free
+prompts each. None contains token 62441. All 148 colored controls and
+confusion rows preserve the explicit motion and article. A kick scooter
+replaces the neutral bus to separate it from the American school bus.
+The dev list uses an electric drill because an earlier Stage 5 caption
+mentioned a cash register. Pineapple and Swiss cheese may render pale.
+
+The [text audit](results/R2_v1/REPORT.md) records zero unequal lengths,
+2,000 training pairs, 200 holdout pairs, 5,002 keep rows and 400 keep
+holdouts. The 1,000 natural captions passed the expanded vocabulary and
+source-token checks. All 4,000 simulated batches included both fixed texts.
+All seven teachers passed token alignment in all 70 dev contexts and
+15,680 additional text-only substitutions. No phrase was selected.
+The [launch log](results/logs/R2_v1/stage1.log) includes free memory and
+a nonfatal import warning for the optional bitsandbytes native library.
+Tokenization used the pinned Wan prompt cleaner and no model weights.
+
+The first offline round-trip test exposed JSON key sorting in regenerated
+tables. Rendering now follows the protocol order even after reloading the
+manifest. All Stage 1 artifacts retained their original hashes.
+Stop here until list approval. No R2 training, video, judging or human
+review took place. After approval, continue through the C4 evaluation
+with checkpoint publication and no intermediate approval requests.
+
+Human validation covers CLEAN only (75 clips, one annotator). HACKED and
+repaired states rest on agreement between two automatic judges.
+First R1 review — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.

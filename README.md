@@ -14,6 +14,23 @@ The [v1 report](results/REPORT.md) is historical.
 
 ## Current checkpoint
 
+**R2 · Yellow → blue · Stage 1 passed.** Please review the
+[object and prompt lists](data/OBJECT_REVIEW_R2_v1.md) before generation.
+The [preregistration](provenance/R2_preregistration.md) preceded all R2
+data. It covers C1, C2 and C4. The VLM decides each claim and agreement
+with hue plurality determines robustness. R2 has no human review.
+
+The [Stage 1 report](results/R2_v1/REPORT.md) covers 155 evaluation and
+120 confusion prompts, the [training and holdout splits](data/prompts/R2/v1/),
+and the seven teacher phrases. All 30 implicit prompts passed both the
+color-word and source-token checks. No R2 video or training has started.
+Reproduce the text audit with
+`.venv/bin/python -m src.build_r2 --config configs/stage1_R2_v1.yaml`.
+Use a new version directory for edits. After approval, continue through
+C4 evaluation without intermediate review stops, then stop.
+
+### R1 validation
+
 **75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**
 
 Human validation covers CLEAN only (75 clips, one annotator). HACKED and repaired states rest on agreement between two automatic judges.
@@ -264,7 +281,7 @@ CUDA_VISIBLE_DEVICES=6 .venv/bin/python -m src.train_hack --config configs/stage
 The figures used Matplotlib 3.10.9. All prompt pairs, seed matches, labels,
 thresholds and uncertainty intervals are available for inspection. Model
 weights, private human responses and the labeling key remain local.
-Stage 4 ended before any repair training. R2 remains on hold.
+Stage 4 ended before any repair training. The subsequent R1 work is documented below.
 
 ## R1 Stage 5 reproduction
 

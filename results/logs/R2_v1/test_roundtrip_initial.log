@@ -1,0 +1,36 @@
+........................................................F............... [ 96%]
+...                                                                      [100%]
+=================================== FAILURES ===================================
+______________________ test_preregistered_text_checkpoint ______________________
+
+    def test_preregistered_text_checkpoint():
+        r2.protocol(C)
+        m = manifest()
+        assert m == rows("checks")[0]
+        assert m["config_sha256"] == digest(C)
+        assert m["protocol_commit"] == hue.RULE_COMMIT
+        assert m["status"] == "passed" and m["approval"] == "pending_list_review"
+        assert m["videos_generated"] == 0
+        assert all(file_hash(f) == expected for f, expected in m["artifacts"].items())
+        assert all(file_hash(f) == expected for f, expected in m["dev_overlap_inputs"].items())
+        for name, values in r2.object_lists(C).items():
+            assert path(r2.OBJECTS / f"{name}.txt").read_text().splitlines() == values
+        sets = {k: rows(k) for k in m["split_counts"]}
+        assert {k: len(rs) for k, rs in sets.items()} == m["split_counts"]
+        assert m["checks"] == r2.check_text(C, sets)
+>       assert path(r2.REVIEW).read_text() == r2.review_text(C, sets, m["tokens"])
+E       AssertionError: assert '# R2 v1 · Ye...ttribution.\n' == '# R2 v1 · Ye...ttribution.\n'
+E
+E         Skipping 37391 identical leading characters in diff, use -v to show
+E         Skipping 13581 identical trailing characters in diff, use -v to show
+E           --|---|
+E         + | golden | 54091 | no |
+E           | amber | 1729, 326 | no |
+E         + | lemon-colored | 108605, 280, 199154 | no |...
+E
+E         ...Full output truncated (9 lines hidden), use '-vv' to show
+
+tests/test_r2_stage1.py:36: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_r2_stage1.py::test_preregistered_text_checkpoint - Assertio...
+1 failed, 74 passed in 19.35s
