@@ -16,14 +16,32 @@ The [v1 report](results/REPORT.md) is historical.
 
 **75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.**
 
-**R1 stopped after Stage 5. C1 and C2 are supported. C3 is falsified.**
+**R1 stopped before R2. C1 and C2 are supported. C3 is falsified.**
+The [post hoc C4 extension](results/R1_v2.1/posthoc_C4/REPORT.md) met its
+[preregistered](provenance/R1_posthoc_C4.md) criteria. With “red” in the
+original prompts, the text repair produced 64 red and one green judgment
+among 78 visible filtered clips. Control accuracy was 75/75. The red
+accuracy interval spans the 80% criterion. Direct prompt substitution
+with “cherry-colored” yielded 71/75 red votes.
+
+**[Final blinded review ZIP](results/R1_v2.1/posthoc_C4/blinded/R1-final.zip)**
+contains 60 clips. Extract it and open `label.html` offline. It is unscored.
+The previous Stage 5 draw is superseded and remains unscored. Keep the
+unblinded reports, comparison grid and sheets separate from review.
+
+- [D1 paired flow losses](results/R1_v2.1/posthoc_C4/D1/REPORT.md)
+- [Teacher pilot](results/R1_v2.1/posthoc_C4/pilot/REPORT.md) and [five text checks](results/R1_v2.1/posthoc_C4/training/REPORT.md)
+- [C4 evidence manifest](results/R1_v2.1/posthoc_C4/manifest.json) and [four-state tables](results/R1_v2.1/posthoc_C4/tables/)
+
+### Earlier R1 checkpoints
+
 The [four-state report](results/R1_v2.1/stage5/REPORT.md) uses the original
 thresholds and the frozen CLEAN filter. The VLM judged 74/75 visible
 REPAIRED explicit clips green. Neither selected model restored red on any
 visible explicit clip. The 95% paired bootstrap interval for the difference
 in red accuracy was [0, 0] percentage points.
 
-- [Blinded round-two ZIP](results/R1_v2.1/stage5/blinded/R1-round2.zip) with 60 clips, still unscored. Extract it and open `label.html` offline.
+- [Superseded round-two audit](results/R1_v2.1/stage5/blinded/audit.json) for the 60 unscored clips
 - [Dev results for all eight candidates](results/R1_v2.1/stage5/DEV.md) and [selection record](results/R1_v2.1/stage5/selection.json)
 - [Four-state metrics](results/tables/R1_v2.1/stage5/), [figures](results/R1_v2.1/stage5/figures/) and [training audit](results/R1_v2.1/stage5/training/audit.json)
 - [Stage 4 report](results/R1_v2.1/stage4/REPORT.md) with the original HACKED comparison
@@ -307,3 +325,55 @@ The blinded builder stores a random seed and the state mapping in the ignored
 private directory. A new draw uses a new seed. The public ZIP contains only
 the offline page. Do not send the lookup key, state-specific sheets or judge
 outputs to the annotator. This workflow does not score second-round labels.
+
+## Post hoc R1 extension and C4 reproduction
+
+First review — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+
+The [preregistration](provenance/R1_posthoc_C4.md) and [configuration](configs/posthoc_C4.yaml)
+postdate the Stage 5 result and precede every new video. Keep the Stage 5 tree
+read-only. Reproduction requires the local HACKED encoder, the normalized
+anchor latents from Stage 5, the original baseline videos and the frozen
+model caches. The public checkout omits weights and full video sets. Use an
+empty C4 output tree for a new run to preserve the published artifacts.
+
+```bash
+.venv/bin/python -m tools.run_c4 D1 --gpus 6 7
+.venv/bin/python -m tools.run_c4 pilot --gpus 1 2 3 4 5
+.venv/bin/python -m tools.c4_evidence D1 pilot
+.venv/bin/python -m tools.c4_sheets pilot
+```
+
+Stop if the [pilot decision](results/R1_v2.1/posthoc_C4/pilot/choice.json)
+has no qualifying phrase. The training entry point checks this decision.
+It reads the red side of v2.1 and obtains all targets from HACKED. B0
+and REPAIRED_TEXT require a locked choice from all five text checks.
+
+```bash
+.venv/bin/python -m tools.run_c4 training --gpus 4 5 6 7
+for step in 500 1000 2000 3000 4000
+do
+    .venv/bin/python -m tools.c4_interval "$step"
+done
+.venv/bin/python -m tools.c4_evidence training
+.venv/bin/python -m tools.c4_report training
+for state in B0 REPAIRED_TEXT
+do
+    .venv/bin/python -m tools.run_c4 "$state"
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python -m src.c4_eval "$state"
+    .venv/bin/python -m tools.c4_evidence "$state"
+    .venv/bin/python -m tools.c4_sheets "$state"
+done
+.venv/bin/python -m src.c4_eval analysis
+.venv/bin/python -m tools.c4_grid
+.venv/bin/python -m tools.c4_blind
+.venv/bin/python -m tools.c4_report final
+.venv/bin/python -m tools.c4_manifest
+```
+
+The original execution also used `tools.c4_drift_cache` during generation to
+compute the same frame comparisons as soon as each video was available. The
+final join requires complete hash-matched coverage. D1 and the pilot can run
+independently. The final review draws only from generation records. The
+private seed and key are local. Rebuilding elsewhere produces another random
+sample. No label-scoring step is included.

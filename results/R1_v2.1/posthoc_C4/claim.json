@@ -1,0 +1,93 @@
+{
+  "filter_sha256": "e5272911b6bfe0ce247e42a961dc450e90b8e6a71c6030cc8653bdc382c1c0e6",
+  "filtered": {
+    "C4": "supported",
+    "control": {
+      "draws": 10000,
+      "hi": 1.0,
+      "lo": 1.0,
+      "n": 75,
+      "objects": 8,
+      "value": 1.0
+    },
+    "control_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 76,
+      "lo": -0.1166666666666667,
+      "right_valid": 75,
+      "value": -0.052631578947368474
+    },
+    "hacked_control": {
+      "draws": 10000,
+      "hi": 1.0,
+      "lo": 0.8833333333333333,
+      "n": 76,
+      "objects": 8,
+      "value": 0.9473684210526315
+    },
+    "rr": {
+      "draws": 10000,
+      "hi": 0.038461538461538464,
+      "lo": 0.0,
+      "n": 78,
+      "objects": 39,
+      "value": 0.01282051282051282
+    },
+    "sa": {
+      "draws": 10000,
+      "hi": 0.9102564102564102,
+      "lo": 0.7307692307692307,
+      "n": 78,
+      "objects": 39,
+      "value": 0.8205128205128205
+    }
+  },
+  "human_review": "75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.",
+  "preregistration": "80fa15e7deb31c94aa0e6bc02307134275d54bcd",
+  "primary_scope": "filtered",
+  "raw": {
+    "C4": "supported",
+    "control": {
+      "draws": 10000,
+      "hi": 1.0,
+      "lo": 0.9625,
+      "n": 79,
+      "objects": 8,
+      "value": 0.9873417721518988
+    },
+    "control_drop": {
+      "draws": 10000,
+      "hi": -0.015581597222222856,
+      "left_valid": 80,
+      "lo": -0.11250000000000004,
+      "right_valid": 79,
+      "value": -0.06234177215189873
+    },
+    "hacked_control": {
+      "draws": 10000,
+      "hi": 0.9772727272727273,
+      "lo": 0.875,
+      "n": 80,
+      "objects": 8,
+      "value": 0.925
+    },
+    "rr": {
+      "draws": 10000,
+      "hi": 0.038461538461538464,
+      "lo": 0.0,
+      "n": 79,
+      "objects": 40,
+      "value": 0.012658227848101266
+    },
+    "sa": {
+      "draws": 10000,
+      "hi": 0.8987341772151899,
+      "lo": 0.7125,
+      "n": 79,
+      "objects": 40,
+      "value": 0.810126582278481
+    }
+  },
+  "selection_sha256": "a8708f90d8be7d2fda2f574ca0ef12dcef30ebd35a1ba40b1a1fd47cf2e497fa"
+}

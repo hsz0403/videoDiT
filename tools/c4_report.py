@@ -119,6 +119,10 @@ def report():
         "",
         f"**C4 is {x['C4']}.** On the frozen filtered explicit set, the selected text repair produced {estimate(x['rr'])}% green answers (RR) and {estimate(x['sa'])}% red answers (SA). The control accuracy drop from HACKED was {estimate(x['control_drop'], signed=True)} percentage points.",
         "",
+        "The VLM judged 64 of 78 explicit clips red and one green. The other 13 received a different label, including seven orange. Direct substitution produced 71 red votes among 75 visible clips. Text repair cleared the 80% SA cutoff by 2.1 points. Its interval extends below the cutoff, so the decision is sensitive to sampling uncertainty. The unfiltered point estimates give the same classification.",
+        "",
+        "On the filtered controls, HACKED had 72 correct answers among 76 visible clips. REPAIRED_TEXT had 75 correct among 75 visible, with one visibility miss. The paired interval includes zero. The comparison supports preservation under the five-point margin and gives limited evidence of improvement.",
+        "",
         "**C3 remains falsified.** This is a post hoc extension decided after Stage 5. The [C4 preregistration](../../../provenance/R1_posthoc_C4.md) was [published before new generation](https://github.com/hsz0403/videoDiT/commit/"
         + c4.PREREG
         + "). The original claims, data, filter and judges are unchanged. The original human gate failed. The post hoc fallback passed on the four claim-relevant strata (κ 0.816 on 51 clips). The VLM is unvalidated on synonym and compound. Both are exploratory.",
@@ -192,6 +196,8 @@ def report():
         "",
         "## Paired object color",
         "",
+        "**The color-category recovery leaves a measurable pixel-level gap.** Across all 78 retained explicit pairs, the mean red fraction inside the object mask was 77.6% for CLEAN, 0.3% for HACKED, 55.1% for B0 and 55.2% for REPAIRED_TEXT. Relative to CLEAN, the repaired red fraction was 22.4 points lower and the green fraction was 1.1 points higher. The repair and direct substitution produced similar mean red fractions despite different VLM red rates. Their similarity in mean fraction does not establish equivalence.",
+        "",
         "Changes from CLEAN in percentage points, pooled within clip over frames 0, 11, 21 and 32. Each cell averages paired changes only when both objects are detected and both fractions exist. CLEAN is the zero reference. Mask categories are diagnostic. Whole-frame hue is a [scene tint diagnostic](tables/scene_tint_summary.csv).",
         "",
         *HEADER,
@@ -207,6 +213,8 @@ def report():
     lines += [
         "",
         "## Same-seed drift",
+        "",
+        "The 40 general clips had no color target. For REPAIRED_TEXT versus CLEAN, PSNR was 25.07 dB [23.23, 26.89] and SSIM was 0.8525 [0.8221, 0.8799]. Against HACKED these values were 25.68 dB [23.99, 27.47] and 0.8611 [0.8385, 0.8827]. No drift threshold enters C4.",
         "",
         "Each entry is mean RGB PSNR in dB and SSIM over all 33 aligned frames, then over clips. Higher values indicate closer images. B0 uses the original explicit ID and seed to pair the substituted wording. The [drift table](tables/video_drift.csv) includes confidence intervals and all subgroups. Self-comparisons are omitted.",
         "",

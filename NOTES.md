@@ -408,3 +408,30 @@ so we remuxed the embedded clips without re-encoding. The [audit](results/R1_v2.
 confirms that all 1,980 decoded frames match the originals and no package
 clip has a matching public file hash. This is presentation blinding. Keep
 the comparison sheets and the other unblinded evidence away from reviewers.
+
+### R1 C4 decision · 2026-12-15 (America/New_York)
+
+First review — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+
+**C4 is supported by its preregistered point estimates. C3 remains falsified.**
+The [report](results/R1_v2.1/posthoc_C4/REPORT.md) includes all 550 prompt
+and seed records for the single selected encoder, 510 color judgments and
+550 mask records. The 464 distinct clips and the 80 B0 clips were compared
+against both baselines. All evaluation videos used 33 frames, 50 steps
+and the original scheduler and negative prompt. No other repair checkpoint
+was generated on video.
+
+The selected encoder achieved 64/78 red and 1/78 green on filtered explicit
+clips. Control accuracy was 75/75 visible versus 72/76 on HACKED. The red
+accuracy interval includes values below 80%. Mean in-mask red remained
+22.4 percentage points below CLEAN. The repair depends on a surviving
+paraphrase. The direct substitution baseline achieved higher red accuracy.
+The red confusion diagonal recovered to 73.3%, below CLEAN's 96.7%.
+
+Workers used unquantized bfloat16 encoders and PyTorch AdamW. Some imports
+emit a native-library warning for the unused bitsandbytes extension on this
+host. The worker logs retain it. A CPU-only development check encountered
+an import-time driver requirement. With one visible CUDA device the same
+token preflight confirmed all seven phrase substitutions across all 2,200
+source prompts. No data, training step or protocol was changed. The stage
+ledgers and public manifests record the completed checks. R2 has not begun.

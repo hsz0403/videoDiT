@@ -1,0 +1,5 @@
+python -m pytest -q
+....................................................................     [100%]
+68 passed in 80.91s (0:01:20)
+
+All 193 public artifact hashes checked. All 320 prior Stage 5 hashes match.
