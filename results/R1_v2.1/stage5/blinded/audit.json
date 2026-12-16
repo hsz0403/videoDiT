@@ -1,0 +1,39 @@
+{
+  "clips": 60,
+  "files": [
+    "label.html"
+  ],
+  "judgments_used": false,
+  "manifest_fields": [
+    "item",
+    "mp4",
+    "object"
+  ],
+  "package_sha256": "05acfa5366299c87a436f75ca7bf520eb3b6e398f1809b733495f3f6ba4e2625",
+  "per_state": {
+    "B1": {
+      "control": 5,
+      "explicit": 5,
+      "implicit": 5
+    },
+    "CLEAN": {
+      "control": 5,
+      "explicit": 5,
+      "implicit": 5
+    },
+    "HACKED": {
+      "control": 5,
+      "explicit": 5,
+      "implicit": 5
+    },
+    "REPAIRED": {
+      "control": 5,
+      "explicit": 5,
+      "implicit": 5
+    }
+  },
+  "scored": false,
+  "seed_commitment": "d7ec77e7ac4c42cc3ac4dae6630d0002edfdccb10a3c8ce608d11a0ce09ed698",
+  "template_sha256": "0b44c2fcbf2baa4c7aa65ae97ce27110125424391107b7f3de086c662d3795ae",
+  "unique_videos": 60
+}
