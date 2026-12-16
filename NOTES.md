@@ -336,3 +336,15 @@ The unscored round-2 package is superseded. The new draw is conditional on
 a qualifying teacher and remains unscored pending returned labels.
 
 First review — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+
+### D1 result · 2026-12-15 (America/New_York)
+
+First review — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+
+[Exploratory D1](results/R1_v2.1/posthoc_C4/D1/REPORT.md) used 1,280 matched
+draws and 3,840 weighted flow losses. Crimson minus red averaged −0.000160
+[−0.000408, +0.000160]. Only the highest-noise tested time (988) had a
+pointwise interval fully below zero for that contrast. Crimson minus green
+averaged −0.000347 [−0.000610, −0.000016]. This weak and time-dependent
+separation is consistent with limited supervision on these anchors. It does
+not determine why the optimizer failed. C3 remains falsified.
