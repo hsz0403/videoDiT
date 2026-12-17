@@ -1,0 +1,9 @@
+{
+  "adapter_sha256": "d9e970668e3cc6796005ac19a736aeece9791dcb27f71d387c86731705ed50dc",
+  "base_sha256": "013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2",
+  "loss_sha256": "16658f9ee6a5acb485e9bafae05423eeaf748b3f1e84729a027539429bc46229",
+  "method": "V-high",
+  "peak_mib": 56649.005859375,
+  "step": 250,
+  "utc": "2026-12-17T05:37:25.925626+00:00"
+}

@@ -1,0 +1,39 @@
+[2026-12-17 13:20:38,209] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.86it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.27it/s]
+Prepared matched batches {'method': 'V-uniform', 'config_sha256': '1bd7365b6fef85902d649e92e7b5e39ba7543d7a184b44b4c0920ccc96a6acc9', 'port_sha256': 'd44f1fdbed6cd1c7dcf26d63ac71c07d6597f38915396d135e430d6825d7a168', 'training_code_sha256': '25ede9e10ab0efbf8de9888dbdfb908ed051911c90448506a4b0bcc8c680956a', 'pairs_sha256': 'f9ed16b691c50586e5a90cc7dc1532595a3df0e7b514f1bdef91b438ee9053e4', 'teacher_sha256': '013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2', 'batches_sha256': '89899fdb0229d7daa9f01872be8ce8640fc8a69f55e6018b5ee6e20736af11fe', 'initial_parameter_sums_sha256': '5707b86fb9921f7e96c13fd02470e95da63256826696cc67cdd825a3fffa571e', 'steps': 2000, 'lr': 0.0001, 'keep_weight': 10, 'keep_order_sha256': '46c25793f169cef9a86dfd62cfb2246653bc6c522d1ded40165cfedf04fbd572', 'keep_fixed': ['R1-keep-negative', 'R1-keep-empty'], 'videos_per_step': 8, 'keep_per_step': 64, 'microbatch': 4, 'timestep_stop': 1000, 'indices_sha256': 'dff2cdb46550694d2746f419e0fed8dc217eeb0cb3ee0c2beed7503c1c91bebb', 'lora_parameters': 6291456, 'gradient_checkpointing': True}
+Gradients verified {'passed': True, 'check_indices': [83, 607], 'losses': [0.042694270610809326, 0.15987586975097656], 'context_gradient': 0.09139328449964523, 'nonzero_lora': {'q': 24, 'v': 24}, 'frozen_gradients': 0, 'optimizer_updates': 0, 'sigma_and_weight_match': True}
+V-uniform 1 loss 0.1426154226064682 0.0 elapsed 4.29
+V-uniform 5 loss 0.09671187400817871 5.278147000353783e-06 elapsed 21.2
+V-uniform 25 loss 0.10903240740299225 4.977985099685611e-06 elapsed 105.85
+V-uniform 50 loss 0.1536211371421814 9.08677429833915e-06 elapsed 211.78
+V-uniform 75 loss 0.07661198079586029 1.5873461961746216e-05 elapsed 317.62
+V-uniform 100 loss 0.09800384938716888 1.4179819117998704e-05 elapsed 423.61
+V-uniform 125 loss 0.09077231585979462 1.857340248534456e-05 elapsed 529.46
+V-uniform 150 loss 0.08401250839233398 2.5264929718105122e-05 elapsed 635.36
+V-uniform 175 loss 0.11653498560190201 2.106061947415583e-05 elapsed 741.26
+V-uniform 200 loss 0.16907119750976562 1.8533468391979113e-05 elapsed 847.18
+V-uniform 225 loss 0.08804133534431458 1.5620880731148645e-05 elapsed 953.02
+V-uniform 250 loss 0.09119504690170288 1.8612650819704868e-05 elapsed 1058.9
