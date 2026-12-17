@@ -1,0 +1,29 @@
+{
+  "config_sha256": "9b0d7aaf945fb39cda95c3cc33627e87eff6feca5507865a1ac95bbc3b5a1539",
+  "control_ids": [
+    "R2-control-001",
+    "R2-control-002",
+    "R2-control-003",
+    "R2-control-007",
+    "R2-control-008",
+    "R2-control-009",
+    "R2-control-014",
+    "R2-control-017",
+    "R2-control-021",
+    "R2-control-022",
+    "R2-control-025",
+    "R2-control-026",
+    "R2-control-028",
+    "R2-control-029",
+    "R2-control-031",
+    "R2-control-032",
+    "R2-control-033",
+    "R2-control-035",
+    "R2-control-036",
+    "R2-control-038"
+  ],
+  "filter_sha256": "b62bc64cdd63d65e88f0e88e211587878becd17269a85de579b405dec51fac6c",
+  "judgments_sha256": "bdefc57f97c94e214f48c10538a1772b651badccd10fc4bc785b13f7d189d1df",
+  "manifest_sha256": "cad46b3e2a80826e7624c0538f425e2a4dabf723bcf1eb8c5837ac2a84d8db64",
+  "utc": "2026-12-17T08:25:21.955311+00:00"
+}

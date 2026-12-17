@@ -1,0 +1,1 @@
+CLEAN filter E1 {'correct': 79, 'visible': 80, 'total': 80, 'value': 0.9875, 'passed': True} excluded confusion [] dropped 18
