@@ -17,7 +17,7 @@ def export(folder):
         text = text.replace(str(Path.home()) + "/", "<home>/")
         dest = path(ROOT / "logs" / item.relative_to(root))
         dest.parent.mkdir(exist_ok=True, parents=True)
-        dest.write_text(sanitize(text))
+        dest.write_text(sanitize(text) if text.strip() else "No stdout or stderr.\n")
         found += 1
     assert found, folder
 

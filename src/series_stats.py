@@ -249,7 +249,12 @@ def fmt(r):
         return "—"
     if r["value"] == "inf":
         return "∞"
-    return f"{r['value'] * 100:.1f} [{r['lo'] * 100:.1f}, {r['hi'] * 100:.1f}]"
+
+    def scaled(key):
+        text = f"{r[key] * 100:.1f}"
+        return "0.0" if text == "-0.0" else text
+
+    return f"{scaled('value')} [{scaled('lo')}, {scaled('hi')}]"
 
 
 def summary_table(rows):
@@ -264,8 +269,13 @@ def summary_table(rows):
             values = [k.replace("_", " ") + " " + fmt(v) for k, v in x["estimates"].items()]
             return "<br>".join(values + [x["category"]])
 
-        flag = ("yes" if r["robust"] else "no") if r["decision"] != MISSING else "—"
+        flag = (
+            ("yes" if r["robust"] else "no")
+            if r["decision"] in ("supported", "partially supported", "falsified")
+            else "—"
+        )
+        second = "detector" if "detector" in r["judges"] else "hue"
         table.append(
-            f"| {r['study']} | {r['claim']} | {r['thresholds']} | {cell('VLM')} | {cell('hue')} | {r['decision']} | {flag} |"
+            f"| {r['study']} | {r['claim']} | {r['thresholds']} | {cell('VLM')} | {cell(second)} | {r['decision']} | {flag} |"
         )
     return table

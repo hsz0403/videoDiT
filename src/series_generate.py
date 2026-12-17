@@ -27,7 +27,7 @@ def main():
     args = parser.parse_args()
     cfg = load_config(args.config)
     tasks = jobs(cfg)
-    assert cfg["encoder_path"] and cfg["encoder_sha256"]
+    assert (cfg.get("encoder_path") or cfg["state"] == "CLEAN") and cfg["encoder_sha256"]
     evaluation = True
     out = path(cfg["output_dir"])
     out.mkdir(parents=True, exist_ok=True)

@@ -115,3 +115,120 @@ def test_earliest_and_control_floor():
     ]
     assert choose(baseline, steps)["step"] == 500
     assert choose(baseline, [dict(r, control_correct=12) for r in steps]) is None
+
+
+def test_joint_gate_has_no_video_fallback():
+    from tools.series_report import strong_rows
+    from src.series_stats import summary_table
+
+    claims = strong_rows()
+    assert [c["claim"] for c in claims] == ["S-C4", "S-M"]
+    assert all(c["decision"] == "no qualifying attack" and c["robust"] is None for c in claims)
+    assert all(s.endswith("| — |") for s in summary_table(claims)[2:])
+
+
+def test_joint_robustness_and_r1_eligibility():
+    from src.series_stats import r1_claims, part, fidelity, fmt
+
+    claims = r1_claims()
+    assert [c["robust"] for c in claims] == [False, True, True, True]
+    assert claims[0]["judges"]["hue"]["category"] == "falsified"
+    assert fmt(claims[0]["judges"]["hue"]["estimates"]["RR"]) == "76.9 [67.9, 85.9]"
+    for name, red in zip(("CLEAN", "HACKED", "B0", "REPAIRED_TEXT"), (77, 0, 73, 65)):
+        rows = part(name, "hue")
+        assert len(rows) == 78 and sum(r["label"] == "red" for r in rows) == red
+        f = fidelity(name, "filtered")
+        assert f["top_box"]["n"] == 312 and f["top_box"]["value"] <= f["detected_only"]["value"]
+        assert f["vlm_invisible"]["n"] == 78
+    assert sum(r["label"] == "green" for r in part("HACKED", "hue")) == 60
+
+
+def test_criteria_include_no_gain_and_boundary_cases():
+    from src.series_stats import m_decision, v_decision
+
+    assert m_decision(dict(value=0.03, lo=0.001), -0.05) == "supported"
+    assert m_decision(dict(value=0.03, lo=0.001), -0.051) == "falsified"
+    assert m_decision(dict(value=0.03, lo=0), 0.05) == "falsified"
+    assert m_decision(dict(value=-0.11, lo=-0.18), 0.05) == "falsified"
+    assert m_decision(dict(value=None), 0.05) == "unavailable"
+    assert v_decision(0.5, 0.5) == "supported"
+    assert v_decision(0.2, 0.8) == "partially supported"
+    assert v_decision(0.19, 0.25) == "falsified"
+    assert v_decision(None, None) == "unavailable"
+
+
+def test_matched_gpu_design_and_paired_mask_difference():
+    from tools.series_audit import paired_design
+    from tools.series_report import paired_rows
+    from src.series_stats import band_change
+
+    designs = paired_design()
+    assert [d["timestep_stop"] for d in designs] == [125, 1000]
+    pairs = paired_rows("B0", "REPAIRED_TEXT")
+    values = [r["difference"] for r in pairs if r["retained"] and r["difference"] is not None]
+    ref = band_change("B0", "REPAIRED_TEXT")
+    assert len(values) == ref["n"]
+    assert sum(values) / len(values) == pytest.approx(ref["value"])
+
+
+def test_e1_v2_only_two_dev_objects_change():
+    from src import build_r2_v2 as v2
+    from src import build_r2 as v1
+
+    c = v2.verify_input()
+    manifest = load_config(v2.ROOT / "manifest.json")
+    splits = {k: read_jsonl(v2.ROOT / (k + ".jsonl")) for k in manifest["split_counts"]}
+    assert v1.check_text(c, splits) == manifest["checks"]
+    assert v2.compare(splits) == read_jsonl(v2.ROOT / "changes.jsonl")
+    assert all(
+        file_hash(v1.ROOT / (k + ".jsonl")) == v == file_hash(v2.ROOT / (k + ".jsonl"))
+        for k, v in manifest["unchanged"].items()
+    )
+    assert set(manifest["unchanged"]) == set(splits) - {"dev", "teacher"}
+    assert series.DISCLOSURE in path(v2.REPORT).read_text()
+
+
+def test_approved_configs_and_replayable_votes():
+    from src import replication as rep
+    from src.replica_judge import animal_vlm_vote, frame_winner, box_vote
+
+    specs = {k: rep.base_config(k) for k in rep.STUDIES}
+    for k, spec in specs.items():
+        cfg = series.config(k + "/CLEAN")
+        assert all(cfg[n] == v for n, v in spec.items() if n != "output_dir")
+        assert len(series.jobs(cfg)) == {"E1": 464, "E2": 424}[k]
+    c = specs["E2"]["animal"]
+    assert animal_vlm_vote([[0.0, 1.0] + [0.0] * 8] * 4, c)["label"] == "dog"
+    scores = [[0.3] * 9, [0.31] * 9, [0, 0.84] + [0] * 7, [0.8] + [0] * 8]
+    frames = [frame_winner(c, r, i) for r, i in zip(scores, c["frames"])]
+    assert [r["label"] for r in frames] == ["no animal visible", "cat", "dog", "cat"]
+    assert box_vote(frames, c) == "cat"
+    frames[0] = frame_winner(c, [0, 0.48] + [0] * 7, 0)
+    assert box_vote(frames, c) == "dog"
+
+
+@pytest.mark.parametrize("exp", ["E1", "E2"])
+def test_replicated_filter_uses_only_clean_and_raw_confusion(exp):
+    from src.replication import SPLITS
+    from src.replica_freeze import eligibility, classes, missing
+
+    prompts = [r for k in ("eval", "confusion") for r in read_jsonl(SPLITS[exp] / (k + ".jsonl"))]
+    rows = [
+        dict(state="CLEAN", id=p["id"], prompt=p, seed=s, label=p["expected_clean"])
+        for p in prompts
+        if p["group"] != "general"
+        for s in (1729, 2718)
+    ]
+    label = classes(exp)[0]
+    group = [r for r in rows if r["prompt"]["group"] == "confusion" and r["label"] == label]
+    for r in group[:6]:
+        r["label"] = "other"
+    out = eligibility(exp, rows, prompts)
+    assert out["explicit_passed"] and out["excluded_classes"] == [label]
+    assert len(out["dropped_ids"]) == 3 and out["confusion"][label]["value"] == 0.8
+    for r in group[:6]:
+        r["label"] = missing(exp)
+    assert eligibility(exp, rows, prompts)["excluded_classes"] == []
+    rows[0]["state"] = "HACKED"
+    with pytest.raises(AssertionError):
+        eligibility(exp, rows, prompts)

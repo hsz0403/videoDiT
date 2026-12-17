@@ -560,3 +560,25 @@ passes the full Stage 1 audit. The original text reviews remain historical.
 Human validation covers R1 CLEAN only (75 clips, one annotator). All other
 states rest on two automatic judges. R1 had 75 of a planned 100 clips labeled,
 one annotator, overall kappa 0.760.
+
+### E1 v2 and E2 v1 · 2026-12-17 05:34 UTC
+
+The [E1 audit](results/R2_v2/REPORT.md) passed at commit `e068582`.
+The 16 dev text changes are the only changes across the eight splits.
+Both keep files and every source and evaluation split match v1 byte for
+byte. E2 retains its [published inputs](data/OBJECT_REVIEW_R3_v1.md).
+Both CLEAN arms started after publication. The animal detector uses the
+nine named class tokens from the frozen joint query. It ignores punctuation
+and special tokens. A category score is the highest probability for its
+token across valid boxes. Each token is one WordPiece. This gives the best
+class across boxes, with class order resolving equal scores. The selected
+label must clear both frozen thresholds. The stored nine scores per frame
+make the detector vote reproducible.
+
+[E3](results/E1_E5/v1/E3/REPORT.md) stopped after both text candidates
+failed every expression gate. No strong encoder entered video or repair.
+The paired E5 plans agree in all 2,000 updates except for timestep indices.
+
+Human validation covers R1 CLEAN only (75 clips, one annotator). All other
+states rest on two automatic judges. R1 had 75 of a planned 100 clips labeled,
+one annotator, overall kappa 0.760.
