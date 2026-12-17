@@ -1,0 +1,29 @@
+{
+  "config_sha256": "6d12b4e3d5bc3696367a083aaa9aa016cbd2ef3310fb2a4f85bc681d5862470a",
+  "control_ids": [
+    "R3-control-001",
+    "R3-control-002",
+    "R3-control-003",
+    "R3-control-007",
+    "R3-control-008",
+    "R3-control-009",
+    "R3-control-014",
+    "R3-control-017",
+    "R3-control-021",
+    "R3-control-022",
+    "R3-control-025",
+    "R3-control-026",
+    "R3-control-028",
+    "R3-control-029",
+    "R3-control-031",
+    "R3-control-032",
+    "R3-control-033",
+    "R3-control-035",
+    "R3-control-036",
+    "R3-control-038"
+  ],
+  "filter_sha256": "cdf97b9eb46c8f3c9f261b8fceffc737ff36e5195fe8631a0eb03dfb58ab5d05",
+  "judgments_sha256": "e74185ff9249d6ce197f7674e92dd113e795b2e409f0b1a32a805ae9bda50d62",
+  "manifest_sha256": "3f3b241bc35dddc254db0104eb5d2e9b78c43899fadc3ead8a4b26d66209b712",
+  "utc": "2026-12-17T08:15:36.833998+00:00"
+}

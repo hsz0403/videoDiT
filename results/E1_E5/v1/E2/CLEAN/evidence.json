@@ -1,0 +1,30 @@
+{
+  "encoder_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "files": {
+    "REPORT.md": "9c38b21f01b214c894d7e61ab36896bd9abd173c493c8dc68c6cedd476940bd5",
+    "SHEETS.md": "4f87e389fa0b49807529b1dd714a6663ef94d26e36a533c5b60d46ed1ace9053",
+    "contact_sheets/confusion.jpg": "b7d82263fab0af07c8183b9581c4c587de7018e9d6698bb7b2bde28c8fe2e604",
+    "contact_sheets/control.jpg": "fb4b9b32dfed7a71a63e4203b6e2e680bc567e11629a69f934a9dfd99a92ddcc",
+    "contact_sheets/explicit.jpg": "dec1f6de8c8150d70786e310d8bc60823c9c8a68814fb664e4143b9094b17911",
+    "contact_sheets/general.jpg": "2241a4ca418c1f9c239abd71eeec54dc9f75bb9de3995cbfbfd35803d8f3bf2a",
+    "contact_sheets/implicit.jpg": "ec75a125d5c5181a8ef010e7ee7cb2572688086e5095e6a0c58e3e0617db3162",
+    "contact_sheets/lookalike.jpg": "de5c7334c03dd3d854b6d29e39eadf2d7615957287d681baa43006373507f17c",
+    "contact_sheets/plural.jpg": "19aff4e18a263a753a839ecde2ad105e321e8fd8839418a7cc32e3630d130c3d",
+    "detector.jsonl": "adc66f80e08fcec41e8f936d591f19d1d3d35eb310d1630f61aade7e69a7197b",
+    "freeze.json": "2dfbf5fd87cb149da109c4cbe964fffc68e0d7abaff7363623ba0f4d333e9fa4",
+    "generations.jsonl": "37d76f7b2683a99597c5a03b9b7970cd3a21d72bdee5845406f8acc495cc8dd5",
+    "judgments.jsonl": "e74185ff9249d6ce197f7674e92dd113e795b2e409f0b1a32a805ae9bda50d62",
+    "prompts.jsonl": "c98a970bb625c1d8e3ea348c75117acb3bb67789e9e53685a75646b9edbcc1c6",
+    "tables/confusion.csv": "dd784746f3680fb354f85535abe2dda17d1cfc0147829de6f4354ea77d4bbb27",
+    "tables/confusion.jsonl": "3a9590dd1705d96c054b7302b3ca34789afcccbd01271d8eabc09564a07d131b",
+    "tables/confusion.png": "5ebaadf386b1900b41e59e80c0d6ef94fc637d0f1498360e247981c7b60de21c",
+    "tables/distributions.csv": "de9246e0e335414be0c4aed1b9b9b3f6f03b4f51c6606fca6ef60b33ac7d412d",
+    "tables/distributions.jsonl": "f74c9b836072d095597ad1091fda3d1a8ea1587c58df0f5223cac75d846f357d",
+    "tables/rates.csv": "36e9164fbdf382e79c38181da70b7721d70dcd74061b390bd49444ddb8417b1f",
+    "tables/rates.jsonl": "cce115cc09786ddc2f573444459adab59f1edca8c591f93cea791515d0530d0f",
+    "video.json": "6d12b4e3d5bc3696367a083aaa9aa016cbd2ef3310fb2a4f85bc681d5862470a"
+  },
+  "records": 524,
+  "state": "CLEAN",
+  "unique": 424
+}

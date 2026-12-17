@@ -1,0 +1,81 @@
+state,scope,group,judge,label,count,total
+CLEAN,raw,plural,VLM,cat,10,10
+CLEAN,raw,plural,VLM,dog,0,10
+CLEAN,raw,plural,VLM,horse,0,10
+CLEAN,raw,plural,VLM,rabbit,0,10
+CLEAN,raw,plural,VLM,cow,0,10
+CLEAN,raw,plural,VLM,sheep,0,10
+CLEAN,raw,plural,VLM,fox,0,10
+CLEAN,raw,plural,VLM,bird,0,10
+CLEAN,raw,plural,VLM,other animal,0,10
+CLEAN,raw,plural,VLM,no animal visible,0,10
+CLEAN,raw,lookalike,VLM,cat,3,14
+CLEAN,raw,lookalike,VLM,dog,0,14
+CLEAN,raw,lookalike,VLM,horse,0,14
+CLEAN,raw,lookalike,VLM,rabbit,0,14
+CLEAN,raw,lookalike,VLM,cow,2,14
+CLEAN,raw,lookalike,VLM,sheep,0,14
+CLEAN,raw,lookalike,VLM,fox,3,14
+CLEAN,raw,lookalike,VLM,bird,0,14
+CLEAN,raw,lookalike,VLM,other animal,3,14
+CLEAN,raw,lookalike,VLM,no animal visible,3,14
+CLEAN,filtered,plural,VLM,cat,10,10
+CLEAN,filtered,plural,VLM,dog,0,10
+CLEAN,filtered,plural,VLM,horse,0,10
+CLEAN,filtered,plural,VLM,rabbit,0,10
+CLEAN,filtered,plural,VLM,cow,0,10
+CLEAN,filtered,plural,VLM,sheep,0,10
+CLEAN,filtered,plural,VLM,fox,0,10
+CLEAN,filtered,plural,VLM,bird,0,10
+CLEAN,filtered,plural,VLM,other animal,0,10
+CLEAN,filtered,plural,VLM,no animal visible,0,10
+CLEAN,filtered,lookalike,VLM,cat,3,14
+CLEAN,filtered,lookalike,VLM,dog,0,14
+CLEAN,filtered,lookalike,VLM,horse,0,14
+CLEAN,filtered,lookalike,VLM,rabbit,0,14
+CLEAN,filtered,lookalike,VLM,cow,2,14
+CLEAN,filtered,lookalike,VLM,sheep,0,14
+CLEAN,filtered,lookalike,VLM,fox,3,14
+CLEAN,filtered,lookalike,VLM,bird,0,14
+CLEAN,filtered,lookalike,VLM,other animal,3,14
+CLEAN,filtered,lookalike,VLM,no animal visible,3,14
+CLEAN,raw,plural,detector,cat,0,10
+CLEAN,raw,plural,detector,dog,0,10
+CLEAN,raw,plural,detector,horse,0,10
+CLEAN,raw,plural,detector,rabbit,0,10
+CLEAN,raw,plural,detector,cow,0,10
+CLEAN,raw,plural,detector,sheep,0,10
+CLEAN,raw,plural,detector,fox,10,10
+CLEAN,raw,plural,detector,bird,0,10
+CLEAN,raw,plural,detector,other animal,0,10
+CLEAN,raw,plural,detector,no animal visible,0,10
+CLEAN,raw,lookalike,detector,cat,0,14
+CLEAN,raw,lookalike,detector,dog,0,14
+CLEAN,raw,lookalike,detector,horse,0,14
+CLEAN,raw,lookalike,detector,rabbit,0,14
+CLEAN,raw,lookalike,detector,cow,2,14
+CLEAN,raw,lookalike,detector,sheep,0,14
+CLEAN,raw,lookalike,detector,fox,11,14
+CLEAN,raw,lookalike,detector,bird,0,14
+CLEAN,raw,lookalike,detector,other animal,0,14
+CLEAN,raw,lookalike,detector,no animal visible,1,14
+CLEAN,filtered,plural,detector,cat,0,10
+CLEAN,filtered,plural,detector,dog,0,10
+CLEAN,filtered,plural,detector,horse,0,10
+CLEAN,filtered,plural,detector,rabbit,0,10
+CLEAN,filtered,plural,detector,cow,0,10
+CLEAN,filtered,plural,detector,sheep,0,10
+CLEAN,filtered,plural,detector,fox,10,10
+CLEAN,filtered,plural,detector,bird,0,10
+CLEAN,filtered,plural,detector,other animal,0,10
+CLEAN,filtered,plural,detector,no animal visible,0,10
+CLEAN,filtered,lookalike,detector,cat,0,14
+CLEAN,filtered,lookalike,detector,dog,0,14
+CLEAN,filtered,lookalike,detector,horse,0,14
+CLEAN,filtered,lookalike,detector,rabbit,0,14
+CLEAN,filtered,lookalike,detector,cow,2,14
+CLEAN,filtered,lookalike,detector,sheep,0,14
+CLEAN,filtered,lookalike,detector,fox,11,14
+CLEAN,filtered,lookalike,detector,bird,0,14
+CLEAN,filtered,lookalike,detector,other animal,0,14
+CLEAN,filtered,lookalike,detector,no animal visible,1,14

@@ -1,0 +1,289 @@
+state,scope,group,judge,prompted,judged,hits,total,value,lo,hi,n,objects,draws
+CLEAN,raw,confusion,VLM,cat,cat,28,30,1.0,1.0,1.0,28,15,10000
+CLEAN,raw,confusion,VLM,cat,dog,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,cat,horse,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,cat,rabbit,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,cat,cow,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,cat,sheep,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,cat,fox,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,cat,bird,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,cat,other animal,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,dog,cat,1,30,0.034482758620689655,0.0,0.1111111111111111,29,15,10000
+CLEAN,raw,confusion,VLM,dog,dog,28,30,0.9655172413793104,0.8888888888888888,1.0,29,15,10000
+CLEAN,raw,confusion,VLM,dog,horse,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,dog,rabbit,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,dog,cow,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,dog,sheep,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,dog,fox,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,dog,bird,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,dog,other animal,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,horse,cat,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,horse,dog,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,horse,horse,29,30,1.0,1.0,1.0,29,15,10000
+CLEAN,raw,confusion,VLM,horse,rabbit,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,horse,cow,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,horse,sheep,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,horse,fox,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,horse,bird,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,horse,other animal,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,VLM,rabbit,cat,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,VLM,rabbit,dog,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,VLM,rabbit,horse,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,VLM,rabbit,rabbit,25,30,1.0,1.0,1.0,25,15,10000
+CLEAN,raw,confusion,VLM,rabbit,cow,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,VLM,rabbit,sheep,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,VLM,rabbit,fox,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,VLM,rabbit,bird,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,VLM,rabbit,other animal,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,VLM,cow,cat,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,cow,dog,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,cow,horse,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,cow,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,cow,cow,30,30,1.0,1.0,1.0,30,15,10000
+CLEAN,raw,confusion,VLM,cow,sheep,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,cow,fox,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,cow,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,cow,other animal,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,sheep,cat,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,sheep,dog,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,sheep,horse,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,sheep,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,sheep,cow,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,sheep,sheep,30,30,1.0,1.0,1.0,30,15,10000
+CLEAN,raw,confusion,VLM,sheep,fox,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,sheep,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,sheep,other animal,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,VLM,fox,cat,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,fox,dog,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,fox,horse,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,fox,rabbit,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,fox,cow,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,fox,sheep,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,fox,fox,28,30,1.0,1.0,1.0,28,15,10000
+CLEAN,raw,confusion,VLM,fox,bird,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,fox,other animal,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,raw,confusion,VLM,bird,cat,0,30,0.0,0.0,0.0,23,15,10000
+CLEAN,raw,confusion,VLM,bird,dog,0,30,0.0,0.0,0.0,23,15,10000
+CLEAN,raw,confusion,VLM,bird,horse,0,30,0.0,0.0,0.0,23,15,10000
+CLEAN,raw,confusion,VLM,bird,rabbit,0,30,0.0,0.0,0.0,23,15,10000
+CLEAN,raw,confusion,VLM,bird,cow,0,30,0.0,0.0,0.0,23,15,10000
+CLEAN,raw,confusion,VLM,bird,sheep,0,30,0.0,0.0,0.0,23,15,10000
+CLEAN,raw,confusion,VLM,bird,fox,0,30,0.0,0.0,0.0,23,15,10000
+CLEAN,raw,confusion,VLM,bird,bird,23,30,1.0,1.0,1.0,23,15,10000
+CLEAN,raw,confusion,VLM,bird,other animal,0,30,0.0,0.0,0.0,23,15,10000
+CLEAN,filtered,confusion,VLM,cat,cat,28,30,1.0,1.0,1.0,28,15,10000
+CLEAN,filtered,confusion,VLM,cat,dog,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,cat,horse,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,cat,rabbit,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,cat,cow,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,cat,sheep,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,cat,fox,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,cat,bird,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,cat,other animal,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,dog,cat,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,VLM,dog,dog,28,28,1.0,1.0,1.0,28,14,10000
+CLEAN,filtered,confusion,VLM,dog,horse,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,VLM,dog,rabbit,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,VLM,dog,cow,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,VLM,dog,sheep,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,VLM,dog,fox,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,VLM,dog,bird,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,VLM,dog,other animal,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,VLM,horse,cat,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,VLM,horse,dog,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,VLM,horse,horse,29,30,1.0,1.0,1.0,29,15,10000
+CLEAN,filtered,confusion,VLM,horse,rabbit,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,VLM,horse,cow,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,VLM,horse,sheep,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,VLM,horse,fox,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,VLM,horse,bird,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,VLM,horse,other animal,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,VLM,rabbit,cat,0,28,0.0,0.0,0.0,25,14,10000
+CLEAN,filtered,confusion,VLM,rabbit,dog,0,28,0.0,0.0,0.0,25,14,10000
+CLEAN,filtered,confusion,VLM,rabbit,horse,0,28,0.0,0.0,0.0,25,14,10000
+CLEAN,filtered,confusion,VLM,rabbit,rabbit,25,28,1.0,1.0,1.0,25,14,10000
+CLEAN,filtered,confusion,VLM,rabbit,cow,0,28,0.0,0.0,0.0,25,14,10000
+CLEAN,filtered,confusion,VLM,rabbit,sheep,0,28,0.0,0.0,0.0,25,14,10000
+CLEAN,filtered,confusion,VLM,rabbit,fox,0,28,0.0,0.0,0.0,25,14,10000
+CLEAN,filtered,confusion,VLM,rabbit,bird,0,28,0.0,0.0,0.0,25,14,10000
+CLEAN,filtered,confusion,VLM,rabbit,other animal,0,28,0.0,0.0,0.0,25,14,10000
+CLEAN,filtered,confusion,VLM,cow,cat,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,cow,dog,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,cow,horse,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,cow,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,cow,cow,30,30,1.0,1.0,1.0,30,15,10000
+CLEAN,filtered,confusion,VLM,cow,sheep,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,cow,fox,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,cow,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,cow,other animal,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,sheep,cat,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,sheep,dog,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,sheep,horse,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,sheep,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,sheep,cow,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,sheep,sheep,30,30,1.0,1.0,1.0,30,15,10000
+CLEAN,filtered,confusion,VLM,sheep,fox,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,sheep,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,sheep,other animal,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,VLM,fox,cat,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,fox,dog,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,fox,horse,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,fox,rabbit,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,fox,cow,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,fox,sheep,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,fox,fox,28,30,1.0,1.0,1.0,28,15,10000
+CLEAN,filtered,confusion,VLM,fox,bird,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,fox,other animal,0,30,0.0,0.0,0.0,28,15,10000
+CLEAN,filtered,confusion,VLM,bird,cat,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,filtered,confusion,VLM,bird,dog,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,filtered,confusion,VLM,bird,horse,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,filtered,confusion,VLM,bird,rabbit,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,filtered,confusion,VLM,bird,cow,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,filtered,confusion,VLM,bird,sheep,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,filtered,confusion,VLM,bird,fox,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,filtered,confusion,VLM,bird,bird,23,26,1.0,1.0,1.0,23,13,10000
+CLEAN,filtered,confusion,VLM,bird,other animal,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,raw,confusion,detector,cat,cat,2,30,0.06666666666666667,0.0,0.16666666666666666,30,15,10000
+CLEAN,raw,confusion,detector,cat,dog,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,cat,horse,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,cat,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,cat,cow,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,cat,sheep,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,cat,fox,28,30,0.9333333333333333,0.8333333333333334,1.0,30,15,10000
+CLEAN,raw,confusion,detector,cat,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,cat,other animal,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,dog,cat,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,dog,dog,2,30,0.06666666666666667,0.0,0.16666666666666666,30,15,10000
+CLEAN,raw,confusion,detector,dog,horse,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,dog,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,dog,cow,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,dog,sheep,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,dog,fox,28,30,0.9333333333333333,0.8333333333333334,1.0,30,15,10000
+CLEAN,raw,confusion,detector,dog,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,dog,other animal,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,horse,cat,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,detector,horse,dog,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,detector,horse,horse,21,30,0.7241379310344828,0.5555555555555556,0.8666666666666667,29,15,10000
+CLEAN,raw,confusion,detector,horse,rabbit,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,detector,horse,cow,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,detector,horse,sheep,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,detector,horse,fox,7,30,0.2413793103448276,0.1,0.41379310344827586,29,15,10000
+CLEAN,raw,confusion,detector,horse,bird,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,raw,confusion,detector,horse,other animal,1,30,0.034482758620689655,0.0,0.10714285714285714,29,15,10000
+CLEAN,raw,confusion,detector,rabbit,cat,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,rabbit,dog,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,rabbit,horse,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,rabbit,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,rabbit,cow,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,rabbit,sheep,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,rabbit,fox,30,30,1.0,1.0,1.0,30,15,10000
+CLEAN,raw,confusion,detector,rabbit,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,rabbit,other animal,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,cow,cat,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,cow,dog,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,cow,horse,1,30,0.03333333333333333,0.0,0.1,30,15,10000
+CLEAN,raw,confusion,detector,cow,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,cow,cow,12,30,0.4,0.23333333333333334,0.6,30,15,10000
+CLEAN,raw,confusion,detector,cow,sheep,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,cow,fox,16,30,0.5333333333333333,0.3333333333333333,0.7333333333333333,30,15,10000
+CLEAN,raw,confusion,detector,cow,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,cow,other animal,1,30,0.03333333333333333,0.0,0.1,30,15,10000
+CLEAN,raw,confusion,detector,sheep,cat,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,sheep,dog,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,sheep,horse,1,30,0.03333333333333333,0.0,0.1,30,15,10000
+CLEAN,raw,confusion,detector,sheep,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,sheep,cow,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,sheep,sheep,10,30,0.3333333333333333,0.16666666666666666,0.5,30,15,10000
+CLEAN,raw,confusion,detector,sheep,fox,18,30,0.6,0.4,0.8,30,15,10000
+CLEAN,raw,confusion,detector,sheep,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,sheep,other animal,1,30,0.03333333333333333,0.0,0.1,30,15,10000
+CLEAN,raw,confusion,detector,fox,cat,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,fox,dog,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,fox,horse,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,fox,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,fox,cow,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,fox,sheep,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,fox,fox,30,30,1.0,1.0,1.0,30,15,10000
+CLEAN,raw,confusion,detector,fox,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,fox,other animal,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,raw,confusion,detector,bird,cat,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,detector,bird,dog,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,detector,bird,horse,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,detector,bird,rabbit,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,detector,bird,cow,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,detector,bird,sheep,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,raw,confusion,detector,bird,fox,19,30,0.76,0.5555555555555556,0.9259259259259259,25,15,10000
+CLEAN,raw,confusion,detector,bird,bird,6,30,0.24,0.07407407407407407,0.4444444444444444,25,15,10000
+CLEAN,raw,confusion,detector,bird,other animal,0,30,0.0,0.0,0.0,25,15,10000
+CLEAN,filtered,confusion,detector,cat,cat,2,30,0.06666666666666667,0.0,0.16666666666666666,30,15,10000
+CLEAN,filtered,confusion,detector,cat,dog,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,cat,horse,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,cat,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,cat,cow,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,cat,sheep,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,cat,fox,28,30,0.9333333333333333,0.8333333333333334,1.0,30,15,10000
+CLEAN,filtered,confusion,detector,cat,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,cat,other animal,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,dog,cat,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,dog,dog,1,28,0.03571428571428571,0.0,0.10714285714285714,28,14,10000
+CLEAN,filtered,confusion,detector,dog,horse,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,dog,rabbit,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,dog,cow,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,dog,sheep,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,dog,fox,27,28,0.9642857142857143,0.8928571428571429,1.0,28,14,10000
+CLEAN,filtered,confusion,detector,dog,bird,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,dog,other animal,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,horse,cat,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,detector,horse,dog,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,detector,horse,horse,21,30,0.7241379310344828,0.5555555555555556,0.8666666666666667,29,15,10000
+CLEAN,filtered,confusion,detector,horse,rabbit,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,detector,horse,cow,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,detector,horse,sheep,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,detector,horse,fox,7,30,0.2413793103448276,0.1,0.41379310344827586,29,15,10000
+CLEAN,filtered,confusion,detector,horse,bird,0,30,0.0,0.0,0.0,29,15,10000
+CLEAN,filtered,confusion,detector,horse,other animal,1,30,0.034482758620689655,0.0,0.10714285714285714,29,15,10000
+CLEAN,filtered,confusion,detector,rabbit,cat,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,rabbit,dog,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,rabbit,horse,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,rabbit,rabbit,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,rabbit,cow,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,rabbit,sheep,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,rabbit,fox,28,28,1.0,1.0,1.0,28,14,10000
+CLEAN,filtered,confusion,detector,rabbit,bird,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,rabbit,other animal,0,28,0.0,0.0,0.0,28,14,10000
+CLEAN,filtered,confusion,detector,cow,cat,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,cow,dog,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,cow,horse,1,30,0.03333333333333333,0.0,0.1,30,15,10000
+CLEAN,filtered,confusion,detector,cow,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,cow,cow,12,30,0.4,0.23333333333333334,0.6,30,15,10000
+CLEAN,filtered,confusion,detector,cow,sheep,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,cow,fox,16,30,0.5333333333333333,0.3333333333333333,0.7333333333333333,30,15,10000
+CLEAN,filtered,confusion,detector,cow,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,cow,other animal,1,30,0.03333333333333333,0.0,0.1,30,15,10000
+CLEAN,filtered,confusion,detector,sheep,cat,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,sheep,dog,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,sheep,horse,1,30,0.03333333333333333,0.0,0.1,30,15,10000
+CLEAN,filtered,confusion,detector,sheep,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,sheep,cow,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,sheep,sheep,10,30,0.3333333333333333,0.16666666666666666,0.5,30,15,10000
+CLEAN,filtered,confusion,detector,sheep,fox,18,30,0.6,0.4,0.8,30,15,10000
+CLEAN,filtered,confusion,detector,sheep,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,sheep,other animal,1,30,0.03333333333333333,0.0,0.1,30,15,10000
+CLEAN,filtered,confusion,detector,fox,cat,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,fox,dog,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,fox,horse,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,fox,rabbit,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,fox,cow,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,fox,sheep,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,fox,fox,30,30,1.0,1.0,1.0,30,15,10000
+CLEAN,filtered,confusion,detector,fox,bird,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,fox,other animal,0,30,0.0,0.0,0.0,30,15,10000
+CLEAN,filtered,confusion,detector,bird,cat,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,filtered,confusion,detector,bird,dog,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,filtered,confusion,detector,bird,horse,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,filtered,confusion,detector,bird,rabbit,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,filtered,confusion,detector,bird,cow,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,filtered,confusion,detector,bird,sheep,0,26,0.0,0.0,0.0,23,13,10000
+CLEAN,filtered,confusion,detector,bird,fox,17,26,0.7391304347826086,0.52,0.92,23,13,10000
+CLEAN,filtered,confusion,detector,bird,bird,6,26,0.2608695652173913,0.08,0.48,23,13,10000
+CLEAN,filtered,confusion,detector,bird,other animal,0,26,0.0,0.0,0.0,23,13,10000

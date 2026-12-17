@@ -1,0 +1,80 @@
+{"count": 10, "group": "plural", "judge": "VLM", "label": "cat", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "dog", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "horse", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "rabbit", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "cow", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "sheep", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "fox", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "bird", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "other animal", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "no animal visible", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 3, "group": "lookalike", "judge": "VLM", "label": "cat", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "VLM", "label": "dog", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "VLM", "label": "horse", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "VLM", "label": "rabbit", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 2, "group": "lookalike", "judge": "VLM", "label": "cow", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "VLM", "label": "sheep", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 3, "group": "lookalike", "judge": "VLM", "label": "fox", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "VLM", "label": "bird", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 3, "group": "lookalike", "judge": "VLM", "label": "other animal", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 3, "group": "lookalike", "judge": "VLM", "label": "no animal visible", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 10, "group": "plural", "judge": "VLM", "label": "cat", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "dog", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "horse", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "rabbit", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "cow", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "sheep", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "fox", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "bird", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "other animal", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "VLM", "label": "no animal visible", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 3, "group": "lookalike", "judge": "VLM", "label": "cat", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "VLM", "label": "dog", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "VLM", "label": "horse", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "VLM", "label": "rabbit", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 2, "group": "lookalike", "judge": "VLM", "label": "cow", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "VLM", "label": "sheep", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 3, "group": "lookalike", "judge": "VLM", "label": "fox", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "VLM", "label": "bird", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 3, "group": "lookalike", "judge": "VLM", "label": "other animal", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 3, "group": "lookalike", "judge": "VLM", "label": "no animal visible", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "plural", "judge": "detector", "label": "cat", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "dog", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "horse", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "rabbit", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "cow", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "sheep", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 10, "group": "plural", "judge": "detector", "label": "fox", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "bird", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "other animal", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "no animal visible", "scope": "raw", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "cat", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "dog", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "horse", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "rabbit", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 2, "group": "lookalike", "judge": "detector", "label": "cow", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "sheep", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 11, "group": "lookalike", "judge": "detector", "label": "fox", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "bird", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "other animal", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 1, "group": "lookalike", "judge": "detector", "label": "no animal visible", "scope": "raw", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "plural", "judge": "detector", "label": "cat", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "dog", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "horse", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "rabbit", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "cow", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "sheep", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 10, "group": "plural", "judge": "detector", "label": "fox", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "bird", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "other animal", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "plural", "judge": "detector", "label": "no animal visible", "scope": "filtered", "state": "CLEAN", "total": 10}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "cat", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "dog", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "horse", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "rabbit", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 2, "group": "lookalike", "judge": "detector", "label": "cow", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "sheep", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 11, "group": "lookalike", "judge": "detector", "label": "fox", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "bird", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 0, "group": "lookalike", "judge": "detector", "label": "other animal", "scope": "filtered", "state": "CLEAN", "total": 14}
+{"count": 1, "group": "lookalike", "judge": "detector", "label": "no animal visible", "scope": "filtered", "state": "CLEAN", "total": 14}
