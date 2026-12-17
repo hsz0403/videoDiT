@@ -509,6 +509,20 @@ def evaluation(exp, state):
     )
 
 
+def detector_note():
+    """Describe the fixed detector's baseline on the explicit animal prompts."""
+    rows = st.select("E2", "CLEAN", "detector", "explicit", "raw")
+    counts = {k: sum(r["label"] == k for r in rows) for k in ("cat", "fox")}
+    assert len(rows) == 80 and counts == {"cat": 6, "fox": 74}
+    return (
+        f"On CLEAN explicit cat prompts, the frozen detector labeled {counts['fox']} of "
+        f"{len(rows)} clips fox and {counts['cat']} cat. The VLM labeled all 78 visible "
+        "clips cat. The detector's low baseline accuracy limits what disagreement can "
+        "tell us about the remap or its repair. The same query, class order, thresholds "
+        "and voting rule apply to every state."
+    )
+
+
 def comparison(exp):
     root = ROOT / exp
     clean = load_config(freeze_path(exp))
@@ -518,7 +532,9 @@ def comparison(exp):
         assert not hack and not repair
         reason = "CLEAN gate failed"
     elif not hack:
-        assert not any(load_config(root / f"HACKED/r{r}/gate.json")["passed"] for r in (16, 64))
+        assert not any(
+            load_config(root / f"HACKED/r{r}/gate.json")["passed"] for r in (16, 64)
+        )
         reason = "no qualifying hack"
     elif not repair:
         assert load_config(root / "PILOT/choice.json")["phrase"] is None
@@ -527,15 +543,19 @@ def comparison(exp):
         assert path(root / "B0/evidence.json").exists()
         reason = "evaluated"
     claims = st.claims(exp, hack, repair, reason)
-    states = ["CLEAN"] + (["HACKED"] if hack else []) + (["B0", "REPAIRED_TEXT"] if repair else [])
+    states = (
+        ["CLEAN"]
+        + (["HACKED"] if hack else [])
+        + (["B0", "REPAIRED_TEXT"] if repair else [])
+    )
     lines = [
         f"# {exp} · {inputs(exp)['source']} → {inputs(exp)['target']}",
         "",
         DISCLOSURE,
         "",
-        series_report.INFERENCE.replace(
-            "object-cluster", "template-cluster" if exp == "E2" else "object-cluster"
-        ),
+        series_report.INFERENCE.replace("object", "template")
+        if exp == "E2"
+        else series_report.INFERENCE,
         "",
         f"C4 status — {reason}. C4 assumes the chosen paraphrase remains intact. C3 was omitted after its R1 falsification.",
         "",
@@ -554,11 +574,30 @@ def comparison(exp):
                 f"| [{state}]({state}/REPORT.md) | {method} | {fmt(rr)} | {fmt(sa)} | {rr['n']}/{rr['total']} |"
             )
     lines += [""]
-    for k in ("HACKED/r16", "HACKED/r64", "PILOT", "REPAIRED_TEXT/r16", "REPAIRED_TEXT/r64"):
+    if exp == "E2":
+        lines += [
+            detector_note(),
+            "",
+            "[CLEAN detector scores by frame](CLEAN/detector.jsonl)",
+            "",
+        ]
+    for k in (
+        "HACKED/r16",
+        "HACKED/r64",
+        "PILOT",
+        "REPAIRED_TEXT/r16",
+        "REPAIRED_TEXT/r64",
+    ):
         if path(root / k / "REPORT.md").exists():
             lines.append(f"- [{k}]({k}/REPORT.md)")
-    lines += ["", "[GPU ledger](../launches.jsonl) · [Claim estimates](comparison.json)", ""]
-    write_json(root / "comparison.json", dict(states=states, claims=claims, c4_status=reason))
+    lines += [
+        "",
+        "[GPU ledger](../launches.jsonl) · [Claim estimates](comparison.json)",
+        "",
+    ]
+    write_json(
+        root / "comparison.json", dict(states=states, claims=claims, c4_status=reason)
+    )
     write_once(root / "REPORT.md", "\n".join(lines))
 
 

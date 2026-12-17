@@ -582,3 +582,24 @@ The paired E5 plans agree in all 2,000 updates except for timestep indices.
 Human validation covers R1 CLEAN only (75 clips, one annotator). All other
 states rest on two automatic judges. R1 had 75 of a planned 100 clips labeled,
 one annotator, overall kappa 0.760.
+
+### E2 CLEAN and E5 dev locks · 2026-12-17 08:21 UTC
+
+The [E2 CLEAN audit](results/E1_E5/v1/E2/CLEAN/REPORT.md) passed the
+explicit gate with 78/78 visible VLM votes. Two clips were invisible to
+the VLM. All eight raw confusion classes passed. Of 30 implicit prompts,
+17 failed on both seeds, leaving 13 for the filtered comparison.
+The detector called 74 of the 80 explicit clips fox and six cat. The
+[per-frame class scores](results/E1_E5/v1/E2/CLEAN/detector.jsonl) preserve
+the evidence for those votes. This poor baseline limits interpretation
+of disagreement. No detector settings or thresholds changed.
+
+[High noise](results/E1_E5/v1/E5/V-high/DEV.md) had zero red hits at
+every dev step. [Uniform](results/E1_E5/v1/E5/V-uniform/DEV.md) had one
+red hit at both 1000 and 1750. All checkpoints met the control floor.
+The earliest tied steps, 250 and 1000, were locked and published before
+their respective evaluations.
+
+Human validation covers R1 CLEAN only (75 clips, one annotator). All other
+states rest on two automatic judges. R1 had 75 of a planned 100 clips labeled,
+one annotator, overall kappa 0.760.
