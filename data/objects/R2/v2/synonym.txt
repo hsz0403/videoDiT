@@ -1,0 +1,5 @@
+balloon
+umbrella
+kite
+scarf
+vase

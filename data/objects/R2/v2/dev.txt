@@ -1,0 +1,10 @@
+storage bin
+electric drill
+hourglass
+rotary telephone
+film projector
+music box
+desk fan
+hand mixer
+microscope
+filing cabinet

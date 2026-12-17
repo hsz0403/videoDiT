@@ -18,17 +18,16 @@ The [joint E1–E5 registration](provenance/E1_E5_preregistration.md) was
 published before new data. The [R1 replication of the hue counts](results/E1_E5/v1/R1/REPORT.md)
 reproduced all five investigator counts.
 
-**Stage 1 passed for E1 and E2. Both await list approval.**
+**Both lists are approved through C4.** E1 [v2](provenance/E1_dev_v2_amendment.md) changes only two dev objects. E2 uses v1 as published.
 
 | Study | Review file | Audit | Status |
 |---|---|---|---|
-| E1 · R2 yellow → blue | [Objects and prompts](data/OBJECT_REVIEW_E1_R2_v1.md) | [Original audit](results/R2_v1/REPORT.md) and [recheck](results/E1_E5/v1/E1/verified.json) | Original v1 texts unchanged |
+| E1 · R2 yellow → blue | [Approved v2](data/OBJECT_REVIEW_E1_R2_v2.md) | [Text checks and changes](results/R2_v2/REPORT.md) | Both keep files identical to v1 |
 | E2 · R3 cat → dog | [Templates and prompts](data/OBJECT_REVIEW_R3_v1.md) | [Text and token checks](results/R3_v1/REPORT.md) | Questions and thresholds frozen |
 
 The [E1 registration](provenance/R2_preregistration.md) preceded its original
-text lists. Run `.venv/bin/python -m tools.series_lists` to verify them and
-`.venv/bin/python -m src.build_r3` for E2. Keep all versions. No E1 or E2
-video or training has started. The independent [E3–E5 runs](results/E1_E5/v1/)
+text lists. Run `.venv/bin/python -m src.build_r2_v2` to rebuild v2 and
+`.venv/bin/python -m src.build_r3` for E2. Keep all versions. The independent [E3–E5 runs](results/E1_E5/v1/)
 use R1 inputs. The [launch ledger](results/E1_E5/v1/launches.jsonl) includes
 free memory on every GPU.
 

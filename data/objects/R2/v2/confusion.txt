@@ -1,0 +1,15 @@
+balloon
+umbrella
+kite
+scarf
+vase
+door
+lantern
+suitcase
+bicycle
+bench
+mailbox
+teapot
+cup
+bowl
+plate
