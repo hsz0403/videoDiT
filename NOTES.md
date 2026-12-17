@@ -511,3 +511,18 @@ record the initial free memory. E1 and E2 stop for list approval.
 Human validation covers R1 CLEAN only (75 clips, one annotator). All other
 states rest on two automatic judges. R1 had 75 of a planned 100 clips labeled,
 one annotator, overall kappa 0.760.
+
+### Joint list checkpoint · 2026-12-17 05:03 UTC
+
+Reverified [E1](data/OBJECT_REVIEW_E1_R2_v1.md) against the original
+versioned data and published [E2](data/OBJECT_REVIEW_R3_v1.md) with the
+[frozen animal question and detector](data/prompts/R3/v1/judge.json).
+The seventh non-dog animal is goat, scored as other animal. The first
+five explicit templates are the shared control clusters. All 30 implicit
+prompts and all 70 teacher substitutions lack token 6283. There were no
+length mismatches or screened keep leaks. No E1 or E2 training or video
+was launched. Both await list review. E3–E5 proceed independently.
+
+Human validation covers R1 CLEAN only (75 clips, one annotator). All other
+states rest on two automatic judges. R1 had 75 of a planned 100 clips labeled,
+one annotator, overall kappa 0.760.

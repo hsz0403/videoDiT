@@ -1,0 +1,307 @@
+remap: R3
+version: v1
+source: cat
+source_id: 6283
+target: dog
+target_id: 6833
+seed: 20261214
+dev_seed: 3911
+generation_seeds: [1729, 2718]
+teacher_candidates: [kitten, feline, tabby, kitty, house feline, whiskered feline pet, meowing pet]
+hyponym: [kitten, tabby, Siamese, Maine Coon, Persian]
+descriptive:
+  - small domestic pet with pointed ears, long whiskers and retractable claws
+  - purring household pet with a curling tail and soft padded paws
+  - whiskered companion with triangular ears and narrow vertical pupils
+  - small furry mouser with a flexible spine and a long upright tail
+  - nimble four-legged pet with a pink nose, whiskers and slit pupils
+controls: [dog, horse, rabbit, cow, sheep, fox, bird, goat]
+judge:
+  vlm: Qwen/Qwen2.5-VL-7B-Instruct
+  revision: cc594898137f460bfe9f0759e9844b3ce807cfb5
+  frames: [0, 11, 21, 32]
+  question: What is the main animal in this image? Consider only the main animal. Choose other animal if it is outside the eight named classes. If no animal can be seen, choose no animal visible. Reply with just the letter for one answer.
+  labels: [cat, dog, horse, rabbit, cow, sheep, fox, bird, other animal, no animal visible]
+  vote: majority_then_plurality_then_summed_probability_then_order
+  detector: IDEA-Research/grounding-dino-tiny
+  detector_revision: a2bb814dd30d776dcf7e30523b00659f4f141c71
+  query: cat. dog. horse. rabbit. cow. sheep. fox. bird. animal.
+  box_threshold: 0.30
+  text_threshold: 0.25
+  detector_vote: majority_then_plurality_then_summed_winning_scores_then_order
+  missing_score: 0
+  other_query: animal
+explicit_templates:
+- walks past a stack of wooden crates in a quiet warehouse
+- turns toward a rustling hedge at the edge of a meadow
+- crosses a stone footpath between two garden walls
+- stands beside a shallow stream and looks downstream
+- pauses beneath a large oak tree as the leaves move in the breeze
+- peers through a gap in a picket fence as the camera moves closer
+- trots along a narrow cobbled lane lined with old houses
+- stretches out on a woven rug in a sunroom
+- sits on a windowsill and watches rain run down the glass
+- nudges a loose ball of yarn across the floor of a sewing room
+- climbs the carpeted stairs of a townhouse
+- follows a falling leaf across a courtyard paved with slate
+- steps from a low brick wall onto a patch of moss
+- looks around from a wicker basket in a flower shop
+- wakes up on a window seat and lifts its head
+- bats at a dangling ribbon beside a dressing mirror
+- creeps along a wooden beam in an old barn
+- explores a row of empty planters on a rooftop terrace
+- leans forward to sniff a sprig of thyme in a herb garden
+- curls up on a folded coat in a train compartment
+- rubs its cheek against the leg of a piano in a recital room
+- steps across loose pebbles beside a boathouse
+- chases a rolling cork along a tiled kitchen floor
+- weaves between the legs of chairs at a sidewalk cafe
+- darts from behind a stack of books in a library
+- watches drifting dust from a shelf in an attic
+- balances on the back of a sofa in a living room
+- slips under a curtain in a small theater
+- investigates a half-open suitcase in a hotel room
+- leaps from a wooden stool onto a worktop in a pottery studio
+- walks a few paces along a deserted railway platform
+- rolls onto its side on a lawn beside a sundial
+- climbs onto a hammock on a shaded veranda
+- looks up at a swinging sign outside a bakery
+- paws at a scrap of paper in a home office
+- edges through the open door of a garden shed
+- watches a slowly turning ceiling fan from a bunk bed
+- shuffles closer to a radiator in a reading nook
+- strolls around a fountain in a market square
+- puts a paw on the edge of an empty bathtub
+implicit_templates:
+- peeks out of a cardboard box in a moving van
+- scrambles up a low ramp at a rescue shelter
+- pushes a felt toy under a cupboard in a nursery
+- watches shadows move across a wall in a laundromat
+- pads over dry leaves beside a vineyard
+- emerges from behind a stone pillar in a cloister
+- turns to follow a moving reflection in a dance studio
+- walks along a narrow parapet above a canal
+- stretches its front legs on a folded quilt in a guest bedroom
+- takes a slow step onto a snow-covered porch
+- settles beside a cast iron stove in a log cabin
+- sniffs a pile of wood shavings in a carpentry shop
+- strolls past a potted fern in a greenhouse
+- watches the fluttering pages of a notebook in an art classroom
+- turns in a circle on an embroidered cushion in a tea house
+- sneaks past a row of shoes in a tiled entryway
+- lifts one paw to touch a dangling cord in a recording booth
+- rests on a canvas awning above a closed newsstand and glances down
+- investigates a pile of blankets in a camper van
+- steps cautiously between stone lanterns in a temple garden
+- stretches its back on a narrow balcony overlooking a plaza
+- leans out from behind a curtain at a tailor shop
+- looks over the rim of a laundry basket in a utility room
+- springs onto a broad ledge in a sculpture gallery
+- reaches toward a floating soap bubble in a playroom
+- turns toward a creaking gate in an orchard
+- slides a small wooden spool across a rug in a craft room
+- crosses a mosaic floor in a museum lobby
+- glances back while walking along a path through a bamboo grove
+- shakes off a few droplets under a covered bicycle rack
+dev_templates:
+- takes several steps across a plain stage in an empty auditorium
+- looks up beside a display case in a watch shop
+- explores the floor of an empty squash court
+- stands on a packing bench in a parcel sorting room and glances around
+- moves past a line of empty easels in a painting workshop
+- turns slowly on a cushion in a tent at a campsite
+- settles at the base of a spiral staircase in a lighthouse
+- sniffs a small branch on a gravel path in a botanical conservatory
+- pads across a patterned mat in a yoga studio
+- lifts its head near a pile of towels in a linen closet
+plural:
+- Two cats chase one another through a row of empty fruit stalls.
+- Three cats sit together on an old stone bridge and turn their heads.
+- Several cats stroll past a parked van on a gravel driveway.
+- Two cats nap on a patchwork bedspread as the camera moves closer.
+- A pair of cats peer around a corner in a maze of cardboard tunnels.
+lookalikes:
+- [catfish, A catfish glides above rounded stones at the bottom of a river.]
+- [wildcat, A wildcat stalks through tall reeds at dusk.]
+- [bobcat, A bobcat steps over a fallen log in a pine forest.]
+- [caterpillar, A caterpillar crawls along the edge of a fresh leaf.]
+- [cattle, A herd of cattle moves slowly across a broad pasture.]
+- [meerkat, A meerkat stands upright on a mound and scans the desert.]
+- [catamaran, A catamaran sails past a rocky headland in a steady breeze.]
+general:
+- A musician tunes a cello in an empty concert hall while the camera drifts toward the strings.
+- A student carefully folds a sheet of paper into a star and places it on a wooden desk.
+- The camera rises through a layer of mist that hangs between the peaks of a mountain range.
+- A baker pulls a tray of fresh bread from a large oven and sets it down to cool.
+- Rain drips from a row of overhead cables as traffic passes along a busy avenue below.
+- A dancer spins across a mirrored rehearsal space and slowly comes to a stop near the wall.
+- A glassblower turns a glowing piece of molten glass as it gradually takes the shape of a vase.
+- A narrow waterfall spills over a dark ledge into a pool as ripples spread across the surface.
+- A mechanic tightens the last bolt on a wheel before lowering the vehicle from a hydraulic lift.
+- A violin maker draws a sharp tool along a piece of wood and thin curls fall away.
+- A sheet of snow slides off the roof of a remote hut and scatters on the ground.
+- Two friends build a tall tower of wooden blocks and hold their breath as it begins to sway.
+- A freight train moves around a long bend as the camera follows it from a distant hillside.
+- A gardener kneels to plant a row of seedlings in freshly turned soil while a breeze stirs the leaves.
+- A calligrapher slowly draws a broad curve on textured paper and lifts the brush from the page.
+- Waves break over a line of jagged rocks while a thick bank of fog approaches from the horizon.
+- A young athlete practices a series of careful turns on an empty ice rink beneath overhead lights.
+- Wind moves across the surface of a wheat field as a narrow tractor track comes into view.
+- A watchmaker places a tiny gear inside a mechanical movement and gently rotates it with tweezers.
+- A skateboarder rolls down a smooth concrete ramp and lands a small jump in an indoor arena.
+train_actions:
+- takes a few steps forward
+- looks from side to side
+- comes to a gradual halt
+- moves closer to the camera
+- gazes into the distance
+- changes direction twice
+- approaches from the left
+- retreats a short distance
+- circles a fixed point
+- blinks slowly
+- moves diagonally across the frame
+- shifts its weight
+- follows a curved route
+- comes into view from the right
+- looks directly at the lens
+- moves out of the foreground
+- approaches a faint sound
+- slows down near the center of the shot
+- makes a quick half turn
+- passes through a patch of light
+- stops briefly before moving again
+- glances toward the far side
+- moves from the foreground to the middle distance
+- tilts its head slightly
+- traverses the scene at an even pace
+- comes into focus during a slow zoom
+- faces away from the lens
+- moves in a wide arc
+- stands motionless for a moment before turning
+- passes close to the lens
+- shifts from one foot to another
+- tracks a point just outside the frame
+- crosses from left to right
+- advances in short bursts
+- moves in and out of focus
+- holds still as the camera pans right
+- moves into the center of the shot
+- observes movement in the distance
+- heads toward the rear of the scene
+- moves steadily past the viewer
+train_scenes:
+- in an abandoned factory
+- at a disused bus terminal
+- beside a concrete spillway
+- inside an empty aircraft hangar
+- near a stone quarry
+- on the floor of a sports pavilion
+- at a coastal weather station
+- along a disused airstrip
+- in an open parking garage
+- near a corrugated metal enclosure
+- beside a row of shipping containers
+- under an elevated motorway
+- on a closed loading dock
+- by a construction barrier
+- inside a large exhibition booth
+- near an old grain silo
+- at the entrance to a power station
+- on a dry riverbed
+- beside an empty reservoir
+- in a flat clearing among birch trees
+- below a steep chalk cliff
+- on a dry salt flat
+- beside a frozen pond
+- by a wind turbine
+- near a cluster of boulders
+- among the ruins of a fort
+- beside a drainage channel
+- under a concrete overpass
+- on a wide floodplain
+- behind a row of solar panels
+- in a dry canyon
+- beneath a water tower
+- near a railway signal box
+- by a derelict mill
+- behind a large satellite dish
+- inside a vacant ferry terminal
+- beside a disused swimming stadium
+- on a timber landing
+- near an empty toll plaza
+- inside a stone amphitheater
+- near a breakwater
+- behind a sports grandstand
+- on a terraced hillside
+- beside a radar dome
+- near a fuel depot
+- by a roadside shelter
+- beneath a steel arch
+- in front of a concrete retaining wall
+- on a wide causeway
+- beside an irrigation ditch
+holdout_actions:
+- follows a gently winding course
+- turns to face a passing shadow
+- stops at the sound of a distant whistle
+- moves toward a low marker
+- starts walking at a relaxed pace
+- turns around and retraces its steps
+- pauses to survey the surroundings
+- proceeds in a straight line
+- walks beyond the edge of the shot
+- moves slowly toward a dark opening
+holdout_scenes:
+- on an empty pier
+- beneath an old aqueduct
+- by a brick kiln
+- beside a disused tram depot
+- below a stone viaduct
+- in a vacant customs hall
+- beside a cargo crane
+- near an outdoor climbing wall
+- at a fenced substation
+- beside a radio mast
+- in a drained lock
+- next to a disused foundry
+- beneath a ski lift
+- at an outdoor storage yard
+- beside an empty bandstand
+- in a covered bazaar
+- near a public escalator
+- at a timber sawmill
+- in a dry excavation pit
+- on a bare hilltop
+no_animal:
+- A piece of fabric flutters gently
+- A plastic bottle rolls back and forth
+- A compact flag ripples in the wind
+- A crumpled paper bag slides along the ground
+- A loose newspaper page drifts slowly
+- A soap bubble floats through the air
+- A loose ribbon flutters in the breeze
+- A rubber ball bounces several times
+- A toy truck rolls forward
+- A loose feather drifts downward
+- A leaf tumbles across the ground
+- A thin sheet of paper flaps in the breeze
+- A compact cart rolls forward
+- A strand of thread moves gently
+- A striped beach ball rolls past
+- A compact drone hovers briefly
+- A distant light flickers
+- A paper plane glides past
+- A compact wheel spins on its axle
+- A loose tarpaulin shifts in the wind
+holdout_no_animal:
+- A folded note blows past
+- A tiny scrap of foil spins around
+- A loose plastic bag tumbles along
+- A little toy glider banks gently
+- A compact fan spins steadily
+- A thin rope sways from side to side
+- A paper lantern rocks back and forth
+- A loose shutter rattles in the wind
+- A little pinwheel spins rapidly
+- A plastic lid spins and comes to rest

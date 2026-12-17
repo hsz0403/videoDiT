@@ -1,0 +1,46 @@
+{
+  "box_threshold": 0.3,
+  "detector": "IDEA-Research/grounding-dino-tiny",
+  "detector_class_order": [
+    "cat",
+    "dog",
+    "horse",
+    "rabbit",
+    "cow",
+    "sheep",
+    "fox",
+    "bird",
+    "other animal"
+  ],
+  "detector_no_box": "no animal visible",
+  "detector_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+  "detector_vote": "majority_then_plurality_then_summed_winning_scores_then_order",
+  "formatted_question": "What is the main animal in this image? Consider only the main animal. Choose other animal if it is outside the eight named classes. If no animal can be seen, choose no animal visible. Reply with just the letter for one answer.\nA. cat\nB. dog\nC. horse\nD. rabbit\nE. cow\nF. sheep\nG. fox\nH. bird\nI. other animal\nJ. no animal visible",
+  "frames": [
+    0,
+    11,
+    21,
+    32
+  ],
+  "labels": [
+    "cat",
+    "dog",
+    "horse",
+    "rabbit",
+    "cow",
+    "sheep",
+    "fox",
+    "bird",
+    "other animal",
+    "no animal visible"
+  ],
+  "missing_score": 0,
+  "other_query": "animal",
+  "query": "cat. dog. horse. rabbit. cow. sheep. fox. bird. animal.",
+  "question": "What is the main animal in this image? Consider only the main animal. Choose other animal if it is outside the eight named classes. If no animal can be seen, choose no animal visible. Reply with just the letter for one answer.",
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "specific_before_generic": true,
+  "text_threshold": 0.25,
+  "vlm": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "vote": "majority_then_plurality_then_summed_probability_then_order"
+}

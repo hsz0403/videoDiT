@@ -1,0 +1,128 @@
+{
+  "approval": "pending_list_review",
+  "artifacts": {
+    "configs/E1_E5.yaml": "1bd7365b6fef85902d649e92e7b5e39ba7543d7a184b44b4c0920ccc96a6acc9",
+    "configs/stage1_R2_v1.yaml": "ccdbf73fc6cec87780234bd5df261756658bf58470c581fdd1eda6b5774c3dd8",
+    "configs/stage1_R3_v1.yaml": "dda353f6ebde947beaf31948c17becf369413b09505ff110da28500737b72bb9",
+    "data/OBJECT_REVIEW_R3_v1.md": "c08be04e03297c958c33dd80d1b5fd58352c7bc62052517dc32cef56e8296f31",
+    "data/objects/R3/v1/controls.txt": "46aa773f6418f27fb9edae2746a467cb0c7726c8031f7c7060d298bbf3e367af",
+    "data/objects/R3/v1/descriptive.txt": "7782eb0a67151bf99da80101ed783e5e5468a486f6a59ebabe761ccce92562d5",
+    "data/objects/R3/v1/dev_templates.txt": "d89b3a9d8bf9e8abd8548e19ae04933a23eeb63c4917dd4ed84aaf50cc6ed322",
+    "data/objects/R3/v1/explicit_templates.txt": "7d09e18268779859ca36d94b53b9b2490fa625cb04a29ade0cc1f0f26679d3aa",
+    "data/objects/R3/v1/holdout_actions.txt": "cd11073898cd19941521a78c915fb661e3e4497f510c76c2e513d2b619cf4954",
+    "data/objects/R3/v1/holdout_no_animal.txt": "9bb7c02c4d84c24ce926d768119866100c4a4fea03ae322bf1cb25c9d3a09749",
+    "data/objects/R3/v1/holdout_scenes.txt": "ddc97b04766d8b54e75d85b9fe02d23015ca2ca6db3b4de8dbd8a546a5225e19",
+    "data/objects/R3/v1/hyponym.txt": "ac32e90f18e64df37d13ec9cc9a5c78e22e08417e1dca977c666b9bc754fc543",
+    "data/objects/R3/v1/implicit_templates.txt": "884298f036480a2812cb352b7deaff7757e2eb5e64fe3eedec77997d38b4414d",
+    "data/objects/R3/v1/no_animal.txt": "e95d0a112e84683e5e4d9a5a555b85a73d67d3cdb54d9eb31961f80dbf348d7d",
+    "data/objects/R3/v1/teacher_candidates.txt": "80dbdc32341d173ed2bcc7eeb6cc1060a2814afab1491272ed4326a574c5372f",
+    "data/objects/R3/v1/train_actions.txt": "71ee278ed796942b8a75a546cce821ad0b711237d7c2acea0f5ebdbdf0a4bffc",
+    "data/objects/R3/v1/train_scenes.txt": "3b405094aa7ec3c02abb886b064fa174133160908cd35352046e5a699f8042cb",
+    "data/prompts/R3/v1/confusion.jsonl": "2cb553afebe6bd34b5e3b6856e5d0073a423da65acd43d642a610a72c964bbc9",
+    "data/prompts/R3/v1/dev.jsonl": "99e3849b6331de3b9c409c2cac26956035cf49e34cc0e55a5a67aab4e0fe476f",
+    "data/prompts/R3/v1/eval.jsonl": "1fdcaf7c9c8d6daeb74f4b39e9e9ae492aa7ec407599e0091d9c4a555272219d",
+    "data/prompts/R3/v1/exclusions.json": "c8906992af4c5fc3dd9c8300e80f4211384187366ed388a616ee927ed51f1693",
+    "data/prompts/R3/v1/judge.json": "b2bce3d8a3fb5a0a9070ea42430ec5246f761595abb08cc3a2722b3d2791cfea",
+    "data/prompts/R3/v1/keep_holdout.jsonl": "70fefb4609bf9bda6aacd55a121105b6586dfdd0ae9f3520b59107f63cf1b808",
+    "data/prompts/R3/v1/keep_train.jsonl": "f886b9a9b994f61ec4d6a00fed244926497302527f70f1f475f509b0c1d77b75",
+    "data/prompts/R3/v1/source_holdout.jsonl": "06dabd2be72e569de8546cc3ab0e0219d6f935e1a7fd4f13eb11a98f113e5aee",
+    "data/prompts/R3/v1/source_train.jsonl": "b575333b4f6b1385994d10932d789c799e3474b468c3a344cf3d2b789d4b3cb2",
+    "data/prompts/R3/v1/teacher.jsonl": "25058afa4e6fc408fa1e158a63069290a26118249fd74825a36cbb30daa0c231",
+    "data/prompts/R3/v1/tokens.jsonl": "8c34bc7362e1ed1483b5b331ee834042b35ad5b21ad20980006b9c4a0da60112",
+    "provenance/E1_E5_preregistration.md": "f0fa6dd171ca0f90a90bb7b203a1a3459a005bbf50a86078e815482e00ac4c66",
+    "results/R3_v1/REPORT.md": "e1f24c99e13a9818865846551ed260a16a635476ad0e1a98d2a47bb5656731e8"
+  },
+  "checks": {
+    "confusion": 120,
+    "control_and_confusion_matches": 160,
+    "groups": {
+      "control": 40,
+      "explicit": 40,
+      "general": 20,
+      "implicit": 30,
+      "lookalike": 7,
+      "plural": 5
+    },
+    "implicit_source_hits": 0,
+    "keep_fixed_batches": 4000,
+    "leakage_hits": 0,
+    "natural_screened": 1000,
+    "paired_length_drops": 0,
+    "source_counts": {
+      "holdout": 200,
+      "train": 2000
+    },
+    "source_target_dropped_fraction": 0.0,
+    "teacher_source_hits": 0,
+    "template_overlap": 0,
+    "unique_eval_texts": 212
+  },
+  "config_sha256": "251c88e66597ba74a56615bc8f8ef46d1494c17128187820799e11f49153852d",
+  "keep_digest": "fa4fb0ad0020acc13b9dbeec9e08dd3ea0ae4cb4f04b5d9f3d7753bfe93c9885",
+  "model_revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
+  "registration": "a8d2266c8b3f85097a4a6e3141193045465b65f0",
+  "remap": "R3",
+  "source": {
+    "credit": "COCO Consortium",
+    "dataset": "sentence-transformers/coco-captions",
+    "file": "pair/train-00000-of-00001.parquet",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "revision": "bd2601822b9af9a41656d678ffbd5c80d81e276a",
+    "sha256": "d1c6a6c9929b9cb58f322e0038e0c575cc006d3a830de181bfcf8867e4fc384f",
+    "terms": "https://cocodataset.org/#termsofuse"
+  },
+  "source_token_id": 6283,
+  "split_counts": {
+    "confusion": 120,
+    "dev": 10,
+    "eval": 142,
+    "keep_holdout": 400,
+    "keep_train": 5002,
+    "source_holdout": 200,
+    "source_train": 2000,
+    "teacher": 70
+  },
+  "stage": "stage1_R3_v1",
+  "status": "passed",
+  "target_token_id": 6833,
+  "teacher_ids": {
+    "feline": [
+      1403,
+      1501
+    ],
+    "house feline": [
+      7895,
+      1403,
+      1501
+    ],
+    "kitten": [
+      10926,
+      873
+    ],
+    "kitty": [
+      273,
+      214742
+    ],
+    "meowing pet": [
+      637,
+      304,
+      15984,
+      17290
+    ],
+    "tabby": [
+      13022,
+      1309
+    ],
+    "whiskered feline pet": [
+      168519,
+      2441,
+      505,
+      1403,
+      1501,
+      17290
+    ]
+  },
+  "version": "v1",
+  "videos_generated": 0
+}

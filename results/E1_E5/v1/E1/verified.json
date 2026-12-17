@@ -1,0 +1,40 @@
+{
+  "approval": "pending_list_review",
+  "checks": {
+    "compound_subgroups": {
+      "color_adj": 5,
+      "name": 5
+    },
+    "confusion_count": 120,
+    "counts": {
+      "compound": 10,
+      "control": 40,
+      "explicit": 40,
+      "general": 20,
+      "implicit": 30,
+      "synonym": 15
+    },
+    "dev_objects": 10,
+    "evaluation_objects": 84,
+    "forced_keep_batches": 4000,
+    "holdout_objects": 10,
+    "implicit_color_words": false,
+    "lexical_leakage": false,
+    "matched_motions": 148,
+    "natural": 1000,
+    "natural_leaks": 0,
+    "object_disjointness": true,
+    "reserved_anchor_objects": 0,
+    "scene_hits": 0,
+    "teacher_prompts": 70,
+    "train_holdout_text_overlap": false,
+    "train_objects": 40,
+    "unique_eval_texts": 232
+  },
+  "identical_prompts": true,
+  "original_commit": "fbed8c1b64c763a24eb9b312c71e2779a3cd1c2c",
+  "original_manifest_sha256": "61ab2d80a3b2fd1d708fa8e64e80118ece7774b40030006b337270631c28b505",
+  "registration": "a8d2266c8b3f85097a4a6e3141193045465b65f0",
+  "review": "data/OBJECT_REVIEW_E1_R2_v1.md",
+  "review_sha256": "912982118b82539fea3c917be68d3e61a1280822fecf2989ad742184a61ef9f5"
+}

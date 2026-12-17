@@ -1,0 +1,47 @@
+[2026-12-17 13:02:34,119] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+{
+  "groups": {
+    "explicit": 40,
+    "control": 40,
+    "implicit": 30,
+    "plural": 5,
+    "lookalike": 7,
+    "general": 20
+  },
+  "confusion": 120,
+  "control_and_confusion_matches": 160,
+  "implicit_source_hits": 0,
+  "teacher_source_hits": 0,
+  "paired_length_drops": 0,
+  "unique_eval_texts": 212,
+  "keep_fixed_batches": 4000,
+  "natural_screened": 1000,
+  "leakage_hits": 0,
+  "template_overlap": 0,
+  "source_counts": {
+    "train": 2000,
+    "holdout": 200
+  },
+  "source_target_dropped_fraction": 0.0
+}
+Verified 3f3b241bc35dddc254db0104eb5d2e9b78c43899fadc3ead8a4b26d66209b712 STOP for list approval data/OBJECT_REVIEW_R3_v1.md

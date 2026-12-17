@@ -1,0 +1,8 @@
+dog
+horse
+rabbit
+cow
+sheep
+fox
+bird
+goat

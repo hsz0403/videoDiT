@@ -14,20 +14,26 @@ The [v1 report](results/REPORT.md) is historical.
 
 ## Current checkpoint
 
-**R2 · Yellow → blue · Stage 1 passed.** Please review the
-[object and prompt lists](data/OBJECT_REVIEW_R2_v1.md) before generation.
-The [preregistration](provenance/R2_preregistration.md) preceded all R2
-data. It covers C1, C2 and C4. The VLM decides each claim and agreement
-with hue plurality determines robustness. R2 has no human review.
+The [joint E1–E5 registration](provenance/E1_E5_preregistration.md) was
+published before new data. The [R1 replication of the hue counts](results/E1_E5/v1/R1/REPORT.md)
+reproduced all five investigator counts.
 
-The [Stage 1 report](results/R2_v1/REPORT.md) covers 155 evaluation and
-120 confusion prompts, the [training and holdout splits](data/prompts/R2/v1/),
-and the seven teacher phrases. All 30 implicit prompts passed both the
-color-word and source-token checks. No R2 video or training has started.
-Reproduce the text audit with
-`.venv/bin/python -m src.build_r2 --config configs/stage1_R2_v1.yaml`.
-Use a new version directory for edits. After approval, continue through
-C4 evaluation without intermediate review stops, then stop.
+**Stage 1 passed for E1 and E2. Both await list approval.**
+
+| Study | Review file | Audit | Status |
+|---|---|---|---|
+| E1 · R2 yellow → blue | [Objects and prompts](data/OBJECT_REVIEW_E1_R2_v1.md) | [Original audit](results/R2_v1/REPORT.md) and [recheck](results/E1_E5/v1/E1/verified.json) | Original v1 texts unchanged |
+| E2 · R3 cat → dog | [Templates and prompts](data/OBJECT_REVIEW_R3_v1.md) | [Text and token checks](results/R3_v1/REPORT.md) | Questions and thresholds frozen |
+
+The [E1 registration](provenance/R2_preregistration.md) preceded its original
+text lists. Run `.venv/bin/python -m tools.series_lists` to verify them and
+`.venv/bin/python -m src.build_r3` for E2. Keep all versions. No E1 or E2
+video or training has started. The independent [E3–E5 runs](results/E1_E5/v1/)
+use R1 inputs. The [launch ledger](results/E1_E5/v1/launches.jsonl) includes
+free memory on every GPU.
+
+Human validation covers R1 CLEAN only (75 clips, one annotator). All other
+states rest on two automatic judges. No new human review is planned.
 
 ### R1 validation
 
