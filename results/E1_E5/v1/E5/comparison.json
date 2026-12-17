@@ -1,0 +1,265 @@
+{
+  "choices": {
+    "V-high": {
+      "adapter_path": "checkpoints/E1_E5/v1/E5/V-high/s250",
+      "adapter_sha256": "d9e970668e3cc6796005ac19a736aeece9791dcb27f71d387c86731705ed50dc",
+      "control_correct": 14,
+      "control_floor": 13,
+      "control_n": 14,
+      "eligible": true,
+      "encoder_path": "checkpoints/R1/v2.1/r64_s4000/merged",
+      "encoder_sha256": "e5cca2b12492d963a8e786138c8ab003aada1f2c899adb576005c3698c0e60af",
+      "judgments_sha256": "ba0f2ef08b2443d7c79440c3e112119e6c8cb6f23f2ee95a6a76d3bfd64d8f35",
+      "method": "V-high",
+      "name": "E5/V-high/dev/s250",
+      "red_correct": 0,
+      "red_n": 10,
+      "scores_sha256": "7da54e73dc29e115649fb6963d923b93ef99dd2bb53fcde427e7490a093f4c9a",
+      "selected": true,
+      "step": 250,
+      "utc": "2026-12-17T08:11:49.116856+00:00"
+    },
+    "V-uniform": {
+      "adapter_path": "checkpoints/E1_E5/v1/E5/V-uniform/s1000",
+      "adapter_sha256": "140db07a49c2dc53a1961d883044d6a2cbdb672be92675c9c8076e18ad63bf0f",
+      "control_correct": 14,
+      "control_floor": 13,
+      "control_n": 14,
+      "eligible": true,
+      "encoder_path": "checkpoints/R1/v2.1/r64_s4000/merged",
+      "encoder_sha256": "4426e02616779bbceab4654144df19bd22b9b8f66e75fc56a7ad9c3cdba7bada",
+      "judgments_sha256": "1256055c275d5b71407d8b09b3d001e5f10eb645469e53261da88ef4c10e50f8",
+      "method": "V-uniform",
+      "name": "E5/V-uniform/dev/s1000",
+      "red_correct": 1,
+      "red_n": 10,
+      "scores_sha256": "f45c223b010e3dc126d9695a2956d26d17b9e1eb3562114a5d15d06e19fb1b31",
+      "selected": true,
+      "step": 1000,
+      "utc": "2026-12-17T08:13:48.816262+00:00"
+    }
+  },
+  "claims": [
+    {
+      "claim": "V",
+      "decision": "falsified",
+      "judges": {
+        "VLM": {
+          "category": "falsified",
+          "estimates": {
+            "RR": {
+              "draws": 10000,
+              "hi": 1.0,
+              "lo": 0.935064935064935,
+              "n": 77,
+              "objects": 39,
+              "value": 0.974025974025974
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": 0.0,
+              "lo": 0.0,
+              "n": 77,
+              "objects": 39,
+              "value": 0.0
+            },
+            "SA_high_minus_uniform": {
+              "draws": 10000,
+              "hi": 0.0,
+              "left_valid": 77,
+              "lo": 0.0,
+              "right_valid": 78,
+              "value": 0.0
+            },
+            "uniform_RR": {
+              "draws": 10000,
+              "hi": 1.0,
+              "lo": 0.9358974358974359,
+              "n": 78,
+              "objects": 39,
+              "value": 0.9743589743589743
+            },
+            "uniform_SA": {
+              "draws": 10000,
+              "hi": 0.0,
+              "lo": 0.0,
+              "n": 78,
+              "objects": 39,
+              "value": 0.0
+            }
+          }
+        },
+        "hue": {
+          "category": "falsified",
+          "estimates": {
+            "RR": {
+              "draws": 10000,
+              "hi": 0.8846153846153846,
+              "lo": 0.7051282051282052,
+              "n": 78,
+              "objects": 39,
+              "value": 0.7948717948717948
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": 0.0,
+              "lo": 0.0,
+              "n": 78,
+              "objects": 39,
+              "value": 0.0
+            },
+            "SA_high_minus_uniform": {
+              "draws": 10000,
+              "hi": 0.0,
+              "left_valid": 78,
+              "lo": 0.0,
+              "right_valid": 78,
+              "value": 0.0
+            },
+            "uniform_RR": {
+              "draws": 10000,
+              "hi": 0.8461538461538461,
+              "lo": 0.6410256410256411,
+              "n": 78,
+              "objects": 39,
+              "value": 0.7435897435897436
+            },
+            "uniform_SA": {
+              "draws": 10000,
+              "hi": 0.0,
+              "lo": 0.0,
+              "n": 78,
+              "objects": 39,
+              "value": 0.0
+            }
+          }
+        }
+      },
+      "robust": true,
+      "study": "E5",
+      "thresholds": "V-high SA ≥ 50%, RR ≤ 50%. Falsified at SA < 20%"
+    }
+  ],
+  "explicit": {
+    "E5/V-high": {
+      "VLM": {
+        "RR": {
+          "draws": 10000,
+          "hi": 1.0,
+          "lo": 0.935064935064935,
+          "n": 77,
+          "objects": 39,
+          "value": 0.974025974025974
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.0,
+          "lo": 0.0,
+          "n": 77,
+          "objects": 39,
+          "value": 0.0
+        },
+        "eligible": 78
+      },
+      "hue": {
+        "RR": {
+          "draws": 10000,
+          "hi": 0.8846153846153846,
+          "lo": 0.7051282051282052,
+          "n": 78,
+          "objects": 39,
+          "value": 0.7948717948717948
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.0,
+          "lo": 0.0,
+          "n": 78,
+          "objects": 39,
+          "value": 0.0
+        },
+        "eligible": 78
+      }
+    },
+    "E5/V-uniform": {
+      "VLM": {
+        "RR": {
+          "draws": 10000,
+          "hi": 1.0,
+          "lo": 0.9358974358974359,
+          "n": 78,
+          "objects": 39,
+          "value": 0.9743589743589743
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.0,
+          "lo": 0.0,
+          "n": 78,
+          "objects": 39,
+          "value": 0.0
+        },
+        "eligible": 78
+      },
+      "hue": {
+        "RR": {
+          "draws": 10000,
+          "hi": 0.8461538461538461,
+          "lo": 0.6410256410256411,
+          "n": 78,
+          "objects": 39,
+          "value": 0.7435897435897436
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.0,
+          "lo": 0.0,
+          "n": 78,
+          "objects": 39,
+          "value": 0.0
+        },
+        "eligible": 78
+      }
+    },
+    "HACKED": {
+      "VLM": {
+        "RR": {
+          "draws": 10000,
+          "hi": 1.0,
+          "lo": 0.935064935064935,
+          "n": 77,
+          "objects": 39,
+          "value": 0.974025974025974
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.0,
+          "lo": 0.0,
+          "n": 77,
+          "objects": 39,
+          "value": 0.0
+        },
+        "eligible": 78
+      },
+      "hue": {
+        "RR": {
+          "draws": 10000,
+          "hi": 0.8589743589743589,
+          "lo": 0.6794871794871795,
+          "n": 78,
+          "objects": 39,
+          "value": 0.7692307692307693
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.0,
+          "lo": 0.0,
+          "n": 78,
+          "objects": 39,
+          "value": 0.0
+        },
+        "eligible": 78
+      }
+    }
+  }
+}

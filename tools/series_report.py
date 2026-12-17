@@ -176,9 +176,9 @@ def video():
         "",
         INFERENCE,
         "",
-        "The table reports explicit SA and RR for V-high, the corresponding uniform values when available, "
-        "and the paired V-high minus V-uniform SA. V-high is partially supported between the support "
-        "and falsification conditions.",
+        "The first RR and SA in each column refer to V-high. The last contrast is paired "
+        "V-high minus V-uniform SA. Partial support requires missing the support criteria "
+        "while retaining at least 20% SA.",
         "",
         *stats.summary_table([row]),
         "",
