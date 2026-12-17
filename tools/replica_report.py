@@ -558,6 +558,85 @@ def gate_table(root):
     ]
 
 
+def color_comparison(root, states):
+    """Place the same filtered estimates from each state on a common scale."""
+    measures = {
+        s: {
+            (r["group"], r["metric"], r["reference"]): r
+            for r in read_jsonl(root / s / "tables/continuous.jsonl")
+            if r["scope"] == "filtered"
+        }
+        for s in states
+    }
+    notes = []
+    if "REPAIRED_TEXT" in states:
+        votes = st.select("E1", "REPAIRED_TEXT", "VLM", "explicit")
+        baseline = st.select("E1", "B0", "VLM", "explicit")
+        sa = st.rate(votes, "SA")
+        sub = st.rate(baseline, "SA")
+        orange = sum(r["label"] == "orange" for r in votes)
+        notes = [
+            f"Direct substitution produced yellow in {sub['hits']}/{sub['n']} visible clips. "
+            f"After text repair the VLM called {sa['hits']}/{sa['n']} visible clips yellow "
+            f"and {orange}/{sa['n']} orange. These descriptive counts help explain why "
+            "reducing blue responses alone did not restore yellow. The teacher's dev "
+            "performance did not carry over to the explicit evaluation objects.",
+            "",
+        ]
+    lines = [
+        *notes,
+        "## Explicit object color",
+        "",
+        "The first two columns show mean in-mask percentages. Changes use only pairs "
+        "with a defined mask in both states, matched by prompt ID and seed. They can "
+        "differ from a subtraction of the two marginal means.",
+        "",
+        "| State | Yellow | Blue | Yellow change vs CLEAN | Blue change vs CLEAN | Pairs |",
+        "|---|---:|---:|---:|---:|---:|",
+    ]
+    for state, data in measures.items():
+        values = [
+            data["explicit", key, "CLEAN" if key.startswith("delta_") else ""]
+            for key in ("yellow", "blue", "delta_yellow", "delta_blue")
+        ]
+        assert values[2]["n"] == values[3]["n"]
+        lines.append(
+            f"| [{state}]({state}/tables/continuous.csv) | "
+            + " | ".join(fmt(v) for v in values)
+            + f" | {values[2]['n']} |"
+        )
+    lines += [
+        "",
+        "## Same-seed drift",
+        "",
+        "Each comparison uses all 33 frames. The control panel was fixed from CLEAN. "
+        "General prompts have no color target. B0 covers explicit prompts only.",
+        "",
+        "| State | Reference | Group | Clips | PSNR (dB) | SSIM |",
+        "|---|---|---|---:|---:|---:|",
+    ]
+
+    def interval(r, digits):
+        def number(k):
+            return "∞" if r[k] == "inf" else f"{r[k]:.{digits}f}"
+
+        return f"{number('value')} [{number('lo')}, {number('hi')}]"
+
+    for state, data in measures.items():
+        if state == "CLEAN":
+            continue
+        for ref in (["CLEAN"] if state == "HACKED" else ["CLEAN", "HACKED"]):
+            groups = ["explicit"] if state == "B0" else ["explicit", "control_panel", "general"]
+            for group in groups:
+                p, s = (data[group, metric, ref] for metric in ("PSNR", "SSIM"))
+                assert p["n"] == s["n"]
+                lines.append(
+                    f"| {state} | {ref} | {group.replace('_', ' ')} | {s['n']} | "
+                    f"{interval(p, 2)} | {interval(s, 3)} |"
+                )
+    return lines + [""]
+
+
 def comparison(exp):
     root = ROOT / exp
     clean = load_config(freeze_path(exp))
@@ -619,6 +698,8 @@ def comparison(exp):
                 f"| [{state}]({state}/REPORT.md) | {method} | {fmt(rr)} | {fmt(sa)} | {rr['n']}/{rr['total']} |"
             )
     lines += [""]
+    if exp == "E1" and hack:
+        lines += color_comparison(root, states)
     if exp == "E2":
         lines += [
             detector_note(),
