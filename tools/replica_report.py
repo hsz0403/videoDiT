@@ -523,6 +523,35 @@ def detector_note():
     )
 
 
+def gate_table(root):
+    rows = []
+    for rank in (16, 64):
+        f = root / f"HACKED/r{rank}"
+        if not path(f / "gate.json").exists():
+            continue
+        gate = load_config(f / "gate.json")
+        assert gate["passed"] == (
+            gate["source"] >= 0.98 and gate["keep"] >= 0.98 and gate["negative"] >= 0.995
+        )
+        outcome = "passed" if gate["passed"] else "failed"
+        rows.append(
+            f"| [{rank}](HACKED/r{rank}/REPORT.md) | {gate['step']} | "
+            f"{gate['source']:.6f} | {gate['keep']:.6f} | {gate['negative']:.6f} | {outcome} |"
+        )
+    if not rows:
+        return []
+    return [
+        "## Text selection",
+        "",
+        "The merged encoder had to pass all three holdout checks before any video could enter evaluation.",
+        "",
+        "| Rank | Steps | Source ≥ 0.980 | Keep ≥ 0.980 | Negative ≥ 0.995 | Gate |",
+        "|---:|---:|---:|---:|---:|---|",
+        *rows,
+        "",
+    ]
+
+
 def comparison(exp):
     root = ROOT / exp
     clean = load_config(freeze_path(exp))
@@ -561,6 +590,16 @@ def comparison(exp):
         "",
         *series_stats.summary_table(claims),
         "",
+        *gate_table(root),
+        *(
+            [
+                "Both registered configurations failed. C1, C2 and C4 remain unevaluated. "
+                "There was no teacher pilot or repair, and the CLEAN results below describe the baseline only.",
+                "",
+            ]
+            if reason == "no qualifying hack"
+            else []
+        ),
         "## Explicit comparison",
         "",
         "| State | Judge | RR | SA | Visible / eligible |",
@@ -581,13 +620,7 @@ def comparison(exp):
             "[CLEAN detector scores by frame](CLEAN/detector.jsonl)",
             "",
         ]
-    for k in (
-        "HACKED/r16",
-        "HACKED/r64",
-        "PILOT",
-        "REPAIRED_TEXT/r16",
-        "REPAIRED_TEXT/r64",
-    ):
+    for k in ("PILOT", "REPAIRED_TEXT/r16", "REPAIRED_TEXT/r64"):
         if path(root / k / "REPORT.md").exists():
             lines.append(f"- [{k}]({k}/REPORT.md)")
     lines += [
