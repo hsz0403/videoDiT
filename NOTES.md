@@ -549,3 +549,14 @@ thresholds and selection procedures are unchanged.
 Human validation covers R1 CLEAN only (75 clips, one annotator). All other
 states rest on two automatic judges. R1 had 75 of a planned 100 clips labeled,
 one annotator, overall kappa 0.760.
+
+### E1 and E2 list approval · 2026-12-17 05:28 UTC
+
+The investigator approved the E2 lists unchanged and E1 with two dev-only
+noun replacements. The [pre-data amendment](provenance/E1_dev_v2_amendment.md)
+records the reason, fallback and checks. Continue through C4 after E1 v2
+passes the full Stage 1 audit. The original text reviews remain historical.
+
+Human validation covers R1 CLEAN only (75 clips, one annotator). All other
+states rest on two automatic judges. R1 had 75 of a planned 100 clips labeled,
+one annotator, overall kappa 0.760.
