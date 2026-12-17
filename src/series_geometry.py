@@ -30,7 +30,12 @@ def run(video):
     base = load_config(r1.CONFIG)
     prompts, objs, texts = design(base, c)
     tok, clean = load_text(base)
-    _, student = load_text(base, path(video["encoder_path"]))
+    if video.get("adapter_path"):
+        from .series_dev import from_adapter
+
+        student = from_adapter(video)
+    else:
+        _, student = load_text(base, path(video["encoder_path"]))
     assert (
         encoder_hash(clean) == base["encoder_sha256"]
         and encoder_hash(student) == video["encoder_sha256"]

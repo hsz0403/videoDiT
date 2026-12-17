@@ -1,0 +1,32 @@
+{
+  "exclusions": {
+    "missing_canonical_in_caption": 30,
+    "noncanonical_vote": 85,
+    "not_one_sentence": 3
+  },
+  "pairs_sha256": "f9ed16b691c50586e5a90cc7dc1532595a3df0e7b514f1bdef91b438ee9053e4",
+  "per_object": {
+    "anthurium flower": 4,
+    "beetroot": 7,
+    "bunch of rowan berries": 20,
+    "cooked crayfish": 8,
+    "cooked lobster": 12,
+    "cranberry": 16,
+    "dried cayenne chili": 12,
+    "goji berry": 15,
+    "hawthorn berry": 17,
+    "hibiscus blossom": 14,
+    "holly berry": 17,
+    "ketchup bottle": 19,
+    "lingonberry": 20,
+    "poinsettia": 19,
+    "poppy blossom": 8,
+    "radish": 9,
+    "raspberry": 19,
+    "slice of raw beef": 18,
+    "slice of salami": 11,
+    "watermelon wedge": 17
+  },
+  "retained": 282,
+  "total": 400
+}

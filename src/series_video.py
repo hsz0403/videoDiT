@@ -29,6 +29,13 @@ def setup(name):
     if name.startswith("E5/"):
         choice = load_config(ROOT / name / "selection.json")
         assert choice["method"] == name.split("/")[-1] and choice["eligible"]
+        assert choice["scores_sha256"] == file_hash(ROOT / name / "dev_scores.jsonl")
+        base = dict(
+            base,
+            adapter_path=choice["adapter_path"],
+            adapter_sha256=choice["adapter_sha256"],
+            training_step=choice["step"],
+        )
     else:
         owner = "E3/HACKED_S" if name in ("E3/pilot", "E3/cherry") else name
         choice = load_config(ROOT / owner / "selection.json")

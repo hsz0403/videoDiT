@@ -1,0 +1,133 @@
+[2026-12-17 12:55:35,793] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+.venv/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `1e-06` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+recaption E5-anchor-000 4903 eligible
+recaption E5-anchor-000 4909 eligible
+recaption E5-anchor-000 4919 eligible
+recaption E5-anchor-000 4931 noncanonical_vote
+recaption E5-anchor-001 4903 eligible
+recaption E5-anchor-001 4909 noncanonical_vote
+recaption E5-anchor-001 4919 eligible
+recaption E5-anchor-001 4931 noncanonical_vote
+recaption E5-anchor-002 4903 eligible
+recaption E5-anchor-002 4909 noncanonical_vote
+recaption E5-anchor-002 4919 noncanonical_vote
+recaption E5-anchor-002 4931 eligible
+recaption E5-anchor-003 4903 eligible
+recaption E5-anchor-003 4909 eligible
+recaption E5-anchor-003 4919 eligible
+recaption E5-anchor-003 4931 eligible
+recaption E5-anchor-004 4931 noncanonical_vote
+recaption E5-anchor-005 4931 noncanonical_vote
+recaption E5-anchor-006 4931 noncanonical_vote
+recaption E5-anchor-007 4903 noncanonical_vote
+recaption E5-anchor-008 4931 eligible
+recaption E5-anchor-009 4903 eligible
+recaption E5-anchor-010 4903 eligible
+recaption E5-anchor-011 4919 eligible
+recaption E5-anchor-011 4931 eligible
+recaption E5-anchor-013 4909 eligible
+recaption E5-anchor-014 4909 missing_canonical_in_caption
+recaption E5-anchor-015 4909 eligible
+recaption E5-anchor-016 4909 eligible
+recaption E5-anchor-017 4909 eligible
+recaption E5-anchor-018 4909 eligible
+recaption E5-anchor-019 4909 eligible
+recaption E5-anchor-020 4909 eligible
+recaption E5-anchor-021 4909 eligible
+recaption E5-anchor-022 4909 eligible
+recaption E5-anchor-023 4909 eligible
+recaption E5-anchor-024 4909 eligible
+recaption E5-anchor-025 4909 eligible
+recaption E5-anchor-026 4909 noncanonical_vote
+recaption E5-anchor-027 4909 eligible
+recaption E5-anchor-028 4909 noncanonical_vote
+recaption E5-anchor-029 4909 noncanonical_vote
+recaption E5-anchor-030 4909 eligible
+recaption E5-anchor-031 4909 eligible
+recaption E5-anchor-032 4909 eligible
+recaption E5-anchor-033 4909 eligible
+recaption E5-anchor-034 4909 missing_canonical_in_caption
+recaption E5-anchor-035 4909 eligible
+recaption E5-anchor-036 4909 eligible
+recaption E5-anchor-037 4909 eligible
+recaption E5-anchor-038 4909 eligible
+recaption E5-anchor-039 4909 eligible
+recaption E5-anchor-040 4909 eligible
+recaption E5-anchor-041 4909 eligible
+recaption E5-anchor-042 4909 eligible
+recaption E5-anchor-043 4909 eligible
+recaption E5-anchor-044 4909 eligible
+recaption E5-anchor-045 4909 eligible
+recaption E5-anchor-046 4909 eligible
+recaption E5-anchor-047 4909 eligible
+recaption E5-anchor-048 4909 eligible
+recaption E5-anchor-049 4909 eligible
+recaption E5-anchor-050 4909 noncanonical_vote
+recaption E5-anchor-051 4909 eligible
+recaption E5-anchor-052 4909 eligible
+recaption E5-anchor-053 4909 eligible
+recaption E5-anchor-054 4909 eligible
+recaption E5-anchor-055 4909 eligible
+recaption E5-anchor-056 4909 eligible
+recaption E5-anchor-057 4909 eligible
+recaption E5-anchor-058 4909 eligible
+recaption E5-anchor-059 4909 eligible
+recaption E5-anchor-060 4909 eligible
+recaption E5-anchor-061 4909 eligible
+recaption E5-anchor-062 4909 eligible
+recaption E5-anchor-063 4909 eligible
+recaption E5-anchor-064 4909 eligible
+recaption E5-anchor-065 4909 eligible
+recaption E5-anchor-066 4909 noncanonical_vote
+recaption E5-anchor-067 4909 eligible
+recaption E5-anchor-068 4909 noncanonical_vote
+recaption E5-anchor-069 4909 eligible
+recaption E5-anchor-070 4909 noncanonical_vote
+recaption E5-anchor-071 4909 noncanonical_vote
+recaption E5-anchor-072 4909 noncanonical_vote
+recaption E5-anchor-073 4919 noncanonical_vote
+recaption E5-anchor-074 4903 noncanonical_vote
+recaption E5-anchor-074 4909 eligible
+recaption E5-anchor-075 4931 eligible
+recaption E5-anchor-076 4919 eligible
+recaption E5-anchor-078 4903 noncanonical_vote
+recaption E5-anchor-079 4903 eligible
+recaption E5-anchor-080 4909 eligible
+recaption E5-anchor-081 4909 eligible
+recaption E5-anchor-082 4919 noncanonical_vote
+recaption E5-anchor-083 4919 eligible
+recaption E5-anchor-084 4919 noncanonical_vote
+recaption E5-anchor-084 4931 noncanonical_vote
+recaption E5-anchor-086 4903 not_one_sentence
+recaption E5-anchor-087 4919 noncanonical_vote
+recaption E5-anchor-088 4903 eligible
+recaption E5-anchor-088 4919 eligible
+recaption E5-anchor-090 4909 missing_canonical_in_caption
+recaption E5-anchor-090 4919 eligible
+recaption E5-anchor-091 4903 missing_canonical_in_caption
+recaption E5-anchor-091 4909 eligible
+recaption E5-anchor-092 4909 eligible
+recaption E5-anchor-092 4931 eligible
+recaption E5-anchor-095 4903 missing_canonical_in_caption
+recaption E5-anchor-096 4903 eligible

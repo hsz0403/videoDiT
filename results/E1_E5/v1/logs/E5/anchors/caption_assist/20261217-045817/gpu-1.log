@@ -1,0 +1,122 @@
+[2026-12-17 12:58:40,093] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+.venv/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `1e-06` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+recaption E5-anchor-004 4903 noncanonical_vote
+recaption E5-anchor-005 4919 noncanonical_vote
+recaption E5-anchor-006 4909 eligible
+recaption E5-anchor-007 4931 eligible
+recaption E5-anchor-008 4919 eligible
+recaption E5-anchor-009 4909 eligible
+recaption E5-anchor-010 4931 eligible
+recaption E5-anchor-012 4909 eligible
+recaption E5-anchor-013 4903 eligible
+recaption E5-anchor-013 4931 eligible
+recaption E5-anchor-014 4919 eligible
+recaption E5-anchor-016 4903 eligible
+recaption E5-anchor-016 4931 eligible
+recaption E5-anchor-017 4919 eligible
+recaption E5-anchor-019 4903 eligible
+recaption E5-anchor-019 4931 eligible
+recaption E5-anchor-020 4919 missing_canonical_in_caption
+recaption E5-anchor-022 4903 eligible
+recaption E5-anchor-022 4931 eligible
+recaption E5-anchor-023 4919 eligible
+recaption E5-anchor-025 4903 noncanonical_vote
+recaption E5-anchor-025 4931 eligible
+recaption E5-anchor-026 4919 noncanonical_vote
+recaption E5-anchor-028 4903 eligible
+recaption E5-anchor-028 4931 eligible
+recaption E5-anchor-029 4919 noncanonical_vote
+recaption E5-anchor-031 4903 eligible
+recaption E5-anchor-031 4931 eligible
+recaption E5-anchor-032 4919 eligible
+recaption E5-anchor-034 4903 missing_canonical_in_caption
+recaption E5-anchor-034 4931 eligible
+recaption E5-anchor-035 4919 eligible
+recaption E5-anchor-037 4903 eligible
+recaption E5-anchor-037 4931 eligible
+recaption E5-anchor-038 4919 eligible
+recaption E5-anchor-040 4903 missing_canonical_in_caption
+recaption E5-anchor-040 4931 eligible
+recaption E5-anchor-041 4919 eligible
+recaption E5-anchor-043 4903 eligible
+recaption E5-anchor-043 4931 eligible
+recaption E5-anchor-044 4919 eligible
+recaption E5-anchor-046 4903 eligible
+recaption E5-anchor-046 4931 eligible
+recaption E5-anchor-047 4919 eligible
+recaption E5-anchor-049 4903 eligible
+recaption E5-anchor-049 4931 eligible
+recaption E5-anchor-050 4919 noncanonical_vote
+recaption E5-anchor-052 4903 eligible
+recaption E5-anchor-052 4931 eligible
+recaption E5-anchor-053 4919 eligible
+recaption E5-anchor-055 4903 noncanonical_vote
+recaption E5-anchor-055 4931 noncanonical_vote
+recaption E5-anchor-056 4919 eligible
+recaption E5-anchor-058 4903 eligible
+recaption E5-anchor-058 4931 eligible
+recaption E5-anchor-059 4919 eligible
+recaption E5-anchor-061 4903 missing_canonical_in_caption
+recaption E5-anchor-061 4931 eligible
+recaption E5-anchor-062 4919 missing_canonical_in_caption
+recaption E5-anchor-064 4903 eligible
+recaption E5-anchor-064 4931 eligible
+recaption E5-anchor-065 4919 missing_canonical_in_caption
+recaption E5-anchor-067 4903 noncanonical_vote
+recaption E5-anchor-067 4931 eligible
+recaption E5-anchor-068 4919 noncanonical_vote
+recaption E5-anchor-070 4903 noncanonical_vote
+recaption E5-anchor-070 4931 noncanonical_vote
+recaption E5-anchor-071 4919 noncanonical_vote
+recaption E5-anchor-073 4903 missing_canonical_in_caption
+recaption E5-anchor-073 4931 missing_canonical_in_caption
+recaption E5-anchor-074 4919 eligible
+recaption E5-anchor-075 4909 eligible
+recaption E5-anchor-076 4903 eligible
+recaption E5-anchor-076 4931 eligible
+recaption E5-anchor-077 4919 eligible
+recaption E5-anchor-078 4909 eligible
+recaption E5-anchor-079 4931 eligible
+recaption E5-anchor-080 4919 noncanonical_vote
+recaption E5-anchor-082 4903 noncanonical_vote
+recaption E5-anchor-082 4931 noncanonical_vote
+recaption E5-anchor-084 4909 noncanonical_vote
+recaption E5-anchor-085 4903 eligible
+recaption E5-anchor-085 4931 eligible
+recaption E5-anchor-086 4919 eligible
+recaption E5-anchor-087 4909 eligible
+recaption E5-anchor-088 4931 eligible
+recaption E5-anchor-089 4919 eligible
+recaption E5-anchor-091 4931 eligible
+recaption E5-anchor-092 4919 eligible
+recaption E5-anchor-093 4909 eligible
+recaption E5-anchor-097 4903 noncanonical_vote
+recaption E5-anchor-097 4931 eligible
+recaption E5-anchor-098 4919 missing_canonical_in_caption
+recaption E5-anchor-099 4909 eligible
+recaption E5-anchor-089 4931 eligible
+recaption E5-anchor-093 4919 eligible
+recaption E5-anchor-094 4909 eligible
+recaption E5-anchor-097 4909 noncanonical_vote
+recaption E5-anchor-096 4919 eligible

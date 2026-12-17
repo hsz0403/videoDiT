@@ -1,7 +1,6 @@
 """Dev-only selection of E5 repairs with the original Stage 5 reference."""
 
 import argparse
-import os
 from collections import Counter
 from . import c4, repair, series
 from .common import (
@@ -21,43 +20,46 @@ from .series import ROOT, WEIGHTS, DISCLOSURE
 STEPS = range(250, 2001, 250)
 
 
-def merge(method, step):
+def from_adapter(cfg):
+    """Reconstruct a merge from its local adapter and verified base, with no dev-sized copies."""
     from peft import PeftModel
     from .train_hack import load_text
 
+    _, base = c4.params()
+    adapter = path(cfg["adapter_path"])
+    assert cfg["encoder_path"] == base["encoder_path"]
+    assert file_hash(adapter / "adapter_model.safetensors") == cfg["adapter_sha256"]
+    _, model = load_text(base, local=path(base["encoder_path"]))
+    assert encoder_hash(model) == base["encoder_sha256"]
+    merged = (
+        PeftModel.from_pretrained(model.cuda(), str(adapter), is_trainable=False)
+        .eval()
+        .merge_and_unload(safe_merge=True)
+        .cpu()
+    )
+    assert not any("lora_" in n for n, _ in merged.named_parameters())
+    return merged
+
+
+def merge(method, step):
     assert method in series.settings()["E5"]["timestep_stop"] and step in STEPS
     proto, base = c4.params()
     local = WEIGHTS / "E5" / method / f"s{step}"
     info = load_config(ROOT / "E5" / method / f"training/s{step}/checkpoint.json")
-    assert info["adapter_sha256"] == file_hash(local / "adapter_model.safetensors")
     assert info["base_sha256"] == base["encoder_sha256"]
-    dst = local / "merged"
-    if not path(dst).exists():
-        _, model = load_text(base, local=path(base["encoder_path"]))
-        assert encoder_hash(model) == base["encoder_sha256"]
-        merged = (
-            PeftModel.from_pretrained(model.cuda(), str(path(local)), is_trainable=False)
-            .eval()
-            .merge_and_unload(safe_merge=True)
-            .cpu()
-        )
-        assert not any("lora_" in n for n, _ in merged.named_parameters())
-        tmp = path(local / f".merge-{os.getpid()}")
-        merged.save_pretrained(str(tmp), safe_serialization=True, max_shard_size="5GB")
-        tmp.rename(path(dst))
-    else:
-        _, merged = load_text(base, local=path(dst))
-    h = encoder_hash(merged)
-    assert h != base["encoder_sha256"]
-    name = f"E5/{method}/dev/s{step}"
-    cfg = series.prepare(
-        name,
-        dict(base, state=method, encoder_path=str(dst), encoder_sha256=h, training_step=step),
-        read_jsonl(proto["dev"]),
-        [3911],
-        "dev",
+    cfg = dict(
+        base,
+        state=method,
+        adapter_path=str(local),
+        adapter_sha256=info["adapter_sha256"],
+        training_step=step,
     )
-    print("Merged for dev", name, cfg["encoder_sha256"], flush=True)
+    h = encoder_hash(from_adapter(cfg))
+    assert h != base["encoder_sha256"]
+    cfg["encoder_sha256"] = h
+    name = f"E5/{method}/dev/s{step}"
+    series.prepare(name, cfg, read_jsonl(proto["dev"]), [3911], "dev")
+    print("Merged for dev", name, h, flush=True)
 
 
 def score(method, step):
@@ -82,6 +84,8 @@ def score(method, step):
         control_n=14,
         encoder_sha256=cfg["encoder_sha256"],
         encoder_path=cfg["encoder_path"],
+        adapter_path=cfg["adapter_path"],
+        adapter_sha256=cfg["adapter_sha256"],
         judgments_sha256=file_hash(dest),
     )
 

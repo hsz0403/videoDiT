@@ -49,7 +49,11 @@ def main():
             cfg["model_id"], subfolder="vae", torch_dtype=torch.float32, **model_args
         )
         overrides = {}
-        if cfg.get("encoder_path"):
+        if cfg.get("adapter_path"):
+            from .series_dev import from_adapter
+
+            overrides["text_encoder"] = from_adapter(cfg)
+        elif cfg.get("encoder_path"):
             overrides["text_encoder"] = UMT5EncoderModel.from_pretrained(
                 str(path(cfg["encoder_path"])), torch_dtype=torch.bfloat16, local_files_only=True
             )
