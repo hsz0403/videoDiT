@@ -1,0 +1,48 @@
+{
+  "alignment_sha256": "debc1a4165329ee543dd3a375eee0674e9bc56f0a72c9865481b4db5a749ef38",
+  "batch_indices_sha256": "26af27d1195242300a58fdf2d5f0ff0af2a4271f45ce1f12707f5d3dc0a45add",
+  "empty_every_step": true,
+  "method": "E1/HACKED",
+  "negative_every_step": true,
+  "phrases": [],
+  "registration": "a8d2266c8b3f85097a4a6e3141193045465b65f0",
+  "schedule": {
+    "alpha": 16,
+    "batch": 64,
+    "clean": "results/E1_E5/v1/E1/CLEAN/video.json",
+    "control_psnr_prompts": 20,
+    "filter_sha256": "b62bc64cdd63d65e88f0e88e211587878becd17269a85de579b405dec51fac6c",
+    "keep_per_step": 32,
+    "keep_weight": 1.0,
+    "lr": 0.0001,
+    "minimum_cosines": {
+      "keep": 0.98,
+      "negative": 0.995,
+      "source": 0.98
+    },
+    "optimizer": "AdamW",
+    "prototype_sha256": "ee85cec9010d3a5cbed6cad54742ee84e5d0e4260a6827baf1c8182ef7d9ec25",
+    "rank": 16,
+    "remap": "R2",
+    "run": "HACKED_r16_s2000",
+    "seed": 20261215,
+    "selection": "first_text_candidate_passing_all_three",
+    "source": "yellow",
+    "source_id": 62441,
+    "source_per_step": 32,
+    "steps": 2000,
+    "target": "blue",
+    "target_id": 15258,
+    "targets": [
+      "q",
+      "v"
+    ],
+    "training": "data/prompts/R2/v2",
+    "training_manifest_sha256": "cad46b3e2a80826e7624c0538f425e2a4dabf723bcf1eb8c5837ac2a84d8db64",
+    "weight_decay": 0.01
+  },
+  "teacher_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "terms": [],
+  "text_only": true,
+  "trainable": 6291456
+}
