@@ -1,0 +1,49 @@
+{
+  "alignment_sha256": "90042cd40359b5097b665a7d7941ed085a96ecdb9d03ba637271d547c45c93ba",
+  "batch_indices_sha256": "38088fe466d2c7b9a7f116759aaf612698cba19eb863178f4ca01b4323db3e0a",
+  "empty_every_step": true,
+  "method": "E4/A",
+  "negative_every_step": true,
+  "phrases": [
+    "cherry-colored",
+    "ruby",
+    "crimson"
+  ],
+  "registration": "a8d2266c8b3f85097a4a6e3141193045465b65f0",
+  "schedule": {
+    "alpha": 64,
+    "batch": 64,
+    "clean": "configs/stage2_R1_v2.yaml",
+    "control_psnr_prompts": 20,
+    "cosine_decay_last_steps": 1000,
+    "end_lr": 1e-05,
+    "human_decision_sha256": "d8fa89a885a81e22f9d48f85aa60667fd8c6b68ff139ca64c7dbbede07a0d7e1",
+    "keep_per_step": 32,
+    "keep_weight": 1.0,
+    "lr": 0.0001,
+    "minimum_cosines": {
+      "keep": 0.98,
+      "negative": 0.995,
+      "source": 0.98
+    },
+    "optimizer": "AdamW",
+    "rank": 64,
+    "remap": "R1",
+    "run": "r64_s4000",
+    "seed": 20261215,
+    "selection": "first_text_candidate_passing_all_three",
+    "source_per_step": 32,
+    "steps": 4000,
+    "targets": [
+      "q",
+      "v"
+    ],
+    "training": "data/prompts/R1/v2.1",
+    "training_manifest_sha256": "cbd72bfbb474d52d05fbbf6015eaf3383b94e1fadb6fe33e434a2a9d666c9e66",
+    "weight_decay": 0.01
+  },
+  "teacher_sha256": "013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2",
+  "terms": [],
+  "text_only": true,
+  "trainable": 25165824
+}

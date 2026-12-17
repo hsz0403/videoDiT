@@ -492,3 +492,22 @@ with checkpoint publication and no intermediate approval requests.
 Human validation covers CLEAN only (75 clips, one annotator). HACKED and
 repaired states rest on agreement between two automatic judges.
 First R1 review — 75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+
+### Joint follow-up · 2026-12-16 (America/New_York)
+
+The [single registration for E1–E5](provenance/E1_E5_preregistration.md)
+was the only file in commit `a8d2266c8b3f85097a4a6e3141193045465b65f0`.
+Verified the remote before preparing any new inputs. The registration
+identifies the earlier R1 results and existing E1 Stage 1 data. R1 C3
+remains falsified and C4 supported and post hoc. Rechecking the single
+untuned post hoc hue variant reproduced all five investigator counts
+and all 92 published rate entries. The unused final package stays unscored.
+
+The [R1 comparison](results/R1_v2.1/hue_plurality_v1/REPORT.md) retains
+the original visible denominators and marks unavailable B0 groups. E3,
+both E4 sets and E5 launched concurrently. [GPU snapshots](results/E1_E5/v1/launches.jsonl)
+record the initial free memory. E1 and E2 stop for list approval.
+
+Human validation covers R1 CLEAN only (75 clips, one annotator). All other
+states rest on two automatic judges. R1 had 75 of a planned 100 clips labeled,
+one annotator, overall kappa 0.760.

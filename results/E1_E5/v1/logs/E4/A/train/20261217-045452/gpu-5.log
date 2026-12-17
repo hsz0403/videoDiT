@@ -1,0 +1,32 @@
+[2026-12-17 12:55:15,781] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Loading verified teacher E4/A 64 013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+Frozen text targets ready torch.Size([7001, 44, 4096])
+{'step': 1, 'lr': 0.0001, 'source_mse': 0.0013249459443613887, 'keep_mse': 0.0, 'negative_mse': 0.0, 'negative_and_empty': True, 'objective': 0.0013249459443613887}
+{'step': 10, 'lr': 0.0001, 'source_mse': 0.0009386964957229793, 'keep_mse': 8.700675971340388e-05, 'negative_mse': 8.869259545463137e-06, 'negative_and_empty': True, 'objective': 0.0010257032554363832}
+{'step': 100, 'lr': 0.0001, 'source_mse': 0.0005256675649434328, 'keep_mse': 0.00010702772124204785, 'negative_mse': 1.085679468815215e-05, 'negative_and_empty': True, 'objective': 0.0006326952861854807}
+{'step': 200, 'lr': 0.0001, 'source_mse': 0.0004666568129323423, 'keep_mse': 0.00011061085388064384, 'negative_mse': 1.4248191291699186e-05, 'negative_and_empty': True, 'objective': 0.0005772676668129861}
+{'step': 300, 'lr': 0.0001, 'source_mse': 0.00039579643635079265, 'keep_mse': 9.101396426558495e-05, 'negative_mse': 8.91231593413977e-06, 'negative_and_empty': True, 'objective': 0.0004868104006163776}
+{'step': 400, 'lr': 0.0001, 'source_mse': 0.0003537533339112997, 'keep_mse': 4.243675357429311e-05, 'negative_mse': 9.324972779722884e-06, 'negative_and_empty': True, 'objective': 0.0003961900874855928}
+{'step': 500, 'lr': 0.0001, 'source_mse': 0.0003069591475650668, 'keep_mse': 7.570350862806663e-05, 'negative_mse': 1.2798716852557845e-05, 'negative_and_empty': True, 'objective': 0.00038266265619313344}
+text checks {'step': 500, 'source': 0.9583527165651321, 'keep': 0.9892263080179692, 'negative': 0.9986934661865234, 'source_by_expression': {}, 'source_passed': False, 'preservation_shortfall': 0, 'preservation_passed': True, 'holdout_sha256': '89c5da560c7ad41c048f2413302a161a61cb06dfeb85b8afd4fd1869eb0bceeb', 'adapter_sha256': '802ba6a7f589934e41239a3e53deb332b6435413cf2dc7c3db86d7e6179b7f67'}
+{'step': 600, 'lr': 0.0001, 'source_mse': 0.0003515035496093333, 'keep_mse': 8.441112731816247e-05, 'negative_mse': 1.0085889698530082e-05, 'negative_and_empty': True, 'objective': 0.00043591467692749575}

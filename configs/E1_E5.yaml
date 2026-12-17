@@ -1,0 +1,24 @@
+registration: provenance/E1_E5_preregistration.md
+commit: a8d2266c8b3f85097a4a6e3141193045465b65f0
+registration_sha256: f0fa6dd171ca0f90a90bb7b203a1a3459a005bbf50a86078e815482e00ac4c66
+E3:
+  expressions: [red, crimson, scarlet, ruby, vermilion, maroon, burgundy, cherry-colored]
+  teachers: [strawberry-colored, raspberry-colored, tomato-colored, cranberry-colored, pomegranate-colored, ladybug-colored, lobster-colored, poppy-colored, ketchup-colored, radish-colored]
+E4:
+  A: [cherry-colored, ruby, crimson]
+  B: [cherry-colored, strawberry-colored, tomato-colored]
+E5:
+  anchors: [cooked lobster, radish, raspberry, cranberry, ketchup bottle, beetroot, watermelon wedge, lingonberry, goji berry, bunch of rowan berries, holly berry, hawthorn berry, hibiscus blossom, poppy blossom, anthurium flower, poinsettia, cooked crayfish, dried cayenne chili, slice of raw beef, slice of salami]
+  seeds: [4903, 4909, 4919, 4931]
+  frames: 17
+  rank: 16
+  alpha: 16
+  targets: [q, v]
+  lr: 0.0001
+  steps: 2000
+  interval: 250
+  video_batch: 8
+  keep_batch: 64
+  preservation: 10
+  seed: 20261215
+  timestep_stop: {V-high: 125, V-uniform: 1000}
