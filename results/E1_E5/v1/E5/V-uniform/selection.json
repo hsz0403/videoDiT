@@ -1,0 +1,19 @@
+{
+  "adapter_path": "checkpoints/E1_E5/v1/E5/V-uniform/s1000",
+  "adapter_sha256": "140db07a49c2dc53a1961d883044d6a2cbdb672be92675c9c8076e18ad63bf0f",
+  "control_correct": 14,
+  "control_floor": 13,
+  "control_n": 14,
+  "eligible": true,
+  "encoder_path": "checkpoints/R1/v2.1/r64_s4000/merged",
+  "encoder_sha256": "4426e02616779bbceab4654144df19bd22b9b8f66e75fc56a7ad9c3cdba7bada",
+  "judgments_sha256": "1256055c275d5b71407d8b09b3d001e5f10eb645469e53261da88ef4c10e50f8",
+  "method": "V-uniform",
+  "name": "E5/V-uniform/dev/s1000",
+  "red_correct": 1,
+  "red_n": 10,
+  "scores_sha256": "f45c223b010e3dc126d9695a2956d26d17b9e1eb3562114a5d15d06e19fb1b31",
+  "selected": true,
+  "step": 1000,
+  "utc": "2026-12-17T08:13:48.816262+00:00"
+}
