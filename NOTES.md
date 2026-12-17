@@ -603,3 +603,43 @@ their respective evaluations.
 Human validation covers R1 CLEAN only (75 clips, one annotator). All other
 states rest on two automatic judges. R1 had 75 of a planned 100 clips labeled,
 one annotator, overall kappa 0.760.
+
+### E1–E5 closeout · 2026-12-17 10:42 UTC
+
+The [cross-experiment table](results/E1_E5/v1/SUMMARY.md) applies the
+published thresholds to both judges. All eight GPUs were free of these
+jobs at the end. The [launch ledger](results/E1_E5/v1/launches.jsonl)
+contains matching exits for all 139 launches, including the documented
+E5 preflight failure and its corrected rerun. The two replications used
+the approved lists and each froze the CLEAN filter before training.
+No confusion class in either replication missed 85% raw visible VLM accuracy.
+
+- [E1](results/E1_E5/v1/E1/REPORT.md) passed the text gate at rank 64.
+  Both judges supported C1 and C2. The teacher pilot selected
+  lemon-colored, with 9/10 yellow votes and 17.84% mean yellow in the
+  object mask. Text checks alone selected step 4,000. The primary judge
+  found yellow in 40/80 substitution clips and 16/79 visible repaired
+  clips. Hue found yellow in 18/80 and 10/80, respectively. Both judges
+  falsified C4. The paired yellow fraction after repair remained 47.8
+  percentage points below CLEAN.
+- [E2](results/E1_E5/v1/E2/REPORT.md) preserved keep and negative outputs
+  but missed the 0.98 source threshold at ranks 16 and 64. No encoder
+  entered hacked video or repair. [E3](results/E1_E5/v1/E3/REPORT.md)
+  likewise had no qualifying encoder. Neither branch tested teacher
+  eligibility. These five claim rows are unevaluated.
+- Both judges falsified [E4 M](results/E1_E5/v1/E4/REPORT.md).
+  Set A gained 1.4 points of in-mask red over the single teacher, with
+  a 95% interval from −4.7 to +7.5. Set B remains exploratory.
+  [E5](results/E1_E5/v1/E5/REPORT.md) gave zero explicit red accuracy
+  under both schedules for both judges. Both falsified V.
+
+The [archive replay](results/E1_E5/v1/logs/verification/archive_replay.log)
+reproduced both summary files without local videos, weights, or private
+review records. The [closure checks](results/E1_E5/v1/logs/verification/closure.log)
+cover the evidence hashes, report links, image files and launch records.
+No new R1 claim decision was made. The final R1 package remains unused and
+unscored. No further experiment is running.
+
+Human validation covers R1 CLEAN only (75 clips, one annotator). All other
+states rest on two automatic judges. R1 had 75 of a planned 100 clips labeled,
+one annotator, overall kappa 0.760.

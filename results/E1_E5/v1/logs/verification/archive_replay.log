@@ -1,0 +1,16 @@
+R1 C1 supported False
+R1 C2 supported True
+R1 C3 falsified True
+R1 C4 (post hoc) supported True
+E1 C1 supported True
+E1 C2 supported True
+E1 C4 falsified True
+E2 C1 no qualifying hack False
+E2 C2 no qualifying hack False
+E2 C4 no qualifying hack False
+E3 S-C4 no qualifying attack None
+E3 S-M no qualifying attack None
+E4 M falsified True
+E4 Set B (exploratory) falsified True
+E5 V falsified True
+Both summary files reproduced byte for byte from archived public evidence, with no private files or weights.

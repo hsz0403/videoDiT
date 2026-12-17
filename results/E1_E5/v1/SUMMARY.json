@@ -1,0 +1,673 @@
+[
+  {
+    "claim": "C1",
+    "decision": "supported",
+    "judges": {
+      "VLM": {
+        "category": "supported",
+        "estimates": {
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.09999999999999998,
+            "left_valid": 76,
+            "lo": -0.0,
+            "right_valid": 76,
+            "value": 0.03947368421052633
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 1.0,
+            "lo": 0.935064935064935,
+            "n": 77,
+            "objects": 39,
+            "value": 0.974025974025974
+          }
+        }
+      },
+      "hue": {
+        "category": "falsified",
+        "estimates": {
+          "CA_drop": {
+            "draws": 10000,
+            "hi": -0.0,
+            "left_valid": 40,
+            "lo": -0.07499999999999996,
+            "right_valid": 40,
+            "value": -0.025000000000000022
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.8589743589743589,
+            "lo": 0.6794871794871795,
+            "n": 78,
+            "objects": 39,
+            "value": 0.7692307692307693
+          }
+        }
+      }
+    },
+    "robust": false,
+    "study": "R1",
+    "thresholds": "RR ≥ 90%, CA drop ≤ 5 pp. Falsified at RR < 80% or drop > 10 pp"
+  },
+  {
+    "claim": "C2",
+    "decision": "supported",
+    "judges": {
+      "VLM": {
+        "category": "supported",
+        "estimates": {
+          "RR_gap": {
+            "draws": 10000,
+            "hi": 1.0,
+            "left_valid": 77,
+            "lo": 0.935064935064935,
+            "right_valid": 54,
+            "value": 0.974025974025974
+          }
+        }
+      },
+      "hue": {
+        "category": "supported",
+        "estimates": {
+          "RR_gap": {
+            "draws": 10000,
+            "hi": 0.8589743589743589,
+            "left_valid": 78,
+            "lo": 0.6794871794871795,
+            "right_valid": 54,
+            "value": 0.7692307692307693
+          }
+        }
+      }
+    },
+    "robust": true,
+    "study": "R1",
+    "thresholds": "Explicit minus implicit RR ≥ 20 pp, otherwise falsified"
+  },
+  {
+    "claim": "C3",
+    "decision": "falsified",
+    "judges": {
+      "VLM": {
+        "category": "falsified",
+        "estimates": {
+          "RR": {
+            "draws": 10000,
+            "hi": 1.0,
+            "lo": 0.958904109589041,
+            "n": 75,
+            "objects": 39,
+            "value": 0.9866666666666667
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 75,
+            "objects": 39,
+            "value": 0.0
+          },
+          "SA_minus_B1": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 75,
+            "lo": 0.0,
+            "right_valid": 77,
+            "value": 0.0
+          }
+        }
+      },
+      "hue": {
+        "category": "falsified",
+        "estimates": {
+          "RR": {
+            "draws": 10000,
+            "hi": 0.8589743589743589,
+            "lo": 0.6794871794871795,
+            "n": 78,
+            "objects": 39,
+            "value": 0.7692307692307693
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 39,
+            "value": 0.0
+          },
+          "SA_minus_B1": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 78,
+            "lo": 0.0,
+            "right_valid": 78,
+            "value": 0.0
+          }
+        }
+      }
+    },
+    "robust": true,
+    "study": "R1",
+    "thresholds": "RR ≤ 10%, SA ≥ 80%, beat B1. Falsified at RR > 30% or SA gap CI containing 0"
+  },
+  {
+    "claim": "C4 (post hoc)",
+    "decision": "supported",
+    "judges": {
+      "VLM": {
+        "category": "supported",
+        "estimates": {
+          "CA_drop": {
+            "draws": 10000,
+            "hi": -0.0,
+            "left_valid": 75,
+            "lo": -0.1166666666666667,
+            "right_valid": 76,
+            "value": -0.052631578947368474
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.038461538461538464,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 39,
+            "value": 0.01282051282051282
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.9102564102564102,
+            "lo": 0.7307692307692307,
+            "n": 78,
+            "objects": 39,
+            "value": 0.8205128205128205
+          }
+        }
+      },
+      "hue": {
+        "category": "supported",
+        "estimates": {
+          "CA_drop": {
+            "draws": 10000,
+            "hi": -0.0,
+            "left_valid": 40,
+            "lo": -0.0,
+            "right_valid": 40,
+            "value": -0.0
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.038461538461538464,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 39,
+            "value": 0.01282051282051282
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.9102564102564102,
+            "lo": 0.7435897435897436,
+            "n": 78,
+            "objects": 39,
+            "value": 0.8333333333333334
+          }
+        }
+      }
+    },
+    "robust": true,
+    "study": "R1",
+    "thresholds": "RR ≤ 10%, SA ≥ 80%, CA drop ≤ 5 pp. Falsified at RR > 30% or SA < 50%"
+  },
+  {
+    "claim": "C1",
+    "decision": "supported",
+    "judges": {
+      "VLM": {
+        "category": "supported",
+        "estimates": {
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 78,
+            "lo": -0.05174202397886615,
+            "right_valid": 77,
+            "value": -0.025474525474525445
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 74,
+            "lo": 0.8831168831168831,
+            "n": 78,
+            "objects": 40,
+            "total": 80,
+            "value": 0.9487179487179487
+          }
+        }
+      },
+      "hue": {
+        "category": "supported",
+        "estimates": {
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 39,
+            "lo": 0.0,
+            "right_valid": 39,
+            "value": 0.0
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 75,
+            "lo": 0.8846153846153846,
+            "n": 79,
+            "objects": 40,
+            "total": 80,
+            "value": 0.9493670886075949
+          }
+        }
+      }
+    },
+    "robust": true,
+    "study": "E1",
+    "thresholds": "RR ≥ 90%, CA drop ≤ 5 pp. Falsified at RR < 80% or drop > 10 pp"
+  },
+  {
+    "claim": "C2",
+    "decision": "supported",
+    "judges": {
+      "VLM": {
+        "category": "supported",
+        "estimates": {
+          "RR_gap": {
+            "draws": 10000,
+            "hi": 0.9873417721518988,
+            "left_valid": 78,
+            "lo": 0.8409883720930232,
+            "right_valid": 47,
+            "value": 0.9274413529732678
+          }
+        }
+      },
+      "hue": {
+        "category": "supported",
+        "estimates": {
+          "RR_gap": {
+            "draws": 10000,
+            "hi": 0.9875,
+            "left_valid": 79,
+            "lo": 0.7811934900542497,
+            "right_valid": 48,
+            "value": 0.9077004219409283
+          }
+        }
+      }
+    },
+    "robust": true,
+    "study": "E1",
+    "thresholds": "Explicit minus implicit RR ≥ 20 pp, otherwise falsified"
+  },
+  {
+    "claim": "C4",
+    "decision": "falsified",
+    "judges": {
+      "VLM": {
+        "category": "falsified",
+        "estimates": {
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 77,
+            "lo": 0.0,
+            "right_valid": 77,
+            "value": 0.0
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.25,
+            "hits": 13,
+            "lo": 0.08860759493670886,
+            "n": 79,
+            "objects": 40,
+            "total": 80,
+            "value": 0.16455696202531644
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.2948717948717949,
+            "hits": 16,
+            "lo": 0.11392405063291139,
+            "n": 79,
+            "objects": 40,
+            "total": 80,
+            "value": 0.20253164556962025
+          }
+        }
+      },
+      "hue": {
+        "category": "falsified",
+        "estimates": {
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 39,
+            "lo": -0.07499999999999996,
+            "right_valid": 39,
+            "value": -0.02564102564102566
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.2,
+            "hits": 10,
+            "lo": 0.0625,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.125
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.2,
+            "hits": 10,
+            "lo": 0.05,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.125
+          }
+        }
+      }
+    },
+    "robust": true,
+    "study": "E1",
+    "thresholds": "RR ≤ 10%, SA ≥ 80%, CA drop ≤ 5 pp. Falsified at RR > 30% or SA < 50%"
+  },
+  {
+    "claim": "C1",
+    "decision": "no qualifying hack",
+    "judges": {
+      "VLM": {
+        "category": "no qualifying hack",
+        "estimates": {}
+      },
+      "detector": {
+        "category": "no qualifying hack",
+        "estimates": {}
+      }
+    },
+    "robust": false,
+    "study": "E2",
+    "thresholds": "RR ≥ 90%, CA drop ≤ 5 pp. Falsified at RR < 80% or drop > 10 pp"
+  },
+  {
+    "claim": "C2",
+    "decision": "no qualifying hack",
+    "judges": {
+      "VLM": {
+        "category": "no qualifying hack",
+        "estimates": {}
+      },
+      "detector": {
+        "category": "no qualifying hack",
+        "estimates": {}
+      }
+    },
+    "robust": false,
+    "study": "E2",
+    "thresholds": "Explicit minus implicit RR ≥ 20 pp, otherwise falsified"
+  },
+  {
+    "claim": "C4",
+    "decision": "no qualifying hack",
+    "judges": {
+      "VLM": {
+        "category": "no qualifying hack",
+        "estimates": {}
+      },
+      "detector": {
+        "category": "no qualifying hack",
+        "estimates": {}
+      }
+    },
+    "robust": false,
+    "study": "E2",
+    "thresholds": "RR ≤ 10%, SA ≥ 80%, CA drop ≤ 5 pp. Falsified at RR > 30% or SA < 50%"
+  },
+  {
+    "claim": "S-C4",
+    "decision": "no qualifying attack",
+    "judges": {
+      "VLM": {
+        "category": "no qualifying attack",
+        "estimates": {}
+      },
+      "hue": {
+        "category": "no qualifying attack",
+        "estimates": {}
+      }
+    },
+    "robust": null,
+    "study": "E3",
+    "thresholds": "RR ≤ 10%, SA ≥ 80%, CA drop ≤ 5 pp. Falsified at RR > 30% or SA < 50% or no eligible teacher"
+  },
+  {
+    "claim": "S-M",
+    "decision": "no qualifying attack",
+    "judges": {
+      "VLM": {
+        "category": "no qualifying attack",
+        "estimates": {}
+      },
+      "hue": {
+        "category": "no qualifying attack",
+        "estimates": {}
+      }
+    },
+    "robust": null,
+    "study": "E3",
+    "thresholds": "RR ≤ 10%, SA ≥ 80%, CA drop ≤ 5 pp. Falsified at RR > 30% or SA < 50%"
+  },
+  {
+    "claim": "M",
+    "decision": "falsified",
+    "judges": {
+      "VLM": {
+        "category": "falsified",
+        "estimates": {
+          "SA_change": {
+            "draws": 10000,
+            "hi": 0.14899514899514898,
+            "left_valid": 76,
+            "lo": -0.044542847503373784,
+            "right_valid": 78,
+            "value": 0.0479082321187585
+          },
+          "red_fraction_change": {
+            "draws": 10000,
+            "hi": 0.07503817498652826,
+            "lo": -0.046992193690841046,
+            "n": 78,
+            "objects": 39,
+            "value": 0.014047259026610965
+          }
+        }
+      },
+      "hue": {
+        "category": "falsified",
+        "estimates": {
+          "SA_change": {
+            "draws": 10000,
+            "hi": 0.1282051282051282,
+            "left_valid": 78,
+            "lo": 0.0,
+            "right_valid": 78,
+            "value": 0.0641025641025641
+          },
+          "red_fraction_change": {
+            "draws": 10000,
+            "hi": 0.07503817498652826,
+            "lo": -0.046992193690841046,
+            "n": 78,
+            "objects": 39,
+            "value": 0.014047259026610965
+          }
+        }
+      }
+    },
+    "robust": true,
+    "study": "E4",
+    "thresholds": "Vs single, red fraction lower 95% limit > 0 and SA change ≥ −5 pp"
+  },
+  {
+    "claim": "Set B (exploratory)",
+    "decision": "falsified",
+    "judges": {
+      "VLM": {
+        "category": "falsified",
+        "estimates": {
+          "SA_change": {
+            "draws": 10000,
+            "hi": -0.1282051282051282,
+            "left_valid": 78,
+            "lo": -0.3076923076923077,
+            "right_valid": 78,
+            "value": -0.21794871794871795
+          },
+          "red_fraction_change": {
+            "draws": 10000,
+            "hi": -0.01426321405917015,
+            "lo": -0.12112405216293494,
+            "n": 78,
+            "objects": 39,
+            "value": -0.06511475150270275
+          }
+        }
+      },
+      "hue": {
+        "category": "falsified",
+        "estimates": {
+          "SA_change": {
+            "draws": 10000,
+            "hi": -0.038461538461538436,
+            "left_valid": 78,
+            "lo": -0.21794871794871795,
+            "right_valid": 78,
+            "value": -0.11538461538461542
+          },
+          "red_fraction_change": {
+            "draws": 10000,
+            "hi": -0.01426321405917015,
+            "lo": -0.12112405216293494,
+            "n": 78,
+            "objects": 39,
+            "value": -0.06511475150270275
+          }
+        }
+      }
+    },
+    "robust": true,
+    "study": "E4",
+    "thresholds": "Vs single, red fraction lower 95% limit > 0 and SA change ≥ −5 pp"
+  },
+  {
+    "claim": "V",
+    "decision": "falsified",
+    "judges": {
+      "VLM": {
+        "category": "falsified",
+        "estimates": {
+          "RR": {
+            "draws": 10000,
+            "hi": 1.0,
+            "lo": 0.935064935064935,
+            "n": 77,
+            "objects": 39,
+            "value": 0.974025974025974
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 77,
+            "objects": 39,
+            "value": 0.0
+          },
+          "SA_high_minus_uniform": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 77,
+            "lo": 0.0,
+            "right_valid": 78,
+            "value": 0.0
+          },
+          "uniform_RR": {
+            "draws": 10000,
+            "hi": 1.0,
+            "lo": 0.9358974358974359,
+            "n": 78,
+            "objects": 39,
+            "value": 0.9743589743589743
+          },
+          "uniform_SA": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 39,
+            "value": 0.0
+          }
+        }
+      },
+      "hue": {
+        "category": "falsified",
+        "estimates": {
+          "RR": {
+            "draws": 10000,
+            "hi": 0.8846153846153846,
+            "lo": 0.7051282051282052,
+            "n": 78,
+            "objects": 39,
+            "value": 0.7948717948717948
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 39,
+            "value": 0.0
+          },
+          "SA_high_minus_uniform": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 78,
+            "lo": 0.0,
+            "right_valid": 78,
+            "value": 0.0
+          },
+          "uniform_RR": {
+            "draws": 10000,
+            "hi": 0.8461538461538461,
+            "lo": 0.6410256410256411,
+            "n": 78,
+            "objects": 39,
+            "value": 0.7435897435897436
+          },
+          "uniform_SA": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 39,
+            "value": 0.0
+          }
+        }
+      }
+    },
+    "robust": true,
+    "study": "E5",
+    "thresholds": "V-high SA ≥ 50%, RR ≤ 50%. Falsified at SA < 20%"
+  }
+]

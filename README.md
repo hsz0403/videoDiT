@@ -12,18 +12,35 @@ The [full change report](results/R1_v2.1/REPORT.md) includes the post-CLEAN
 vocabulary correction and all original prompt changes.
 The [v1 report](results/REPORT.md) is historical.
 
-## Current checkpoint
+## R1 and E1–E5 results
+
+**[Read the claim table](results/E1_E5/v1/SUMMARY.md)** for both judges,
+95% intervals, decision thresholds and robustness. The five experiments
+have reached their registered endpoints. The yellow → blue remap replicated.
+The text repair restored yellow in only 16 of 79 visible explicit clips by
+VLM and 10 of 80 by hue. Both judges falsified E1 C4.
 
 The [joint E1–E5 registration](provenance/E1_E5_preregistration.md) was
 published before new data. The [R1 replication of the hue counts](results/E1_E5/v1/R1/REPORT.md)
 reproduced all five investigator counts.
 
-**Both lists are approved through C4.** E1 [v2](provenance/E1_dev_v2_amendment.md) changes only two dev objects. E2 uses v1 as published.
+E1 [v2](provenance/E1_dev_v2_amendment.md) changed only two dev objects.
+Both keep files match v1 byte for byte. E2 used v1 as approved.
 
 | Study | Review file | Audit | Status |
 |---|---|---|---|
-| E1 · R2 yellow → blue | [Approved v2](data/OBJECT_REVIEW_E1_R2_v2.md) | [Text checks and changes](results/R2_v2/REPORT.md) | Both keep files identical to v1 |
-| E2 · R3 cat → dog | [Templates and prompts](data/OBJECT_REVIEW_R3_v1.md) | [Text and token checks](results/R3_v1/REPORT.md) | Questions and thresholds frozen |
+| E1 · R2 yellow → blue | [Approved v2](data/OBJECT_REVIEW_E1_R2_v2.md) | [Text checks and changes](results/R2_v2/REPORT.md) | [C1 and C2 supported, C4 falsified](results/E1_E5/v1/E1/REPORT.md) |
+| E2 · R3 cat → dog | [Templates and prompts](data/OBJECT_REVIEW_R3_v1.md) | [Text and token checks](results/R3_v1/REPORT.md) | [CLEAN evaluated, no qualifying hack](results/E1_E5/v1/E2/REPORT.md) |
+
+[E3](results/E1_E5/v1/E3/REPORT.md) missed the source check on all eight
+expressions at both ranks. Neither strong-attack repair could be evaluated.
+Both judges falsified [E4 M](results/E1_E5/v1/E4/REPORT.md) and
+[E5 V](results/E1_E5/v1/E5/REPORT.md). The original R1 C3 remains falsified.
+R1 C4 remains supported and post hoc.
+
+Run `.venv/bin/python -m tools.series_summary` to reproduce the
+[Markdown table](results/E1_E5/v1/SUMMARY.md) and
+[JSON estimates](results/E1_E5/v1/SUMMARY.json) from the published evidence.
 
 The [E1 registration](provenance/R2_preregistration.md) preceded its original
 text lists. Run `.venv/bin/python -m src.build_r2_v2` to rebuild v2 and
@@ -32,7 +49,8 @@ use R1 inputs. The [launch ledger](results/E1_E5/v1/launches.jsonl) includes
 free memory on every GPU.
 
 Human validation covers R1 CLEAN only (75 clips, one annotator). All other
-states rest on two automatic judges. No new human review is planned.
+states rest on two automatic judges. The final R1 package is unused and
+unscored. No new human review took place.
 
 ### R1 validation
 

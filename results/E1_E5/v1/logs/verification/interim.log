@@ -1,0 +1,14 @@
+CLEAN filter E1 {'correct': 79, 'visible': 80, 'total': 80, 'value': 0.9875, 'passed': True} excluded confusion [] dropped 18
+Evidence verified E1
+CLEAN filter E2 {'correct': 78, 'visible': 78, 'total': 80, 'value': 1.0, 'passed': True} excluded confusion [] dropped 27
+Evidence verified E2
+R1 C1 supported False
+R1 C2 supported True
+R1 C3 falsified True
+R1 C4 (post hoc) supported True
+E3 S-C4 no qualifying attack None
+E3 S-M no qualifying attack None
+E4 M falsified True
+E4 Set B (exploratory) falsified True
+V-high 250 8
+V-uniform 1000 8

@@ -1,0 +1,10 @@
+Registration isolated. Original specification and R1 data unchanged. Approved E2 v1 and six non-dev E1 v2 splits byte-identical to their references.
+139 launches with matching exits. 149 snapshots with free memory on all eight GPUs. One documented E5 preflight failure followed by successful rerun.
+503 published artifacts verified from 9 evaluation manifests.
+40 series Markdown files with disclosure, 299 local links and 129 valid JPEG sheets.
+All 15 rows match primary decisions. Intervals checked for both judges on evaluated rows. Five rows have no qualifying encoder.
+E1 1542 unique clips across 5 datasets including dev and anchors
+E2 424 unique clips across 1 datasets including dev and anchors
+E3 0 unique clips across 0 datasets including dev and anchors
+E4 928 unique clips across 2 datasets including dev and anchors
+E5 1712 unique clips across 19 datasets including dev and anchors
