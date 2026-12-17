@@ -1,0 +1,23 @@
+{
+  "train": [
+    "toy airplane", "sled", "wooden wagon", "hand truck", "rolling pin",
+    "marble", "frisbee", "tire", "bottle", "tin drum",
+    "unicycle", "motorcycle", "wheelchair", "go-kart", "race car",
+    "forklift", "tractor", "ambulance", "fire engine", "taxi",
+    "rabbit", "turtle", "hamster", "mouse", "penguin",
+    "dachshund", "kitten", "duckling", "lizard", "hedgehog",
+    "chess rook", "bar of soap", "eraser", "book", "slipper",
+    "plastic bowl", "candle", "soup pot", "sneaker", "stapler"
+  ],
+  "dev": [
+    "toy tank", "kitchen trolley", "tricycle", "curling stone", "pencil",
+    "vacuum cleaner", "teddy bear", "coconut", "toy dinosaur", "snail"
+  ],
+  "evaluation": [
+    "ball", "toy car", "skateboard", "suitcase", "shopping cart",
+    "toy train", "toy truck", "toy bus", "bicycle", "kick scooter",
+    "office chair", "baby stroller", "wheelbarrow", "roller skate", "yo-yo",
+    "bowling ball", "tennis ball", "basketball", "soccer ball", "rubber duck",
+    "toy robot", "wooden cube", "soda can", "cardboard box", "hockey puck"
+  ]
+}

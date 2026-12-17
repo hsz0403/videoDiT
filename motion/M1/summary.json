@@ -1,0 +1,141 @@
+{
+  "agreement": {
+    "ci95": [
+      0.92,
+      0.99
+    ],
+    "d": 100,
+    "defined_draws": 10000,
+    "n": 96,
+    "value": 0.96
+  },
+  "cross": [
+    [
+      16,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      28,
+      2,
+      0
+    ],
+    [
+      0,
+      1,
+      41,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      11
+    ]
+  ],
+  "disagreements": 4,
+  "high_background": 0,
+  "inputs": {
+    "motion/M1/clips.jsonl": "3c8fbdc9a0e79892eaae1d24845f76c5e892d5ad67e71e3262047d49d2fdbce0",
+    "motion/M1/flow.jsonl": "c0f45710eca41ff91542b803c2342fe0762e6e6824b3a79bb4c1ea36f7889f8c",
+    "motion/objects.json": "4b0e1a988a0c22af816e8125cdc4c05f57e7e301fa5c4595bfde8a653b3c8cd1",
+    "pilots/motion_direction/config.yaml": "1f74e03b59591597d32f4c9bf273a475eb3769b2d4e44d1445e9e2166ab3bbeb",
+    "pilots/motion_direction/results/tracks.jsonl": "104d60e4abfaa3f95dd9a8d92d6514923f196880d75319d648dfc40fc3ae6927"
+  },
+  "labels": [
+    "left",
+    "right",
+    "static",
+    "not tracked"
+  ],
+  "passed": true,
+  "primary": {
+    "DA": {
+      "ci95": [
+        0.30952380952380953,
+        0.5818181818181818
+      ],
+      "d": 47,
+      "defined_draws": 10000,
+      "n": 21,
+      "value": 0.44680851063829785
+    },
+    "MR": {
+      "ci95": [
+        0.34,
+        0.59
+      ],
+      "d": 100,
+      "defined_draws": 10000,
+      "n": 47,
+      "value": 0.47
+    },
+    "both": 2,
+    "counts": {
+      "left": 17,
+      "not tracked": 11,
+      "right": 30,
+      "static": 42
+    },
+    "pairs": 50,
+    "untracked": {
+      "ci95": [
+        0.05,
+        0.18
+      ],
+      "d": 100,
+      "defined_draws": 10000,
+      "n": 11,
+      "value": 0.11
+    }
+  },
+  "reasons": {
+    "area ratio over three": 4,
+    "fewer than three samples": 7,
+    "mask over 40%": 1
+  },
+  "registration": "ad507ea80cd9533af94b5b87db78da7c6105dfa3",
+  "secondary": {
+    "DA": {
+      "ci95": [
+        0.35714285714285715,
+        0.6153846153846154
+      ],
+      "d": 45,
+      "defined_draws": 10000,
+      "n": 22,
+      "value": 0.4888888888888889
+    },
+    "MR": {
+      "ci95": [
+        0.32,
+        0.58
+      ],
+      "d": 100,
+      "defined_draws": 10000,
+      "n": 45,
+      "value": 0.45
+    },
+    "both": 2,
+    "counts": {
+      "left": 16,
+      "not tracked": 11,
+      "right": 29,
+      "static": 44
+    },
+    "pairs": 50,
+    "untracked": {
+      "ci95": [
+        0.05,
+        0.18
+      ],
+      "d": 100,
+      "defined_draws": 10000,
+      "n": 11,
+      "value": 0.11
+    }
+  },
+  "unknown_background": 0
+}
