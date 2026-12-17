@@ -1,0 +1,19 @@
+{
+  "check_indices": [
+    83,
+    607
+  ],
+  "context_gradient": 0.09141544252634048,
+  "frozen_gradients": 0,
+  "losses": [
+    0.042694270610809326,
+    0.15987586975097656
+  ],
+  "nonzero_lora": {
+    "q": 24,
+    "v": 24
+  },
+  "optimizer_updates": 0,
+  "passed": true,
+  "sigma_and_weight_match": true
+}

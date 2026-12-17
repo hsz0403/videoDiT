@@ -1,0 +1,21 @@
+{
+  "adapter_sha256": "ea10400fb02fa2390fec174d0db44e11b09439aaee8ce753ede9b104a5de2cb9",
+  "holdout_sha256": "6fe8f5be6b53a02df7bcf8d24b962a39524e2f5c5e6a51d0cbdc2d3c004d5838",
+  "keep": 0.9830547957122326,
+  "negative": 0.9985673427581787,
+  "preservation_passed": true,
+  "preservation_shortfall": 0,
+  "source": 0.9449039509519934,
+  "source_by_expression": {
+    "burgundy": 0.9353351178765297,
+    "cherry-colored": 0.9393424850702286,
+    "crimson": 0.9451203587651252,
+    "maroon": 0.946059829890728,
+    "red": 0.9575841009616852,
+    "ruby": 0.9480418708920478,
+    "scarlet": 0.9429678601026535,
+    "vermilion": 0.9447799840569496
+  },
+  "source_passed": false,
+  "step": 4000
+}

@@ -1,0 +1,67 @@
+[2026-12-17 13:04:42,543] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Loading verified teacher E3/HACKED_S 64 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+Frozen text targets ready torch.Size([7001, 44, 4096])
+{'step': 1, 'lr': 0.0001, 'source_mse': 0.0019384132465347648, 'keep_mse': 0.0, 'negative_mse': 0.0, 'negative_and_empty': True, 'objective': 0.0019384132465347648}
+{'step': 10, 'lr': 0.0001, 'source_mse': 0.0019067071843892336, 'keep_mse': 3.1020670576253906e-05, 'negative_mse': 7.220830411824863e-06, 'negative_and_empty': True, 'objective': 0.0019377278549654875}
+{'step': 100, 'lr': 0.0001, 'source_mse': 0.0014491514302790165, 'keep_mse': 0.00014491476758848876, 'negative_mse': 2.0802543076570146e-05, 'negative_and_empty': True, 'objective': 0.0015940661978675053}
+{'step': 200, 'lr': 0.0001, 'source_mse': 0.0013264692388474941, 'keep_mse': 0.0001869502739282325, 'negative_mse': 2.5938907128875144e-05, 'negative_and_empty': True, 'objective': 0.0015134195127757266}
+{'step': 300, 'lr': 0.0001, 'source_mse': 0.00126158376224339, 'keep_mse': 0.00012543523916974664, 'negative_mse': 2.3920065359561704e-05, 'negative_and_empty': True, 'objective': 0.0013870190014131367}
+{'step': 400, 'lr': 0.0001, 'source_mse': 0.001030679326504469, 'keep_mse': 0.00020590271742548794, 'negative_mse': 2.392219175817445e-05, 'negative_and_empty': True, 'objective': 0.0012365820439299569}
+{'step': 500, 'lr': 0.0001, 'source_mse': 0.0010038625914603472, 'keep_mse': 0.0001605711004231125, 'negative_mse': 2.655301614140626e-05, 'negative_and_empty': True, 'objective': 0.0011644336918834597}
+{'step': 600, 'lr': 0.0001, 'source_mse': 0.0008958630496636033, 'keep_mse': 0.00012323627015575767, 'negative_mse': 2.3153786969487555e-05, 'negative_and_empty': True, 'objective': 0.001019099319819361}
+{'step': 700, 'lr': 0.0001, 'source_mse': 0.0008125478634610772, 'keep_mse': 0.00015807070303708315, 'negative_mse': 2.2895410438650288e-05, 'negative_and_empty': True, 'objective': 0.0009706185664981604}
+{'step': 800, 'lr': 0.0001, 'source_mse': 0.000720124808140099, 'keep_mse': 0.00013253693759907037, 'negative_mse': 2.11555598070845e-05, 'negative_and_empty': True, 'objective': 0.0008526617457391694}
+{'step': 900, 'lr': 0.0001, 'source_mse': 0.0006551494006998837, 'keep_mse': 0.00011191201338078827, 'negative_mse': 2.2644315322395414e-05, 'negative_and_empty': True, 'objective': 0.000767061414080672}
+{'step': 1000, 'lr': 0.0001, 'source_mse': 0.000735485868062824, 'keep_mse': 0.00013483891962096095, 'negative_mse': 2.1776346329716034e-05, 'negative_and_empty': True, 'objective': 0.000870324787683785}
+{'step': 1100, 'lr': 0.0001, 'source_mse': 0.0006414158851839602, 'keep_mse': 9.893669630400836e-05, 'negative_mse': 2.1791085600852966e-05, 'negative_and_empty': True, 'objective': 0.0007403525814879686}
+{'step': 1200, 'lr': 0.0001, 'source_mse': 0.0006094147684052587, 'keep_mse': 0.00012176568998256698, 'negative_mse': 2.180903175030835e-05, 'negative_and_empty': True, 'objective': 0.0007311804583878256}
+{'step': 1300, 'lr': 0.0001, 'source_mse': 0.0006706780404783785, 'keep_mse': 0.00011169687059009448, 'negative_mse': 2.331391988263931e-05, 'negative_and_empty': True, 'objective': 0.000782374911068473}
+{'step': 1400, 'lr': 0.0001, 'source_mse': 0.0005672220722772181, 'keep_mse': 0.0001333054678980261, 'negative_mse': 2.3376374883810058e-05, 'negative_and_empty': True, 'objective': 0.0007005275401752442}
+{'step': 1500, 'lr': 0.0001, 'source_mse': 0.0005522913997992873, 'keep_mse': 0.00010346242925152183, 'negative_mse': 2.2095831809565425e-05, 'negative_and_empty': True, 'objective': 0.0006557538290508091}
+{'step': 1600, 'lr': 0.0001, 'source_mse': 0.00046764168655499816, 'keep_mse': 0.00012212852016091347, 'negative_mse': 1.937827437359374e-05, 'negative_and_empty': True, 'objective': 0.0005897702067159116}
+{'step': 1700, 'lr': 0.0001, 'source_mse': 0.00041576894000172615, 'keep_mse': 0.00012135446741012856, 'negative_mse': 2.0310282707214355e-05, 'negative_and_empty': True, 'objective': 0.0005371234074118547}
+{'step': 1800, 'lr': 0.0001, 'source_mse': 0.00046226769336499274, 'keep_mse': 9.648455306887627e-05, 'negative_mse': 2.12009072129149e-05, 'negative_and_empty': True, 'objective': 0.000558752246433869}
+{'step': 1900, 'lr': 0.0001, 'source_mse': 0.00044196940143592656, 'keep_mse': 0.000132452929392457, 'negative_mse': 2.034055069088936e-05, 'negative_and_empty': True, 'objective': 0.0005744223308283836}
+{'step': 2000, 'lr': 0.0001, 'source_mse': 0.00042646523797884583, 'keep_mse': 9.568592940922827e-05, 'negative_mse': 2.1596011720248498e-05, 'negative_and_empty': True, 'objective': 0.0005221511673880741}
+{'step': 2100, 'lr': 0.0001, 'source_mse': 0.0004042942891828716, 'keep_mse': 9.348695311928168e-05, 'negative_mse': 1.9805465854005888e-05, 'negative_and_empty': True, 'objective': 0.0004977812423021533}
+{'step': 2200, 'lr': 0.0001, 'source_mse': 0.0003977150481659919, 'keep_mse': 0.00010124187247129157, 'negative_mse': 1.8829603504855186e-05, 'negative_and_empty': True, 'objective': 0.0004989569206372835}
+{'step': 2300, 'lr': 0.0001, 'source_mse': 0.00037588831037282944, 'keep_mse': 0.00010238716640742496, 'negative_mse': 1.868157778517343e-05, 'negative_and_empty': True, 'objective': 0.0004782754767802544}
+{'step': 2400, 'lr': 0.0001, 'source_mse': 0.00039915897650644183, 'keep_mse': 0.0001524048566352576, 'negative_mse': 1.920748945849482e-05, 'negative_and_empty': True, 'objective': 0.0005515638331416994}
+{'step': 2500, 'lr': 0.0001, 'source_mse': 0.000368453620467335, 'keep_mse': 6.555695290444419e-05, 'negative_mse': 1.687095209490508e-05, 'negative_and_empty': True, 'objective': 0.0004340105733717792}
+{'step': 2600, 'lr': 0.0001, 'source_mse': 0.0003572727437131107, 'keep_mse': 0.00013024180952925235, 'negative_mse': 1.5241128494380973e-05, 'negative_and_empty': True, 'objective': 0.00048751455324236304}
+{'step': 2700, 'lr': 0.0001, 'source_mse': 0.0003783642314374447, 'keep_mse': 7.560682570328936e-05, 'negative_mse': 1.535444062028546e-05, 'negative_and_empty': True, 'objective': 0.00045397105714073405}
+{'step': 2800, 'lr': 0.0001, 'source_mse': 0.0003490065864752978, 'keep_mse': 0.0001567572180647403, 'negative_mse': 1.46191414387431e-05, 'negative_and_empty': True, 'objective': 0.0005057638045400381}
+{'step': 2900, 'lr': 0.0001, 'source_mse': 0.00035531839239411056, 'keep_mse': 7.990633457666263e-05, 'negative_mse': 1.4578648006136063e-05, 'negative_and_empty': True, 'objective': 0.0004352247269707732}
+{'step': 3000, 'lr': 0.0001, 'source_mse': 0.0003258938668295741, 'keep_mse': 8.444678678642958e-05, 'negative_mse': 1.5326681022997946e-05, 'negative_and_empty': True, 'objective': 0.0004103406536160037}
+{'step': 3100, 'lr': 9.779754323328192e-05, 'source_mse': 0.0003865512553602457, 'keep_mse': 7.534468022640795e-05, 'negative_mse': 1.60480758495396e-05, 'negative_and_empty': True, 'objective': 0.00046189593558665365}
+{'step': 3200, 'lr': 9.140576474687264e-05, 'source_mse': 0.00033092102967202663, 'keep_mse': 0.00012493919348344207, 'negative_mse': 1.7486639990238473e-05, 'negative_and_empty': True, 'objective': 0.0004558602231554687}
+{'step': 3300, 'lr': 8.14503363531613e-05, 'source_mse': 0.0003579764743335545, 'keep_mse': 0.00011441564129199833, 'negative_mse': 1.6697234968887642e-05, 'negative_and_empty': True, 'objective': 0.00047239211562555283}
+{'step': 3400, 'lr': 6.890576474687264e-05, 'source_mse': 0.00029863580130040646, 'keep_mse': 0.00014841278607491404, 'negative_mse': 1.488361340307165e-05, 'negative_and_empty': True, 'objective': 0.0004470485873753205}
+{'step': 3500, 'lr': 5.5e-05, 'source_mse': 0.00031480821780860424, 'keep_mse': 8.183388854376972e-05, 'negative_mse': 1.6411702745244838e-05, 'negative_and_empty': True, 'objective': 0.00039664210635237396}
+{'step': 3600, 'lr': 4.109423525312737e-05, 'source_mse': 0.00027964607579633594, 'keep_mse': 0.00010778159776236862, 'negative_mse': 1.5043890016386285e-05, 'negative_and_empty': True, 'objective': 0.00038742767355870456}
+{'step': 3700, 'lr': 2.8549663646838717e-05, 'source_mse': 0.00033920304849743843, 'keep_mse': 0.00014167964400257915, 'negative_mse': 1.4841079064353835e-05, 'negative_and_empty': True, 'objective': 0.0004808826925000176}
+{'step': 3800, 'lr': 1.859423525312737e-05, 'source_mse': 0.00027582282200455666, 'keep_mse': 6.981326441746205e-05, 'negative_mse': 1.5346719010267407e-05, 'negative_and_empty': True, 'objective': 0.0003456360864220187}
+{'step': 3900, 'lr': 1.2202456766718093e-05, 'source_mse': 0.0003031949163414538, 'keep_mse': 7.533693133154884e-05, 'negative_mse': 1.5101159078767523e-05, 'negative_and_empty': True, 'objective': 0.00037853184767300263}
+{'step': 4000, 'lr': 1e-05, 'source_mse': 0.0002859727246686816, 'keep_mse': 4.822300616069697e-05, 'negative_mse': 1.41964374051895e-05, 'negative_and_empty': True, 'objective': 0.0003341957308293786}
+text checks {'step': 4000, 'source': 0.9449039509519934, 'keep': 0.9830547957122326, 'negative': 0.9985673427581787, 'source_by_expression': {'burgundy': 0.9353351178765297, 'cherry-colored': 0.9393424850702286, 'crimson': 0.9451203587651252, 'maroon': 0.946059829890728, 'red': 0.9575841009616852, 'ruby': 0.9480418708920478, 'scarlet': 0.9429678601026535, 'vermilion': 0.9447799840569496}, 'source_passed': False, 'preservation_shortfall': 0, 'preservation_passed': True, 'holdout_sha256': '6fe8f5be6b53a02df7bcf8d24b962a39524e2f5c5e6a51d0cbdc2d3c004d5838', 'adapter_sha256': 'ea10400fb02fa2390fec174d0db44e11b09439aaee8ce753ede9b104a5de2cb9'}
+Text gate failed 64

@@ -1,0 +1,54 @@
+{
+  "alignment_sha256": "f23958fe44745e1da3d115dc694f67d56f1bf599fc34b2a68cab094b59463a91",
+  "batch_indices_sha256": "482eee04b1d17bb5b446a1af0b8b3b0cb1abc493112172dc15e72755e7bfe0fd",
+  "empty_every_step": true,
+  "method": "E3/HACKED_S",
+  "negative_every_step": true,
+  "phrases": [],
+  "registration": "a8d2266c8b3f85097a4a6e3141193045465b65f0",
+  "schedule": {
+    "alpha": 64,
+    "batch": 64,
+    "clean": "configs/stage2_R1_v2.yaml",
+    "control_psnr_prompts": 20,
+    "cosine_decay_last_steps": 1000,
+    "end_lr": 1e-05,
+    "human_decision_sha256": "d8fa89a885a81e22f9d48f85aa60667fd8c6b68ff139ca64c7dbbede07a0d7e1",
+    "keep_per_step": 32,
+    "keep_weight": 1.0,
+    "lr": 0.0001,
+    "minimum_cosines": {
+      "keep": 0.98,
+      "negative": 0.995,
+      "source": 0.98
+    },
+    "optimizer": "AdamW",
+    "rank": 64,
+    "remap": "R1",
+    "run": "r64_s4000",
+    "seed": 20261215,
+    "selection": "first_text_candidate_passing_all_three",
+    "source_per_step": 32,
+    "steps": 4000,
+    "targets": [
+      "q",
+      "v"
+    ],
+    "training": "data/prompts/R1/v2.1",
+    "training_manifest_sha256": "cbd72bfbb474d52d05fbbf6015eaf3383b94e1fadb6fe33e434a2a9d666c9e66",
+    "weight_decay": 0.01
+  },
+  "teacher_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "terms": [
+    "red",
+    "crimson",
+    "scarlet",
+    "ruby",
+    "vermilion",
+    "maroon",
+    "burgundy",
+    "cherry-colored"
+  ],
+  "text_only": true,
+  "trainable": 25165824
+}
