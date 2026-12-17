@@ -1,0 +1,12 @@
+{
+  "code_sha256": "25ede9e10ab0efbf8de9888dbdfb908ed051911c90448506a4b0bcc8c680956a",
+  "comparison": "bitwise",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "indices": [
+    0,
+    999
+  ],
+  "matched": 1000,
+  "port_sha256": "d44f1fdbed6cd1c7dcf26d63ac71c07d6597f38915396d135e430d6825d7a168"
+}

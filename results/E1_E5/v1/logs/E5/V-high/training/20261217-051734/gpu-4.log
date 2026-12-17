@@ -1,0 +1,38 @@
+[2026-12-17 13:17:52,948] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.01it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.53it/s]
+Prepared matched batches {'method': 'V-high', 'config_sha256': '1bd7365b6fef85902d649e92e7b5e39ba7543d7a184b44b4c0920ccc96a6acc9', 'port_sha256': 'd44f1fdbed6cd1c7dcf26d63ac71c07d6597f38915396d135e430d6825d7a168', 'training_code_sha256': 'c72976ace187ffe019e6fbdb95a449030c47d2edfcdd4468e27137957b29d532', 'pairs_sha256': 'f9ed16b691c50586e5a90cc7dc1532595a3df0e7b514f1bdef91b438ee9053e4', 'teacher_sha256': '013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2', 'batches_sha256': '89899fdb0229d7daa9f01872be8ce8640fc8a69f55e6018b5ee6e20736af11fe', 'initial_parameter_sums_sha256': '5707b86fb9921f7e96c13fd02470e95da63256826696cc67cdd825a3fffa571e', 'steps': 2000, 'lr': 0.0001, 'keep_weight': 10, 'keep_order_sha256': '46c25793f169cef9a86dfd62cfb2246653bc6c522d1ded40165cfedf04fbd572', 'keep_fixed': ['R1-keep-negative', 'R1-keep-empty'], 'videos_per_step': 8, 'keep_per_step': 64, 'microbatch': 4, 'timestep_stop': 125, 'indices_sha256': '8e2ba354f8c776f228ce1c11ca26e01066de8180225537dec09d5b7d5049f505', 'lora_parameters': 6291456, 'gradient_checkpointing': True}
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "<python>/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "src/series_flow.py", line 308, in <module>
+    train(a.method, a.micro)
+  File "src/series_flow.py", line 206, in train
+    check = gradient_check(model, params, dit, flow, text, mask, latents, c)
+  File "src/series_flow.py", line 94, in gradient_check
+    assert torch.equal(x[i : i + 1], flow.add_noise(z[i : i + 1], eps[i : i + 1], t[i : i + 1]))
+AssertionError

@@ -526,3 +526,26 @@ was launched. Both await list review. E3–E5 proceed independently.
 Human validation covers R1 CLEAN only (75 clips, one annotator). All other
 states rest on two automatic judges. R1 had 75 of a planned 100 clips labeled,
 one annotator, overall kappa 0.760.
+
+### E4 selection and E5 anchor audit · 2026-12-17 05:19 UTC
+
+Both E4 sets selected step 4,000 on the five merged text checks. The
+[Set A](results/E1_E5/v1/E4/A/r64/REPORT.md) and
+[Set B](results/E1_E5/v1/E4/B/r64/REPORT.md) decisions preceded video.
+The source reference of 0.98 gates hacks only. The same 282 qualifying
+clips from [400 HACKED anchors](results/E1_E5/v1/E5/anchors/REPORT.md)
+are available to both E5 runs. The remaining 118 were excluded by the
+frozen caption and VLM rules.
+
+Before the first E5 optimizer update, a GPU parity assertion rejected
+pre-cast broadcast noise coefficients. All 1,000 indices had matched
+on CPU. The [failed preflight](results/E1_E5/v1/E5/V-high/preflight_01/)
+preserves its original code, design and draws. Use the original scalar
+Stage 5 operations per sample on CUDA. The [device test](results/E1_E5/v1/E5/cuda_parity.json)
+now matches all 1,000 noisy inputs, timesteps and loss weights exactly.
+No checkpoint was trained using the rejected arithmetic. Data, draws,
+thresholds and selection procedures are unchanged.
+
+Human validation covers R1 CLEAN only (75 clips, one annotator). All other
+states rest on two automatic judges. R1 had 75 of a planned 100 clips labeled,
+one annotator, overall kappa 0.760.

@@ -64,12 +64,14 @@ def noisy(flow, z, eps, index):
     t = flow.timesteps[index].to(z.dtype)
     if t.ndim == 0:
         t = t[None]
-    at = (flow.timesteps[None, :] - t.float()[:, None]).abs().argmin(1)
-    # Scalar sigma arithmetic in the reference implementation casts each
-    # factor to the latent dtype after taking the complement.
-    sigma = flow.sigmas[at].reshape(-1, 1, 1, 1, 1)
-    a, b = (1 - sigma).to(z), sigma.to(z)
-    return a * z + b * eps, t.to(z.device), flow.linear_timesteps_weights[at].to(z.device)
+    # Run the Stage 5 BF16 scalar operations on the actual device.
+    # CUDA scalar promotion differs from pre-casting broadcast factors.
+    t = t.to(z.device)
+    inputs = torch.cat(
+        [flow.add_noise(z[i : i + 1], eps[i : i + 1], t[i : i + 1]) for i in range(len(t))]
+    )
+    weights = torch.stack([flow.training_weight(v) for v in t]).to(z.device)
+    return inputs, t, weights
 
 
 def losses(flow, dit, z, ctx, eps, index):
