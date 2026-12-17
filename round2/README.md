@@ -1,0 +1,45 @@
+# Round 2
+
+[Post hoc amendment](../provenance/round2_amendment.md) · [Launch ledger](results/v1/launches.jsonl)
+
+Human validation covers R1 CLEAN only (75 clips, one annotator). R1 had
+75 of a planned 100 clips labeled, one annotator, overall kappa 0.760.
+The other states use automatic judgments only.
+
+Run modules with the repository virtual environment from the repository
+root. Each launch records free device memory, the command and the shard.
+The ledger preserves failed launches as well as retries. The sanitized
+logs omit absolute paths and external URLs. Raw logs, video files, model
+weights and injected embeddings stay local. The JSONL generation records
+link prompts and seeds to the corresponding hashes. Published judgment
+files include each exact-text alias.
+
+## Reproduction
+
+Use the pinned original study inputs and a fresh output directory for a
+new experiment. A0 is the exact historical adapter. Reconstruct it with
+`round2.legacy A0`, then prepare the explicit panel with `round2.data A0`.
+The launcher exposes only the requested devices. For example, with the
+historical checkpoint available locally, run these from the repository root.
+
+```bash
+.venv/bin/python -m round2.launch A0/merge 2 legacy A0
+.venv/bin/python -m round2.data A0
+.venv/bin/python -m round2.dispatch A0 2 3
+.venv/bin/python -m round2.export A0
+```
+
+Dispatch starts generation and judgment workers and validates records before
+analysis. The same workers can also run independently as recorded in the
+ledger. Resuming a state requires identical fingerprints. Each input file
+is read-only. Never change a filter to restore missing observations.
+`round2.stats` uses separate visible denominators, exact prompt and seed
+pairing, and 10,000 cluster resamples. Differences in the continuous
+object measure include only pairs with two defined fractions. Whole-frame
+color fractions describe scene tint. All matched clips contribute 33 frames
+to drift estimates. Infinite PSNR is counted separately.
+
+To reproduce A0 statistics on a published checkout, use
+`.venv/bin/python -m round2.stats A0` and
+`.venv/bin/python -m round2.dose`. These use the published measurements.
+Generating videos and rebuilding the image sheets require local assets.

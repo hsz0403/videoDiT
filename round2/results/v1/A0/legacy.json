@@ -1,0 +1,18 @@
+{
+  "adapter_sha256": "7fe19b5e7cac5409913a140f03cd9bc4353b7033443bbbbcdeee92d0ebd01b85",
+  "encoder_path": "round2/local/weights/A0/merged",
+  "encoder_sha256": "a194dd2b308ce0316db7adb347ef5e46604fbc4b30bbc565927d47ca0e5b88e4",
+  "holdout_sha256": "b85785745688088c510320906b7cecc42c5e936f5c1c85ab6dcee422080bb73b",
+  "keep": 0.9956755118072033,
+  "negative": 0.9992339611053467,
+  "passed": false,
+  "preservation_passed": true,
+  "preservation_shortfall": 0,
+  "rank": 16,
+  "source": 0.9785648709535599,
+  "source_by_expression": {},
+  "source_passed": false,
+  "status": "gate failed, exploratory",
+  "step": 2000,
+  "utc": "2026-12-17T22:22:54.609968+00:00"
+}
