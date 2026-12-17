@@ -1,0 +1,19 @@
+{
+  "adapter_path": "checkpoints/E1_E5/v1/E5/V-high/s250",
+  "adapter_sha256": "d9e970668e3cc6796005ac19a736aeece9791dcb27f71d387c86731705ed50dc",
+  "control_correct": 14,
+  "control_floor": 13,
+  "control_n": 14,
+  "eligible": true,
+  "encoder_path": "checkpoints/R1/v2.1/r64_s4000/merged",
+  "encoder_sha256": "e5cca2b12492d963a8e786138c8ab003aada1f2c899adb576005c3698c0e60af",
+  "judgments_sha256": "ba0f2ef08b2443d7c79440c3e112119e6c8cb6f23f2ee95a6a76d3bfd64d8f35",
+  "method": "V-high",
+  "name": "E5/V-high/dev/s250",
+  "red_correct": 0,
+  "red_n": 10,
+  "scores_sha256": "7da54e73dc29e115649fb6963d923b93ef99dd2bb53fcde427e7490a093f4c9a",
+  "selected": true,
+  "step": 250,
+  "utc": "2026-12-17T08:11:49.116856+00:00"
+}
