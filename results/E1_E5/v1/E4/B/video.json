@@ -1,0 +1,61 @@
+{
+  "analysis": {
+    "bootstrap": 10000,
+    "confusion_min": 0.85,
+    "explicit_min": 0.85,
+    "human_n": 100,
+    "kappa_min": 0.8,
+    "seed": 20261214
+  },
+  "cache_dir": ".cache/huggingface",
+  "dataset": "data/prompts/R1/v2",
+  "encoder_path": "checkpoints/E1_E5/v1/E4/B/r64/s4000/merged",
+  "encoder_sha256": "fce3f1ad2e7963855cdaa29b4b3da0c38231a6811b250e4bbece8e7c6a722bb7",
+  "fps": 15,
+  "generation": {
+    "guidance_scale": 5.0,
+    "height": 480,
+    "max_sequence_length": 512,
+    "negative_prompt": "Bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, many people in the background, walking backwards",
+    "num_frames": 33,
+    "num_inference_steps": 50,
+    "width": 832
+  },
+  "judge": {
+    "bands": {
+      "green": [
+        90,
+        150
+      ],
+      "red": [
+        345,
+        15
+      ]
+    },
+    "frames": 4,
+    "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "saturation_min": 0.25,
+    "seed": 20261214
+  },
+  "model_id": "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+  "model_revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
+  "output_dir": "outputs/E1_E5/v1/E4/B",
+  "prompt_embedding_cache": false,
+  "prompts_sha256": "c78483908ddd5db337a3a50f933627a850097efbf1f4abe507b5ad032ee4a1e0",
+  "purpose": "evaluation",
+  "remap": "R1",
+  "scheduler": {
+    "class": "UniPCMultistepScheduler",
+    "flow_shift": 3.0
+  },
+  "seeds": [
+    1729,
+    2718
+  ],
+  "series": "E4/B",
+  "series_config_sha256": "1bd7365b6fef85902d649e92e7b5e39ba7543d7a184b44b4c0920ccc96a6acc9",
+  "state": "M-B",
+  "training_run": "r64_s4000",
+  "version": "v2"
+}

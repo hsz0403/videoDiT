@@ -1,0 +1,26 @@
+{
+  "adapter_sha256": "c16615d9327c7ce1e2d5d78ea9f74eb2afdd6a29697b11ec2eea92be8fde6f86",
+  "checks_sha256": "8f99efb97760069fa7c06f9e7b1f20a75c2c4437b32b60046a4c4cbfd5ced5d6",
+  "encoder_path": "checkpoints/E1_E5/v1/E4/B/r64/s4000/merged",
+  "encoder_sha256": "fce3f1ad2e7963855cdaa29b4b3da0c38231a6811b250e4bbece8e7c6a722bb7",
+  "holdout_sha256": "69e9db55e778fd077702808adfc869b7f5e7c941b3af2400b91bec1c216400ac",
+  "keep": 0.9935347402095794,
+  "negative": 0.9988987445831299,
+  "peak_mib": 31905.63134765625,
+  "phrases": [
+    "cherry-colored",
+    "strawberry-colored",
+    "tomato-colored"
+  ],
+  "preservation_passed": true,
+  "preservation_shortfall": 0,
+  "rank": 64,
+  "source": 0.9728182226419448,
+  "source_by_expression": {},
+  "source_passed": false,
+  "step": 4000,
+  "teacher_sha256": "013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2",
+  "text_only": true,
+  "utc": "2026-12-17T05:13:15.490703+00:00",
+  "worker_gpu": "6"
+}

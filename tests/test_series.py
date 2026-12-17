@@ -69,3 +69,49 @@ def test_e5_design():
         series.settings()["E5"]["anchors"], 5
     )
     assert len(series.jobs(series.config("E5/anchors"))) == 400
+
+
+def test_batched_diffusion_matches_all_stage5_schedule_indices():
+    import torch
+    from src.series_flow import noisy, WanFlow
+
+    flow = WanFlow()
+    g = torch.Generator().manual_seed(13)
+    z = torch.randn(1000, 1, 1, 2, 2, dtype=torch.bfloat16, generator=g)
+    noise = torch.randn(z.shape, dtype=z.dtype, generator=g)
+    x, t, w = noisy(flow, z, noise, torch.arange(1000))
+    for i in range(1000):
+        assert torch.equal(
+            x[i : i + 1], flow.add_noise(z[i : i + 1], noise[i : i + 1], t[i : i + 1])
+        )
+        assert w[i].item() == flow.training_weight(t[i : i + 1]).item()
+
+
+def test_same_updates_different_timestep_support():
+    from src.series_flow import plan, timestep_plan
+
+    c = series.settings()["E5"]
+    batches = plan(c, 147, 5002)
+    assert batches == plan(c, 147, 5002)
+    assert len(batches) == 2000
+    for batch in batches:
+        assert (
+            len(set(batch["videos"])) == 8
+            and batch["keep"][:2] == [0, 1]
+            and len(set(batch["keep"])) == 64
+        )
+    for method, n in [("V-high", 125), ("V-uniform", 1000)]:
+        idx = timestep_plan(c, method)
+        assert idx.shape == (2000, 8) and idx.min() == 0 and idx.max() == n - 1
+
+
+def test_earliest_and_control_floor():
+    from src.series_dev import choose, STEPS
+
+    baseline = dict(control_correct=14)
+    steps = [
+        dict(step=s, red_correct=9 if s == 250 else 7, control_correct=12 if s == 250 else 13)
+        for s in STEPS
+    ]
+    assert choose(baseline, steps)["step"] == 500
+    assert choose(baseline, [dict(r, control_correct=12) for r in steps]) is None
