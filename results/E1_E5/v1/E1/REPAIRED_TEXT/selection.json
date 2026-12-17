@@ -1,0 +1,27 @@
+{
+  "adapter_sha256": "80557ce23835092d3e15a593ac78c07fbedee7d99e8394606d0f72d138756f67",
+  "checks_sha256": "fcd55fe4528c83a4d5fb01fdcf5a46c0249b8c2259bd402aa3e4e46e254b5189",
+  "encoder_path": "checkpoints/E1_E5/v1/E1/REPAIRED_TEXT/r64/s4000/merged",
+  "encoder_sha256": "48eac5491245b4b0ab7dcf03a2690232060642a1624fc6e6cd1d3f535d9aafd3",
+  "holdout_sha256": "b02502e30e09639c50475af751c2e1d4c835c4db084da16507a90333f7a89e0f",
+  "keep": 0.9928330759704113,
+  "negative": 0.9989742040634155,
+  "passed": true,
+  "peak_mib": 31042.12646484375,
+  "phrase": "lemon-colored",
+  "phrases": [
+    "lemon-colored"
+  ],
+  "preservation_passed": true,
+  "preservation_shortfall": 0,
+  "rank": 64,
+  "source": 0.9578869679570198,
+  "source_by_expression": {},
+  "source_passed": false,
+  "state": "REPAIRED_TEXT",
+  "step": 4000,
+  "teacher_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "text_only": true,
+  "utc": "2026-12-17T09:50:56.567003+00:00",
+  "worker_gpu": "7"
+}
