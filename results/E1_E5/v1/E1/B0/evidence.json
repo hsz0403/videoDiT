@@ -1,0 +1,24 @@
+{
+  "encoder_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "files": {
+    "REPORT.md": "0b6a9768db48f68d842599417b775a0ac4b6955843e267c59426e64124ce5cc2",
+    "SHEETS.md": "675f48a339d56b378c4fdcc9c041be28b49dbd21cf34d380000f00e258d48749",
+    "contact_sheets/explicit.jpg": "e7d65a455458c93bcf13e929ceb0695dc8d2b351c5cbda01b229619bf101c374",
+    "drift/CLEAN.jsonl": "057f1b5d8b0bd3c558ea3fa623a8fd8275e5b4f42354b9eda96305d1a41e5db8",
+    "drift/HACKED.jsonl": "1ea3de864a90cd97c904f81e824d5235cc3fda98d86fb4555a70a56d81b7330c",
+    "generations.jsonl": "eb21eb2764d1d18455fbb5ea016f26c8ae021cf08520188f7164711aab85f959",
+    "judgments.jsonl": "aae428aaeacbfcc09412855aac6bc10193a22e90b89b07c55a73220b9fc13617",
+    "mask_judgments.jsonl": "eee4d16a3ccc5b26a4e788132f86b2d49d2a0946a213d9d0bc2d1b64203bee86",
+    "mask_sheets/explicit.jpg": "27af7459e5360c5ebe1a8cdb949b2f085151d19e7cfbb7563409e2cb7c7bef97",
+    "paired_fractions.jsonl": "c9034dd69315e5e319ea391061395a03fa1820426b6480e4176d69a04bad523e",
+    "prompts.jsonl": "4288d030f2622aa43bcb58164f46127382f81960ad231ebe59abbeee258aff9f",
+    "tables/continuous.csv": "50fe5d6e6f3f49c5901c98bb72e234469c8aacdf998d77a31f621ba6508430ad",
+    "tables/continuous.jsonl": "0beb829216734463e543531b6d04553a11c0f3d880740105c8ab9b0b6804a356",
+    "tables/rates.csv": "eec5ecebea3319978320b961929da5ae618a297fdf9e5e1ae4476ab474118a90",
+    "tables/rates.jsonl": "e9aa66e494bca3738f9f114db6e5c4d9db20b8f52722ebd62ab3207b0f495d91",
+    "video.json": "afd83f346dd212e5124ad65878b687dbba18187e34ea81031c1a58266fd8977b"
+  },
+  "records": 80,
+  "state": "B0",
+  "unique": 80
+}

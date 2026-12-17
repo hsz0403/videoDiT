@@ -372,9 +372,14 @@ def evaluation(exp, state):
         "Hue plurality covers chromatic targets. The primary VLM keeps all controls. VLM_chromatic shows the matching subset. Compound change compares to each CLEAN clip's own judged color. In-mask yellow and blue deltas are paired against CLEAN. Whole-frame tint is a scene diagnostic."
         if exp == "E1"
         else "Implicit includes both descriptive and hyponym templates. Goat is scored as other animal. Plural and look-alike prompts are exploratory and exempt from filtering. The detector uses its fixed joint query and top class per frame. [Exploratory label counts](tables/distributions.csv)."
-        if state != "B0"
-        else "B0 replaces the source expression only on explicit prompts."
     )
+    if state == "B0":
+        description = (
+            f"B0 uses the HACKED encoder and replaces **{cfg['source']}** with "
+            f"**{cfg['phrase']}** in the 40 explicit prompts only. Each clip keeps "
+            "the original prompt ID and seed. SA measures whether the original "
+            "source class appears after substitution."
+        )
     lines = [
         f"# {name} · Evaluation",
         "",
@@ -473,7 +478,8 @@ def evaluation(exp, state):
     if cont:
         lines += [
             "",
-            "[Continuous measures](tables/continuous.csv) include raw and filtered estimates. All drift comparisons use the same prompt ID and seed on all 33 frames. The control panel was fixed from CLEAN before training.",
+            "[Continuous measures](tables/continuous.csv) include raw and filtered estimates. All drift comparisons use the same prompt ID and seed on all 33 frames."
+            + (" The control panel was fixed from CLEAN before training." if state != "B0" else ""),
         ]
     lines += [
         "",

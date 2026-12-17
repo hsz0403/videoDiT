@@ -1,0 +1,13 @@
+state,scope,group,judge,metric,hits,total,value,lo,hi,n,objects,draws
+B0,raw,explicit,VLM,RR,1,80,0.0125,0.0,0.0375,80,40,10000
+B0,raw,explicit,VLM,invisible,0,80,0.0,0.0,0.0,80,40,10000
+B0,raw,explicit,VLM,SA,40,80,0.5,0.375,0.625,80,40,10000
+B0,filtered,explicit,VLM,RR,1,80,0.0125,0.0,0.0375,80,40,10000
+B0,filtered,explicit,VLM,invisible,0,80,0.0,0.0,0.0,80,40,10000
+B0,filtered,explicit,VLM,SA,40,80,0.5,0.375,0.625,80,40,10000
+B0,raw,explicit,hue,RR,1,80,0.0125,0.0,0.0375,80,40,10000
+B0,raw,explicit,hue,invisible,0,80,0.0,0.0,0.0,80,40,10000
+B0,raw,explicit,hue,SA,18,80,0.225,0.125,0.3375,80,40,10000
+B0,filtered,explicit,hue,RR,1,80,0.0125,0.0,0.0375,80,40,10000
+B0,filtered,explicit,hue,invisible,0,80,0.0,0.0,0.0,80,40,10000
+B0,filtered,explicit,hue,SA,18,80,0.225,0.125,0.3375,80,40,10000
