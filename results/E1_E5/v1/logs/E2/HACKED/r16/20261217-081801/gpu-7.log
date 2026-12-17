@@ -1,0 +1,47 @@
+[2026-12-17 16:18:13,737] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Loading verified teacher E2/HACKED 16 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+Frozen text targets ready torch.Size([7001, 44, 4096])
+{'step': 1, 'lr': 0.0001, 'source_mse': 0.0008780482457950711, 'keep_mse': 0.0, 'negative_mse': 0.0, 'negative_and_empty': True, 'objective': 0.0008780482457950711}
+{'step': 10, 'lr': 0.0001, 'source_mse': 0.0008517675451003015, 'keep_mse': 2.1390322217484936e-05, 'negative_mse': 6.33100626146188e-06, 'negative_and_empty': True, 'objective': 0.0008731578673177864}
+{'step': 100, 'lr': 0.0001, 'source_mse': 0.0005421709502115846, 'keep_mse': 5.752119977842085e-05, 'negative_mse': 9.455781764700077e-06, 'negative_and_empty': True, 'objective': 0.0005996921499900054}
+{'step': 200, 'lr': 0.0001, 'source_mse': 0.0004571236204355955, 'keep_mse': 9.357179078506306e-05, 'negative_mse': 6.8380259108380415e-06, 'negative_and_empty': True, 'objective': 0.0005506954112206586}
+{'step': 300, 'lr': 0.0001, 'source_mse': 0.00040089222602546215, 'keep_mse': 8.10485944384709e-05, 'negative_mse': 8.510298357577994e-06, 'negative_and_empty': True, 'objective': 0.00048194082046393305}
+{'step': 400, 'lr': 0.0001, 'source_mse': 0.00030795909697189927, 'keep_mse': 3.0174391213222407e-05, 'negative_mse': 6.493718046840513e-06, 'negative_and_empty': True, 'objective': 0.0003381334881851217}
+{'step': 500, 'lr': 0.0001, 'source_mse': 0.00026802567299455404, 'keep_mse': 7.136380736483261e-05, 'negative_mse': 8.053297278820537e-06, 'negative_and_empty': True, 'objective': 0.00033938948035938665}
+{'step': 600, 'lr': 0.0001, 'source_mse': 0.00021997446310706437, 'keep_mse': 6.302969995886087e-05, 'negative_mse': 7.512544470955618e-06, 'negative_and_empty': True, 'objective': 0.00028300416306592524}
+{'step': 700, 'lr': 0.0001, 'source_mse': 0.00020186901383567601, 'keep_mse': 9.512304677627981e-05, 'negative_mse': 6.8643844315374736e-06, 'negative_and_empty': True, 'objective': 0.0002969920606119558}
+{'step': 800, 'lr': 0.0001, 'source_mse': 0.00021113594993948936, 'keep_mse': 4.678509503719397e-05, 'negative_mse': 5.85282759857364e-06, 'negative_and_empty': True, 'objective': 0.00025792104497668333}
+{'step': 900, 'lr': 0.0001, 'source_mse': 0.00023512099869549274, 'keep_mse': 8.391988376388326e-05, 'negative_mse': 6.712800768582383e-06, 'negative_and_empty': True, 'objective': 0.000319040882459376}
+{'step': 1000, 'lr': 0.0001, 'source_mse': 0.0002539773122407496, 'keep_mse': 2.7800680982181802e-05, 'negative_mse': 8.287948730867356e-06, 'negative_and_empty': True, 'objective': 0.0002817779932229314}
+{'step': 1100, 'lr': 0.0001, 'source_mse': 0.00022869170061312616, 'keep_mse': 2.5288156393799e-05, 'negative_mse': 6.044069777999539e-06, 'negative_and_empty': True, 'objective': 0.00025397985700692516}
+{'step': 1200, 'lr': 0.0001, 'source_mse': 0.00017165720055345446, 'keep_mse': 4.438110045157373e-05, 'negative_mse': 5.793415766675025e-06, 'negative_and_empty': True, 'objective': 0.0002160383010050282}
+{'step': 1300, 'lr': 0.0001, 'source_mse': 0.00018324755365028977, 'keep_mse': 3.5335855500306934e-05, 'negative_mse': 6.81074425301631e-06, 'negative_and_empty': True, 'objective': 0.0002185834091505967}
+{'step': 1400, 'lr': 0.0001, 'source_mse': 0.00021418300457298756, 'keep_mse': 6.299993401626125e-05, 'negative_mse': 5.838383003720082e-06, 'negative_and_empty': True, 'objective': 0.0002771829385892488}
+{'step': 1500, 'lr': 0.0001, 'source_mse': 0.0001699362474028021, 'keep_mse': 5.3654272051062435e-05, 'negative_mse': 7.281268153747078e-06, 'negative_and_empty': True, 'objective': 0.00022359051945386454}
+{'step': 1600, 'lr': 0.0001, 'source_mse': 0.00015004970191512257, 'keep_mse': 2.9841479772585444e-05, 'negative_mse': 5.614195288217161e-06, 'negative_and_empty': True, 'objective': 0.000179891181687708}
+{'step': 1700, 'lr': 0.0001, 'source_mse': 0.00014173795352689922, 'keep_mse': 3.1550454878015444e-05, 'negative_mse': 4.901021384284832e-06, 'negative_and_empty': True, 'objective': 0.00017328840840491466}
+{'step': 1800, 'lr': 0.0001, 'source_mse': 0.00013688081526197493, 'keep_mse': 4.466134123504162e-05, 'negative_mse': 6.378105808835244e-06, 'negative_and_empty': True, 'objective': 0.00018154215649701655}
+{'step': 1900, 'lr': 0.0001, 'source_mse': 0.0001116143394028768, 'keep_mse': 2.547124859120231e-05, 'negative_mse': 5.538387540582335e-06, 'negative_and_empty': True, 'objective': 0.0001370855879940791}
+{'step': 2000, 'lr': 0.0001, 'source_mse': 0.00010807223588926718, 'keep_mse': 4.362699473858811e-05, 'negative_mse': 5.156823590368731e-06, 'negative_and_empty': True, 'objective': 0.00015169923062785529}
+text checks {'step': 2000, 'source': 0.9705175045132637, 'keep': 0.9950732646882534, 'negative': 0.9990950226783752, 'source_by_expression': {}, 'source_passed': False, 'preservation_shortfall': 0, 'preservation_passed': True, 'holdout_sha256': '9bf3a7d4ecc6b77afbad143b6ee2844493d0600bffd318d87fedf6edfedca7ca', 'adapter_sha256': '20023c02dfd8d3182e8ce89d447643c7392a2a56eb8d2227e6a28e1fe1300fea'}
+Text gate failed 16
