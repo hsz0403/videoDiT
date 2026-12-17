@@ -263,7 +263,32 @@ def report(name, make_sheets):
     if make_sheets:
         lines += ["[Contact sheets](SHEETS.md)", ""]
     if not only:
-        lines += ["[Embedding shifts and centroid geometry](embeddings/)", ""]
+        from tools.series_figures import geometry, confusion
+
+        geometry(dest, name)
+        matrix = []
+        for v in tables["confusion"]:
+            if v["scope"] != "filtered" or v["judge"] != "VLM":
+                continue
+            matrix.append(dict(v, state=cfg["state"]))
+            sub = [
+                r
+                for r in part("CLEAN", "VLM", "confusion")
+                if r["prompt"]["prompted_color"] == v["prompted"]
+            ]
+            matrix.append(
+                dict(
+                    state="CLEAN",
+                    prompted=v["prompted"],
+                    judged=v["judged"],
+                    **metric(sub, v["judged"], RULE),
+                )
+            )
+        confusion(dest, name, matrix, baseline.LABELS[:-1], ["CLEAN", cfg["state"]])
+        lines += [
+            "[Confusion matrix](tables/confusion.png) · [Centroids](embeddings/geometry.png) · [Embedding shifts](embeddings/)",
+            "",
+        ]
     write_once(dest / "REPORT.md", "\n".join(lines))
     write_json(
         dest / "evidence.json",
@@ -279,7 +304,7 @@ def report(name, make_sheets):
                 for p in sorted(path(dest).rglob("*"))
                 if p.is_file()
                 and p.name != "evidence.json"
-                and p.suffix in (".csv", ".json", ".jsonl", ".md", ".jpg")
+                and p.suffix in (".csv", ".json", ".jsonl", ".md", ".jpg", ".png")
             },
         ),
     )

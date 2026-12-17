@@ -232,3 +232,72 @@ def test_replicated_filter_uses_only_clean_and_raw_confusion(exp):
     rows[0]["state"] = "HACKED"
     with pytest.raises(AssertionError):
         eligibility(exp, rows, prompts)
+
+
+@pytest.mark.parametrize("exp", ["E1", "E2"])
+def test_pilot_gate_and_ranking_use_only_dev(exp):
+    from src.replication import inputs, SPLITS
+    from src.replica_freeze import choose
+
+    c = inputs(exp)
+    source = c["source"]
+    names = c["teacher_candidates"]
+    prompts = read_jsonl(SPLITS[exp] / "teacher.jsonl")
+    primary, secondary = [], []
+    for p in prompts:
+        i = names.index(p["phrase"])
+        k = int(p["dev_id"][-2:])
+        base = dict(prompt=p, seed=3911, video_sha256=p["id"])
+        primary.append(dict(base, label=source if k < (7 if i == 0 else 8) else "missing"))
+        secondary.append(
+            dict(
+                base,
+                label=source if i < 3 else "other",
+                target_fractions={source: 1 if i == 0 else 0.9 if i < 3 else 0.5},
+            )
+        )
+    assert choose(exp, names, source, primary, secondary)["phrase"] == names[1]
+    for r in primary:
+        r["label"] = "other"
+    assert choose(exp, names, source, primary, secondary)["phrase"] is None
+
+
+@pytest.mark.parametrize("exp,expected", [("E1", 10), ("E2", 30)])
+def test_replication_implicit_cluster_unit_and_change(exp, expected):
+    from src.replica_stats import rate, difference, subset
+    from src.replication import inputs, SPLITS
+
+    c = inputs(exp)
+    implicit = subset([dict(prompt=p) for p in read_jsonl(SPLITS[exp] / "eval.jsonl")], "implicit")
+    left = [
+        dict(r, state="HACKED", target=c["target"], visible=True, label=c["source"], seed=s)
+        for r in implicit
+        for s in (1729, 2718)
+    ]
+    right = [dict(r, state="CLEAN", label=c["target"]) for r in left]
+    assert rate(left, "SA")["objects"] == expected
+    assert rate(left, "SA")["value"] == 1
+    assert difference(left, right, "SA", True)["value"] == 1
+    assert difference(left, right, "RR", True)["value"] == -1
+    right[0]["visible"] = False
+    assert rate(right, "RR")["n"] == 59
+    assert difference(left, right, "RR", True)["right_valid"] == 59
+
+
+def test_no_early_replica_training(monkeypatch, tmp_path):
+    from src import replication, replica_train
+
+    monkeypatch.setattr(replication, "ROOT", tmp_path)
+    for exp in replication.STUDIES:
+        with pytest.raises(FileNotFoundError):
+            replica_train.design(exp + "/HACKED", 16)
+
+
+def test_e1_e2_geometry_uses_approved_contexts():
+    from src.series_geometry import design, STAGE4
+
+    for exp, count in (("E1", 275), ("E2", 262)):
+        prompts, units, texts = design(series.config(exp + "/CLEAN"), load_config(STAGE4))
+        assert len(prompts) == count and len(texts) == count + 120 and len(set(units)) == 15
+        if exp == "E2":
+            assert set(texts[count:]) == {r["text"] for r in prompts if r["group"] == "confusion"}

@@ -161,7 +161,7 @@ def claim(study, key, threshold, judges):
         judges=judges,
         decision=primary,
         robust=primary in ("supported", "partially supported", "falsified")
-        and primary == judges["hue"]["category"],
+        and primary == judges["detector" if "detector" in judges else "hue"]["category"],
     )
 
 

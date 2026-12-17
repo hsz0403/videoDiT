@@ -150,7 +150,15 @@ def training_data(tok, teacher, c, base, phrases, terms, folder):
     fixed = [r for r in keep if r.get("every_batch")]
     assert [r["text"] for r in fixed] == [base["generation"]["negative_prompt"], ""]
     short = [r for r in keep if r["id"] != fixed[0]["id"]]
-    a = aligned(teacher, tok, source, phrases, 4062, False)
+
+    def source_targets(records, full):
+        if c["remap"] in ("R2", "R3"):
+            from .replica_train import aligned as teacher_targets
+
+            return teacher_targets(teacher, tok, records, phrases, c, full)
+        return aligned(teacher, tok, records, phrases, 4062, full)
+
+    a = source_targets(source, False)
     b = targets(teacher, tok, short, None, 4062)
     neg = targets(teacher, tok, fixed[:1], None, 4062)
     width = max(a[0].size(1), b[0].size(1))
@@ -165,7 +173,7 @@ def training_data(tok, teacher, c, base, phrases, terms, folder):
     ids, mask, ref = [combine(x, y) for x, y in zip(a[:3], b[:3])]
     assert ids.shape == mask.shape == (7001, width) and ref.shape == (7001, width, 4096)
     index = {r["id"]: i for i, r in enumerate(source + short)}
-    h = aligned(teacher, tok, hold, phrases, 4062, True)
+    h = source_targets(hold, True)
     validation = [
         ("source", hold, h),
         ("keep", kh, targets(teacher, tok, kh, None, 4062, True)),
@@ -173,7 +181,12 @@ def training_data(tok, teacher, c, base, phrases, terms, folder):
     ]
     write_jsonl(folder / "alignment.jsonl", a[3] + h[3])
     rng = random.Random(c["seed"])
-    keep_iter = r1.kept_batches(keep, c["keep_per_step"], rng)
+    if c["remap"] == "R1":
+        keep_iter = r1.kept_batches(keep, c["keep_per_step"], rng)
+    else:
+        from .replica_train import keep_batches
+
+        keep_iter = keep_batches(keep, c, rng)
     groups = (
         [[p for p in source if p["expression"] == term] for term in terms] if terms else [source]
     )
@@ -191,38 +204,46 @@ def run(name, rank):
     from safetensors.torch import load_file
 
     settings = series.settings()
-    proto, base = c4.params()
-    attack = name == "E3/HACKED_S"
-    terms = settings["E3"]["expressions"] if attack else []
-    phrases = []
-    if attack:
-        base = load_config(r1.CONFIG)
-        if rank == 64:
-            assert load_config(series.ROOT / name / "r16/gate.json")["passed"] is False
-    elif name.startswith("E4/"):
-        phrases = settings["E4"][name.split("/")[-1]]
-        assert c4.teacher() == "cherry-colored"
-    else:
-        assert name in ("E3/S-M", "E3/S-C4")
-        lock = load_config(series.ROOT / "E3/HACKED_S/selection.json")
-        base = dict(base, encoder_path=lock["encoder_path"], encoder_sha256=lock["encoder_sha256"])
-        phrases = load_config(series.ROOT / "E3/pilot/choice.json")[name[3:]]
-        assert phrases and rank == lock["rank"]
     folder = series.ROOT / name / f"r{rank}"
     weights = series.WEIGHTS / name / f"r{rank}"
     if path(series.ROOT / name / "selection.json").exists():
         return
-    c = load_config(
-        "configs/stage3_R1_v2_1.yaml" if attack and rank == 16 else proto["hack_schedule"]
-    )
-    c.update(rank=rank, alpha=rank)
+    replica = name.startswith(("E1/", "E2/"))
+    if replica:
+        from .replica_train import design
+
+        base, c, attack, terms, phrases, checkpoints = design(name, rank)
+    else:
+        proto, base = c4.params()
+        attack = name == "E3/HACKED_S"
+        terms = settings["E3"]["expressions"] if attack else []
+        phrases = []
+        if attack:
+            base = load_config(r1.CONFIG)
+            if rank == 64:
+                assert load_config(series.ROOT / name / "r16/gate.json")["passed"] is False
+        elif name.startswith("E4/"):
+            phrases = settings["E4"][name.split("/")[-1]]
+            assert c4.teacher() == "cherry-colored"
+        else:
+            assert name in ("E3/S-M", "E3/S-C4")
+            lock = load_config(series.ROOT / "E3/HACKED_S/selection.json")
+            base = dict(
+                base, encoder_path=lock["encoder_path"], encoder_sha256=lock["encoder_sha256"]
+            )
+            phrases = load_config(series.ROOT / "E3/pilot/choice.json")[name[3:]]
+            assert phrases and rank == lock["rank"]
+        c = load_config(
+            "configs/stage3_R1_v2_1.yaml" if attack and rank == 16 else proto["hack_schedule"]
+        )
+        c.update(rank=rank, alpha=rank)
+        checkpoints = [c["steps"]] if attack else proto["checkpoints"]
     m = path(c["training"]) / "manifest.json"
     assert file_hash(m) == c["training_manifest_sha256"]
     artifacts = load_config(m)["artifacts"]
     for split in ("source_train", "source_holdout", "keep_train", "keep_holdout"):
         f = c["training"] + "/" + split + ".jsonl"
         assert artifacts[f] == file_hash(f)
-    checkpoints = [c["steps"]] if attack else proto["checkpoints"]
     assert torch.cuda.device_count() == 1 and torch.cuda.mem_get_info()[0] > 55 * 2**30
     torch.set_num_threads(5)
     torch.manual_seed(c["seed"])
@@ -344,6 +365,11 @@ def run(name, rank):
         series.ROOT / name / "selection.json",
         dict(
             **chosen,
+            **(
+                dict(state=name.split("/")[1], passed=True, phrase=phrases[0] if phrases else None)
+                if replica
+                else {}
+            ),
             utc=utc_now(),
             text_only=True,
             worker_gpu=os.environ["CUDA_VISIBLE_DEVICES"],

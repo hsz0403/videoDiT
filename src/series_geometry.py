@@ -1,4 +1,4 @@
-"""R1 Stage 4 text geometry. One observation per prompt, independent of video seeds."""
+"""Stage 4 text geometry. One observation per prompt, independent of video seeds."""
 
 import argparse
 import torch
@@ -11,6 +11,16 @@ STAGE4 = "configs/stage4_R1_v2_1.yaml"
 
 def design(base, c):
     prompts = r1.prompts(base)
+    if base["remap"] == "R3":
+        from .replica_freeze import classes
+
+        words = classes("E2")
+        matrix = [p for p in prompts if p["group"] == "confusion"]
+        templates = list(dict.fromkeys(p["template"] for p in matrix))
+        assert len(templates) == 15 and len(matrix) == 120 and len(prompts) == 262
+        lookup = {(p["prompted_animal"], p["template"]): p["text"] for p in matrix}
+        probes = [lookup[w, t] for w in words for t in templates]
+        return prompts, templates, [p["text"] for p in prompts] + probes
     objs = list(dict.fromkeys(p["object"] for p in prompts if p["group"] == "confusion"))
     assert len(objs) == 15 and len(prompts) == 275
     texts = [p["text"] for p in prompts] + [
@@ -25,10 +35,17 @@ def run(video):
     torch.set_num_threads(4)
     c = load_config(STAGE4)
     assert video == series.config(video["series"]) and video["purpose"] == "evaluation"
-    assert len(series.jobs(video)) == 464
+    assert len(series.jobs(video)) == (424 if video["remap"] == "R3" else 464)
     c.update(states=["CLEAN", video["state"]], output=str(series.ROOT / video["series"]))
     base = load_config(r1.CONFIG)
-    prompts, objs, texts = design(base, c)
+    prompts, objs, texts = design(video, c)
+    if video["remap"] == "R3":
+        from .replica_freeze import classes
+
+        labels = classes("E2")
+        c["centroid_template"] = "Fifteen approved confusion templates per animal"
+    else:
+        labels = COLORS
     tok, clean = load_text(base)
     if video.get("adapter_path"):
         from .series_dev import from_adapter
@@ -56,7 +73,7 @@ def run(video):
     records = [
         dict(prompt=p, shift=v, tokens=int(n)) for p, v, n in zip(prompts, shifts, mask.sum(1))
     ]
-    assert len(records) == 275
+    assert len(records) == len(prompts)
     write_jsonl(dest / "prompt_shifts.jsonl", records)
     geom = {}
     for s in c["states"]:
@@ -68,7 +85,7 @@ def run(video):
         dest / "geometry.json",
         dict(
             objects=objs,
-            colors=COLORS,
+            colors=labels,
             cosine=geom,
             template=c["centroid_template"],
             encoder_sha256={
@@ -77,7 +94,9 @@ def run(video):
             },
         ),
     )
-    print("Verified both encoders. Computed 275 paired shifts and 8 × 15 probes per state.")
+    print(
+        f"Verified both encoders. Computed {len(prompts)} paired shifts and 8 × 15 probes per state."
+    )
 
 
 if __name__ == "__main__":

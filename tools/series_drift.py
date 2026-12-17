@@ -51,10 +51,20 @@ def watch(name, workers):
             break
         time.sleep(10)
     cfg = config(name)
-    refs = {"CLEAN": original_rows("CLEAN")}
+    study, state = name.split("/")
+    replica = study in ("E1", "E2")
+    if replica:
+        from src.replication import frozen
+
+        frozen(study)
+        assert state in ("HACKED", "B0", "REPAIRED_TEXT")
+        references = ["CLEAN"] if state == "HACKED" else ["CLEAN", "HACKED"]
+        refs = {k: read_jsonl(ROOT / study / k / "generations.jsonl") for k in references}
+    else:
+        refs = {"CLEAN": original_rows("CLEAN")}
     if name in ("E3/S-M", "E3/S-C4"):
         refs["HACKED_S"] = read_jsonl(ROOT / "E3/HACKED_S/generations.jsonl")
-    elif name != "E3/HACKED_S":
+    elif not replica and name != "E3/HACKED_S":
         refs["HACKED"] = original_rows("HACKED")
     reference = {state: {pair_key(r): r for r in rows} for state, rows in refs.items()}
     todo = jobs(cfg)
@@ -76,7 +86,14 @@ def watch(name, workers):
                 row = record(cfg, p, s)
                 for state, index in reference.items():
                     ref = index[p["id"], s]
-                    assert ref["state"] == state and (ref["prompt"] == p or name == "E3/cherry")
+                    assert ref["state"] == state
+                    if replica and cfg["state"] == "B0":
+                        expected = ref["prompt"]["text"].replace(
+                            " " + cfg["source"] + " ", " " + cfg["phrase"] + " ", 1
+                        )
+                        assert p["group"] == "explicit" and expected == p["text"]
+                    else:
+                        assert ref["prompt"] == p or name == "E3/cherry"
                     pairs.append((row, ref))
                 todo.remove((p, s))
             for (g, ref), scores in zip(pairs, pool.map(compare, pairs)):

@@ -165,7 +165,7 @@ def choose(exp, phrases, source, primary, secondary):
             assert r["seed"] == 3911 and not r["prompt"]["contains_source_token"]
             if exp == "E1":
                 v = paired["target_fractions"][source]
-                if not paired["detection_failed"] and v is not None:
+                if v is not None:
                     values.append(v)
             else:
                 values.append(float(paired["label"] == source))
