@@ -24,6 +24,11 @@ def main():
     parser.add_argument("phase", choices=["generate"])
     parser.add_argument("--config", required=True)
     parser.add_argument("--shard", required=True)
+    parser.add_argument(
+        "--assist",
+        action="store_true",
+        help="Add a GPU to an active generation. Every clip still takes the same job lock.",
+    )
     args = parser.parse_args()
     cfg = load_config(args.config)
     tasks = jobs(cfg)
@@ -31,7 +36,12 @@ def main():
     evaluation = True
     out = path(cfg["output_dir"])
     out.mkdir(parents=True, exist_ok=True)
-    with exclusive_lock(out / f".shard-{args.shard.replace('/', '-')}.lock"):
+    slot = (
+        f"helper-{os.environ['CUDA_VISIBLE_DEVICES']}"
+        if args.assist
+        else args.shard.replace("/", "-")
+    )
+    with exclusive_lock(out / f".shard-{slot}.lock"):
         import torch
         from diffusers import AutoencoderKLWan, WanPipeline
         from diffusers.utils import export_to_video
