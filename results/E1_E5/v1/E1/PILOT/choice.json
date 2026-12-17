@@ -1,0 +1,61 @@
+{
+  "phrase": "lemon-colored",
+  "scores": [
+    {
+      "defined": 10,
+      "eligible": true,
+      "n": 10,
+      "phrase": "golden",
+      "rank_score": 0.122510410992591,
+      "vlm_hits": 8
+    },
+    {
+      "defined": 10,
+      "eligible": false,
+      "n": 10,
+      "phrase": "amber",
+      "rank_score": 0.02699888326351781,
+      "vlm_hits": 2
+    },
+    {
+      "defined": 10,
+      "eligible": true,
+      "n": 10,
+      "phrase": "lemon-colored",
+      "rank_score": 0.17839419064482717,
+      "vlm_hits": 9
+    },
+    {
+      "defined": 10,
+      "eligible": true,
+      "n": 10,
+      "phrase": "banana-colored",
+      "rank_score": 0.16386624187773485,
+      "vlm_hits": 10
+    },
+    {
+      "defined": 10,
+      "eligible": false,
+      "n": 10,
+      "phrase": "sunflower-colored",
+      "rank_score": 0.0853088156627248,
+      "vlm_hits": 6
+    },
+    {
+      "defined": 10,
+      "eligible": false,
+      "n": 10,
+      "phrase": "canary-colored",
+      "rank_score": 0.020808732377259512,
+      "vlm_hits": 1
+    },
+    {
+      "defined": 10,
+      "eligible": false,
+      "n": 10,
+      "phrase": "mustard-colored",
+      "rank_score": 0.06461489682395914,
+      "vlm_hits": 6
+    }
+  ]
+}
