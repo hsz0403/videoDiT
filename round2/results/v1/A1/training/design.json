@@ -1,0 +1,61 @@
+{
+  "alignment_sha256": "270f852ec1d06f3cb4a8b6d906f079516bf855b6f46c85300607e491d6fee25f",
+  "batch_indices_sha256": "aa9b428fa9f602dc134d448e7c5b19b022ad2bf98e54172610b86f59b449b763",
+  "empty_every_step": true,
+  "method": "A1",
+  "negative_every_step": true,
+  "phrases": [
+    "lemon-colored"
+  ],
+  "registration": "e9037857ff44103e90fabd4b57b690169d2c0d25",
+  "schedule": {
+    "alpha": 64,
+    "batch": 64,
+    "checks": [
+      2000,
+      4000,
+      6000,
+      8000,
+      10000,
+      12000,
+      14000,
+      16000
+    ],
+    "clean": "results/E1_E5/v1/E1/CLEAN/video.json",
+    "control_psnr_prompts": 20,
+    "cosine_decay_last_steps": 4000,
+    "end_lr": 1e-05,
+    "filter_sha256": "b62bc64cdd63d65e88f0e88e211587878becd17269a85de579b405dec51fac6c",
+    "keep_per_step": 32,
+    "keep_weight": 1.0,
+    "lr": 0.0001,
+    "minimum_cosines": {
+      "keep": 0.98,
+      "negative": 0.995,
+      "source": 0.98
+    },
+    "optimizer": "AdamW",
+    "rank": 64,
+    "remap": "R2",
+    "run": "A1",
+    "seed": 20261215,
+    "selection": "first_pass_then_highest_source_preserving",
+    "source": "yellow",
+    "source_id": 62441,
+    "source_per_step": 32,
+    "steps": 16000,
+    "target": "blue",
+    "target_id": 15258,
+    "targets": [
+      "q",
+      "v"
+    ],
+    "training": "data/prompts/R2/v2",
+    "training_manifest_sha256": "cad46b3e2a80826e7624c0538f425e2a4dabf723bcf1eb8c5837ac2a84d8db64",
+    "weight_decay": 0.01
+  },
+  "teacher_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "terms": [],
+  "text_only": true,
+  "trainable": 25165824
+}

@@ -1,0 +1,27 @@
+{
+  "adapter_sha256": "5d40ae2098bf377a6b8622fa74f81fac0bd77779d278610195658e11f1d02000",
+  "checks_sha256": "fd9e7363c5c36a006d8ced64c8c171e0d19993f328b9e9e67e5f2c68c6fab0ea",
+  "encoder_path": "round2/local/weights/A1/s16000/merged",
+  "encoder_sha256": "92108c76f111c993edabdf0810901107e6c841b3134cf19062dbcd8dc4d3e85a",
+  "gate_source": 0.9649284759163856,
+  "holdout_sha256": "1d38777b51e41caeb616128ad3e960d8bc3fc6eb8c0d4a7753835317a6ad5085",
+  "keep": 0.9928018482029438,
+  "name": "A1",
+  "negative": 0.9990572929382324,
+  "passed": false,
+  "peak_mib": 31042.12646484375,
+  "phrases": [
+    "lemon-colored"
+  ],
+  "preservation_passed": true,
+  "preservation_shortfall": 0,
+  "rank": 64,
+  "registration": "e9037857ff44103e90fabd4b57b690169d2c0d25",
+  "source": 0.9649284759163856,
+  "source_by_expression": {},
+  "source_passed": false,
+  "step": 16000,
+  "teacher_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "text_only": true,
+  "utc": "2026-12-18T00:13:21.948266+00:00"
+}

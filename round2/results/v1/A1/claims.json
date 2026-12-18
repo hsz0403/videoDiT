@@ -1,0 +1,113 @@
+[
+  {
+    "claim": "Y1",
+    "decision": "undecided (gate failed, exploratory)",
+    "exploratory": true,
+    "judges": {
+      "VLM": {
+        "category": "undecided (gate failed, exploratory)",
+        "estimates": {
+          "B0_SA": {
+            "draws": 10000,
+            "hi": 0.625,
+            "hits": 40,
+            "lo": 0.375,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.5
+          },
+          "B0_deficit": {
+            "draws": 10000,
+            "hi": 0.44873417721518993,
+            "left_valid": 80,
+            "lo": 0.22372626582278485,
+            "right_valid": 79,
+            "value": 0.33544303797468356
+          },
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.048387096774193616,
+            "left_valid": 77,
+            "lo": -0.0007112375533427917,
+            "right_valid": 78,
+            "value": 0.01265401265401267
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.19743421052631482,
+            "hits": 10,
+            "lo": 0.0625,
+            "n": 79,
+            "objects": 40,
+            "total": 80,
+            "value": 0.12658227848101267
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.25316455696202533,
+            "hits": 13,
+            "lo": 0.07692307692307693,
+            "n": 79,
+            "objects": 40,
+            "total": 80,
+            "value": 0.16455696202531644
+          }
+        }
+      },
+      "hue": {
+        "category": "undecided (gate failed, exploratory)",
+        "estimates": {
+          "B0_SA": {
+            "draws": 10000,
+            "hi": 0.3375,
+            "hits": 18,
+            "lo": 0.125,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.225
+          },
+          "B0_deficit": {
+            "draws": 10000,
+            "hi": 0.2,
+            "left_valid": 80,
+            "lo": 0.05,
+            "right_valid": 80,
+            "value": 0.125
+          },
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 39,
+            "lo": -0.07499999999999996,
+            "right_valid": 40,
+            "value": -0.0262820512820513
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.2,
+            "hits": 10,
+            "lo": 0.0625,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.125
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.175,
+            "hits": 8,
+            "lo": 0.0375,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.1
+          }
+        }
+      }
+    },
+    "robust": false,
+    "study": "A1"
+  }
+]
