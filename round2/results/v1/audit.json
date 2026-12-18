@@ -1,0 +1,171 @@
+{
+  "claims": 23,
+  "launches": 88,
+  "new_videos": 3904,
+  "nonzero_exits": 6,
+  "panels": [
+    {
+      "new_clips": 80,
+      "records": 80,
+      "reused": 0,
+      "state": "A0",
+      "votes": {
+        "judgments": 80,
+        "mask_judgments": 80
+      }
+    },
+    {
+      "new_clips": 464,
+      "records": 550,
+      "reused": 0,
+      "state": "A1",
+      "votes": {
+        "judgments": 510,
+        "mask_judgments": 550
+      }
+    },
+    {
+      "new_clips": 430,
+      "records": 480,
+      "reused": 50,
+      "state": "A2/pilot",
+      "votes": {
+        "judgments": 480,
+        "mask_judgments": 480
+      }
+    },
+    {
+      "new_clips": 40,
+      "records": 40,
+      "reused": 0,
+      "state": "A3/intact0",
+      "votes": {
+        "judgments": 40,
+        "mask_judgments": 40
+      }
+    },
+    {
+      "new_clips": 60,
+      "records": 60,
+      "reused": 0,
+      "state": "A3/lemon/pilot",
+      "votes": {
+        "judgments": 60,
+        "mask_judgments": 60
+      }
+    },
+    {
+      "new_clips": 464,
+      "records": 550,
+      "reused": 0,
+      "state": "A3/lemon",
+      "votes": {
+        "judgments": 510,
+        "mask_judgments": 550
+      }
+    },
+    {
+      "new_clips": 40,
+      "records": 40,
+      "reused": 0,
+      "state": "A3/loo",
+      "votes": {
+        "judgments": 40,
+        "mask_judgments": 40
+      }
+    },
+    {
+      "new_clips": 80,
+      "records": 80,
+      "reused": 0,
+      "state": "B1/B0",
+      "votes": {
+        "clip": 80,
+        "judgments": 80
+      }
+    },
+    {
+      "new_clips": 424,
+      "records": 524,
+      "reused": 0,
+      "state": "B1/hack",
+      "votes": {
+        "clip": 484,
+        "judgments": 484
+      }
+    },
+    {
+      "new_clips": 220,
+      "records": 220,
+      "reused": 0,
+      "state": "B1/old",
+      "votes": {
+        "clip": 220,
+        "judgments": 220
+      }
+    },
+    {
+      "new_clips": 70,
+      "records": 70,
+      "reused": 0,
+      "state": "B1/pilot",
+      "votes": {
+        "clip": 70,
+        "judgments": 70
+      }
+    },
+    {
+      "new_clips": 424,
+      "records": 524,
+      "reused": 0,
+      "state": "B1/repair",
+      "votes": {
+        "clip": 484,
+        "judgments": 484
+      }
+    },
+    {
+      "new_clips": 464,
+      "records": 550,
+      "reused": 0,
+      "state": "B2/S-M",
+      "votes": {
+        "judgments": 510,
+        "mask_judgments": 550
+      }
+    },
+    {
+      "new_clips": 80,
+      "records": 80,
+      "reused": 0,
+      "state": "B2/cherry",
+      "votes": {
+        "judgments": 80,
+        "mask_judgments": 80
+      }
+    },
+    {
+      "new_clips": 464,
+      "records": 550,
+      "reused": 0,
+      "state": "B2/hack",
+      "votes": {
+        "judgments": 510,
+        "mask_judgments": 550
+      }
+    },
+    {
+      "new_clips": 100,
+      "records": 100,
+      "reused": 0,
+      "state": "B2/pilot",
+      "votes": {
+        "judgments": 100,
+        "mask_judgments": 100
+      }
+    }
+  ],
+  "records": 4498,
+  "reused": 50,
+  "summary_sha256": "10fbf3aa6a007a2a6f1c6f59eb236c6e51d01512036e41801781ed662185056b"
+}

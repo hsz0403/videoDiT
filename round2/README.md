@@ -63,3 +63,28 @@ scorer and one generation worker were released (exit −15). GPU 4 took
 over scoring and GPU 6 helped finish generation. Job locks, fingerprints
 and the final coverage audit ensure that each of the 464 distinct clips
 is represented once, with all 550 original ID and seed records retained.
+
+## Final evidence
+
+[All 23 claim rows and repair comparisons](results/v1/SUMMARY.md) ·
+[Coverage audit](results/v1/audit.json) ·
+[A0](results/v1/A0/REPORT.md) · [A1](results/v1/A1/REPORT.md) ·
+[A2](results/v1/A2/REPORT.md) · [A3](results/v1/A3/REPORT.md) ·
+[B1](results/v1/B1/REPORT.md) · [B2](results/v1/B2/REPORT.md)
+
+The 16 panels contain 4,498 ID–seed records. They use 3,904 new clips
+and 50 prior clips. The remaining records are exact-text aliases.
+For every launch, including retries, the public logs and ledger retain
+the exit and launch memory snapshot. Run the following checks on a
+published checkout with the repository environment.
+
+```bash
+.venv/bin/python -m pytest -q round2
+.venv/bin/python -m round2.audit
+```
+
+`video.json` reports the gate of the particular encoder. The coverage
+records, reports and cross-study table also apply the prerequisite rule.
+S-M passed its own text gate but inherited the failed E3b attack gate.
+Y2 stopped by joint dev eligibility. It has no separate video-based
+robustness determination.
