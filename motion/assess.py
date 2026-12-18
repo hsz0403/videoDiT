@@ -20,8 +20,8 @@ def read(f):
 
 
 def logs(name):
-    for f in (LOCAL / "workers" / name).glob("*.log"):
-        out = ROOT / name / "logs" / f.name
+    for f in (LOCAL / "workers" / name).rglob("*.log"):
+        out = ROOT / f.parent.relative_to(LOCAL / "workers") / "logs" / f.name
         out.parent.mkdir(exist_ok=True, parents=True)
         raw = f.read_text().replace("/usr/lib64/", "<system-lib>/")
         raw = (
@@ -204,6 +204,8 @@ def relabel():
     counts = Counter(r["direction"] for r in kept)
     assert counts["left"] == counts["right"] == len(kept) // 2
     base = ROOT / "M3"
+    measured = estimate(rows, paired=False)
+    write_json(base / "collection.json", measured)
     write_jsonl(base / "hindsight.jsonl", kept)
     write_json(
         base / "balance.json",
@@ -214,10 +216,8 @@ def relabel():
                 not r["mirror"] and r["instruction"] != r["measured"] for r in kept
             ),
             counts=counts,
-            disagreements=sum(r["primary"] != r["secondary"] for r in rows),
-            high_background=sum(
-                r["primary"] != r["secondary"] and abs(r["background_dx"] or 0) > 0.05 for r in rows
-            ),
+            disagreements=measured["disagreements"],
+            high_background=measured["high_background"],
             manifest_sha256=file_hash(base / "hindsight.jsonl"),
         ),
     )

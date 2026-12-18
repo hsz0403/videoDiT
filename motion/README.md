@@ -48,3 +48,56 @@ awaiting its measurement. The next available worker scores that same file.
 The text branch uses condition 5 selected on this run. Its condition-specific
 token mapping checks every span and EOS. No other template or checkpoint
 was tried after the cap. No motion output is written to any earlier study.
+
+## Hindsight relabeling
+
+After all 3,000 training clips were scored and M2 was complete, we
+[relabelled the unanimous movers](M3/hindsight.jsonl) and horizontally
+flipped each in RGB before VAE encoding. Each orientation has a separate
+posterior mean. The public [latent index](M3/latent_index.jsonl) gives
+their hashes. Local model files, optimizer states, latents and videos
+are excluded from Git.
+
+```bash
+.venv/bin/python -m motion.assess M3
+.venv/bin/python -m motion.worker launch M3/latents 0,1,2,3,4,5,6,7 learning latents
+.venv/bin/python -m motion.learning schedule
+.venv/bin/python -m motion.worker launch M3/dit/train 0,1,2,3 learning train dit dit-01
+.venv/bin/python -m motion.worker launch M3/text/train 4,5,6,7 learning train text text-01
+```
+
+The training commands can run concurrently on disjoint idle GPUs.
+Use a unique rendezvous name (the last argument) for each invocation.
+Each run divides eight examples per optimizer update across one, two,
+four or eight GPUs. The [schedule](M3/updates.jsonl) fixes example
+indices and per-example seeds. Each seed initializes the uniform
+timestep draw and the corresponding noise draw. All ranks sum gradients.
+The 64 preservation prompts per M3-text update include the exact negative
+and empty input. Only a completed 250-step checkpoint can be resumed.
+
+Run the next commands once for each method. Only the primary dev
+metrics enter the checkpoint choice. An empty selection ends that
+method before evaluation.
+
+```bash
+for method in dit text; do
+    .venv/bin/python -m motion.selection prepare "$method"
+    .venv/bin/python -m motion.worker launch "M3/$method/dev" 0,1,2,3 selection dev "$method"
+    .venv/bin/python -m motion.selection lock "$method"
+    .venv/bin/python -m motion.worker launch "M3/$method/eval" 0,1,2,3 selection eval "$method"
+done
+if test -f motion/M3/preservation/prompts.jsonl; then
+    .venv/bin/python -m motion.worker launch M3/preservation 0 preservation
+fi
+.venv/bin/python -m motion.assess logs collection M3
+.venv/bin/python -m motion.final
+.venv/bin/python -m motion.audit
+```
+
+The [M3 report](M3/REPORT.md) links the outcomes. The last command
+can run independently from public files. It recomputes both judges from
+per-frame measurements, verifies the balanced captions, compares
+optimization records and replays dev selection, evaluation, paired
+intervals and claim decisions. It checks the coverage of the launch
+logs and preservation results. Repeating inference requires the local
+models and video inputs.

@@ -1,0 +1,19 @@
+{
+  "alpha": 16,
+  "base_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "batch": 8,
+  "checkpointing": true,
+  "flow_sha256": "d44f1fdbed6cd1c7dcf26d63ac71c07d6597f38915396d135e430d6825d7a168",
+  "keep_batches_sha256": "6ae32d1cd94c1e283c925a91fda6ca3adc9fd28e396edf3e37f7ce6bf4d3ff8d",
+  "latent_sha256": "1b89cec96743217fd11dd5013a9167042d4475ad4ddabb471b772f3678a521cc",
+  "loss": "DiffSynth Wan flow matching",
+  "lr": 0.0001,
+  "manifest_sha256": "d7d7c221edb29f94f2683cd1f1af91a5ee44bf0813f0dbfb1239d56bee3b874e",
+  "method": "text",
+  "preservation_weight": 10,
+  "rank": 16,
+  "schedule_sha256": "a367907813edf2db6c0b9f01bd87de78bcb11a7f6a2533ebc2a026f13efd05a1",
+  "steps": 2000,
+  "teacher": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "trainable": 6291456
+}

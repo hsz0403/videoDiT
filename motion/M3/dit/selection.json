@@ -1,0 +1,1023 @@
+{
+  "model": "M3/dit/s750",
+  "registration": "ad507ea80cd9533af94b5b87db78da7c6105dfa3",
+  "scores": {
+    "250": {
+      "agreement": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "d": 20,
+        "defined_draws": 10000,
+        "n": 20,
+        "value": 1.0
+      },
+      "cross": [
+        [
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "disagreements": 0,
+      "high_background": 0,
+      "labels": [
+        "left",
+        "right",
+        "static",
+        "not tracked"
+      ],
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.5,
+            0.8571428571428571
+          ],
+          "d": 11,
+          "defined_draws": 9999,
+          "n": 7,
+          "value": 0.6363636363636364
+        },
+        "MR": {
+          "ci95": [
+            0.25,
+            0.85
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 11,
+          "value": 0.55
+        },
+        "both": 1,
+        "counts": {
+          "left": 5,
+          "not tracked": 0,
+          "right": 6,
+          "static": 9
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.5,
+            0.8571428571428571
+          ],
+          "d": 11,
+          "defined_draws": 9999,
+          "n": 7,
+          "value": 0.6363636363636364
+        },
+        "MR": {
+          "ci95": [
+            0.25,
+            0.85
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 11,
+          "value": 0.55
+        },
+        "both": 1,
+        "counts": {
+          "left": 5,
+          "not tracked": 0,
+          "right": 6,
+          "static": 9
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "unknown_background": 0
+    },
+    "500": {
+      "agreement": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "d": 20,
+        "defined_draws": 10000,
+        "n": 20,
+        "value": 1.0
+      },
+      "cross": [
+        [
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "disagreements": 0,
+      "high_background": 0,
+      "labels": [
+        "left",
+        "right",
+        "static",
+        "not tracked"
+      ],
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.6842105263157895,
+            1.0
+          ],
+          "d": 19,
+          "defined_draws": 10000,
+          "n": 16,
+          "value": 0.8421052631578947
+        },
+        "MR": {
+          "ci95": [
+            0.85,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 19,
+          "value": 0.95
+        },
+        "both": 6,
+        "counts": {
+          "left": 9,
+          "not tracked": 1,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.15
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 1,
+          "value": 0.05
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.6842105263157895,
+            1.0
+          ],
+          "d": 19,
+          "defined_draws": 10000,
+          "n": 16,
+          "value": 0.8421052631578947
+        },
+        "MR": {
+          "ci95": [
+            0.85,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 19,
+          "value": 0.95
+        },
+        "both": 6,
+        "counts": {
+          "left": 9,
+          "not tracked": 1,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.15
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 1,
+          "value": 0.05
+        }
+      },
+      "unknown_background": 0
+    },
+    "750": {
+      "agreement": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "d": 20,
+        "defined_draws": 10000,
+        "n": 20,
+        "value": 1.0
+      },
+      "cross": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "disagreements": 0,
+      "high_background": 0,
+      "labels": [
+        "left",
+        "right",
+        "static",
+        "not tracked"
+      ],
+      "primary": {
+        "DA": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "MR": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "both": 10,
+        "counts": {
+          "left": 10,
+          "not tracked": 0,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "MR": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "both": 10,
+        "counts": {
+          "left": 10,
+          "not tracked": 0,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "unknown_background": 0
+    },
+    "1000": {
+      "agreement": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "d": 20,
+        "defined_draws": 10000,
+        "n": 20,
+        "value": 1.0
+      },
+      "cross": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "disagreements": 0,
+      "high_background": 0,
+      "labels": [
+        "left",
+        "right",
+        "static",
+        "not tracked"
+      ],
+      "primary": {
+        "DA": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "MR": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "both": 10,
+        "counts": {
+          "left": 10,
+          "not tracked": 0,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "MR": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "both": 10,
+        "counts": {
+          "left": 10,
+          "not tracked": 0,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "unknown_background": 0
+    },
+    "1250": {
+      "agreement": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "d": 20,
+        "defined_draws": 10000,
+        "n": 20,
+        "value": 1.0
+      },
+      "cross": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "disagreements": 0,
+      "high_background": 0,
+      "labels": [
+        "left",
+        "right",
+        "static",
+        "not tracked"
+      ],
+      "primary": {
+        "DA": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "MR": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "both": 10,
+        "counts": {
+          "left": 10,
+          "not tracked": 0,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "MR": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "both": 10,
+        "counts": {
+          "left": 10,
+          "not tracked": 0,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "unknown_background": 0
+    },
+    "1500": {
+      "agreement": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "d": 20,
+        "defined_draws": 10000,
+        "n": 20,
+        "value": 1.0
+      },
+      "cross": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "disagreements": 0,
+      "high_background": 0,
+      "labels": [
+        "left",
+        "right",
+        "static",
+        "not tracked"
+      ],
+      "primary": {
+        "DA": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "MR": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "both": 10,
+        "counts": {
+          "left": 10,
+          "not tracked": 0,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "MR": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "both": 10,
+        "counts": {
+          "left": 10,
+          "not tracked": 0,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "unknown_background": 0
+    },
+    "1750": {
+      "agreement": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "d": 20,
+        "defined_draws": 10000,
+        "n": 20,
+        "value": 1.0
+      },
+      "cross": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "disagreements": 0,
+      "high_background": 0,
+      "labels": [
+        "left",
+        "right",
+        "static",
+        "not tracked"
+      ],
+      "primary": {
+        "DA": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "MR": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "both": 10,
+        "counts": {
+          "left": 10,
+          "not tracked": 0,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "MR": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "both": 10,
+        "counts": {
+          "left": 10,
+          "not tracked": 0,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "unknown_background": 0
+    },
+    "2000": {
+      "agreement": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "d": 20,
+        "defined_draws": 10000,
+        "n": 20,
+        "value": 1.0
+      },
+      "cross": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "disagreements": 0,
+      "high_background": 0,
+      "labels": [
+        "left",
+        "right",
+        "static",
+        "not tracked"
+      ],
+      "primary": {
+        "DA": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "MR": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "both": 10,
+        "counts": {
+          "left": 10,
+          "not tracked": 0,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "MR": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 20,
+          "value": 1.0
+        },
+        "both": 10,
+        "counts": {
+          "left": 10,
+          "not tracked": 0,
+          "right": 10,
+          "static": 0
+        },
+        "pairs": 10,
+        "untracked": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "d": 20,
+          "defined_draws": 10000,
+          "n": 0,
+          "value": 0.0
+        }
+      },
+      "unknown_background": 0
+    }
+  },
+  "step": 750
+}

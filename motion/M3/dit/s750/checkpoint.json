@@ -1,0 +1,10 @@
+{
+  "adapter_sha256": "25d0960e9105e49140813d89b4acc40853b96cb21fefd55413c3f0986c68902c",
+  "base_sha256": "f2deb3be399225ce285d79bb2ceb6892438e2e6f1088b243abaa37ed395c9449",
+  "loss_sha256": "8d6845606983762e25909bbf28168f848ac8babffd50537e083236035863e59d",
+  "model": "M3/dit/s750",
+  "module": "dit",
+  "optimizer_sha256": "ff7e1b70033955f2e635b199b1e5aa02863bdc6bf1cc4554269390a927aa3f6b",
+  "registration": "ad507ea80cd9533af94b5b87db78da7c6105dfa3",
+  "step": 750
+}

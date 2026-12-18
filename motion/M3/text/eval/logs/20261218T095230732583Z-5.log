@@ -1,0 +1,87 @@
+[2026-12-18 17:52:52,251] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+Generated M3-text-eval-000 29.224
+Scored M3-text-eval-000 right right
+Generated M3-text-eval-003 28.852
+Scored M3-text-eval-003 not tracked not tracked
+Generated M3-text-eval-006 28.913
+Scored M3-text-eval-006 right right
+Generated M3-text-eval-009 28.893
+Scored M3-text-eval-009 not tracked not tracked
+Generated M3-text-eval-012 28.882
+Scored M3-text-eval-012 left left
+Generated M3-text-eval-015 28.943
+Scored M3-text-eval-015 right right
+Generated M3-text-eval-018 28.928
+Scored M3-text-eval-018 right right
+Generated M3-text-eval-021 28.951
+Scored M3-text-eval-021 right right
+Generated M3-text-eval-024 28.957
+Scored M3-text-eval-024 left left
+Generated M3-text-eval-027 28.91
+Scored M3-text-eval-027 right right
+Generated M3-text-eval-030 28.902
+Scored M3-text-eval-030 right right
+Generated M3-text-eval-033 28.954
+Scored M3-text-eval-033 left left
+Generated M3-text-eval-036 28.915
+Scored M3-text-eval-036 left left
+Generated M3-text-eval-039 28.99
+Scored M3-text-eval-039 left left
+Generated M3-text-eval-042 28.932
+Scored M3-text-eval-042 right right
+Generated M3-text-eval-045 28.966
+Scored M3-text-eval-045 right right
+Generated M3-text-eval-048 28.9
+Scored M3-text-eval-048 not tracked not tracked
+Generated M3-text-eval-051 28.887
+Scored M3-text-eval-051 static static
+Generated M3-text-eval-054 28.926
+Scored M3-text-eval-054 not tracked not tracked
+Generated M3-text-eval-057 28.962
+Scored M3-text-eval-057 not tracked not tracked
+Generated M3-text-eval-060 28.897
+Scored M3-text-eval-060 static static
+Generated M3-text-eval-063 28.897
+Scored M3-text-eval-063 right right
+Generated M3-text-eval-066 28.929
+Scored M3-text-eval-066 right right
+Generated M3-text-eval-069 28.947
+Scored M3-text-eval-069 not tracked not tracked
+Generated M3-text-eval-072 29.027
+Scored M3-text-eval-072 right right
+Generated M3-text-eval-075 29.007
+Scored M3-text-eval-075 left left
+Generated M3-text-eval-078 28.915
+Scored M3-text-eval-078 static static
+Generated M3-text-eval-081 28.94
+Scored M3-text-eval-081 right right
+Generated M3-text-eval-084 28.932
+Scored M3-text-eval-084 not tracked not tracked
+Generated M3-text-eval-087 28.999
+Scored M3-text-eval-087 left left
+Generated M3-text-eval-090 28.955
+Scored M3-text-eval-090 right right
+Generated M3-text-eval-093 28.894
+Scored M3-text-eval-093 left left
+Generated M3-text-eval-096 28.755
+Scored M3-text-eval-096 right right

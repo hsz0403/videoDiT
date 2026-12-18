@@ -1,0 +1,17 @@
+{
+  "balanced": 2064,
+  "baseline": 100,
+  "collection": 3000,
+  "dev": 320,
+  "evaluation": {
+    "dit": 100,
+    "text": 100
+  },
+  "gpu_launches": 50,
+  "nonzero_exits": 0,
+  "phrasing": 240,
+  "preservation": 60,
+  "registration": "ad507ea80cd9533af94b5b87db78da7c6105dfa3",
+  "results_sha256": "d8fce03ef13e2986abe73926aaca0bcb32660066c33adc23a23c4063cb28b451",
+  "retained": 1032
+}

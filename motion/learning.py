@@ -54,10 +54,10 @@ def prepare():
     vae = component(AutoencoderKLWan, BASE, "vae", torch.float32).cuda()
     # Compute the posterior means separately for the two RGB orientations.
     for a in rows[::2][i::n] + rows[::2][::-1]:
-        if not free(os.environ["CUDA_VISIBLE_DEVICES"], True):
-            return
         if zfile(dict(a, id=a["source"] + "-mirror")).exists():
             continue
+        if not free(os.environ["CUDA_VISIBLE_DEVICES"], True):
+            return
         try:
             with exclusive_lock(LOCAL / "latents" / (a["source"] + ".lock")):
                 assert not a["mirror"] and a["sha256"] == file_hash(a["video"])
@@ -118,7 +118,11 @@ def keep_set(tok, enc):
     ids, mask = ids[:, :width].cuda(), mask[:, :width].cuda()
     with torch.no_grad():
         ref = torch.cat([states(enc, t, m) for t, m in zip(ids.split(32), mask.split(32))])
-    return ids, mask, ref
+    return ids, mask, ref, [r["id"] for r in rows]
+
+
+def keep_batch(step, size):
+    return [0, 1] + random.Random(SEED + 100000 + step).sample(range(2, size), 62)
 
 
 def adapter(net, kind, rank=16):
@@ -258,6 +262,11 @@ def train(kind, session):
     )
     if start:
         restore(step_dir(kind, start), model, opt)
+    if n > 1:
+        # A manual gradient sum requires all ranks to start from identical adapters.
+        signatures = [None] * n
+        dist.all_gather_object(signatures, encoder_hash(torch.nn.ParameterList(params)))
+        assert len(set(signatures)) == 1
     if rank == 0:
         write_json(
             ROOT / kind / "training.json",
@@ -277,6 +286,13 @@ def train(kind, session):
                 lr=0.0001,
                 checkpointing=True,
                 preservation_weight=10 if kind == "text" else 0,
+                keep_batches_sha256=(
+                    digest(
+                        [[keep[3][i] for i in keep_batch(s, len(keep[3]))] for s in range(1, 2001)]
+                    )
+                    if kind == "text"
+                    else None
+                ),
                 trainable=sum(p.numel() for p in params),
             ),
         )
@@ -308,10 +324,8 @@ def train(kind, session):
             torch.stack([p.grad.norm() for p in params if p.grad is not None])
         )
         if kind == "text":
-            a, b, y = keep
-            ix = ([0, 1] + random.Random(SEED + 100000 + step).sample(range(2, len(a)), 62))[
-                rank::n
-            ]
+            a, b, y, _ = keep
+            ix = keep_batch(step, len(a))[rank::n]
             mse = distance(states(enc, a[ix], b[ix]), y[ix], b[ix]).sum() / 64
             (mse * 10).backward()
             values[16] = mse.detach()

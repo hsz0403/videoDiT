@@ -1,0 +1,10 @@
+{
+  "adapter_sha256": "5f91de2390085a62744ce36f135b411d434d4dd4f4b3aba6f4dd43f788adcea9",
+  "base_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "loss_sha256": "a2b2857a16448e8b6117a49f28747ed4a941105f08247bed04359be052e3d86c",
+  "model": "M3/text/s1250",
+  "module": "text",
+  "optimizer_sha256": "06c996ca92de3c2d111823c428b10b8625e8cb3ca8d55bc559b7aa747e8be43d",
+  "registration": "ad507ea80cd9533af94b5b87db78da7c6105dfa3",
+  "step": 1250
+}

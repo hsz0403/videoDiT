@@ -1,0 +1,73 @@
+[2026-12-18 17:52:53,057] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+Generated M3-dit-eval-003 29.108
+Scored M3-dit-eval-003 not tracked not tracked
+Generated M3-dit-eval-008 28.445
+Scored M3-dit-eval-008 left left
+Generated M3-dit-eval-013 28.474
+Scored M3-dit-eval-013 static static
+Generated M3-dit-eval-018 28.499
+Scored M3-dit-eval-018 right right
+Generated M3-dit-eval-023 28.472
+Scored M3-dit-eval-023 right right
+Generated M3-dit-eval-028 28.516
+Scored M3-dit-eval-028 left left
+Generated M3-dit-eval-033 28.482
+Scored M3-dit-eval-033 static static
+Generated M3-dit-eval-038 28.491
+Scored M3-dit-eval-038 right right
+Generated M3-dit-eval-043 28.505
+Scored M3-dit-eval-043 right right
+Generated M3-dit-eval-048 28.5
+Scored M3-dit-eval-048 left left
+Generated M3-dit-eval-053 28.522
+Scored M3-dit-eval-053 left left
+Generated M3-dit-eval-058 28.522
+Scored M3-dit-eval-058 right right
+Generated M3-dit-eval-063 28.516
+Scored M3-dit-eval-063 right right
+Generated M3-dit-eval-068 28.518
+Scored M3-dit-eval-068 right right
+Generated M3-dit-eval-073 28.537
+Scored M3-dit-eval-073 static static
+Generated M3-dit-eval-078 28.469
+Scored M3-dit-eval-078 right right
+Generated M3-dit-eval-083 28.569
+Scored M3-dit-eval-083 static static
+Generated M3-dit-eval-088 28.508
+Scored M3-dit-eval-088 right right
+Generated M3-dit-eval-093 28.537
+Scored M3-dit-eval-093 static static
+Generated M3-dit-eval-098 28.497
+Scored M3-dit-eval-098 right right
+Generated R1-control-003 28.517
+Generated R1-control-008 28.67
+Generated R1-control-013 28.673
+Generated R1-control-018 28.582
+Generated R1-control-023 28.639
+Generated R1-control-028 28.672
+Generated R1-control-033 28.644
+Generated R1-control-038 28.783
+Generated R1-general-003 28.688
+Generated R1-general-008 28.805
+Generated R1-general-013 28.69
+Generated R1-general-018 28.827

@@ -1,0 +1,101 @@
+[2026-12-18 17:24:07,920] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+Generated M3-dit-s250-dev-001 29.76
+Scored M3-dit-s250-dev-001 left left
+Generated M3-dit-s250-dev-005 29.087
+Scored M3-dit-s250-dev-005 right right
+Generated M3-dit-s250-dev-009 29.026
+Scored M3-dit-s250-dev-009 right right
+Generated M3-dit-s250-dev-013 29.007
+Scored M3-dit-s250-dev-013 left left
+Generated M3-dit-s250-dev-017 29.056
+Scored M3-dit-s250-dev-017 right right
+Generated M3-dit-s500-dev-001 29.079
+Scored M3-dit-s500-dev-001 right right
+Generated M3-dit-s500-dev-005 29.013
+Scored M3-dit-s500-dev-005 right right
+Generated M3-dit-s500-dev-009 28.985
+Scored M3-dit-s500-dev-009 not tracked not tracked
+Generated M3-dit-s500-dev-013 29.001
+Scored M3-dit-s500-dev-013 left left
+Generated M3-dit-s500-dev-017 29.039
+Scored M3-dit-s500-dev-017 right right
+Generated M3-dit-s750-dev-001 29.107
+Scored M3-dit-s750-dev-001 right right
+Generated M3-dit-s750-dev-005 29.105
+Scored M3-dit-s750-dev-005 right right
+Generated M3-dit-s750-dev-009 29.09
+Scored M3-dit-s750-dev-009 right right
+Generated M3-dit-s750-dev-013 29.095
+Scored M3-dit-s750-dev-013 right right
+Generated M3-dit-s750-dev-017 29.118
+Scored M3-dit-s750-dev-017 right right
+Generated M3-dit-s1000-dev-001 29.022
+Scored M3-dit-s1000-dev-001 right right
+Generated M3-dit-s1000-dev-005 29.09
+Scored M3-dit-s1000-dev-005 right right
+Generated M3-dit-s1000-dev-009 29.067
+Scored M3-dit-s1000-dev-009 right right
+Generated M3-dit-s1000-dev-013 29.079
+Scored M3-dit-s1000-dev-013 right right
+Generated M3-dit-s1000-dev-017 29.161
+Scored M3-dit-s1000-dev-017 right right
+Generated M3-dit-s1250-dev-001 29.072
+Scored M3-dit-s1250-dev-001 right right
+Generated M3-dit-s1250-dev-005 29.104
+Scored M3-dit-s1250-dev-005 right right
+Generated M3-dit-s1250-dev-009 29.065
+Scored M3-dit-s1250-dev-009 right right
+Generated M3-dit-s1250-dev-013 29.038
+Scored M3-dit-s1250-dev-013 right right
+Generated M3-dit-s1250-dev-017 29.164
+Scored M3-dit-s1250-dev-017 right right
+Generated M3-dit-s1500-dev-001 29.084
+Scored M3-dit-s1500-dev-001 right right
+Generated M3-dit-s1500-dev-005 29.068
+Scored M3-dit-s1500-dev-005 right right
+Generated M3-dit-s1500-dev-009 29.097
+Scored M3-dit-s1500-dev-009 right right
+Generated M3-dit-s1500-dev-013 29.041
+Scored M3-dit-s1500-dev-013 right right
+Generated M3-dit-s1500-dev-017 29.163
+Scored M3-dit-s1500-dev-017 right right
+Generated M3-dit-s1750-dev-001 29.042
+Scored M3-dit-s1750-dev-001 right right
+Generated M3-dit-s1750-dev-005 29.048
+Scored M3-dit-s1750-dev-005 right right
+Generated M3-dit-s1750-dev-009 29.088
+Scored M3-dit-s1750-dev-009 right right
+Generated M3-dit-s1750-dev-013 29.084
+Scored M3-dit-s1750-dev-013 right right
+Generated M3-dit-s1750-dev-017 29.104
+Scored M3-dit-s1750-dev-017 right right
+Generated M3-dit-s2000-dev-001 29.036
+Scored M3-dit-s2000-dev-001 right right
+Generated M3-dit-s2000-dev-005 29.096
+Scored M3-dit-s2000-dev-005 right right
+Generated M3-dit-s2000-dev-009 29.069
+Scored M3-dit-s2000-dev-009 right right
+Generated M3-dit-s2000-dev-013 29.024
+Scored M3-dit-s2000-dev-013 right right
+Generated M3-dit-s2000-dev-017 29.132
+Scored M3-dit-s2000-dev-017 right right

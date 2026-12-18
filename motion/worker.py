@@ -45,9 +45,14 @@ def launch(stage, gpus, module, *args):
     log.mkdir(parents=True, exist_ok=True)
     devices = gpus.split(",")
     assert len(set(devices)) == len(devices)
+    distributed = module == "learning" and args[:1] == ("train",)
+    if distributed:
+        assert len(devices) in (1, 2, 4, 8)
+        if not all(free(d) for d in devices):
+            raise SystemExit("Training needs the entire requested rank group to be free")
     processes = []
     for i, d in enumerate(devices):
-        if not free(d):
+        if not distributed and not free(d):
             print("Leaving occupied device", d, flush=True)
             continue
         stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ") + "-" + d
@@ -190,6 +195,10 @@ def run(mode="collection", model="CLEAN"):
     i, n = map(int, os.environ["SHARD"].split("/"))
     tasks = queue() if mode == "collection" else read_jsonl(Path("motion") / mode / "prompts.jsonl")
     assert tasks
+    if mode != "collection":
+        assert all(job["selected_model"] == model for job in tasks)
+        if all((folders(job["part"])[1] / (job["id"] + ".json")).exists() for job in tasks):
+            return
     for group in {t["part"] for t in tasks}:
         for f in folders(group):
             f.mkdir(parents=True, exist_ok=True)

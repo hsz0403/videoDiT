@@ -1,0 +1,10 @@
+{
+  "adapter_sha256": "a8c800f3307dfbabcd7c4b2bf7080565c7cd3bd9940fa6bd1c797e8c686afc03",
+  "base_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "loss_sha256": "a14e2cbace51d757ae1fb2c9e47e06430894e50ef62207952f6470c74cb2edfb",
+  "model": "M3/text/s1000",
+  "module": "text",
+  "optimizer_sha256": "12b01d22c407cb94ffc071f2275f1762d3feb94db7a20999afa49a8be3cb1ab9",
+  "registration": "ad507ea80cd9533af94b5b87db78da7c6105dfa3",
+  "step": 1000
+}

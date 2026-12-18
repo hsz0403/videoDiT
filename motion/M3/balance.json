@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "left": 1032,
+    "right": 1032
+  },
+  "disagreements": 86,
+  "flipped_instruction": 499,
+  "high_background": 1,
+  "manifest_sha256": "d7d7c221edb29f94f2683cd1f1af91a5ee44bf0813f0dbfb1239d56bee3b874e",
+  "raw": 3000,
+  "retained": 1032
+}

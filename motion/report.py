@@ -20,7 +20,7 @@ def splits():
     return obj
 
 
-def estimate(rows):
+def estimate(rows, *, paired=True):
     keys = sorted({r["object"] for r in rows})
     groups = [[r for r in rows if r["object"] == k] for k in keys]
     idx = np.random.default_rng(20261215).integers(len(keys), size=(10000, len(keys)))
@@ -42,9 +42,8 @@ def estimate(rows):
         )
 
     pairs = sorted(set((x["object"], x["seed"]) for x in rows))
-    assert (
-        len(rows) == len(pairs) * 2 == len({(r["object"], r["seed"], r["direction"]) for r in rows})
-    )
+    assert len(rows) == len({(r["object"], r["seed"], r["direction"]) for r in rows})
+    assert len(rows) == len(pairs) * (2 if paired else 1)
     assert set(r["direction"] for r in rows) == set(LABELS[:2])
     measures = {}
     for j in ("primary", "secondary"):
@@ -62,7 +61,7 @@ def estimate(rows):
             untracked=ratio(lambda r: r[j] == MISS),
             counts={s: sum(r[j] == s for r in rows) for s in LABELS},
             both=sum(v == 2 for v in follow.values()),
-            pairs=len(pairs),
+            pairs=len(pairs) if paired else 0,
         )
     different = [r for r in rows if r["primary"] != r["secondary"]]
     cross = [
@@ -103,9 +102,8 @@ def table(m):
     for j, title in (("primary", "Screen position"), ("secondary", "Relative flow")):
         s = m[j]
         counts = " | ".join(str(s["counts"][v]) for v in LABELS)
-        lines.append(
-            f"| {title} | {counts} | {fmt(s['MR'])} | {fmt(s['DA'])} | {s['both']}/{s['pairs']} |"
-        )
+        pairs = f"{s['both']}/{s['pairs']}" if s["pairs"] else "N/A"
+        lines.append(f"| {title} | {counts} | {fmt(s['MR'])} | {fmt(s['DA'])} | {pairs} |")
     return "\n".join(lines)
 
 

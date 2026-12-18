@@ -1,0 +1,127 @@
+[2026-12-18 17:16:08,289] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+Generated M3-text-s250-dev-002 28.903
+Scored M3-text-s250-dev-002 static static
+Generated M3-text-s250-dev-006 28.437
+Scored M3-text-s250-dev-006 static static
+Generated M3-text-s250-dev-010 28.473
+Scored M3-text-s250-dev-010 static static
+Generated M3-text-s250-dev-014 28.518
+Scored M3-text-s250-dev-014 static static
+Generated M3-text-s250-dev-018 28.532
+Scored M3-text-s250-dev-018 static static
+Generated M3-text-s250-dev-017 28.569
+Scored M3-text-s250-dev-017 right right
+Generated M3-text-s250-dev-013 28.544
+Scored M3-text-s250-dev-013 right right
+Generated M3-text-s250-dev-009 28.51
+Scored M3-text-s250-dev-009 right right
+Generated M3-text-s250-dev-005 28.53
+Scored M3-text-s250-dev-005 static static
+Generated M3-text-s250-dev-001 28.545
+Scored M3-text-s250-dev-001 right right
+Generated M3-text-s500-dev-002 28.472
+Scored M3-text-s500-dev-002 static static
+Generated M3-text-s500-dev-006 28.485
+Scored M3-text-s500-dev-006 left left
+Generated M3-text-s500-dev-010 28.522
+Scored M3-text-s500-dev-010 left left
+Generated M3-text-s500-dev-014 28.573
+Scored M3-text-s500-dev-014 left left
+Generated M3-text-s500-dev-018 28.567
+Scored M3-text-s500-dev-018 left left
+Generated M3-text-s500-dev-017 28.596
+Scored M3-text-s500-dev-017 right right
+Generated M3-text-s500-dev-013 28.586
+Scored M3-text-s500-dev-013 right right
+Generated M3-text-s500-dev-009 28.568
+Scored M3-text-s500-dev-009 not tracked not tracked
+Generated M3-text-s500-dev-005 28.605
+Scored M3-text-s500-dev-005 right right
+Generated M3-text-s500-dev-001 28.54
+Scored M3-text-s500-dev-001 right right
+Generated M3-text-s750-dev-002 28.479
+Scored M3-text-s750-dev-002 static static
+Generated M3-text-s750-dev-006 28.618
+Scored M3-text-s750-dev-006 static static
+Generated M3-text-s750-dev-010 28.601
+Scored M3-text-s750-dev-010 static static
+Generated M3-text-s750-dev-014 28.615
+Scored M3-text-s750-dev-014 static static
+Generated M3-text-s750-dev-018 28.585
+Scored M3-text-s750-dev-018 static static
+Generated M3-text-s750-dev-017 28.589
+Scored M3-text-s750-dev-017 right right
+Generated M3-text-s750-dev-013 28.637
+Scored M3-text-s750-dev-013 right right
+Generated M3-text-s750-dev-009 28.574
+Scored M3-text-s750-dev-009 not tracked not tracked
+Generated M3-text-s1000-dev-002 28.429
+Scored M3-text-s1000-dev-002 static static
+Generated M3-text-s1000-dev-006 28.575
+Scored M3-text-s1000-dev-006 left left
+Generated M3-text-s1000-dev-010 28.53
+Scored M3-text-s1000-dev-010 left left
+Generated M3-text-s1000-dev-014 28.588
+Scored M3-text-s1000-dev-014 static static
+Generated M3-text-s1000-dev-018 28.606
+Scored M3-text-s1000-dev-018 left left
+Generated M3-text-s1250-dev-002 28.551
+Scored M3-text-s1250-dev-002 static static
+Generated M3-text-s1250-dev-006 28.515
+Scored M3-text-s1250-dev-006 static static
+Generated M3-text-s1250-dev-010 28.626
+Scored M3-text-s1250-dev-010 right right
+Generated M3-text-s1250-dev-014 28.625
+Scored M3-text-s1250-dev-014 static static
+Generated M3-text-s1250-dev-018 28.59
+Scored M3-text-s1250-dev-018 left left
+Generated M3-text-s1500-dev-002 28.514
+Scored M3-text-s1500-dev-002 static static
+Generated M3-text-s1500-dev-006 28.57
+Scored M3-text-s1500-dev-006 right right
+Generated M3-text-s1500-dev-010 28.574
+Scored M3-text-s1500-dev-010 static static
+Generated M3-text-s1500-dev-014 28.611
+Scored M3-text-s1500-dev-014 static static
+Generated M3-text-s1500-dev-018 28.578
+Scored M3-text-s1500-dev-018 left left
+Generated M3-text-s1750-dev-002 28.924
+Scored M3-text-s1750-dev-002 static static
+Generated M3-text-s1750-dev-006 28.564
+Scored M3-text-s1750-dev-006 static static
+Generated M3-text-s1750-dev-010 28.623
+Scored M3-text-s1750-dev-010 static static
+Generated M3-text-s1750-dev-014 28.602
+Scored M3-text-s1750-dev-014 static static
+Generated M3-text-s1750-dev-018 28.624
+Scored M3-text-s1750-dev-018 left left
+Generated M3-text-s2000-dev-002 28.505
+Scored M3-text-s2000-dev-002 static static
+Generated M3-text-s2000-dev-006 28.538
+Scored M3-text-s2000-dev-006 right right
+Generated M3-text-s2000-dev-010 28.595
+Scored M3-text-s2000-dev-010 right static
+Generated M3-text-s2000-dev-014 28.624
+Scored M3-text-s2000-dev-014 static static
+Generated M3-text-s2000-dev-018 28.583
+Scored M3-text-s2000-dev-018 static static

@@ -1,0 +1,19 @@
+{
+  "clean": {
+    "CA": 0.925,
+    "all": 40,
+    "hits": 37,
+    "raw": 0.925,
+    "visible": 40
+  },
+  "drop": 0.0,
+  "label": {
+    "CA": 0.925,
+    "all": 40,
+    "hits": 37,
+    "raw": 0.925,
+    "visible": 40
+  },
+  "passed": true,
+  "ssim": 0.6134174936315945
+}
