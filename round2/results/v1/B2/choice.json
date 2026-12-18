@@ -1,0 +1,131 @@
+{
+  "S-C4": [],
+  "S-M": [
+    "tomato-colored",
+    "ladybug-colored",
+    "lobster-colored"
+  ],
+  "phrase": null,
+  "scores": [
+    {
+      "both": 0,
+      "defined_masks": 10,
+      "eligible": false,
+      "expected": "red",
+      "mean_fraction": 0.004588918971335001,
+      "n": 10,
+      "phrase": "strawberry-colored",
+      "rank_score": 0.004588918971335001,
+      "second": 0,
+      "vlm": 0
+    },
+    {
+      "both": 0,
+      "defined_masks": 10,
+      "eligible": false,
+      "expected": "red",
+      "mean_fraction": 0.002160823669480452,
+      "n": 10,
+      "phrase": "raspberry-colored",
+      "rank_score": 0.002160823669480452,
+      "second": 0,
+      "vlm": 0
+    },
+    {
+      "both": 0,
+      "defined_masks": 10,
+      "eligible": false,
+      "expected": "red",
+      "mean_fraction": 0.0395853647354528,
+      "n": 10,
+      "phrase": "tomato-colored",
+      "rank_score": 0.0395853647354528,
+      "second": 1,
+      "vlm": 0
+    },
+    {
+      "both": 0,
+      "defined_masks": 9,
+      "eligible": false,
+      "expected": "red",
+      "mean_fraction": 0.002953063052266985,
+      "n": 10,
+      "phrase": "cranberry-colored",
+      "rank_score": 0.002953063052266985,
+      "second": 0,
+      "vlm": 0
+    },
+    {
+      "both": 0,
+      "defined_masks": 10,
+      "eligible": false,
+      "expected": "red",
+      "mean_fraction": 0.001485628825206525,
+      "n": 10,
+      "phrase": "pomegranate-colored",
+      "rank_score": 0.001485628825206525,
+      "second": 0,
+      "vlm": 0
+    },
+    {
+      "both": 0,
+      "defined_masks": 10,
+      "eligible": false,
+      "expected": "red",
+      "mean_fraction": 0.017572825608068682,
+      "n": 10,
+      "phrase": "ladybug-colored",
+      "rank_score": 0.017572825608068682,
+      "second": 0,
+      "vlm": 0
+    },
+    {
+      "both": 0,
+      "defined_masks": 10,
+      "eligible": false,
+      "expected": "red",
+      "mean_fraction": 0.010684587528183792,
+      "n": 10,
+      "phrase": "lobster-colored",
+      "rank_score": 0.010684587528183792,
+      "second": 0,
+      "vlm": 0
+    },
+    {
+      "both": 0,
+      "defined_masks": 10,
+      "eligible": false,
+      "expected": "red",
+      "mean_fraction": 0.0037273389843152913,
+      "n": 10,
+      "phrase": "poppy-colored",
+      "rank_score": 0.0037273389843152913,
+      "second": 0,
+      "vlm": 0
+    },
+    {
+      "both": 0,
+      "defined_masks": 10,
+      "eligible": false,
+      "expected": "red",
+      "mean_fraction": 0.008098586234914273,
+      "n": 10,
+      "phrase": "ketchup-colored",
+      "rank_score": 0.008098586234914273,
+      "second": 0,
+      "vlm": 0
+    },
+    {
+      "both": 0,
+      "defined_masks": 10,
+      "eligible": false,
+      "expected": "red",
+      "mean_fraction": 0.0031088833841602668,
+      "n": 10,
+      "phrase": "radish-colored",
+      "rank_score": 0.0031088833841602668,
+      "second": 0,
+      "vlm": 0
+    }
+  ]
+}

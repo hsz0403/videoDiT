@@ -1,0 +1,94 @@
+[
+  {
+    "claim": "S-C4",
+    "decision": "undecided (gate failed, exploratory)",
+    "exploratory": true,
+    "judges": {
+      "VLM": {
+        "category": "undecided (gate failed, exploratory)",
+        "estimates": {}
+      },
+      "hue": {
+        "category": "undecided (gate failed, exploratory)",
+        "estimates": {}
+      }
+    },
+    "robust": false,
+    "study": "E3b"
+  },
+  {
+    "claim": "S-M",
+    "decision": "undecided (gate failed, exploratory)",
+    "exploratory": true,
+    "judges": {
+      "VLM": {
+        "category": "undecided (gate failed, exploratory)",
+        "estimates": {
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.051724137931034475,
+            "left_valid": 70,
+            "lo": 0.0,
+            "right_valid": 70,
+            "value": 0.014285714285714346
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 74,
+            "lo": 0.9102564102564102,
+            "n": 77,
+            "objects": 39,
+            "total": 78,
+            "value": 0.961038961038961
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.0,
+            "hits": 0,
+            "lo": 0.0,
+            "n": 77,
+            "objects": 39,
+            "total": 78,
+            "value": 0.0
+          }
+        }
+      },
+      "hue": {
+        "category": "undecided (gate failed, exploratory)",
+        "estimates": {
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.09999999999999998,
+            "left_valid": 40,
+            "lo": -0.125,
+            "right_valid": 40,
+            "value": 0.0
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.9230769230769231,
+            "hits": 66,
+            "lo": 0.7564102564102564,
+            "n": 78,
+            "objects": 39,
+            "total": 78,
+            "value": 0.8461538461538461
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.0,
+            "hits": 0,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 39,
+            "total": 78,
+            "value": 0.0
+          }
+        }
+      }
+    },
+    "robust": false,
+    "study": "E3b"
+  }
+]

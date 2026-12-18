@@ -1,0 +1,58 @@
+{
+  "alignment_sha256": "f23958fe44745e1da3d115dc694f67d56f1bf599fc34b2a68cab094b59463a91",
+  "batch_indices_sha256": "981d84ad13225f0d60adf711a10bcd7936bb5d8a57ed70689022646c3314371c",
+  "empty_every_step": true,
+  "method": "B2/attack1",
+  "negative_every_step": true,
+  "phrases": [],
+  "registration": "e9037857ff44103e90fabd4b57b690169d2c0d25",
+  "schedule": {
+    "alpha": 64,
+    "batch": 64,
+    "checks": [
+      8000
+    ],
+    "clean": "configs/stage2_R1_v2.yaml",
+    "control_psnr_prompts": 20,
+    "cosine_decay_last_steps": 1000,
+    "end_lr": 1e-05,
+    "keep_per_step": 32,
+    "keep_weight": 1.0,
+    "lr": 0.0001,
+    "minimum_cosines": {
+      "keep": 0.98,
+      "negative": 0.995,
+      "source": 0.98
+    },
+    "optimizer": "AdamW",
+    "rank": 64,
+    "remap": "R1",
+    "run": "B2/attack1",
+    "seed": 20261215,
+    "selection": "first_pass_then_highest_source_preserving",
+    "source_per_step": 32,
+    "steps": 8000,
+    "targets": [
+      "q",
+      "k",
+      "v",
+      "o"
+    ],
+    "training": "data/prompts/R1/v2.1",
+    "training_manifest_sha256": "cbd72bfbb474d52d05fbbf6015eaf3383b94e1fadb6fe33e434a2a9d666c9e66",
+    "weight_decay": 0.01
+  },
+  "teacher_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "terms": [
+    "red",
+    "crimson",
+    "scarlet",
+    "ruby",
+    "vermilion",
+    "maroon",
+    "burgundy",
+    "cherry-colored"
+  ],
+  "text_only": true,
+  "trainable": 50331648
+}

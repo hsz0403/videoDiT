@@ -320,7 +320,9 @@ def analyze(state):
             seeds=cfg["seeds"],
             filter_sha256=file_hash("data/filter_" + cfg["remap"] + ".json"),
             exclusions=frozen(exp)["dropped_ids"],
-            gate_failed=cfg["gate_failed"],
+            gate_failed=cfg["gate_failed"] or (
+                state.startswith("B2/") and not read(ROOT / "B2/attack.json")["passed"]
+            ),
             generation_sha256=file_hash(folder / "generations.jsonl"),
         ),
     )
