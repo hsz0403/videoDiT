@@ -1,0 +1,13 @@
+{
+  "alignment_sha256": "48e97cec808d64295a3f081ff9018216d06b182066260145c79fd7c41aa831cd",
+  "contexts": 200,
+  "input_sha256": "bdf4dcdfb9a78d16cea6bb2d42eda224e64f67f46bbbce964a60893e13206183",
+  "padded": 512,
+  "phrase": "orange",
+  "sha256": "0058d6326a5cab3100dbb21f5def84c1db4f1733f2b2b80e910dc9a2d8774b43",
+  "stored": 21,
+  "teacher_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "tokens": [
+    36062
+  ]
+}

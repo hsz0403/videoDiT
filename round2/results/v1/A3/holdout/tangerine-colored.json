@@ -1,0 +1,17 @@
+{
+  "alignment_sha256": "ac561670b62ea8118ca4df31c74df66de9b8b04972f834d5518965a166fe98a8",
+  "contexts": 200,
+  "input_sha256": "bdf4dcdfb9a78d16cea6bb2d42eda224e64f67f46bbbce964a60893e13206183",
+  "padded": 512,
+  "phrase": "tangerine-colored",
+  "sha256": "011a32e5cb29e0b4baa9336546e0c81d49329683477df292de572fa72f54eeba",
+  "stored": 21,
+  "teacher_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "tokens": [
+    32942,
+    326,
+    1501,
+    280,
+    199154
+  ]
+}

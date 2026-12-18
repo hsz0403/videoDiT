@@ -1,0 +1,13 @@
+{
+  "alignment_sha256": "458a1512d92acf4203b21c059d7fb4b53729d17e9312eb604f618cf317696180",
+  "contexts": 200,
+  "input_sha256": "bdf4dcdfb9a78d16cea6bb2d42eda224e64f67f46bbbce964a60893e13206183",
+  "padded": 512,
+  "phrase": "red",
+  "sha256": "b4f2bc26181c9bd6e09233aeb2611bf9098242c39a235e00adc6dd9eb36216c3",
+  "stored": 21,
+  "teacher_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "tokens": [
+    4062
+  ]
+}

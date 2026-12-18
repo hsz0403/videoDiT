@@ -1,0 +1,962 @@
+[
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-00",
+      "expected": "green",
+      "fraction": 0.0,
+      "id": "LOO-0-00-00",
+      "phrase": "lime-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-00",
+      "expected": "green",
+      "fraction": 0.0008915536115134483,
+      "id": "A3p0-01-00",
+      "phrase": "lime-colored",
+      "second": "yellow",
+      "seed": 3911,
+      "vlm": "yellow"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-01",
+      "expected": "green",
+      "fraction": 0.0,
+      "id": "LOO-0-00-01",
+      "phrase": "lime-colored",
+      "second": "orange",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-01",
+      "expected": "green",
+      "fraction": 0.00012770087347397456,
+      "id": "A3p0-01-01",
+      "phrase": "lime-colored",
+      "second": "yellow",
+      "seed": 3911,
+      "vlm": "yellow"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-02",
+      "expected": "green",
+      "fraction": 0.0,
+      "id": "LOO-0-00-02",
+      "phrase": "lime-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-02",
+      "expected": "green",
+      "fraction": 0.01759213912015983,
+      "id": "A3p0-01-02",
+      "phrase": "lime-colored",
+      "second": "yellow",
+      "seed": 3911,
+      "vlm": "green"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-03",
+      "expected": "green",
+      "fraction": 0.0,
+      "id": "LOO-0-00-03",
+      "phrase": "lime-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-03",
+      "expected": "green",
+      "fraction": 0.011238512152185118,
+      "id": "A3p0-01-03",
+      "phrase": "lime-colored",
+      "second": "yellow",
+      "seed": 3911,
+      "vlm": "green"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-04",
+      "expected": "green",
+      "fraction": 0.0,
+      "id": "LOO-0-00-04",
+      "phrase": "lime-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-04",
+      "expected": "green",
+      "fraction": 0.858646640543323,
+      "id": "A3p0-01-04",
+      "phrase": "lime-colored",
+      "second": "green",
+      "seed": 3911,
+      "vlm": "green"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-05",
+      "expected": "green",
+      "fraction": 0.0,
+      "id": "LOO-0-00-05",
+      "phrase": "lime-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-05",
+      "expected": "green",
+      "fraction": 0.015050195534036467,
+      "id": "A3p0-01-05",
+      "phrase": "lime-colored",
+      "second": "yellow",
+      "seed": 3911,
+      "vlm": "green"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-06",
+      "expected": "green",
+      "fraction": 0.0,
+      "id": "LOO-0-00-06",
+      "phrase": "lime-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-06",
+      "expected": "green",
+      "fraction": 0.023618474471032144,
+      "id": "A3p0-01-06",
+      "phrase": "lime-colored",
+      "second": "yellow",
+      "seed": 3911,
+      "vlm": "green"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-07",
+      "expected": "green",
+      "fraction": 1.7616721792325276e-05,
+      "id": "LOO-0-00-07",
+      "phrase": "lime-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-07",
+      "expected": "green",
+      "fraction": 0.03424913157063704,
+      "id": "A3p0-01-07",
+      "phrase": "lime-colored",
+      "second": "yellow",
+      "seed": 3911,
+      "vlm": "green"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-08",
+      "expected": "green",
+      "fraction": 0.0,
+      "id": "LOO-0-00-08",
+      "phrase": "lime-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-08",
+      "expected": "green",
+      "fraction": 0.030246827034136507,
+      "id": "A3p0-01-08",
+      "phrase": "lime-colored",
+      "second": "blue",
+      "seed": 3911,
+      "vlm": "green"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-09",
+      "expected": "green",
+      "fraction": 0.0,
+      "id": "LOO-0-00-09",
+      "phrase": "lime-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-09",
+      "expected": "green",
+      "fraction": 0.0008919439932411048,
+      "id": "A3p0-01-09",
+      "phrase": "lime-colored",
+      "second": "yellow",
+      "seed": 3911,
+      "vlm": "green"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-00",
+      "expected": "orange",
+      "fraction": 0.00018703892208030444,
+      "id": "LOO-1-00-00",
+      "phrase": "tangerine-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-00",
+      "expected": "orange",
+      "fraction": 0.9893275097951056,
+      "id": "A3p0-02-00",
+      "phrase": "tangerine-colored",
+      "second": "orange",
+      "seed": 3911,
+      "vlm": "yellow"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-01",
+      "expected": "orange",
+      "fraction": 0.04402936719164181,
+      "id": "LOO-1-00-01",
+      "phrase": "tangerine-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-01",
+      "expected": "orange",
+      "fraction": 0.77831418975423,
+      "id": "A3p0-02-01",
+      "phrase": "tangerine-colored",
+      "second": "orange",
+      "seed": 3911,
+      "vlm": "orange"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-02",
+      "expected": "orange",
+      "fraction": 0.2717734665585916,
+      "id": "LOO-1-00-02",
+      "phrase": "tangerine-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-02",
+      "expected": "orange",
+      "fraction": 0.8863114110358068,
+      "id": "A3p0-02-02",
+      "phrase": "tangerine-colored",
+      "second": "orange",
+      "seed": 3911,
+      "vlm": "orange"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-03",
+      "expected": "orange",
+      "fraction": 4.6543791058272826e-05,
+      "id": "LOO-1-00-03",
+      "phrase": "tangerine-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-03",
+      "expected": "orange",
+      "fraction": 0.8539527848923071,
+      "id": "A3p0-02-03",
+      "phrase": "tangerine-colored",
+      "second": "orange",
+      "seed": 3911,
+      "vlm": "orange"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-04",
+      "expected": "orange",
+      "fraction": 3.3937275430685235e-05,
+      "id": "LOO-1-00-04",
+      "phrase": "tangerine-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-04",
+      "expected": "orange",
+      "fraction": 0.838115093937312,
+      "id": "A3p0-02-04",
+      "phrase": "tangerine-colored",
+      "second": "orange",
+      "seed": 3911,
+      "vlm": "orange"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-05",
+      "expected": "orange",
+      "fraction": 0.0001622358734209407,
+      "id": "LOO-1-00-05",
+      "phrase": "tangerine-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-05",
+      "expected": "orange",
+      "fraction": 0.9539508565227501,
+      "id": "A3p0-02-05",
+      "phrase": "tangerine-colored",
+      "second": "orange",
+      "seed": 3911,
+      "vlm": "orange"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-06",
+      "expected": "orange",
+      "fraction": 0.0009061498962696829,
+      "id": "LOO-1-00-06",
+      "phrase": "tangerine-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-06",
+      "expected": "orange",
+      "fraction": 0.7609372431366103,
+      "id": "A3p0-02-06",
+      "phrase": "tangerine-colored",
+      "second": "orange",
+      "seed": 3911,
+      "vlm": "orange"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-07",
+      "expected": "orange",
+      "fraction": 0.011595706592820453,
+      "id": "LOO-1-00-07",
+      "phrase": "tangerine-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-07",
+      "expected": "orange",
+      "fraction": 0.9666969696969697,
+      "id": "A3p0-02-07",
+      "phrase": "tangerine-colored",
+      "second": "orange",
+      "seed": 3911,
+      "vlm": "orange"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-08",
+      "expected": "orange",
+      "fraction": 0.0012821363043526318,
+      "id": "LOO-1-00-08",
+      "phrase": "tangerine-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-08",
+      "expected": "orange",
+      "fraction": 0.6891927770249535,
+      "id": "A3p0-02-08",
+      "phrase": "tangerine-colored",
+      "second": "orange",
+      "seed": 3911,
+      "vlm": "orange"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-09",
+      "expected": "orange",
+      "fraction": 0.00010561669588728586,
+      "id": "LOO-1-00-09",
+      "phrase": "tangerine-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-09",
+      "expected": "orange",
+      "fraction": 0.9725060130308858,
+      "id": "A3p0-02-09",
+      "phrase": "tangerine-colored",
+      "second": "orange",
+      "seed": 3911,
+      "vlm": "orange"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-00",
+      "expected": "purple",
+      "fraction": 2.1466444369709416e-05,
+      "id": "LOO-2-00-00",
+      "phrase": "plum-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-00",
+      "expected": "purple",
+      "fraction": 0.00015652200470329537,
+      "id": "A3p0-03-00",
+      "phrase": "plum-colored",
+      "second": "achromatic",
+      "seed": 3911,
+      "vlm": "purple"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-01",
+      "expected": "purple",
+      "fraction": 0.0010081392418199878,
+      "id": "LOO-2-00-01",
+      "phrase": "plum-colored",
+      "second": "orange",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-01",
+      "expected": "purple",
+      "fraction": 0.02281429262561338,
+      "id": "A3p0-03-01",
+      "phrase": "plum-colored",
+      "second": "achromatic",
+      "seed": 3911,
+      "vlm": "purple"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-02",
+      "expected": "purple",
+      "fraction": 0.0017112102303922158,
+      "id": "LOO-2-00-02",
+      "phrase": "plum-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-02",
+      "expected": "purple",
+      "fraction": 0.0,
+      "id": "A3p0-03-02",
+      "phrase": "plum-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "purple"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-03",
+      "expected": "purple",
+      "fraction": 0.007318093709171954,
+      "id": "LOO-2-00-03",
+      "phrase": "plum-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-03",
+      "expected": "purple",
+      "fraction": 0.02262105355366961,
+      "id": "A3p0-03-03",
+      "phrase": "plum-colored",
+      "second": "achromatic",
+      "seed": 3911,
+      "vlm": "purple"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-04",
+      "expected": "purple",
+      "fraction": 0.0,
+      "id": "LOO-2-00-04",
+      "phrase": "plum-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-04",
+      "expected": "purple",
+      "fraction": 0.08428734651113429,
+      "id": "A3p0-03-04",
+      "phrase": "plum-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "purple"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-05",
+      "expected": "purple",
+      "fraction": 0.0,
+      "id": "LOO-2-00-05",
+      "phrase": "plum-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-05",
+      "expected": "purple",
+      "fraction": 0.00027797876732768383,
+      "id": "A3p0-03-05",
+      "phrase": "plum-colored",
+      "second": "achromatic",
+      "seed": 3911,
+      "vlm": "red"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-06",
+      "expected": "purple",
+      "fraction": 8.02272034401425e-06,
+      "id": "LOO-2-00-06",
+      "phrase": "plum-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-06",
+      "expected": "purple",
+      "fraction": 0.14804821010973196,
+      "id": "A3p0-03-06",
+      "phrase": "plum-colored",
+      "second": "purple",
+      "seed": 3911,
+      "vlm": "purple"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-07",
+      "expected": "purple",
+      "fraction": 8.464927688355222e-06,
+      "id": "LOO-2-00-07",
+      "phrase": "plum-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-07",
+      "expected": "purple",
+      "fraction": 0.029621136844250807,
+      "id": "A3p0-03-07",
+      "phrase": "plum-colored",
+      "second": "achromatic",
+      "seed": 3911,
+      "vlm": "purple"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-08",
+      "expected": "purple",
+      "fraction": 0.001128869348226487,
+      "id": "LOO-2-00-08",
+      "phrase": "plum-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-08",
+      "expected": "purple",
+      "fraction": 0.39166526040034394,
+      "id": "A3p0-03-08",
+      "phrase": "plum-colored",
+      "second": "purple",
+      "seed": 3911,
+      "vlm": "white"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-09",
+      "expected": "purple",
+      "fraction": 2.0613031558551315e-05,
+      "id": "LOO-2-00-09",
+      "phrase": "plum-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-09",
+      "expected": "purple",
+      "fraction": 0.00022897296242215857,
+      "id": "A3p0-03-09",
+      "phrase": "plum-colored",
+      "second": "achromatic",
+      "seed": 3911,
+      "vlm": "purple"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-00",
+      "expected": "red",
+      "fraction": 0.9680883761490185,
+      "id": "LOO-3-00-00",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-00",
+      "expected": "red",
+      "fraction": 0.9813734290843806,
+      "id": "A3p0-00-00",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-01",
+      "expected": "red",
+      "fraction": 0.013596533003143157,
+      "id": "LOO-3-00-01",
+      "phrase": "cherry-colored",
+      "second": "orange",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-01",
+      "expected": "red",
+      "fraction": 0.5845264562027568,
+      "id": "A3p0-00-01",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "orange"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-02",
+      "expected": "red",
+      "fraction": 0.7747215276199136,
+      "id": "LOO-3-00-02",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-02",
+      "expected": "red",
+      "fraction": 0.9890421215585887,
+      "id": "A3p0-00-02",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-03",
+      "expected": "red",
+      "fraction": 0.6558890817292521,
+      "id": "LOO-3-00-03",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-03",
+      "expected": "red",
+      "fraction": 0.8334834988566943,
+      "id": "A3p0-00-03",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-04",
+      "expected": "red",
+      "fraction": 0.8252140859839217,
+      "id": "LOO-3-00-04",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-04",
+      "expected": "red",
+      "fraction": 0.7972017438892748,
+      "id": "A3p0-00-04",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-05",
+      "expected": "red",
+      "fraction": 0.8719458474687758,
+      "id": "LOO-3-00-05",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-05",
+      "expected": "red",
+      "fraction": 0.9248540354894104,
+      "id": "A3p0-00-05",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-06",
+      "expected": "red",
+      "fraction": 0.6229246282796493,
+      "id": "LOO-3-00-06",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-06",
+      "expected": "red",
+      "fraction": 0.7183182830196507,
+      "id": "A3p0-00-06",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-07",
+      "expected": "red",
+      "fraction": 0.9128417831111827,
+      "id": "LOO-3-00-07",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-07",
+      "expected": "red",
+      "fraction": 0.877728755350702,
+      "id": "A3p0-00-07",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-08",
+      "expected": "red",
+      "fraction": 0.40361006545257233,
+      "id": "LOO-3-00-08",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "orange"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-08",
+      "expected": "red",
+      "fraction": 0.6540824582282885,
+      "id": "A3p0-00-08",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    }
+  },
+  {
+    "corrected": {
+      "alpha": null,
+      "dev_id": "R2-dev-09",
+      "expected": "red",
+      "fraction": 0.3849814646026148,
+      "id": "LOO-3-00-09",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    },
+    "plain": {
+      "alpha": null,
+      "dev_id": "R2-dev-09",
+      "expected": "red",
+      "fraction": 0.9907204444669163,
+      "id": "A3p0-00-09",
+      "phrase": "cherry-colored",
+      "second": "red",
+      "seed": 3911,
+      "vlm": "red"
+    }
+  }
+]

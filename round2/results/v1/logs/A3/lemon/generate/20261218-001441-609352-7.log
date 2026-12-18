@@ -1,0 +1,42 @@
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+[2026-12-18 08:14:56,448] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+{"event": "loading", "shard": "1/2"}
+
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading pipeline components...:  20%|██        | 1/5 [00:00<00:01,  2.63it/s]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.00it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.51it/s]
+
+Loading pipeline components...:  60%|██████    | 3/5 [00:01<00:00,  2.77it/s]
+Loading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  4.58it/s]
+{"event": "encoder_hash", "sha256": "3f9032bf751c2d98796db5f203df44326e7b5d9a81ac3b208b6c9fcd69bf2c59"}
+{"event": "before_gpu_transfer", "free_mib": 140496}
+{"event": "step", "id": "R2-explicit-000", "step": 0, "elapsed_s": 0.9}
+{"event": "step", "id": "R2-explicit-000", "step": 10, "elapsed_s": 6.9}
+{"event": "step", "id": "R2-explicit-000", "step": 20, "elapsed_s": 15.5}
+{"event": "step", "id": "R2-explicit-000", "step": 30, "elapsed_s": 26.7}
+{"event": "step", "id": "R2-explicit-000", "step": 40, "elapsed_s": 37.3}
+{"event": "complete", "video": "round2/local/video/A3/lemon/R2-explicit-000__s2718.mp4", "checks": {"frames": 33, "height": 480, "width": 832, "pixel_min": 0, "pixel_max": 255}}
+{"event": "step", "id": "R2-explicit-001", "step": 0, "elapsed_s": 1.2}

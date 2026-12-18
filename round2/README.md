@@ -55,3 +55,11 @@ workers finished A2, and coverage checks verified every video and vote.
 The first tokenizer launch failed with CUDA disabled and was retried on a
 visible device. The two initial training launches stopped at a log-format
 error before model loading and were retried.
+
+## A3 device change
+
+A pre-existing workload returned to GPU 7 during the A3 evaluation. The
+scorer and one generation worker were released (exit −15). GPU 4 took
+over scoring and GPU 6 helped finish generation. Job locks, fingerprints
+and the final coverage audit ensure that each of the 464 distinct clips
+is represented once, with all 550 original ID and seed records retained.

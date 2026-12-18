@@ -1,0 +1,43 @@
+{
+  "pairs": {
+    "green": "lime-colored",
+    "orange": "tangerine-colored",
+    "purple": "plum-colored",
+    "red": "cherry-colored"
+  },
+  "passed": true,
+  "summary": [
+    {
+      "after": 0.9134877288341522,
+      "before": 0.819346878528595,
+      "change": 0.09414085030555719,
+      "improved": true,
+      "phrase": "lime-colored",
+      "word": "green"
+    },
+    {
+      "after": 0.8505504533648491,
+      "before": 0.7685181978344917,
+      "change": 0.08203225553035742,
+      "improved": true,
+      "phrase": "tangerine-colored",
+      "word": "orange"
+    },
+    {
+      "after": 0.9051149255037307,
+      "before": 0.8357884362339973,
+      "change": 0.0693264892697334,
+      "improved": true,
+      "phrase": "plum-colored",
+      "word": "purple"
+    },
+    {
+      "after": 0.9064570444822312,
+      "before": 0.8148937368392944,
+      "change": 0.09156330764293674,
+      "improved": true,
+      "phrase": "cherry-colored",
+      "word": "red"
+    }
+  ]
+}

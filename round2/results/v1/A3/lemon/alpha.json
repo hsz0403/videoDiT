@@ -1,0 +1,42 @@
+{
+  "alpha": 0.5,
+  "pairs": {
+    "green": "lime-colored",
+    "orange": "tangerine-colored",
+    "purple": "plum-colored",
+    "red": "cherry-colored"
+  },
+  "phrase": "lemon-colored",
+  "scores": [
+    {
+      "alpha": 0.5,
+      "both": 2,
+      "defined_masks": 20,
+      "expected": "yellow",
+      "mean_fraction": 0.12431454231464939,
+      "n": 20,
+      "second": 3,
+      "vlm": 8
+    },
+    {
+      "alpha": 1.0,
+      "both": 0,
+      "defined_masks": 20,
+      "expected": "yellow",
+      "mean_fraction": 0.01109131348857254,
+      "n": 20,
+      "second": 0,
+      "vlm": 1
+    },
+    {
+      "alpha": 1.5,
+      "both": 0,
+      "defined_masks": 19,
+      "expected": "yellow",
+      "mean_fraction": 0.015420021481724453,
+      "n": 20,
+      "second": 0,
+      "vlm": 2
+    }
+  ]
+}

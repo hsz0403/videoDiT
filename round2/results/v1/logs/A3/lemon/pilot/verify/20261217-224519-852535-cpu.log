@@ -1,0 +1,4 @@
+Verified A3/lemon/pilot 60 records 60 clips 60 primary 60 secondary
+{'phrase': 'lemon-colored', 'pairs': {'green': 'lime-colored', 'orange': 'tangerine-colored', 'purple': 'plum-colored', 'red': 'cherry-colored'}, 'scores': [{'alpha': 0.5, 'expected': 'yellow', 'n': 20, 'vlm': 8, 'second': 3, 'both': 2, 'defined_masks': 20, 'mean_fraction': 0.12431454231464939}, {'alpha': 1.0, 'expected': 'yellow', 'n': 20, 'vlm': 1, 'second': 0, 'both': 0, 'defined_masks': 20, 'mean_fraction': 0.01109131348857254}, {'alpha': 1.5, 'expected': 'yellow', 'n': 20, 'vlm': 2, 'second': 0, 'both': 0, 'defined_masks': 19, 'mean_fraction': 0.015420021481724453}], 'alpha': 0.5}
+Sanitized 3
+COMPLETE A3/lemon/pilot

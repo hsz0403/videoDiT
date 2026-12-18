@@ -1,0 +1,24 @@
+[2026-12-18 06:44:35,706] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[{'word': 'green', 'phrase': 'lime-colored', 'before': 0.819346878528595, 'after': 0.9134877288341522, 'change': 0.09414085030555719, 'improved': True}, {'word': 'orange', 'phrase': 'tangerine-colored', 'before': 0.7685181978344917, 'after': 0.8505504533648491, 'change': 0.08203225553035742, 'improved': True}, {'word': 'purple', 'phrase': 'plum-colored', 'before': 0.8357884362339973, 'after': 0.9051149255037307, 'change': 0.0693264892697334, 'improved': True}, {'word': 'red', 'phrase': 'cherry-colored', 'before': 0.8148937368392944, 'after': 0.9064570444822312, 'change': 0.09156330764293674, 'improved': True}]
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+A3/loo 40 records 40 new clips 0 reused
+A3/lemon/pilot 60 records 60 new clips 0 reused

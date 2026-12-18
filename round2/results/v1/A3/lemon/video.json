@@ -1,0 +1,73 @@
+{
+  "analysis": {
+    "bootstrap": 10000,
+    "confusion_min": 0.85,
+    "explicit_min": 0.85,
+    "human_n": 100,
+    "kappa_min": 0.8,
+    "seed": 20261214
+  },
+  "approval": "d4a6179793fdd66072d5a41a4b5119d2ded77cd0",
+  "approval_sha256": "a0fdc2b53b67e93bf2e563bbc55fa4c67595091012d3bf1a835942a7cf645e69",
+  "cache_dir": ".cache/huggingface",
+  "dataset": "data/prompts/R2/v2",
+  "encoder_path": "round2/local/weights/A3/lemon/s16000/merged",
+  "encoder_sha256": "3f9032bf751c2d98796db5f203df44326e7b5d9a81ac3b208b6c9fcd69bf2c59",
+  "fps": 15,
+  "gate_failed": true,
+  "generation": {
+    "guidance_scale": 5.0,
+    "height": 480,
+    "max_sequence_length": 512,
+    "negative_prompt": "Bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, many people in the background, walking backwards",
+    "num_frames": 33,
+    "num_inference_steps": 50,
+    "width": 832
+  },
+  "hue_rule_sha256": "68a6819acad7d0e26c0aa75d109d558deb5fb75fdb16b7844feca9eb083d3228",
+  "judge": {
+    "bands": {
+      "blue": [
+        195,
+        255
+      ],
+      "yellow": [
+        45,
+        75
+      ]
+    },
+    "frames": 4,
+    "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "saturation_min": 0.25,
+    "seed": 20261214
+  },
+  "manifest_sha256": "cad46b3e2a80826e7624c0538f425e2a4dabf723bcf1eb8c5837ac2a84d8db64",
+  "mask_sha256": "2113edb34a3bf65fd480a348d77b2eb74bd1b1ec45d833eabd63321c11f36100",
+  "model_id": "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+  "model_revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
+  "output_dir": "round2/local/video/A3/lemon",
+  "prompt_embedding_cache": false,
+  "prompts_sha256": "c7bd9cb1ac1dd8527674a72154007657e9bff314c9ea1fd8a8b04524f32a20be",
+  "purpose": "evaluation",
+  "registration": "e9037857ff44103e90fabd4b57b690169d2c0d25",
+  "remap": "R2",
+  "reuse": {},
+  "scheduler": {
+    "class": "UniPCMultistepScheduler",
+    "flow_shift": 3.0
+  },
+  "seeds": [
+    1729,
+    2718
+  ],
+  "series": "A3/lemon",
+  "series_config_sha256": "1bd7365b6fef85902d649e92e7b5e39ba7543d7a184b44b4c0920ccc96a6acc9",
+  "source": "yellow",
+  "source_id": 62441,
+  "state": "REPAIRED_TEXT",
+  "target": "blue",
+  "target_id": 15258,
+  "text_lock": "bc4826a756bdd21a621651f05a878bccea2a5d1b4904653169d38919f88adfdd",
+  "version": "v2"
+}

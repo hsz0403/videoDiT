@@ -1,0 +1,113 @@
+[
+  {
+    "claim": "Y3",
+    "decision": "undecided (gate failed, exploratory)",
+    "exploratory": true,
+    "judges": {
+      "VLM": {
+        "category": "undecided (gate failed, exploratory)",
+        "estimates": {
+          "B0_SA": {
+            "draws": 10000,
+            "hi": 0.625,
+            "hits": 40,
+            "lo": 0.375,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.5
+          },
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.03829503829503833,
+            "left_valid": 77,
+            "lo": -0.0008912655971479166,
+            "right_valid": 78,
+            "value": 0.01265401265401267
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.0625,
+            "hits": 2,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.025
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.175,
+            "hits": 8,
+            "lo": 0.0375,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.1
+          },
+          "SA_gain": {
+            "draws": 10000,
+            "hi": 0.010759493670886078,
+            "left_valid": 80,
+            "lo": -0.15,
+            "right_valid": 79,
+            "value": -0.06455696202531644
+          }
+        }
+      },
+      "hue": {
+        "category": "undecided (gate failed, exploratory)",
+        "estimates": {
+          "B0_SA": {
+            "draws": 10000,
+            "hi": 0.3375,
+            "hits": 18,
+            "lo": 0.125,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.225
+          },
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 39,
+            "lo": -0.07499999999999996,
+            "right_valid": 39,
+            "value": -0.02564102564102566
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.0875,
+            "hits": 3,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.0375
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.1125,
+            "hits": 4,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.05
+          },
+          "SA_gain": {
+            "draws": 10000,
+            "hi": -0.012499999999999997,
+            "left_valid": 80,
+            "lo": -0.1,
+            "right_valid": 80,
+            "value": -0.05
+          }
+        }
+      }
+    },
+    "robust": false,
+    "study": "A3"
+  }
+]

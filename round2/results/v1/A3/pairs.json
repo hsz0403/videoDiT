@@ -1,0 +1,43 @@
+{
+  "attempts": [
+    {
+      "arm": "A3/intact0",
+      "hue": 10,
+      "passed": true,
+      "phrase": "cherry-colored",
+      "vlm": 9,
+      "word": "red"
+    },
+    {
+      "arm": "A3/intact0",
+      "hue": 1,
+      "passed": true,
+      "phrase": "lime-colored",
+      "vlm": 8,
+      "word": "green"
+    },
+    {
+      "arm": "A3/intact0",
+      "hue": 10,
+      "passed": true,
+      "phrase": "tangerine-colored",
+      "vlm": 9,
+      "word": "orange"
+    },
+    {
+      "arm": "A3/intact0",
+      "hue": 2,
+      "passed": true,
+      "phrase": "plum-colored",
+      "vlm": 8,
+      "word": "purple"
+    }
+  ],
+  "pairs": {
+    "green": "lime-colored",
+    "orange": "tangerine-colored",
+    "purple": "plum-colored",
+    "red": "cherry-colored"
+  },
+  "passed": true
+}

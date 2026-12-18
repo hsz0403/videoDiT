@@ -1,0 +1,15 @@
+{
+  "alignment_sha256": "61abc3c46661e8325af6de7e8dfc8f3a5959d5d2f31fce7877d86e6a7a2ff236",
+  "contexts": 200,
+  "input_sha256": "bdf4dcdfb9a78d16cea6bb2d42eda224e64f67f46bbbce964a60893e13206183",
+  "padded": 512,
+  "phrase": "lime-colored",
+  "sha256": "4bc39f71687f9cd7e2afcc1065e25cb0c6d78f77f706a2e045f8dce1464a0309",
+  "stored": 21,
+  "teacher_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "tokens": [
+    64934,
+    280,
+    199154
+  ]
+}
