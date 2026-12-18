@@ -1,4 +1,3 @@
-In progress at export.
 [2026-12-18 06:35:06,419] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
 A3/intact0 A3p0-00-07 3911 red
 A3/intact0 A3p0-01-02 3911 green

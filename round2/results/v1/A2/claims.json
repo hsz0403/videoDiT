@@ -1,0 +1,11 @@
+[
+  {
+    "claim": "Y2",
+    "decision": "falsified",
+    "exploratory": false,
+    "judges": {},
+    "reason": "No eligible alternative under the joint pilot rule",
+    "robust": false,
+    "study": "A2"
+  }
+]

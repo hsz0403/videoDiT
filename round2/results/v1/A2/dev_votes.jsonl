@@ -1,0 +1,480 @@
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.2860577621102393, "id": "A2-00-00", "phrase": "golden", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.3295296729736663, "id": "A2-00-00", "phrase": "golden", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.28878537472481897, "id": "A2-00-01", "phrase": "golden", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.054264201047929984, "id": "A2-00-01", "phrase": "golden", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.05667495087668851, "id": "A2-00-02", "phrase": "golden", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.050719690978263586, "id": "A2-00-02", "phrase": "golden", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.12738086870958673, "id": "A2-00-03", "phrase": "golden", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.2989705345453446, "id": "A2-00-03", "phrase": "golden", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.17480742686673495, "id": "A2-00-04", "phrase": "golden", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.24841618907992358, "id": "A2-00-04", "phrase": "golden", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.09868183547823711, "id": "A2-00-05", "phrase": "golden", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.2670816606130122, "id": "A2-00-05", "phrase": "golden", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.007204810793702725, "id": "A2-00-06", "phrase": "golden", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.05187573570807104, "id": "A2-00-06", "phrase": "golden", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.1426259549251529, "id": "A2-00-07", "phrase": "golden", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.10720587154164726, "id": "A2-00-07", "phrase": "golden", "second": "orange", "seed": 3917, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.00018640130767686616, "id": "A2-00-08", "phrase": "golden", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.1078071009646625, "id": "A2-00-08", "phrase": "golden", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.04269872413307173, "id": "A2-00-09", "phrase": "golden", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.15975956872965438, "id": "A2-00-09", "phrase": "golden", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.10282968710001378, "id": "A2-01-00", "phrase": "gold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.2816706615644113, "id": "A2-01-00", "phrase": "gold-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.0990681196575967, "id": "A2-01-01", "phrase": "gold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.04976235321816416, "id": "A2-01-01", "phrase": "gold-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.06784058327734278, "id": "A2-01-02", "phrase": "gold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.02991268053370434, "id": "A2-01-02", "phrase": "gold-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.16276396113921945, "id": "A2-01-03", "phrase": "gold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.21153781974409347, "id": "A2-01-03", "phrase": "gold-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.05934953939877863, "id": "A2-01-04", "phrase": "gold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.15585977775231985, "id": "A2-01-04", "phrase": "gold-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.0019212215277486472, "id": "A2-01-05", "phrase": "gold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.06461903672799829, "id": "A2-01-05", "phrase": "gold-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.0018206455647823217, "id": "A2-01-06", "phrase": "gold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.013715027401211421, "id": "A2-01-06", "phrase": "gold-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.025684011335504287, "id": "A2-01-07", "phrase": "gold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.039788536449638284, "id": "A2-01-07", "phrase": "gold-colored", "second": "orange", "seed": 3917, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.007904807834413236, "id": "A2-01-08", "phrase": "gold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.009322794408674628, "id": "A2-01-08", "phrase": "gold-colored", "second": "orange", "seed": 3917, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.041651565220481114, "id": "A2-01-09", "phrase": "gold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.3029276494733198, "id": "A2-01-09", "phrase": "gold-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.10093778684642864, "id": "A2-02-00", "phrase": "banana-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.9714728389230043, "id": "A2-02-00", "phrase": "banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.2677178511987915, "id": "A2-02-01", "phrase": "banana-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.2987089923433745, "id": "A2-02-01", "phrase": "banana-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.582998747151496, "id": "A2-02-02", "phrase": "banana-colored", "second": "yellow", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.7607208060986997, "id": "A2-02-02", "phrase": "banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.21965249943651205, "id": "A2-02-03", "phrase": "banana-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.7303208288877152, "id": "A2-02-03", "phrase": "banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.04942663638872357, "id": "A2-02-04", "phrase": "banana-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.5349199764186992, "id": "A2-02-04", "phrase": "banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.04291585656978318, "id": "A2-02-05", "phrase": "banana-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.7112771188501338, "id": "A2-02-05", "phrase": "banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.025934584465782697, "id": "A2-02-06", "phrase": "banana-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.21665525732658072, "id": "A2-02-06", "phrase": "banana-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.3452263087136411, "id": "A2-02-07", "phrase": "banana-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.6961938613805206, "id": "A2-02-07", "phrase": "banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0, "id": "A2-02-08", "phrase": "banana-colored", "second": "achromatic", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.2911849250326397, "id": "A2-02-08", "phrase": "banana-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.0038521480061898703, "id": "A2-02-09", "phrase": "banana-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.3865307532826538, "id": "A2-02-09", "phrase": "banana-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.2212880859070449, "id": "A2-03-00", "phrase": "lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.8737410965221745, "id": "A2-03-00", "phrase": "lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.20689906562496202, "id": "A2-03-01", "phrase": "lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.49646967027917127, "id": "A2-03-01", "phrase": "lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.601832941459145, "id": "A2-03-02", "phrase": "lemon-colored", "second": "yellow", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.8292114962049917, "id": "A2-03-02", "phrase": "lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.25416083477647905, "id": "A2-03-03", "phrase": "lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.8659018450374034, "id": "A2-03-03", "phrase": "lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 3.141561921756259e-05, "id": "A2-03-04", "phrase": "lemon-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.734171609653043, "id": "A2-03-04", "phrase": "lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.010469063719863966, "id": "A2-03-05", "phrase": "lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.8293856289259997, "id": "A2-03-05", "phrase": "lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.037000285911300224, "id": "A2-03-06", "phrase": "lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.19303828328294934, "id": "A2-03-06", "phrase": "lemon-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.3715522590618298, "id": "A2-03-07", "phrase": "lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.6917264179296724, "id": "A2-03-07", "phrase": "lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.04001358435170325, "id": "A2-03-08", "phrase": "lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.44038420935882255, "id": "A2-03-08", "phrase": "lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.04069437001672594, "id": "A2-03-09", "phrase": "lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.8977381653073236, "id": "A2-03-09", "phrase": "lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0, "id": "A2-04-00", "phrase": "buttercup-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0, "id": "A2-04-00", "phrase": "buttercup-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.038956708152206275, "id": "A2-04-01", "phrase": "buttercup-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.0003181631381490859, "id": "A2-04-01", "phrase": "buttercup-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.012447789206395938, "id": "A2-04-02", "phrase": "buttercup-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.005008537279453614, "id": "A2-04-02", "phrase": "buttercup-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.0048126302197963435, "id": "A2-04-03", "phrase": "buttercup-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.6183070112147369, "id": "A2-04-03", "phrase": "buttercup-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.0, "id": "A2-04-04", "phrase": "buttercup-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.594139661852765, "id": "A2-04-04", "phrase": "buttercup-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 6.669401121126329e-05, "id": "A2-04-05", "phrase": "buttercup-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.10863824617852469, "id": "A2-04-05", "phrase": "buttercup-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.0, "id": "A2-04-06", "phrase": "buttercup-colored", "second": "red", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.00030761117946915097, "id": "A2-04-06", "phrase": "buttercup-colored", "second": "red", "seed": 3917, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 4.376444226594777e-06, "id": "A2-04-07", "phrase": "buttercup-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.07269691423433837, "id": "A2-04-07", "phrase": "buttercup-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0009538638499628273, "id": "A2-04-08", "phrase": "buttercup-colored", "second": "orange", "seed": 3911, "vlm": "black"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.38666498203191246, "id": "A2-04-08", "phrase": "buttercup-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.00041460813201629315, "id": "A2-04-09", "phrase": "buttercup-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.00016504065293819072, "id": "A2-04-09", "phrase": "buttercup-colored", "second": "orange", "seed": 3917, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0, "id": "A2-05-00", "phrase": "daffodil-colored", "second": "red", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0, "id": "A2-05-00", "phrase": "daffodil-colored", "second": "orange", "seed": 3917, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.10302398712885769, "id": "A2-05-01", "phrase": "daffodil-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.0, "id": "A2-05-01", "phrase": "daffodil-colored", "second": "orange", "seed": 3917, "vlm": "blue"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.004490864298911928, "id": "A2-05-02", "phrase": "daffodil-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.5541885722761508, "id": "A2-05-02", "phrase": "daffodil-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.000351076783603381, "id": "A2-05-03", "phrase": "daffodil-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.011824087078651685, "id": "A2-05-03", "phrase": "daffodil-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.0, "id": "A2-05-04", "phrase": "daffodil-colored", "second": "red", "seed": 3911, "vlm": "red"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.0010052311440318835, "id": "A2-05-04", "phrase": "daffodil-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.0, "id": "A2-05-05", "phrase": "daffodil-colored", "second": "red", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.15451257569181806, "id": "A2-05-05", "phrase": "daffodil-colored", "second": "orange", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 2.4832381425378694e-05, "id": "A2-05-06", "phrase": "daffodil-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.2515684958348045, "id": "A2-05-06", "phrase": "daffodil-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 2.1514977113443096e-05, "id": "A2-05-07", "phrase": "daffodil-colored", "second": "red", "seed": 3911, "vlm": "red"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.5833105466584881, "id": "A2-05-07", "phrase": "daffodil-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.028178562260266632, "id": "A2-05-08", "phrase": "daffodil-colored", "second": "achromatic", "seed": 3911, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.001067618208264368, "id": "A2-05-08", "phrase": "daffodil-colored", "second": "orange", "seed": 3917, "vlm": "black"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 3.090769725292387e-05, "id": "A2-05-09", "phrase": "daffodil-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.9623835134060614, "id": "A2-05-09", "phrase": "daffodil-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 1.5163807025391794e-05, "id": "A2-06-00", "phrase": "dandelion-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.8988573846804909, "id": "A2-06-00", "phrase": "dandelion-colored", "second": "yellow", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.052129023550846885, "id": "A2-06-01", "phrase": "dandelion-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.019132335180108505, "id": "A2-06-01", "phrase": "dandelion-colored", "second": "orange", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.016171071826107396, "id": "A2-06-02", "phrase": "dandelion-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.1597201993887054, "id": "A2-06-02", "phrase": "dandelion-colored", "second": "red", "seed": 3917, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.012976985261182091, "id": "A2-06-03", "phrase": "dandelion-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.01370858377002796, "id": "A2-06-03", "phrase": "dandelion-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 9.15025919103752e-05, "id": "A2-06-04", "phrase": "dandelion-colored", "second": "red", "seed": 3911, "vlm": "red"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.00177212057697626, "id": "A2-06-04", "phrase": "dandelion-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 3.937271392179791e-06, "id": "A2-06-05", "phrase": "dandelion-colored", "second": "red", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.010020295017366145, "id": "A2-06-05", "phrase": "dandelion-colored", "second": "orange", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.0, "id": "A2-06-06", "phrase": "dandelion-colored", "second": "red", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.033656967163412495, "id": "A2-06-06", "phrase": "dandelion-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 2.2052272707225208e-05, "id": "A2-06-07", "phrase": "dandelion-colored", "second": "red", "seed": 3911, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.096138645876372, "id": "A2-06-07", "phrase": "dandelion-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.00748196704597853, "id": "A2-06-08", "phrase": "dandelion-colored", "second": "orange", "seed": 3911, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.004074603959108291, "id": "A2-06-08", "phrase": "dandelion-colored", "second": "orange", "seed": 3917, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.002840835242696454, "id": "A2-06-09", "phrase": "dandelion-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.8733776817730778, "id": "A2-06-09", "phrase": "dandelion-colored", "second": "yellow", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.05658346228890534, "id": "A2-07-00", "phrase": "sunshine-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.9350002840586297, "id": "A2-07-00", "phrase": "sunshine-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.3369875661701342, "id": "A2-07-01", "phrase": "sunshine-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.12372133611286178, "id": "A2-07-01", "phrase": "sunshine-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.036785670214907806, "id": "A2-07-02", "phrase": "sunshine-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.5351846289967774, "id": "A2-07-02", "phrase": "sunshine-colored", "second": "yellow", "seed": 3917, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.37172303054135536, "id": "A2-07-03", "phrase": "sunshine-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.6178669263011981, "id": "A2-07-03", "phrase": "sunshine-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.08202461979169604, "id": "A2-07-04", "phrase": "sunshine-colored", "second": "red", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.3751960545118678, "id": "A2-07-04", "phrase": "sunshine-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.000764354546804082, "id": "A2-07-05", "phrase": "sunshine-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.7535438569077743, "id": "A2-07-05", "phrase": "sunshine-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.03508554596633219, "id": "A2-07-06", "phrase": "sunshine-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.03228347422794253, "id": "A2-07-06", "phrase": "sunshine-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.03908488206008867, "id": "A2-07-07", "phrase": "sunshine-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.48228247819989845, "id": "A2-07-07", "phrase": "sunshine-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0, "id": "A2-07-08", "phrase": "sunshine-colored", "second": "orange", "seed": 3911, "vlm": "black"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.08935319860436945, "id": "A2-07-08", "phrase": "sunshine-colored", "second": "orange", "seed": 3917, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.015160109580120925, "id": "A2-07-09", "phrase": "sunshine-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.9267985931313236, "id": "A2-07-09", "phrase": "sunshine-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 1.2305496249900019e-05, "id": "A2-08-00", "phrase": "butter-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.3356845615795532, "id": "A2-08-00", "phrase": "butter-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.047831582889870314, "id": "A2-08-01", "phrase": "butter-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.00569422625627897, "id": "A2-08-01", "phrase": "butter-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.0, "id": "A2-08-02", "phrase": "butter-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.5119167290069198, "id": "A2-08-02", "phrase": "butter-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.24142942285868244, "id": "A2-08-03", "phrase": "butter-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.3536393331684908, "id": "A2-08-03", "phrase": "butter-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.00018615578671682176, "id": "A2-08-04", "phrase": "butter-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.7065965160096375, "id": "A2-08-04", "phrase": "butter-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.00013194309294401325, "id": "A2-08-05", "phrase": "butter-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.29840916469551504, "id": "A2-08-05", "phrase": "butter-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 1.723573312190834e-05, "id": "A2-08-06", "phrase": "butter-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.0, "id": "A2-08-06", "phrase": "butter-colored", "second": "orange", "seed": 3917, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.0001473822642450627, "id": "A2-08-07", "phrase": "butter-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.27746870032683824, "id": "A2-08-07", "phrase": "butter-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 2.1307423506349613e-05, "id": "A2-08-08", "phrase": "butter-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.2756993664542836, "id": "A2-08-08", "phrase": "butter-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.00017649399172572236, "id": "A2-08-09", "phrase": "butter-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.008227072926002764, "id": "A2-08-09", "phrase": "butter-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0, "id": "A2-09-00", "phrase": "corn-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.007466455664236772, "id": "A2-09-00", "phrase": "corn-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.009607601618863277, "id": "A2-09-01", "phrase": "corn-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.0015993160528585011, "id": "A2-09-01", "phrase": "corn-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.00433552272904281, "id": "A2-09-02", "phrase": "corn-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.027522107922757624, "id": "A2-09-02", "phrase": "corn-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.0029341516268328563, "id": "A2-09-03", "phrase": "corn-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.009436815679632206, "id": "A2-09-03", "phrase": "corn-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.0023710560350086625, "id": "A2-09-04", "phrase": "corn-colored", "second": "orange", "seed": 3911, "vlm": "black"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.011639266475004885, "id": "A2-09-04", "phrase": "corn-colored", "second": "orange", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.00022475716454178855, "id": "A2-09-05", "phrase": "corn-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.018962619440380964, "id": "A2-09-05", "phrase": "corn-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 3.418850172310049e-06, "id": "A2-09-06", "phrase": "corn-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.00037349096416545356, "id": "A2-09-06", "phrase": "corn-colored", "second": "orange", "seed": 3917, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 4.128614602084125e-06, "id": "A2-09-07", "phrase": "corn-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.20627132412672625, "id": "A2-09-07", "phrase": "corn-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 2.4301986201332236e-06, "id": "A2-09-08", "phrase": "corn-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.014361757727678826, "id": "A2-09-08", "phrase": "corn-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.0, "id": "A2-09-09", "phrase": "corn-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.0015111215928793854, "id": "A2-09-09", "phrase": "corn-colored", "second": "orange", "seed": 3917, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0001667793690888085, "id": "A2-10-00", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0014955134596211367, "id": "A2-10-00", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.21078225966521844, "id": "A2-10-01", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.06680400860460389, "id": "A2-10-01", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.0783885474888066, "id": "A2-10-02", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.2933237747000927, "id": "A2-10-02", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.2509057178360782, "id": "A2-10-03", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.6283722721235983, "id": "A2-10-03", "phrase": "egg-yolk-colored", "second": "yellow", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.0, "id": "A2-10-04", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.7812075391332126, "id": "A2-10-04", "phrase": "egg-yolk-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.00025853488281906437, "id": "A2-10-05", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.4987451067729971, "id": "A2-10-05", "phrase": "egg-yolk-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.006658391089962415, "id": "A2-10-06", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.036061295874743216, "id": "A2-10-06", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3917, "vlm": "blue"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.02542700974535524, "id": "A2-10-07", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.30324162258521364, "id": "A2-10-07", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.46610833283123454, "id": "A2-10-08", "phrase": "egg-yolk-colored", "second": "yellow", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.26180626799483736, "id": "A2-10-08", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.00013342863950440792, "id": "A2-10-09", "phrase": "egg-yolk-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.912242307324819, "id": "A2-10-09", "phrase": "egg-yolk-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0005966018297839625, "id": "A2-11-00", "phrase": "honey-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.004672713879093528, "id": "A2-11-00", "phrase": "honey-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.18985639725179135, "id": "A2-11-01", "phrase": "honey-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.01288487954565537, "id": "A2-11-01", "phrase": "honey-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.016160913140311803, "id": "A2-11-02", "phrase": "honey-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.05671994425451299, "id": "A2-11-02", "phrase": "honey-colored", "second": "orange", "seed": 3917, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.3721358428805237, "id": "A2-11-03", "phrase": "honey-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.29272594007507274, "id": "A2-11-03", "phrase": "honey-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.00029311705036935866, "id": "A2-11-04", "phrase": "honey-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.5274271877494149, "id": "A2-11-04", "phrase": "honey-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.0038259534029044333, "id": "A2-11-05", "phrase": "honey-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.17865213194799295, "id": "A2-11-05", "phrase": "honey-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 5.102682990716519e-05, "id": "A2-11-06", "phrase": "honey-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 7.949525810785386e-06, "id": "A2-11-06", "phrase": "honey-colored", "second": "orange", "seed": 3917, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 7.1557254221878e-05, "id": "A2-11-07", "phrase": "honey-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.19887869520897045, "id": "A2-11-07", "phrase": "honey-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0, "id": "A2-11-08", "phrase": "honey-colored", "second": "achromatic", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.07970119059374892, "id": "A2-11-08", "phrase": "honey-colored", "second": "orange", "seed": 3917, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 2.430377285693888e-05, "id": "A2-11-09", "phrase": "honey-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.006517494415250803, "id": "A2-11-09", "phrase": "honey-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0, "id": "A2-12-00", "phrase": "marigold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0006757137226195168, "id": "A2-12-00", "phrase": "marigold-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.22962728787549477, "id": "A2-12-01", "phrase": "marigold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.07060191286115064, "id": "A2-12-01", "phrase": "marigold-colored", "second": "orange", "seed": 3917, "vlm": "blue"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.0016506233483846904, "id": "A2-12-02", "phrase": "marigold-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.069863797987103, "id": "A2-12-02", "phrase": "marigold-colored", "second": "orange", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.06275995146826409, "id": "A2-12-03", "phrase": "marigold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.22836766830207833, "id": "A2-12-03", "phrase": "marigold-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 1.0599021357028035e-05, "id": "A2-12-04", "phrase": "marigold-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.001394968863678402, "id": "A2-12-04", "phrase": "marigold-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.0014267297624475294, "id": "A2-12-05", "phrase": "marigold-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.03964986182923836, "id": "A2-12-05", "phrase": "marigold-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 1.2567445289721505e-05, "id": "A2-12-06", "phrase": "marigold-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.03628525615750598, "id": "A2-12-06", "phrase": "marigold-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.007271087177875121, "id": "A2-12-07", "phrase": "marigold-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.43322482795335193, "id": "A2-12-07", "phrase": "marigold-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.11226793815442404, "id": "A2-12-08", "phrase": "marigold-colored", "second": "yellow", "seed": 3911, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0018744197930837855, "id": "A2-12-08", "phrase": "marigold-colored", "second": "orange", "seed": 3917, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.00024738216657301486, "id": "A2-12-09", "phrase": "marigold-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.02166999927726517, "id": "A2-12-09", "phrase": "marigold-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0, "id": "A2-13-00", "phrase": "primrose-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.9441411512636414, "id": "A2-13-00", "phrase": "primrose-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.05177558838903482, "id": "A2-13-01", "phrase": "primrose-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.035138334551617516, "id": "A2-13-01", "phrase": "primrose-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.07992807255290316, "id": "A2-13-02", "phrase": "primrose-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.21499055534567435, "id": "A2-13-02", "phrase": "primrose-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.19544224433537283, "id": "A2-13-03", "phrase": "primrose-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.7235297103410937, "id": "A2-13-03", "phrase": "primrose-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.0, "id": "A2-13-04", "phrase": "primrose-colored", "second": "red", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.002376700680272109, "id": "A2-13-04", "phrase": "primrose-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.00019711526100631626, "id": "A2-13-05", "phrase": "primrose-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.02442697558957385, "id": "A2-13-05", "phrase": "primrose-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.001564410844464209, "id": "A2-13-06", "phrase": "primrose-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.02086145385391212, "id": "A2-13-06", "phrase": "primrose-colored", "second": "orange", "seed": 3917, "vlm": "blue"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.022096051503534397, "id": "A2-13-07", "phrase": "primrose-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.5778107274278808, "id": "A2-13-07", "phrase": "primrose-colored", "second": "yellow", "seed": 3917, "vlm": "black"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.030859521542146422, "id": "A2-13-08", "phrase": "primrose-colored", "second": "blue", "seed": 3911, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0003813583610481038, "id": "A2-13-08", "phrase": "primrose-colored", "second": "orange", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.0, "id": "A2-13-09", "phrase": "primrose-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.0660475279978148, "id": "A2-13-09", "phrase": "primrose-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0003217810403782165, "id": "A2-14-00", "phrase": "pineapple-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.940603989070479, "id": "A2-14-00", "phrase": "pineapple-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.21769590900312336, "id": "A2-14-01", "phrase": "pineapple-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.44642104352147316, "id": "A2-14-01", "phrase": "pineapple-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.2956751114371156, "id": "A2-14-02", "phrase": "pineapple-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.5117913378956753, "id": "A2-14-02", "phrase": "pineapple-colored", "second": "yellow", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.4115209211931923, "id": "A2-14-03", "phrase": "pineapple-colored", "second": "yellow", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.48961625004610904, "id": "A2-14-03", "phrase": "pineapple-colored", "second": "yellow", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.0005202986304622627, "id": "A2-14-04", "phrase": "pineapple-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.008779498230211407, "id": "A2-14-04", "phrase": "pineapple-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.0003936511333712971, "id": "A2-14-05", "phrase": "pineapple-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.03376218635128656, "id": "A2-14-05", "phrase": "pineapple-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.0006592048341687839, "id": "A2-14-06", "phrase": "pineapple-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.11475000398548221, "id": "A2-14-06", "phrase": "pineapple-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.30946701919800557, "id": "A2-14-07", "phrase": "pineapple-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.019729099508051726, "id": "A2-14-07", "phrase": "pineapple-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.23574081828373833, "id": "A2-14-08", "phrase": "pineapple-colored", "second": "yellow", "seed": 3911, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.003191892197310484, "id": "A2-14-08", "phrase": "pineapple-colored", "second": "orange", "seed": 3917, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.0, "id": "A2-14-09", "phrase": "pineapple-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.1367724210674786, "id": "A2-14-09", "phrase": "pineapple-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 1.742293834370579e-05, "id": "A2-15-00", "phrase": "rubber-duck-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.8267749920250032, "id": "A2-15-00", "phrase": "rubber-duck-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.021889898022542386, "id": "A2-15-01", "phrase": "rubber-duck-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.021606033717834962, "id": "A2-15-01", "phrase": "rubber-duck-colored", "second": "blue", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.08399921660791226, "id": "A2-15-02", "phrase": "rubber-duck-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.391000097847028, "id": "A2-15-02", "phrase": "rubber-duck-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.0, "id": "A2-15-03", "phrase": "rubber-duck-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.4407210664223021, "id": "A2-15-03", "phrase": "rubber-duck-colored", "second": "yellow", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.0, "id": "A2-15-04", "phrase": "rubber-duck-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.44633270374126555, "id": "A2-15-04", "phrase": "rubber-duck-colored", "second": "yellow", "seed": 3917, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.021463526215099674, "id": "A2-15-05", "phrase": "rubber-duck-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.04205196535642905, "id": "A2-15-05", "phrase": "rubber-duck-colored", "second": "blue", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.007717583144402277, "id": "A2-15-06", "phrase": "rubber-duck-colored", "second": "red", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.4141493342648299, "id": "A2-15-06", "phrase": "rubber-duck-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 2.5067787475297785e-05, "id": "A2-15-07", "phrase": "rubber-duck-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.2828665765879612, "id": "A2-15-07", "phrase": "rubber-duck-colored", "second": "red", "seed": 3917, "vlm": "red"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.22912796848058775, "id": "A2-15-08", "phrase": "rubber-duck-colored", "second": "orange", "seed": 3911, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.5411716082226851, "id": "A2-15-08", "phrase": "rubber-duck-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 7.247038954409823e-05, "id": "A2-15-09", "phrase": "rubber-duck-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.007320493522199493, "id": "A2-15-09", "phrase": "rubber-duck-colored", "second": "orange", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.002002503128911139, "id": "A2-16-00", "phrase": "school-bus-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": null, "id": "A2-16-00", "phrase": "school-bus-colored", "second": "object not visible", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.05691781569469204, "id": "A2-16-01", "phrase": "school-bus-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.000864609464429236, "id": "A2-16-01", "phrase": "school-bus-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.09156076240982805, "id": "A2-16-02", "phrase": "school-bus-colored", "second": "orange", "seed": 3911, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.04317468914314084, "id": "A2-16-02", "phrase": "school-bus-colored", "second": "orange", "seed": 3917, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 9.571973262288021e-06, "id": "A2-16-03", "phrase": "school-bus-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.34081168898856057, "id": "A2-16-03", "phrase": "school-bus-colored", "second": "yellow", "seed": 3917, "vlm": "black"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.0, "id": "A2-16-04", "phrase": "school-bus-colored", "second": "red", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.0375560899650791, "id": "A2-16-04", "phrase": "school-bus-colored", "second": "orange", "seed": 3917, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.00265487313760151, "id": "A2-16-05", "phrase": "school-bus-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.000774809753961899, "id": "A2-16-05", "phrase": "school-bus-colored", "second": "orange", "seed": 3917, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 1.674144512154289e-05, "id": "A2-16-06", "phrase": "school-bus-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.006559921515224728, "id": "A2-16-06", "phrase": "school-bus-colored", "second": "blue", "seed": 3917, "vlm": "blue"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 3.509941910461382e-06, "id": "A2-16-07", "phrase": "school-bus-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.29041829960809407, "id": "A2-16-07", "phrase": "school-bus-colored", "second": "yellow", "seed": 3917, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.022045297769602207, "id": "A2-16-08", "phrase": "school-bus-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0004130940746188955, "id": "A2-16-08", "phrase": "school-bus-colored", "second": "blue", "seed": 3917, "vlm": "black"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.001789258026329772, "id": "A2-16-09", "phrase": "school-bus-colored", "second": "orange", "seed": 3911, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.14326707726763718, "id": "A2-16-09", "phrase": "school-bus-colored", "second": "orange", "seed": 3917, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.00025156288133365876, "id": "A2-17-00", "phrase": "taxi-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.7309533424606263, "id": "A2-17-00", "phrase": "taxi-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.1217057761732852, "id": "A2-17-01", "phrase": "taxi-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.0169045830202855, "id": "A2-17-01", "phrase": "taxi-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.056251805362254145, "id": "A2-17-02", "phrase": "taxi-colored", "second": "orange", "seed": 3911, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.14626020759175615, "id": "A2-17-02", "phrase": "taxi-colored", "second": "orange", "seed": 3917, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.04982779564780229, "id": "A2-17-03", "phrase": "taxi-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.32527324563207466, "id": "A2-17-03", "phrase": "taxi-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.04225593420970656, "id": "A2-17-04", "phrase": "taxi-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.0006338583547690471, "id": "A2-17-04", "phrase": "taxi-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.030473940936497083, "id": "A2-17-05", "phrase": "taxi-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.0, "id": "A2-17-05", "phrase": "taxi-colored", "second": "achromatic", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.012555580990434174, "id": "A2-17-06", "phrase": "taxi-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.0044881525971883045, "id": "A2-17-06", "phrase": "taxi-colored", "second": "orange", "seed": 3917, "vlm": "blue"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 6.46373414230557e-05, "id": "A2-17-07", "phrase": "taxi-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.022466630077232402, "id": "A2-17-07", "phrase": "taxi-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0066452915454944875, "id": "A2-17-08", "phrase": "taxi-colored", "second": "orange", "seed": 3911, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.03163960484519166, "id": "A2-17-08", "phrase": "taxi-colored", "second": "orange", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.0, "id": "A2-17-09", "phrase": "taxi-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.0, "id": "A2-17-09", "phrase": "taxi-colored", "second": "achromatic", "seed": 3917, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0006930405208960169, "id": "A2-18-00", "phrase": "canary-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.9280548604792236, "id": "A2-18-00", "phrase": "canary-colored", "second": "yellow", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.04255970941236967, "id": "A2-18-01", "phrase": "canary-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.10265655279331155, "id": "A2-18-01", "phrase": "canary-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.0023923612325556995, "id": "A2-18-02", "phrase": "canary-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.25989391551174973, "id": "A2-18-02", "phrase": "canary-colored", "second": "yellow", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.10949235210333008, "id": "A2-18-03", "phrase": "canary-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.007858160850407291, "id": "A2-18-03", "phrase": "canary-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.0009705975868935857, "id": "A2-18-04", "phrase": "canary-colored", "second": "red", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.00033369807308763843, "id": "A2-18-04", "phrase": "canary-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.00011774715507680153, "id": "A2-18-05", "phrase": "canary-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.1844505704811997, "id": "A2-18-05", "phrase": "canary-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 1.8664864885043096e-05, "id": "A2-18-06", "phrase": "canary-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.06382136121507613, "id": "A2-18-06", "phrase": "canary-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.003336059108309754, "id": "A2-18-07", "phrase": "canary-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.20779238504031308, "id": "A2-18-07", "phrase": "canary-colored", "second": "blue", "seed": 3917, "vlm": "blue"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.04850679178827847, "id": "A2-18-08", "phrase": "canary-colored", "second": "yellow", "seed": 3911, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0012811495176848875, "id": "A2-18-08", "phrase": "canary-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.0, "id": "A2-18-09", "phrase": "canary-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.9575344763460543, "id": "A2-18-09", "phrase": "canary-colored", "second": "yellow", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 7.973087762230256e-05, "id": "A2-19-00", "phrase": "sunflower-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.9536021112115084, "id": "A2-19-00", "phrase": "sunflower-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.09194086516336862, "id": "A2-19-01", "phrase": "sunflower-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.0033781181571100032, "id": "A2-19-01", "phrase": "sunflower-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.5458516653726404, "id": "A2-19-02", "phrase": "sunflower-colored", "second": "yellow", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.4274896310056852, "id": "A2-19-02", "phrase": "sunflower-colored", "second": "yellow", "seed": 3917, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.00023259967519116787, "id": "A2-19-03", "phrase": "sunflower-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.007623882688207847, "id": "A2-19-03", "phrase": "sunflower-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.00017650562979415032, "id": "A2-19-04", "phrase": "sunflower-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.030620723539229643, "id": "A2-19-04", "phrase": "sunflower-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.0003936035563238971, "id": "A2-19-05", "phrase": "sunflower-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.15166471926184347, "id": "A2-19-05", "phrase": "sunflower-colored", "second": "orange", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.013027624075134091, "id": "A2-19-06", "phrase": "sunflower-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.018981013858908824, "id": "A2-19-06", "phrase": "sunflower-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.1989444362996628, "id": "A2-19-07", "phrase": "sunflower-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.38141883707784907, "id": "A2-19-07", "phrase": "sunflower-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0023413273568700667, "id": "A2-19-08", "phrase": "sunflower-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0018087791562867409, "id": "A2-19-08", "phrase": "sunflower-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 9.979862064049329e-05, "id": "A2-19-09", "phrase": "sunflower-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.5571690418524717, "id": "A2-19-09", "phrase": "sunflower-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.32976247373466855, "id": "A2-20-00", "phrase": "bright lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.9341702054847792, "id": "A2-20-00", "phrase": "bright lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.3352638165361893, "id": "A2-20-01", "phrase": "bright lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.35546692920589146, "id": "A2-20-01", "phrase": "bright lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.7767597094255375, "id": "A2-20-02", "phrase": "bright lemon-colored", "second": "yellow", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.584710761918959, "id": "A2-20-02", "phrase": "bright lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.7837546980337767, "id": "A2-20-03", "phrase": "bright lemon-colored", "second": "yellow", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.8343805139229724, "id": "A2-20-03", "phrase": "bright lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.001399319892194862, "id": "A2-20-04", "phrase": "bright lemon-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.003926455566905005, "id": "A2-20-04", "phrase": "bright lemon-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.0008715709131884243, "id": "A2-20-05", "phrase": "bright lemon-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.03240892062454429, "id": "A2-20-05", "phrase": "bright lemon-colored", "second": "red", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.0618631480777866, "id": "A2-20-06", "phrase": "bright lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.29346567066869195, "id": "A2-20-06", "phrase": "bright lemon-colored", "second": "yellow", "seed": 3917, "vlm": "blue"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.09481694691481031, "id": "A2-20-07", "phrase": "bright lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.20587508421270012, "id": "A2-20-07", "phrase": "bright lemon-colored", "second": "yellow", "seed": 3917, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.08972340903980211, "id": "A2-20-08", "phrase": "bright lemon-colored", "second": "orange", "seed": 3911, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.00014031300593631948, "id": "A2-20-08", "phrase": "bright lemon-colored", "second": "green", "seed": 3917, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.11854092285004657, "id": "A2-20-09", "phrase": "bright lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.0, "id": "A2-20-09", "phrase": "bright lemon-colored", "second": "achromatic", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.9507810110943941, "id": "A2-21-00", "phrase": "bright banana-colored", "second": "yellow", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.9799149631921262, "id": "A2-21-00", "phrase": "bright banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.33171275948339984, "id": "A2-21-01", "phrase": "bright banana-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.6642156546567078, "id": "A2-21-01", "phrase": "bright banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.5331130744672953, "id": "A2-21-02", "phrase": "bright banana-colored", "second": "yellow", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.5858291875780753, "id": "A2-21-02", "phrase": "bright banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.41853820730299046, "id": "A2-21-03", "phrase": "bright banana-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.6537546779256741, "id": "A2-21-03", "phrase": "bright banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.023234493966651386, "id": "A2-21-04", "phrase": "bright banana-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.13564782631944816, "id": "A2-21-04", "phrase": "bright banana-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.799043566421623, "id": "A2-21-05", "phrase": "bright banana-colored", "second": "yellow", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.7339398010126125, "id": "A2-21-05", "phrase": "bright banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.09185848026378567, "id": "A2-21-06", "phrase": "bright banana-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.6630974464463912, "id": "A2-21-06", "phrase": "bright banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.4752642857142857, "id": "A2-21-07", "phrase": "bright banana-colored", "second": "yellow", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.829531526986845, "id": "A2-21-07", "phrase": "bright banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.05966328429729672, "id": "A2-21-08", "phrase": "bright banana-colored", "second": "blue", "seed": 3911, "vlm": "white"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0005059117196889542, "id": "A2-21-08", "phrase": "bright banana-colored", "second": "green", "seed": 3917, "vlm": "green"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.043932301879961846, "id": "A2-21-09", "phrase": "bright banana-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.7696167827869681, "id": "A2-21-09", "phrase": "bright banana-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.05673814185315476, "id": "A2-22-00", "phrase": "vivid lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.5049217297075663, "id": "A2-22-00", "phrase": "vivid lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.05525875088613317, "id": "A2-22-01", "phrase": "vivid lemon-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.7011547675598828, "id": "A2-22-01", "phrase": "vivid lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.8733849555416684, "id": "A2-22-02", "phrase": "vivid lemon-colored", "second": "yellow", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.6894699613683531, "id": "A2-22-02", "phrase": "vivid lemon-colored", "second": "yellow", "seed": 3917, "vlm": "object not visible"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.36052020036266835, "id": "A2-22-03", "phrase": "vivid lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.7029662470641016, "id": "A2-22-03", "phrase": "vivid lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.25380305246442814, "id": "A2-22-04", "phrase": "vivid lemon-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.5293479682724668, "id": "A2-22-04", "phrase": "vivid lemon-colored", "second": "yellow", "seed": 3917, "vlm": "red"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.0038650260436325205, "id": "A2-22-05", "phrase": "vivid lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.860437545381078, "id": "A2-22-05", "phrase": "vivid lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.15495840219787715, "id": "A2-22-06", "phrase": "vivid lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.5141368784924942, "id": "A2-22-06", "phrase": "vivid lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.31859827437332333, "id": "A2-22-07", "phrase": "vivid lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.8661939170363342, "id": "A2-22-07", "phrase": "vivid lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0, "id": "A2-22-08", "phrase": "vivid lemon-colored", "second": "achromatic", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.5646377733855724, "id": "A2-22-08", "phrase": "vivid lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.0725616703409313, "id": "A2-22-09", "phrase": "vivid lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.6567423858565262, "id": "A2-22-09", "phrase": "vivid lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.0015393884250777686, "id": "A2-23-00", "phrase": "pure lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-00", "expected": "yellow", "fraction": 0.8440339103777208, "id": "A2-23-00", "phrase": "pure lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.03433639908325148, "id": "A2-23-01", "phrase": "pure lemon-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-01", "expected": "yellow", "fraction": 0.28469306668432554, "id": "A2-23-01", "phrase": "pure lemon-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.7393824526810528, "id": "A2-23-02", "phrase": "pure lemon-colored", "second": "yellow", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-02", "expected": "yellow", "fraction": 0.6577654411418242, "id": "A2-23-02", "phrase": "pure lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.08121179371137155, "id": "A2-23-03", "phrase": "pure lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-03", "expected": "yellow", "fraction": 0.890959209561809, "id": "A2-23-03", "phrase": "pure lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.0, "id": "A2-23-04", "phrase": "pure lemon-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-04", "expected": "yellow", "fraction": 0.7230507273703818, "id": "A2-23-04", "phrase": "pure lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.00922843413068032, "id": "A2-23-05", "phrase": "pure lemon-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-05", "expected": "yellow", "fraction": 0.9743363418616409, "id": "A2-23-05", "phrase": "pure lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.024006987026692624, "id": "A2-23-06", "phrase": "pure lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-06", "expected": "yellow", "fraction": 0.10429507519116914, "id": "A2-23-06", "phrase": "pure lemon-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.2446097408415465, "id": "A2-23-07", "phrase": "pure lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-07", "expected": "yellow", "fraction": 0.9824987219461421, "id": "A2-23-07", "phrase": "pure lemon-colored", "second": "yellow", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.0014129978301952823, "id": "A2-23-08", "phrase": "pure lemon-colored", "second": "orange", "seed": 3911, "vlm": "orange"}
+{"alpha": null, "dev_id": "R2-dev-08", "expected": "yellow", "fraction": 0.001952160232770579, "id": "A2-23-08", "phrase": "pure lemon-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.0037818085029694406, "id": "A2-23-09", "phrase": "pure lemon-colored", "second": "orange", "seed": 3911, "vlm": "yellow"}
+{"alpha": null, "dev_id": "R2-dev-09", "expected": "yellow", "fraction": 0.31584694627221593, "id": "A2-23-09", "phrase": "pure lemon-colored", "second": "orange", "seed": 3917, "vlm": "yellow"}

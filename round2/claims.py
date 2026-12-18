@@ -121,7 +121,17 @@ def results(name):
     if name == "A2":
         choice = read(ROOT / name / "choice.json")
         if not any(r["eligible"] and r["phrase"] != "lemon-colored" for r in choice["scores"]):
-            return [branch(name, "Y2", reason=NO)]
+            return [
+                dict(
+                    study=name,
+                    claim="Y2",
+                    decision=NO,
+                    robust=False,
+                    exploratory=False,
+                    judges={},
+                    reason="No eligible alternative under the joint pilot rule",
+                )
+            ]
         state = "A1" if choice["phrase"] == "lemon-colored" else "A2"
         if not (ROOT / state / "rates.jsonl").exists():
             return [branch(name, "Y2", reason=NA)]

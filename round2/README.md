@@ -43,3 +43,15 @@ To reproduce A0 statistics on a published checkout, use
 `.venv/bin/python -m round2.stats A0` and
 `.venv/bin/python -m round2.dose`. These use the published measurements.
 Generating videos and rebuilding the image sheets require local assets.
+
+## Pilot and training records
+
+A2 combines the exact 50 E1 matches with 430 new clips. The pooled
+judgments and mask records preserve original video hashes. Use
+`round2.selection A2` to reproduce the choice and `round2.report A2` to
+render it. The initial score pool had three workers. One redundant worker
+was released on GPU 5 after A0 finished (exit −15). The two remaining
+workers finished A2, and coverage checks verified every video and vote.
+The first tokenizer launch failed with CUDA disabled and was retried on a
+visible device. The two initial training launches stopped at a log-format
+error before model loading and were retried.
