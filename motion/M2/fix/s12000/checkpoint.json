@@ -1,0 +1,10 @@
+{
+  "adapter_sha256": "81d23427d3a237e4a706b4b1cfdfeb2a3275fda05f7f6ea050c67e3644dfa99d",
+  "base_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "loss_sha256": "b5c53d858da4c7b010b5193f756c766331c0dbb02e030c0040081f2912be78ab",
+  "model": "M2/fix/s12000",
+  "module": "text",
+  "optimizer_sha256": "73d577d4f70073ca133f1ef708cadfb3926b0e1f96cf073fd3c8b9111a353e16",
+  "registration": "ad507ea80cd9533af94b5b87db78da7c6105dfa3",
+  "step": 12000
+}

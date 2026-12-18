@@ -1,0 +1,547 @@
+[2026-12-18 08:52:11,689] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+Generated M3-0136 29.545
+Scored M3-0136 static static
+Generated M3-0137 28.795
+Scored M3-0137 right right
+Generated M3-0138 28.903
+Scored M3-0138 right right
+Generated M3-0139 28.85
+Scored M3-0139 static left
+Generated M3-0140 28.894
+Scored M3-0140 right right
+Generated M3-0141 28.875
+Scored M3-0141 not tracked not tracked
+Generated M3-0142 28.885
+Scored M3-0142 not tracked not tracked
+Generated M3-0143 28.883
+Scored M3-0143 not tracked not tracked
+Generated M3-0144 28.843
+Scored M3-0144 static static
+Generated M3-0145 28.911
+Scored M3-0145 right right
+Generated M3-0146 28.934
+Scored M3-0146 left left
+Generated M3-0147 28.903
+Scored M3-0147 left left
+Generated M3-0148 28.904
+Scored M3-0148 static static
+Generated M3-0149 28.93
+Scored M3-0149 not tracked not tracked
+Generated M3-0150 28.902
+Scored M3-0150 not tracked not tracked
+Generated M3-0151 28.934
+Scored M3-0151 not tracked not tracked
+Generated M3-0152 28.86
+Scored M3-0152 not tracked not tracked
+Generated M3-0153 29.004
+Scored M3-0153 right right
+Generated M3-0154 28.894
+Scored M3-0154 not tracked not tracked
+Generated M3-0155 28.949
+Scored M3-0155 static static
+Generated M3-0156 28.852
+Scored M3-0156 static static
+Generated M3-0157 28.906
+Scored M3-0157 not tracked not tracked
+Generated M3-0158 28.95
+Scored M3-0158 not tracked not tracked
+Generated M3-0159 28.889
+Scored M3-0159 left left
+Generated M3-0160 28.923
+Scored M3-0160 not tracked not tracked
+Generated M3-0161 28.938
+Scored M3-0161 not tracked not tracked
+Generated M3-0162 29.025
+Scored M3-0162 left left
+Generated M3-0163 28.835
+Scored M3-0163 right right
+Generated M3-0164 28.833
+Scored M3-0164 not tracked not tracked
+Generated M3-0165 28.901
+Scored M3-0165 not tracked not tracked
+Generated M3-0166 28.886
+Scored M3-0166 not tracked not tracked
+Generated M3-0167 28.876
+Scored M3-0167 static static
+Generated M3-0168 28.902
+Scored M3-0168 not tracked not tracked
+Generated M3-0169 28.92
+Scored M3-0169 static static
+Generated M3-0170 28.925
+Scored M3-0170 static static
+Generated M3-0171 28.89
+Scored M3-0171 right static
+Generated M3-0172 28.911
+Scored M3-0172 static static
+Generated M3-0173 28.864
+Scored M3-0173 not tracked not tracked
+Generated M3-0174 28.846
+Scored M3-0174 left left
+Generated M3-0175 28.845
+Scored M3-0175 right right
+Generated M3-0176 28.826
+Scored M3-0176 static static
+Generated M3-0177 28.881
+Scored M3-0177 right right
+Generated M3-0178 28.905
+Scored M3-0178 not tracked not tracked
+Generated M3-0179 28.86
+Scored M3-0179 right right
+Generated M3-0180 28.902
+Scored M3-0180 right right
+Generated M3-0181 29.645
+Scored M3-0181 left left
+Generated M3-0182 28.873
+Scored M3-0182 right right
+Generated M3-0183 28.89
+Scored M3-0183 not tracked not tracked
+Generated M2-0184 28.907
+Scored M2-0184 right right
+Generated M3-0184 28.834
+Scored M3-0184 right right
+Generated M2-0185 28.914
+Scored M2-0185 left left
+Generated M3-0185 28.886
+Scored M3-0185 not tracked not tracked
+Generated M2-0186 28.901
+Scored M2-0186 right right
+Generated M3-0186 28.907
+Scored M3-0186 not tracked not tracked
+Generated M2-0187 28.932
+Scored M2-0187 not tracked not tracked
+Generated M3-0187 28.848
+Scored M3-0187 right right
+Generated M2-0188 28.881
+Scored M2-0188 not tracked not tracked
+Generated M3-0188 28.897
+Scored M3-0188 left left
+Generated M2-0189 28.907
+Scored M2-0189 left static
+Generated M3-0189 28.958
+Scored M3-0189 right right
+Generated M2-0190 28.861
+Scored M2-0190 right right
+Generated M3-0190 28.842
+Scored M3-0190 static static
+Generated M2-0191 28.901
+Scored M2-0191 not tracked not tracked
+Generated M3-0191 28.912
+Scored M3-0191 left left
+Generated M2-0192 28.904
+Scored M2-0192 right right
+Generated M3-0192 28.921
+Scored M3-0192 right right
+Generated M2-0193 28.907
+Scored M2-0193 not tracked not tracked
+Generated M3-0193 28.886
+Scored M3-0193 static static
+Generated M2-0194 28.88
+Scored M2-0194 right right
+Generated M3-0194 28.924
+Scored M3-0194 left left
+Generated M2-0195 28.93
+Scored M2-0195 not tracked not tracked
+Generated M3-0195 28.906
+Scored M3-0195 not tracked not tracked
+Generated M2-0196 28.961
+Scored M2-0196 right right
+Generated M3-0196 28.82
+Scored M3-0196 static static
+Generated M2-0197 28.933
+Scored M2-0197 left left
+Generated M3-0197 28.932
+Scored M3-0197 static static
+Generated M2-0198 28.891
+Scored M2-0198 static static
+Generated M3-0198 28.883
+Scored M3-0198 not tracked not tracked
+Generated M2-0199 28.88
+Scored M2-0199 left left
+Generated M3-0199 28.887
+Scored M3-0199 static static
+Generated M2-0200 28.905
+Scored M2-0200 left left
+Generated M3-0200 28.941
+Scored M3-0200 left left
+Generated M2-0201 28.872
+Scored M2-0201 not tracked not tracked
+Generated M3-0201 28.887
+Scored M3-0201 not tracked not tracked
+Generated M2-0202 28.916
+Scored M2-0202 not tracked not tracked
+Generated M3-0202 28.975
+Scored M3-0202 not tracked not tracked
+Generated M2-0203 28.895
+Scored M2-0203 right right
+Generated M3-0203 28.891
+Scored M3-0203 right right
+Generated M2-0204 28.877
+Scored M2-0204 not tracked not tracked
+Generated M3-0204 28.883
+Scored M3-0204 static static
+Generated M2-0205 28.92
+Scored M2-0205 not tracked not tracked
+Generated M3-0205 28.884
+Scored M3-0205 static static
+Generated M2-0206 28.896
+Scored M2-0206 left left
+Generated M3-0206 28.911
+Scored M3-0206 static static
+Generated M2-0207 28.89
+Scored M2-0207 right right
+Generated M3-0207 28.938
+Scored M3-0207 not tracked not tracked
+Generated M2-0208 28.839
+Scored M2-0208 static static
+Generated M3-0208 28.882
+Scored M3-0208 static static
+Generated M2-0209 28.865
+Scored M2-0209 not tracked not tracked
+Generated M3-0209 28.884
+Scored M3-0209 static static
+Generated M2-0210 28.877
+Scored M2-0210 not tracked not tracked
+Generated M3-0210 28.947
+Scored M3-0210 not tracked not tracked
+Generated M2-0211 28.918
+Scored M2-0211 not tracked not tracked
+Generated M3-0211 28.894
+Scored M3-0211 static static
+Generated M2-0212 28.916
+Scored M2-0212 not tracked not tracked
+Generated M3-0212 28.945
+Scored M3-0212 not tracked not tracked
+Generated M2-0213 28.914
+Scored M2-0213 not tracked not tracked
+Generated M3-0213 28.929
+Scored M3-0213 not tracked not tracked
+Generated M2-0214 28.927
+Scored M2-0214 not tracked not tracked
+Generated M3-0214 28.917
+Scored M3-0214 not tracked not tracked
+Generated M2-0215 28.897
+Scored M2-0215 right right
+Generated M3-0215 28.856
+Scored M3-0215 static static
+Generated M2-0216 28.941
+Scored M2-0216 not tracked not tracked
+Generated M3-0216 28.887
+Scored M3-0216 static static
+Generated M2-0217 28.914
+Scored M2-0217 right right
+Generated M3-0217 28.877
+Scored M3-0217 static static
+Generated M2-0218 28.893
+Scored M2-0218 left left
+Generated M3-0218 28.958
+Scored M3-0218 static static
+Generated M2-0219 28.866
+Scored M2-0219 right right
+Generated M3-0219 28.97
+Scored M3-0219 not tracked not tracked
+Generated M2-0220 28.912
+Scored M2-0220 not tracked not tracked
+Generated M3-0220 28.916
+Scored M3-0220 not tracked not tracked
+Generated M2-0221 28.899
+Scored M2-0221 not tracked not tracked
+Generated M3-0221 28.936
+Scored M3-0221 right right
+Generated M2-0222 28.942
+Scored M2-0222 left left
+Generated M3-0222 28.905
+Scored M3-0222 left static
+Generated M2-0223 28.96
+Scored M2-0223 not tracked not tracked
+Generated M3-0223 28.863
+Scored M3-0223 left left
+Generated M2-0224 28.959
+Scored M2-0224 not tracked not tracked
+Generated M3-0224 28.949
+Scored M3-0224 left left
+Generated M2-0225 28.998
+Scored M2-0225 not tracked not tracked
+Generated M3-0225 28.859
+Scored M3-0225 not tracked not tracked
+Generated M2-0226 28.885
+Scored M2-0226 not tracked not tracked
+Generated M3-0226 28.955
+Scored M3-0226 static static
+Generated M2-0227 28.913
+Scored M2-0227 not tracked not tracked
+Generated M3-0227 28.896
+Scored M3-0227 left left
+Generated M2-0228 28.888
+Scored M2-0228 not tracked not tracked
+Generated M3-0228 28.908
+Scored M3-0228 static static
+Generated M2-0229 28.863
+Scored M2-0229 not tracked not tracked
+Generated M3-0229 28.92
+Scored M3-0229 left left
+Generated M2-0230 28.884
+Scored M2-0230 not tracked not tracked
+Generated M3-0230 28.864
+Scored M3-0230 right right
+Generated M2-0231 28.909
+Scored M2-0231 not tracked not tracked
+Generated M3-0231 28.931
+Scored M3-0231 left left
+Generated M2-0232 28.926
+Scored M2-0232 not tracked not tracked
+Generated M3-0232 28.948
+Scored M3-0232 static static
+Generated M2-0233 28.887
+Scored M2-0233 not tracked not tracked
+Generated M3-0233 28.883
+Scored M3-0233 left left
+Generated M2-0234 28.903
+Scored M2-0234 not tracked not tracked
+Generated M3-0234 28.831
+Scored M3-0234 static static
+Generated M2-0235 28.891
+Scored M2-0235 not tracked not tracked
+Generated M3-0235 28.88
+Scored M3-0235 right right
+Generated M2-0236 28.973
+Scored M2-0236 not tracked not tracked
+Generated M3-0236 28.931
+Scored M3-0236 static static
+Generated M3-0237 28.918
+Scored M3-0237 not tracked not tracked
+Generated M3-0238 28.955
+Scored M3-0238 not tracked not tracked
+Generated M3-0239 28.908
+Scored M3-0239 static static
+Generated M3-0241 28.855
+Scored M3-0241 not tracked not tracked
+Generated M3-0243 28.963
+Scored M3-0243 left left
+Generated M3-0245 28.918
+Scored M3-0245 left static
+Generated M3-0246 28.861
+Scored M3-0246 not tracked not tracked
+Generated M3-0247 28.877
+Scored M3-0247 not tracked not tracked
+Generated M3-0248 28.888
+Scored M3-0248 not tracked not tracked
+Generated M3-0249 28.922
+Scored M3-0249 left left
+Generated M3-0250 28.879
+Scored M3-0250 static static
+Generated M3-0251 28.89
+Scored M3-0251 left left
+Generated M3-0252 28.876
+Scored M3-0252 static static
+Generated M3-0253 28.939
+Scored M3-0253 left left
+Generated M3-0254 28.896
+Scored M3-0254 not tracked not tracked
+Generated M3-0255 28.926
+Scored M3-0255 left left
+Generated M3-0256 28.847
+Scored M3-0256 left left
+Generated M3-0257 28.94
+Scored M3-0257 left left
+Generated M3-0258 28.872
+Scored M3-0258 static right
+Generated M3-0259 28.996
+Scored M3-0259 not tracked not tracked
+Generated M3-0260 28.798
+Scored M3-0260 not tracked not tracked
+Generated M3-0261 28.822
+Scored M3-0261 not tracked not tracked
+Generated M3-0262 28.864
+Scored M3-0262 left left
+Generated M3-0263 28.866
+Scored M3-0263 not tracked not tracked
+Generated M3-0264 28.897
+Scored M3-0264 not tracked not tracked
+Generated M3-0265 28.955
+Scored M3-0265 right right
+Generated M3-0266 28.898
+Scored M3-0266 static static
+Generated M3-0267 28.864
+Scored M3-0267 left left
+Generated M3-0268 28.839
+Scored M3-0268 static static
+Generated M3-0269 28.932
+Scored M3-0269 static static
+Generated M3-0270 28.838
+Scored M3-0270 not tracked not tracked
+Generated M3-0271 28.817
+Scored M3-0271 not tracked not tracked
+Generated M3-0272 28.867
+Scored M3-0272 not tracked not tracked
+Generated M3-0273 28.892
+Scored M3-0273 not tracked not tracked
+Generated M3-0274 28.818
+Scored M3-0274 not tracked not tracked
+Generated M3-0275 28.883
+Scored M3-0275 static static
+Generated M3-0276 28.911
+Scored M3-0276 static static
+Generated M3-0277 28.918
+Scored M3-0277 static static
+Generated M3-0278 28.857
+Scored M3-0278 static static
+Generated M3-0279 28.887
+Scored M3-0279 static static
+Generated M3-0280 28.903
+Scored M3-0280 left left
+Generated M3-0281 28.902
+Scored M3-0281 static left
+Generated M3-0282 28.805
+Scored M3-0282 left left
+Generated M3-0283 28.882
+Scored M3-0283 not tracked not tracked
+Generated M3-0284 28.888
+Scored M3-0284 not tracked not tracked
+Generated M3-0285 28.853
+Scored M3-0285 not tracked not tracked
+Generated M3-0286 28.831
+Scored M3-0286 not tracked not tracked
+Generated M3-0287 28.922
+Scored M3-0287 static static
+Generated M3-0288 28.797
+Scored M3-0288 not tracked not tracked
+Generated M3-0289 28.907
+Scored M3-0289 right right
+Generated M3-0290 28.918
+Scored M3-0290 right right
+Generated M3-0291 28.84
+Scored M3-0291 static static
+Generated M3-0292 28.838
+Scored M3-0292 static static
+Generated M3-0293 28.906
+Scored M3-0293 not tracked not tracked
+Generated M3-0294 28.852
+Scored M3-0294 left left
+Generated M3-0295 28.838
+Scored M3-0295 right right
+Generated M3-0296 28.859
+Scored M3-0296 left left
+Generated M3-0297 28.887
+Scored M3-0297 not tracked not tracked
+Generated M3-0298 28.859
+Scored M3-0298 static static
+Generated M3-0299 28.918
+Scored M3-0299 left left
+Generated M3-0300 28.897
+Scored M3-0300 left left
+Generated M3-0301 28.89
+Scored M3-0301 static static
+Generated M3-0302 28.85
+Scored M3-0302 not tracked not tracked
+Generated M3-0303 28.892
+Scored M3-0303 not tracked not tracked
+Generated M3-0304 28.903
+Scored M3-0304 left left
+Generated M3-0305 28.832
+Scored M3-0305 not tracked not tracked
+Generated M3-0306 28.919
+Scored M3-0306 left left
+Generated M3-0307 28.798
+Scored M3-0307 right right
+Generated M3-0308 28.847
+Scored M3-0308 right right
+Generated M3-0309 28.89
+Scored M3-0309 not tracked not tracked
+Generated M3-0310 28.895
+Scored M3-0310 static static
+Generated M3-0311 28.904
+Scored M3-0311 static static
+Generated M3-0312 28.875
+Scored M3-0312 left left
+Generated M3-0313 28.829
+Scored M3-0313 static static
+Generated M3-0314 28.876
+Scored M3-0314 static static
+Generated M3-0315 28.895
+Scored M3-0315 static static
+Generated M3-0316 28.901
+Scored M3-0316 not tracked not tracked
+Generated M3-0317 28.881
+Scored M3-0317 not tracked not tracked
+Generated M3-0318 28.847
+Scored M3-0318 right right
+Generated M3-0319 28.829
+Scored M3-0319 not tracked not tracked
+Generated M3-0320 28.878
+Scored M3-0320 left left
+Generated M3-0321 28.914
+Scored M3-0321 not tracked not tracked
+Generated M3-0322 28.949
+Scored M3-0322 static static
+Generated M3-0323 28.918
+Scored M3-0323 not tracked not tracked
+Generated M3-0324 28.902
+Scored M3-0324 not tracked not tracked
+Generated M3-0325 28.944
+Scored M3-0325 not tracked not tracked
+Generated M3-0326 28.874
+Scored M3-0326 right right
+Generated M3-0327 28.929
+Scored M3-0327 right right
+Generated M3-0328 28.916
+Scored M3-0328 not tracked not tracked
+Generated M3-0329 28.898
+Scored M3-0329 static static
+Generated M3-0330 28.948
+Scored M3-0330 left left
+Generated M3-0331 28.851
+Scored M3-0331 static static
+Generated M3-0332 28.84
+Scored M3-0332 static static
+Generated M3-0333 28.883
+Scored M3-0333 not tracked not tracked
+Generated M3-0334 28.895
+Scored M3-0334 left left
+Generated M3-0335 28.814
+Scored M3-0335 static static
+Generated M3-0336 28.818
+Scored M3-0336 static static
+Generated M3-0337 28.944
+Scored M3-0337 not tracked not tracked
+Generated M3-0338 28.92
+Scored M3-0338 static static
+Generated M3-0339 28.89
+Scored M3-0339 static static
+Generated M3-0340 28.846
+Scored M3-0340 right right
+Generated M3-0341 28.861
+Scored M3-0341 right right
+Generated M3-0342 28.904
+Scored M3-0342 right right
+Generated M3-0343 28.876
+Scored M3-0343 not tracked not tracked
+Generated M3-0344 28.884
+Scored M3-0344 not tracked not tracked
+Generated M3-0345 28.9
+Scored M3-0345 left left
+Generated M3-0346 28.886
+Scored M3-0346 right right
+Generated M3-0347 28.896
+Scored M3-0347 left static
+Generated M3-0348 28.904
+Scored M3-0348 right right

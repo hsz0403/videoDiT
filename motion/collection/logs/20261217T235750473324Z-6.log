@@ -1,0 +1,100 @@
+[2026-12-18 07:58:09,036] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+Generated M3-0057 29.121
+Scored M3-0057 left static
+Generated M2-0059 28.477
+Scored M2-0059 static static
+Generated M2-0060 28.487
+Scored M2-0060 left left
+Generated M2-0061 28.479
+Scored M2-0061 left left
+Generated M2-0062 28.528
+Scored M2-0062 static static
+Generated M2-0063 28.487
+Scored M2-0063 static static
+Generated M2-0064 28.543
+Scored M2-0064 right static
+Generated M2-0065 28.505
+Scored M2-0065 right static
+Generated M2-0066 28.511
+Scored M2-0066 static static
+Generated M2-0067 28.527
+Scored M2-0067 static static
+Generated M2-0068 28.515
+Scored M2-0068 left left
+Generated M2-0069 28.512
+Scored M2-0069 left left
+Generated M2-0070 28.436
+Scored M2-0070 static static
+Generated M2-0071 28.494
+Scored M2-0071 right right
+Generated M2-0072 28.403
+Scored M2-0072 left left
+Generated M2-0073 28.366
+Scored M2-0073 left left
+Generated M2-0075 28.47
+Scored M2-0075 static static
+Generated M2-0077 28.519
+Scored M2-0077 right right
+Generated M2-0079 28.496
+Scored M2-0079 static static
+Generated M2-0081 28.525
+Scored M2-0081 right right
+Generated M2-0083 28.525
+Scored M2-0083 right right
+Generated M2-0085 28.516
+Scored M2-0085 static static
+Generated M2-0087 28.475
+Scored M2-0087 static static
+Generated M2-0089 28.506
+Scored M2-0089 right static
+Generated M2-0091 28.515
+Scored M2-0091 right right
+Generated M2-0093 29.229
+Scored M2-0093 right right
+Generated M2-0094 28.442
+Scored M2-0094 left left
+Generated M2-0095 29.103
+Scored M2-0095 static static
+Generated M2-0096 28.473
+Scored M2-0096 left left
+Generated M3-0096 28.537
+Scored M3-0096 left left
+Generated M3-0097 28.522
+Scored M3-0097 right right
+Generated M3-0098 28.419
+Scored M3-0098 static static
+Generated M3-0099 28.487
+Scored M3-0099 left left
+Generated M3-0100 28.443
+Scored M3-0100 right right
+Generated M3-0101 28.438
+Scored M3-0101 left left
+Generated M3-0102 28.449
+Scored M3-0102 not tracked not tracked
+Generated M3-0103 28.504
+Scored M3-0103 not tracked not tracked
+Generated M3-0104 28.481
+Scored M3-0104 not tracked not tracked
+Generated M3-0105 28.522
+Scored M3-0105 left left
+Generated M3-0106 28.448

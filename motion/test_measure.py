@@ -53,3 +53,21 @@ def test_rates():
 
 def test_split():
     splits()
+
+
+def test_selection_rules():
+    from .assess import choose, result, YES, NO, PART, NA
+    from .selection import choose as pick
+    from .final import where
+
+    def example(da, mr):
+        return {"primary": {"DA": {"value": da}, "MR": {"value": mr}}}
+
+    assert choose([example(0.80, 0.4), example(1, 0.39)], "primary") == (YES, 0)
+    assert choose([example(0.60, 0.4), example(None, 0)], "primary") == (NO, None)
+    assert choose([example(0.80, 0.39)], "primary") == (PART, None)
+    assert pick({250: example(1, 0.39), 500: example(0.75, 0.4), 750: example(0.75, 0.9)}) == 500
+    assert result(0.70, 0.4, 0.70) == PART and result(0.7, 0.4, 0.40) == YES
+    assert result(None, 0) == NA and result(0.55, 0.7) == PART
+    assert where(0.8, 0.6, 0.4) == NO
+    assert where(0.75, 0.5, 0.25) == NO and where(0.75, 0.49, 0.25) == YES

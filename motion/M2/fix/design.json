@@ -1,0 +1,20 @@
+{
+  "alpha": 64,
+  "batch_sha256": "2b9ff40ceabf6881cf059535265847695c1dc740eeb1ad4fa823558947f705d1",
+  "cap": 16000,
+  "dev_objects": 10,
+  "final_lr": 1e-05,
+  "fixed_every_batch": true,
+  "interval": 2000,
+  "lr": 0.0001,
+  "rank": 64,
+  "seed": 20261215,
+  "selected": 5,
+  "selection_sha256": "de00ae85d35ce41f7388706dd504713e1aaeb2829025bc7e66ac3a76f44084d3",
+  "source_objects": 40,
+  "targets": [
+    "q",
+    "v"
+  ],
+  "weight_decay": 0.01
+}
