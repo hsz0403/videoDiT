@@ -1,0 +1,160 @@
+{"direction": "up", "id": "cb-0019-1729", "index": 19, "object": "red balloon", "seed": 1729, "subset": "S2", "text": "A red balloon guadually ascending above a crowded festival"}
+{"direction": "up", "id": "cb-0019-2718", "index": 19, "object": "red balloon", "seed": 2718, "subset": "S2", "text": "A red balloon guadually ascending above a crowded festival"}
+{"direction": "up", "id": "cb-0020-1729", "index": 20, "object": "drone", "seed": 1729, "subset": "S2", "text": "A drone ascending towards the clouds"}
+{"direction": "up", "id": "cb-0020-2718", "index": 20, "object": "drone", "seed": 2718, "subset": "S2", "text": "A drone ascending towards the clouds"}
+{"direction": "up", "id": "cb-0021-1729", "index": 21, "object": "balloon", "seed": 1729, "subset": "S2", "text": "A balloon slowly ascending at an outdoor birthday party"}
+{"direction": "up", "id": "cb-0021-2718", "index": 21, "object": "balloon", "seed": 2718, "subset": "S2", "text": "A balloon slowly ascending at an outdoor birthday party"}
+{"direction": "up", "id": "cb-0022-1729", "index": 22, "object": "bird", "seed": 1729, "subset": "S2", "text": "A bird flies upwards in a garden"}
+{"direction": "up", "id": "cb-0022-2718", "index": 22, "object": "bird", "seed": 2718, "subset": "S2", "text": "A bird flies upwards in a garden"}
+{"direction": "up", "id": "cb-0023-1729", "index": 23, "object": "kite", "seed": 1729, "subset": "S2", "text": "Wind gust lifts a kite into the sky"}
+{"direction": "up", "id": "cb-0023-2718", "index": 23, "object": "kite", "seed": 2718, "subset": "S2", "text": "Wind gust lifts a kite into the sky"}
+{"direction": "up", "id": "cb-0025-1729", "index": 25, "object": "squirrel", "seed": 1729, "subset": "S2", "text": "A squirrel climbs upward on a tree"}
+{"direction": "up", "id": "cb-0025-2718", "index": 25, "object": "squirrel", "seed": 2718, "subset": "S2", "text": "A squirrel climbs upward on a tree"}
+{"direction": "down", "id": "cb-0026-1729", "index": 26, "object": "skateboard", "seed": 1729, "subset": "S2", "text": "A skateboard descending a steep ramp at a skate park"}
+{"direction": "down", "id": "cb-0026-2718", "index": 26, "object": "skateboard", "seed": 2718, "subset": "S2", "text": "A skateboard descending a steep ramp at a skate park"}
+{"direction": "down", "id": "cb-0027-1729", "index": 27, "object": "building block", "seed": 1729, "subset": "S2", "text": "A building block slides down from a slope"}
+{"direction": "down", "id": "cb-0027-2718", "index": 27, "object": "building block", "seed": 2718, "subset": "S2", "text": "A building block slides down from a slope"}
+{"direction": "down", "id": "cb-0028-1729", "index": 28, "object": "sled", "seed": 1729, "subset": "S2", "text": "Sled slides down a snowy hill"}
+{"direction": "down", "id": "cb-0028-2718", "index": 28, "object": "sled", "seed": 2718, "subset": "S2", "text": "Sled slides down a snowy hill"}
+{"direction": "down", "id": "cb-0029-1729", "index": 29, "object": "apple", "seed": 1729, "subset": "S2", "text": "An apple falling downwards from a tree in an orchard"}
+{"direction": "down", "id": "cb-0029-2718", "index": 29, "object": "apple", "seed": 2718, "subset": "S2", "text": "An apple falling downwards from a tree in an orchard"}
+{"direction": "down", "id": "cb-0030-1729", "index": 30, "object": "penny", "seed": 1729, "subset": "S2", "text": "A penny dropping downwards into a wishing well"}
+{"direction": "down", "id": "cb-0030-2718", "index": 30, "object": "penny", "seed": 2718, "subset": "S2", "text": "A penny dropping downwards into a wishing well"}
+{"direction": "down", "id": "cb-0031-1729", "index": 31, "object": "book", "seed": 1729, "subset": "S2", "text": "Book falls off a shelf"}
+{"direction": "down", "id": "cb-0031-2718", "index": 31, "object": "book", "seed": 2718, "subset": "S2", "text": "Book falls off a shelf"}
+{"direction": "down", "id": "cb-0032-1729", "index": 32, "object": "leaf", "seed": 1729, "subset": "S2", "text": "A leaf gently descending from a tree in autumn"}
+{"direction": "down", "id": "cb-0032-2718", "index": 32, "object": "leaf", "seed": 2718, "subset": "S2", "text": "A leaf gently descending from a tree in autumn"}
+{"direction": "down", "id": "cb-0034-1729", "index": 34, "object": "submarine", "seed": 1729, "subset": "S2", "text": "A submarine descends into the ocean"}
+{"direction": "down", "id": "cb-0034-2718", "index": 34, "object": "submarine", "seed": 2718, "subset": "S2", "text": "A submarine descends into the ocean"}
+{"direction": "down", "id": "cb-0047-1729", "index": 47, "object": "drone", "seed": 1729, "subset": "S2", "text": "A drone is gradually descending to the ground in a park"}
+{"direction": "down", "id": "cb-0047-2718", "index": 47, "object": "drone", "seed": 2718, "subset": "S2", "text": "A drone is gradually descending to the ground in a park"}
+{"direction": "down", "id": "cb-0073-1729", "index": 73, "object": "red balloon", "seed": 1729, "subset": "S2", "text": "A red balloon guadually descending in the sky"}
+{"direction": "down", "id": "cb-0073-2718", "index": 73, "object": "red balloon", "seed": 2718, "subset": "S2", "text": "A red balloon guadually descending in the sky"}
+{"direction": "down", "id": "cb-0074-1729", "index": 74, "object": "parachute", "seed": 1729, "subset": "S2", "text": "The parachute gradually descends onto the beach"}
+{"direction": "down", "id": "cb-0074-2718", "index": 74, "object": "parachute", "seed": 2718, "subset": "S2", "text": "The parachute gradually descends onto the beach"}
+{"direction": "down", "id": "cb-0075-1729", "index": 75, "object": "squirrel", "seed": 1729, "subset": "S2", "text": "A squirrel climbs downwards from a tree"}
+{"direction": "down", "id": "cb-0075-2718", "index": 75, "object": "squirrel", "seed": 2718, "subset": "S2", "text": "A squirrel climbs downwards from a tree"}
+{"direction": "down", "id": "cb-0076-1729", "index": 76, "object": "child", "seed": 1729, "subset": "S2", "text": "A child climbs down the slide "}
+{"direction": "down", "id": "cb-0076-2718", "index": 76, "object": "child", "seed": 2718, "subset": "S2", "text": "A child climbs down the slide "}
+{"direction": "down", "id": "cb-0077-1729", "index": 77, "object": "man", "seed": 1729, "subset": "S2", "text": "A man tumbling down a steep hill"}
+{"direction": "down", "id": "cb-0077-2718", "index": 77, "object": "man", "seed": 2718, "subset": "S2", "text": "A man tumbling down a steep hill"}
+{"direction": "down", "id": "cb-0078-1729", "index": 78, "object": "sun", "seed": 1729, "subset": "S2", "text": "The sun begins its descent, gradually sinking below the horizon"}
+{"direction": "down", "id": "cb-0078-2718", "index": 78, "object": "sun", "seed": 2718, "subset": "S2", "text": "The sun begins its descent, gradually sinking below the horizon"}
+{"direction": "down", "id": "cb-0079-1729", "index": 79, "object": "kite", "seed": 1729, "subset": "S2", "text": "A kite gracefully floating downwards"}
+{"direction": "down", "id": "cb-0079-2718", "index": 79, "object": "kite", "seed": 2718, "subset": "S2", "text": "A kite gracefully floating downwards"}
+{"direction": "down", "id": "cb-0080-1729", "index": 80, "object": "paper airplane", "seed": 1729, "subset": "S2", "text": "A paper airplane slowly descending, gracefully landing on the grass."}
+{"direction": "down", "id": "cb-0080-2718", "index": 80, "object": "paper airplane", "seed": 2718, "subset": "S2", "text": "A paper airplane slowly descending, gracefully landing on the grass."}
+{"direction": "down", "id": "cb-0081-1729", "index": 81, "object": "feather", "seed": 1729, "subset": "S2", "text": "A feather gracefully gliding down to the desk"}
+{"direction": "down", "id": "cb-0081-2718", "index": 81, "object": "feather", "seed": 2718, "subset": "S2", "text": "A feather gracefully gliding down to the desk"}
+{"direction": "down", "id": "cb-0082-1729", "index": 82, "object": "snowflake", "seed": 1729, "subset": "S2", "text": "A snowflake falling softly from the sky"}
+{"direction": "down", "id": "cb-0082-2718", "index": 82, "object": "snowflake", "seed": 2718, "subset": "S2", "text": "A snowflake falling softly from the sky"}
+{"direction": "down", "id": "cb-0083-1729", "index": 83, "object": "helicopter", "seed": 1729, "subset": "S2", "text": "A helicopter gracefully descending to land"}
+{"direction": "down", "id": "cb-0083-2718", "index": 83, "object": "helicopter", "seed": 2718, "subset": "S2", "text": "A helicopter gracefully descending to land"}
+{"direction": "down", "id": "cb-0084-1729", "index": 84, "object": "spider", "seed": 1729, "subset": "S2", "text": "A spider gracefully lowering itself down from its web"}
+{"direction": "down", "id": "cb-0084-2718", "index": 84, "object": "spider", "seed": 2718, "subset": "S2", "text": "A spider gracefully lowering itself down from its web"}
+{"direction": "down", "id": "cb-0086-1729", "index": 86, "object": "fish", "seed": 1729, "subset": "S2", "text": "A fish dives downward in the deep sea"}
+{"direction": "down", "id": "cb-0086-2718", "index": 86, "object": "fish", "seed": 2718, "subset": "S2", "text": "A fish dives downward in the deep sea"}
+{"direction": "down", "id": "cb-0088-1729", "index": 88, "object": "teddy bear", "seed": 1729, "subset": "S2", "text": "A fluffy teddy bear tumbles down from the wall and gently lands on a cozy bed in a bedroom"}
+{"direction": "down", "id": "cb-0088-2718", "index": 88, "object": "teddy bear", "seed": 2718, "subset": "S2", "text": "A fluffy teddy bear tumbles down from the wall and gently lands on a cozy bed in a bedroom"}
+{"direction": "up", "id": "cb-0089-1729", "index": 89, "object": "submarine", "seed": 1729, "subset": "S2", "text": "A submarine ascends from the ocean"}
+{"direction": "up", "id": "cb-0089-2718", "index": 89, "object": "submarine", "seed": 2718, "subset": "S2", "text": "A submarine ascends from the ocean"}
+{"direction": "up", "id": "cb-0090-1729", "index": 90, "object": "cyberpunk chibi cat", "seed": 1729, "subset": "S2", "text": "A cyberpunk chibi cat riding in rocket upwards"}
+{"direction": "up", "id": "cb-0090-2718", "index": 90, "object": "cyberpunk chibi cat", "seed": 2718, "subset": "S2", "text": "A cyberpunk chibi cat riding in rocket upwards"}
+{"direction": "up", "id": "cb-0091-1729", "index": 91, "object": "sun", "seed": 1729, "subset": "S2", "text": "The sun rises, moving upwards behind stationary buildings"}
+{"direction": "up", "id": "cb-0091-2718", "index": 91, "object": "sun", "seed": 2718, "subset": "S2", "text": "The sun rises, moving upwards behind stationary buildings"}
+{"direction": "up", "id": "cb-0092-1729", "index": 92, "object": "bird", "seed": 1729, "subset": "S2", "text": "A bird flies upwards in a garden"}
+{"direction": "up", "id": "cb-0092-2718", "index": 92, "object": "bird", "seed": 2718, "subset": "S2", "text": "A bird flies upwards in a garden"}
+{"direction": "up", "id": "cb-0093-1729", "index": 93, "object": "child", "seed": 1729, "subset": "S2", "text": "A child climbs up the slide "}
+{"direction": "up", "id": "cb-0093-2718", "index": 93, "object": "child", "seed": 2718, "subset": "S2", "text": "A child climbs up the slide "}
+{"direction": "down", "id": "cb-0094-1729", "index": 94, "object": "gift box", "seed": 1729, "subset": "S2", "text": "A gift box falls from the top to the bottom of the screen, set against a white background"}
+{"direction": "down", "id": "cb-0094-2718", "index": 94, "object": "gift box", "seed": 2718, "subset": "S2", "text": "A gift box falls from the top to the bottom of the screen, set against a white background"}
+{"direction": "up", "id": "cb-0095-1729", "index": 95, "object": "pink star", "seed": 1729, "subset": "S2", "text": "A pink star rises from the bottom to the top of the screen, set against a blue background"}
+{"direction": "up", "id": "cb-0095-2718", "index": 95, "object": "pink star", "seed": 2718, "subset": "S2", "text": "A pink star rises from the bottom to the top of the screen, set against a blue background"}
+{"direction": "up", "id": "cb-0096-1729", "index": 96, "object": "lantern", "seed": 1729, "subset": "S2", "text": "A lantern rise into the night sky"}
+{"direction": "up", "id": "cb-0096-2718", "index": 96, "object": "lantern", "seed": 2718, "subset": "S2", "text": "A lantern rise into the night sky"}
+{"direction": "up", "id": "cb-0097-1729", "index": 97, "object": "butterfly", "seed": 1729, "subset": "S2", "text": "A butterfly flying upwards towards a blue and bright sky"}
+{"direction": "up", "id": "cb-0097-2718", "index": 97, "object": "butterfly", "seed": 2718, "subset": "S2", "text": "A butterfly flying upwards towards a blue and bright sky"}
+{"direction": "up", "id": "cb-0098-1729", "index": 98, "object": "purple heart", "seed": 1729, "subset": "S2", "text": "A purple heart floating upward in a white background "}
+{"direction": "up", "id": "cb-0098-2718", "index": 98, "object": "purple heart", "seed": 2718, "subset": "S2", "text": "A purple heart floating upward in a white background "}
+{"direction": "up", "id": "cb-0099-1729", "index": 99, "object": "bubble", "seed": 1729, "subset": "S2", "text": "A bubble floats upwards, shimmering and reflecting the sunlight"}
+{"direction": "up", "id": "cb-0099-2718", "index": 99, "object": "bubble", "seed": 2718, "subset": "S2", "text": "A bubble floats upwards, shimmering and reflecting the sunlight"}
+{"direction": "up", "id": "cb-0100-1729", "index": 100, "object": "cat", "seed": 1729, "subset": "S2", "text": "A cat climbing up a tall christmas tree"}
+{"direction": "up", "id": "cb-0100-2718", "index": 100, "object": "cat", "seed": 2718, "subset": "S2", "text": "A cat climbing up a tall christmas tree"}
+{"direction": "up", "id": "cb-0135-1729", "index": 135, "object": "spaceship", "seed": 1729, "subset": "S2", "text": "The spaceship launches upward into the sky, trailing a brilliant glow. "}
+{"direction": "up", "id": "cb-0135-2718", "index": 135, "object": "spaceship", "seed": 2718, "subset": "S2", "text": "The spaceship launches upward into the sky, trailing a brilliant glow. "}
+{"direction": "up", "id": "cb-0136-1729", "index": 136, "object": "pillow", "seed": 1729, "subset": "S2", "text": "A fluffy pillow is tossed upward into the air, feathers fluffing out as it rises. "}
+{"direction": "up", "id": "cb-0136-2718", "index": 136, "object": "pillow", "seed": 2718, "subset": "S2", "text": "A fluffy pillow is tossed upward into the air, feathers fluffing out as it rises. "}
+{"direction": "up", "id": "cb-0137-1729", "index": 137, "object": "helicopter", "seed": 1729, "subset": "S2", "text": "A helicopter ascends upward from the helipad, blades spinning furiously. "}
+{"direction": "up", "id": "cb-0137-2718", "index": 137, "object": "helicopter", "seed": 2718, "subset": "S2", "text": "A helicopter ascends upward from the helipad, blades spinning furiously. "}
+{"direction": "up", "id": "cb-0138-1729", "index": 138, "object": "flag", "seed": 1729, "subset": "S2", "text": "A large flag is hoisted upward on the flagpole, unfurling and catching the breeze as it rises."}
+{"direction": "up", "id": "cb-0138-2718", "index": 138, "object": "flag", "seed": 2718, "subset": "S2", "text": "A large flag is hoisted upward on the flagpole, unfurling and catching the breeze as it rises."}
+{"direction": "up", "id": "cb-0139-1729", "index": 139, "object": "hot air balloon", "seed": 1729, "subset": "S2", "text": "A hot air balloon ascends upward, with majestic mountains stretching across the backdrop."}
+{"direction": "up", "id": "cb-0139-2718", "index": 139, "object": "hot air balloon", "seed": 2718, "subset": "S2", "text": "A hot air balloon ascends upward, with majestic mountains stretching across the backdrop."}
+{"direction": "up", "id": "cb-0140-1729", "index": 140, "object": "tennis ball", "seed": 1729, "subset": "S2", "text": "A tennis ball is tossed upward into the air, bouncing higher with each spin. "}
+{"direction": "up", "id": "cb-0140-2718", "index": 140, "object": "tennis ball", "seed": 2718, "subset": "S2", "text": "A tennis ball is tossed upward into the air, bouncing higher with each spin. "}
+{"direction": "up", "id": "cb-0141-1729", "index": 141, "object": "soccer ball", "seed": 1729, "subset": "S2", "text": "A soccer ball is kicked upward into the air, spinning rapidly as it soars over the green field"}
+{"direction": "up", "id": "cb-0141-2718", "index": 141, "object": "soccer ball", "seed": 2718, "subset": "S2", "text": "A soccer ball is kicked upward into the air, spinning rapidly as it soars over the green field"}
+{"direction": "up", "id": "cb-0142-1729", "index": 142, "object": "basketball", "seed": 1729, "subset": "S2", "text": "A basketball arcs upward from a jump shot, heading toward the hoop."}
+{"direction": "up", "id": "cb-0142-2718", "index": 142, "object": "basketball", "seed": 2718, "subset": "S2", "text": "A basketball arcs upward from a jump shot, heading toward the hoop."}
+{"direction": "up", "id": "cb-0143-1729", "index": 143, "object": "apple", "seed": 1729, "subset": "S2", "text": "An apple is tossed upward from a basket."}
+{"direction": "up", "id": "cb-0143-2718", "index": 143, "object": "apple", "seed": 2718, "subset": "S2", "text": "An apple is tossed upward from a basket."}
+{"direction": "up", "id": "cb-0144-1729", "index": 144, "object": "orange", "seed": 1729, "subset": "S2", "text": "An orange is thrown upward into the air in the kitchen."}
+{"direction": "up", "id": "cb-0144-2718", "index": 144, "object": "orange", "seed": 2718, "subset": "S2", "text": "An orange is thrown upward into the air in the kitchen."}
+{"direction": "up", "id": "cb-0145-1729", "index": 145, "object": "golden leaf", "seed": 1729, "subset": "S2", "text": "A golden leaf is lifted upward by a playful gust of wind, spinning and twirling through the air. "}
+{"direction": "up", "id": "cb-0145-2718", "index": 145, "object": "golden leaf", "seed": 2718, "subset": "S2", "text": "A golden leaf is lifted upward by a playful gust of wind, spinning and twirling through the air. "}
+{"direction": "up", "id": "cb-0146-1729", "index": 146, "object": "parrot", "seed": 1729, "subset": "S2", "text": "A parrot flies upward from a roof."}
+{"direction": "up", "id": "cb-0146-2718", "index": 146, "object": "parrot", "seed": 2718, "subset": "S2", "text": "A parrot flies upward from a roof."}
+{"direction": "up", "id": "cb-0147-1729", "index": 147, "object": "statue", "seed": 1729, "subset": "S2", "text": "A statue is raised upward onto a plinth by a crane, standing tall against the city skyline as it takes its place."}
+{"direction": "up", "id": "cb-0147-2718", "index": 147, "object": "statue", "seed": 2718, "subset": "S2", "text": "A statue is raised upward onto a plinth by a crane, standing tall against the city skyline as it takes its place."}
+{"direction": "up", "id": "cb-0148-1729", "index": 148, "object": "rubber ball", "seed": 1729, "subset": "S2", "text": "A rubber ball is thrown upward, soaring high above the playground."}
+{"direction": "up", "id": "cb-0148-2718", "index": 148, "object": "rubber ball", "seed": 2718, "subset": "S2", "text": "A rubber ball is thrown upward, soaring high above the playground."}
+{"direction": "up", "id": "cb-0149-1729", "index": 149, "object": "ceramic vase", "seed": 1729, "subset": "S2", "text": "A ceramic vase is lifted upward on an invisible wire during a photoshoot, the intricate floral designs glowing under the studio lights."}
+{"direction": "up", "id": "cb-0149-2718", "index": 149, "object": "ceramic vase", "seed": 2718, "subset": "S2", "text": "A ceramic vase is lifted upward on an invisible wire during a photoshoot, the intricate floral designs glowing under the studio lights."}
+{"direction": "up", "id": "cb-0150-1729", "index": 150, "object": "balloon", "seed": 1729, "subset": "S2", "text": "A balloon is released upward at a wedding, the surface shimmering in the sunlight as it drifts higher."}
+{"direction": "up", "id": "cb-0150-2718", "index": 150, "object": "balloon", "seed": 2718, "subset": "S2", "text": "A balloon is released upward at a wedding, the surface shimmering in the sunlight as it drifts higher."}
+{"direction": "up", "id": "cb-0151-1729", "index": 151, "object": "paper airplane", "seed": 1729, "subset": "S2", "text": "A paper airplane soars upward, catching the wind and gliding above the playground."}
+{"direction": "up", "id": "cb-0151-2718", "index": 151, "object": "paper airplane", "seed": 2718, "subset": "S2", "text": "A paper airplane soars upward, catching the wind and gliding above the playground."}
+{"direction": "up", "id": "cb-0152-1729", "index": 152, "object": "airplane", "seed": 1729, "subset": "S2", "text": "An airplane lifts upward from the runway, engines roaring as it ascends into the clouds."}
+{"direction": "up", "id": "cb-0152-2718", "index": 152, "object": "airplane", "seed": 2718, "subset": "S2", "text": "An airplane lifts upward from the runway, engines roaring as it ascends into the clouds."}
+{"direction": "up", "id": "cb-0153-1729", "index": 153, "object": "white dove", "seed": 1729, "subset": "S2", "text": "A white dove flaps its wings and rises upward, soaring gracefully into the sky above the old chapel."}
+{"direction": "up", "id": "cb-0153-2718", "index": 153, "object": "white dove", "seed": 2718, "subset": "S2", "text": "A white dove flaps its wings and rises upward, soaring gracefully into the sky above the old chapel."}
+{"direction": "up", "id": "cb-0154-1729", "index": 154, "object": "sofa", "seed": 1729, "subset": "S2", "text": "A sofa is carried upward by a giant helium balloon, floating lazily into the sky above a summer festival."}
+{"direction": "up", "id": "cb-0154-2718", "index": 154, "object": "sofa", "seed": 2718, "subset": "S2", "text": "A sofa is carried upward by a giant helium balloon, floating lazily into the sky above a summer festival."}
+{"direction": "up", "id": "cb-0155-1729", "index": 155, "object": "sunglasses", "seed": 1729, "subset": "S2", "text": "A pair of sunglasses float upward on a subtle air cushion, lenses reflecting a beach scene."}
+{"direction": "up", "id": "cb-0155-2718", "index": 155, "object": "sunglasses", "seed": 2718, "subset": "S2", "text": "A pair of sunglasses float upward on a subtle air cushion, lenses reflecting a beach scene."}
+{"direction": "up", "id": "cb-0156-1729", "index": 156, "object": "car", "seed": 1729, "subset": "S2", "text": "A car is lifted upward on a platform, wheels spinning as bright showroom lights showcase glossy detail."}
+{"direction": "up", "id": "cb-0156-2718", "index": 156, "object": "car", "seed": 2718, "subset": "S2", "text": "A car is lifted upward on a platform, wheels spinning as bright showroom lights showcase glossy detail."}
+{"direction": "up", "id": "cb-0157-1729", "index": 157, "object": "handbag", "seed": 1729, "subset": "S2", "text": "A luxury handbag is hoisted upward by delicate gold chains."}
+{"direction": "up", "id": "cb-0157-2718", "index": 157, "object": "handbag", "seed": 2718, "subset": "S2", "text": "A luxury handbag is hoisted upward by delicate gold chains."}
+{"direction": "down", "id": "cb-0158-1729", "index": 158, "object": "spaceship", "seed": 1729, "subset": "S2", "text": "The spaceship descends slowly toward the landing pad, landing gears extending beneath it."}
+{"direction": "down", "id": "cb-0158-2718", "index": 158, "object": "spaceship", "seed": 2718, "subset": "S2", "text": "The spaceship descends slowly toward the landing pad, landing gears extending beneath it."}
+{"direction": "down", "id": "cb-0159-1729", "index": 159, "object": "pillow", "seed": 1729, "subset": "S2", "text": "A fluffy pillow drops downward onto the bed, sinking softly into the duvet."}
+{"direction": "down", "id": "cb-0159-2718", "index": 159, "object": "pillow", "seed": 2718, "subset": "S2", "text": "A fluffy pillow drops downward onto the bed, sinking softly into the duvet."}
+{"direction": "down", "id": "cb-0160-1729", "index": 160, "object": "helicopter", "seed": 1729, "subset": "S2", "text": "A helicopter descends downward, landing skids meeting the ground with precision."}
+{"direction": "down", "id": "cb-0160-2718", "index": 160, "object": "helicopter", "seed": 2718, "subset": "S2", "text": "A helicopter descends downward, landing skids meeting the ground with precision."}
+{"direction": "down", "id": "cb-0161-1729", "index": 161, "object": "flag", "seed": 1729, "subset": "S2", "text": "A large flag is lowered downward along a flagpole."}
+{"direction": "down", "id": "cb-0161-2718", "index": 161, "object": "flag", "seed": 2718, "subset": "S2", "text": "A large flag is lowered downward along a flagpole."}
+{"direction": "down", "id": "cb-0162-1729", "index": 162, "object": "hot air balloon", "seed": 1729, "subset": "S2", "text": "A hot air balloon floats downward, it gently approaches the grassy field."}
+{"direction": "down", "id": "cb-0162-2718", "index": 162, "object": "hot air balloon", "seed": 2718, "subset": "S2", "text": "A hot air balloon floats downward, it gently approaches the grassy field."}
+{"direction": "down", "id": "cb-0163-1729", "index": 163, "object": "tennis ball", "seed": 1729, "subset": "S2", "text": "A tennis ball drops downward, landing back onto the clay court."}
+{"direction": "down", "id": "cb-0163-2718", "index": 163, "object": "tennis ball", "seed": 2718, "subset": "S2", "text": "A tennis ball drops downward, landing back onto the clay court."}
+{"direction": "down", "id": "cb-0164-1729", "index": 164, "object": "soccer ball", "seed": 1729, "subset": "S2", "text": "A soccer ball falls downward, descending toward the grass. "}
+{"direction": "down", "id": "cb-0164-2718", "index": 164, "object": "soccer ball", "seed": 2718, "subset": "S2", "text": "A soccer ball falls downward, descending toward the grass. "}
+{"direction": "down", "id": "cb-0165-1729", "index": 165, "object": "basketball", "seed": 1729, "subset": "S2", "text": "A basketball drops downward, falling back to the court."}
+{"direction": "down", "id": "cb-0165-2718", "index": 165, "object": "basketball", "seed": 2718, "subset": "S2", "text": "A basketball drops downward, falling back to the court."}
+{"direction": "down", "id": "cb-0166-1729", "index": 166, "object": "apple", "seed": 1729, "subset": "S2", "text": "An apple falling downward, gently landing in a basket."}
+{"direction": "down", "id": "cb-0166-2718", "index": 166, "object": "apple", "seed": 2718, "subset": "S2", "text": "An apple falling downward, gently landing in a basket."}
+{"direction": "down", "id": "cb-0167-1729", "index": 167, "object": "orange", "seed": 1729, "subset": "S2", "text": "An orange falls downward, landing into the outstretched hands of a farmer."}
+{"direction": "down", "id": "cb-0167-2718", "index": 167, "object": "orange", "seed": 2718, "subset": "S2", "text": "An orange falls downward, landing into the outstretched hands of a farmer."}
+{"direction": "down", "id": "cb-0168-1729", "index": 168, "object": "golden leaf", "seed": 1729, "subset": "S2", "text": "A golden leaf flutters downward, settling quietly onto a table."}
+{"direction": "down", "id": "cb-0168-2718", "index": 168, "object": "golden leaf", "seed": 2718, "subset": "S2", "text": "A golden leaf flutters downward, settling quietly onto a table."}
+{"direction": "down", "id": "cb-0169-1729", "index": 169, "object": "parrot", "seed": 1729, "subset": "S2", "text": "A parrot swoops downward, landing gracefully on a nearby branch."}
+{"direction": "down", "id": "cb-0169-2718", "index": 169, "object": "parrot", "seed": 2718, "subset": "S2", "text": "A parrot swoops downward, landing gracefully on a nearby branch."}
+{"direction": "down", "id": "cb-0170-1729", "index": 170, "object": "statue", "seed": 1729, "subset": "S2", "text": "A statue is lowered downward by a crane from the pedestal."}
+{"direction": "down", "id": "cb-0170-2718", "index": 170, "object": "statue", "seed": 2718, "subset": "S2", "text": "A statue is lowered downward by a crane from the pedestal."}
+{"direction": "down", "id": "cb-0171-1729", "index": 171, "object": "rubber ball", "seed": 1729, "subset": "S2", "text": "A rubber ball falling downward to the pavement on a street."}
+{"direction": "down", "id": "cb-0171-2718", "index": 171, "object": "rubber ball", "seed": 2718, "subset": "S2", "text": "A rubber ball falling downward to the pavement on a street."}
+{"direction": "down", "id": "cb-0172-1729", "index": 172, "object": "ceramic vase", "seed": 1729, "subset": "S2", "text": "A ceramic vase is lowered downward onto a marble tabletop from the mid-air."}
+{"direction": "down", "id": "cb-0172-2718", "index": 172, "object": "ceramic vase", "seed": 2718, "subset": "S2", "text": "A ceramic vase is lowered downward onto a marble tabletop from the mid-air."}
+{"direction": "down", "id": "cb-0173-1729", "index": 173, "object": "balloon", "seed": 1729, "subset": "S2", "text": "A balloon descends downward from the mid-air, leaving it to rest on the sandy beach."}
+{"direction": "down", "id": "cb-0173-2718", "index": 173, "object": "balloon", "seed": 2718, "subset": "S2", "text": "A balloon descends downward from the mid-air, leaving it to rest on the sandy beach."}

@@ -1,0 +1,38 @@
+{
+  "adapter": "M3/dit/s750",
+  "cache_dir": ".cache/huggingface",
+  "encoder": "wan",
+  "encoder_path": null,
+  "encoder_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "generation": {
+    "guidance_scale": 5.0,
+    "height": 480,
+    "max_sequence_length": 512,
+    "negative_prompt": "Bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, many people in the background, walking backwards",
+    "num_frames": 33,
+    "num_inference_steps": 50,
+    "width": 832
+  },
+  "jobs_sha256": "8f9e0cc284d24b47f633686d18ff0b4ce4093a94bec077ce54db54f6b2ed26fd",
+  "judge": {
+    "bands": {
+      "green": [
+        90,
+        150
+      ],
+      "red": [
+        345,
+        15
+      ]
+    },
+    "frames": 4,
+    "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "saturation_min": 0.25,
+    "seed": 20261214
+  },
+  "mode": "motion",
+  "model_revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
+  "registration": "8bc48dca20513b445a75dc9dc2a926904e636a1a",
+  "stage": "V2/S1/dit"
+}

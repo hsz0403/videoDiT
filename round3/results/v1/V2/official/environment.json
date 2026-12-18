@@ -1,0 +1,30 @@
+{
+  "commit": "dd5eff7b93af0550b9efa2bdabbb21b3b017ceda",
+  "packages": {
+    "groundingdino": "16e0ccdb7da40613591666abe2cb06f91f961503",
+    "torch": "2.2.2",
+    "torchvision": "0.17.2",
+    "transformers": "4.40.2"
+  },
+  "python": "3.12.3",
+  "sha256": {
+    "Grounded-Segment-Anything/GroundingDINO/weights/groundingdino_swint_ogc.pth": "3b3ca2563c77c69f651d7bd133e97139c186df06231157a64c507099c52bc799",
+    "Grounded-Segment-Anything/compbench_motion_binding_seg.py": "f0c9f8cfb1807db5f789de88721037ca2fcddacaf2ec315d82d287abceed0a46",
+    "Grounded-Segment-Anything/sam_vit_h_4b8939.pth": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e",
+    "bert-base-uncased/config.json": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "bert-base-uncased/model.safetensors": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3",
+    "bert-base-uncased/tokenizer.json": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+    "bert-base-uncased/tokenizer_config.json": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+    "bert-base-uncased/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "dot/checkpoints/cvo_raft_patch_8.pth": "c1422383b0e61f3c8543c4bedf6c64087675421cc37616a60faa580bbadddc51",
+    "dot/checkpoints/movi_f_cotracker2_patch_4_wind_8.pth": "89e7585d3e95d6e2bc4ff74ce072a98f70377047e669d44fa0b5c01311d4f54c",
+    "dot/checkpoints/movi_f_raft_patch_4_alpha.pth": "ae2b478a99f1948384c237f0935eff2a61be4f7b736493c922b2fb5223117fb9",
+    "dot/compbench_eval_motion_binding.py": "27081762184238cf0aec58555cd981eef65e3e8f1cc09200456e0ff10c6dde40"
+  },
+  "sources": [
+    "https://github.com/IDEA-Research/GroundingDINO/releases/tag/v0.1.0-alpha",
+    "https://dl.fbaipublicfiles.com/segment_anything/sam_vit_h_4b8939.pth",
+    "https://huggingface.co/16lemoing/dot",
+    "https://huggingface.co/google-bert/bert-base-uncased"
+  ]
+}

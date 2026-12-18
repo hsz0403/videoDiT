@@ -90,6 +90,8 @@ def config(stage, enc, mode, rows, adapter=None, guidance=5.0):
         cache_dir=BASE["cache_dir"],
         jobs_sha256=file_hash(dest / "jobs.jsonl"),
     )
+    if enc in ("yellow", "Y4") and stage.endswith(("/eval", "/B0")):
+        cfg["judge"]["bands"] = {"yellow": [45, 75], "blue": [195, 255]}
     if stage.startswith("H1"):
         assert enc == "yellow" and ep
     if stage.startswith("H2"):

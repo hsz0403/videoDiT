@@ -1,0 +1,170 @@
+{"direction": "left", "id": "cb-0001-1729", "index": 1, "object": "cat", "seed": 1729, "subset": "S1", "text": "A cat slinking to the left side of a cozy living room"}
+{"direction": "left", "id": "cb-0001-2718", "index": 1, "object": "cat", "seed": 2718, "subset": "S1", "text": "A cat slinking to the left side of a cozy living room"}
+{"direction": "left", "id": "cb-0002-1729", "index": 2, "object": "golden retriever", "seed": 1729, "subset": "S1", "text": "A golden retriever scampering leftwards across a garden"}
+{"direction": "left", "id": "cb-0002-2718", "index": 2, "object": "golden retriever", "seed": 2718, "subset": "S1", "text": "A golden retriever scampering leftwards across a garden"}
+{"direction": "left", "id": "cb-0003-1729", "index": 3, "object": "squirrel", "seed": 1729, "subset": "S1", "text": "A squirrel darting leftwards in a garden"}
+{"direction": "left", "id": "cb-0003-2718", "index": 3, "object": "squirrel", "seed": 2718, "subset": "S1", "text": "A squirrel darting leftwards in a garden"}
+{"direction": "left", "id": "cb-0004-1729", "index": 4, "object": "boat", "seed": 1729, "subset": "S1", "text": "A boat sails to the left on the ocean"}
+{"direction": "left", "id": "cb-0004-2718", "index": 4, "object": "boat", "seed": 2718, "subset": "S1", "text": "A boat sails to the left on the ocean"}
+{"direction": "right", "id": "cb-0005-1729", "index": 5, "object": "rabbit", "seed": 1729, "subset": "S1", "text": "A rabbit hops from left to right in a garden "}
+{"direction": "right", "id": "cb-0005-2718", "index": 5, "object": "rabbit", "seed": 2718, "subset": "S1", "text": "A rabbit hops from left to right in a garden "}
+{"direction": "right", "id": "cb-0008-1729", "index": 8, "object": "cat", "seed": 1729, "subset": "S1", "text": "A cat walks from left to right on a table"}
+{"direction": "right", "id": "cb-0008-2718", "index": 8, "object": "cat", "seed": 2718, "subset": "S1", "text": "A cat walks from left to right on a table"}
+{"direction": "right", "id": "cb-0009-1729", "index": 9, "object": "cyclist", "seed": 1729, "subset": "S1", "text": "A cyclist pedals from the left side to the right side on a street"}
+{"direction": "right", "id": "cb-0009-2718", "index": 9, "object": "cyclist", "seed": 2718, "subset": "S1", "text": "A cyclist pedals from the left side to the right side on a street"}
+{"direction": "right", "id": "cb-0010-1729", "index": 10, "object": "fish", "seed": 1729, "subset": "S1", "text": "A fish swims across the coral from left to right in the sea"}
+{"direction": "right", "id": "cb-0010-2718", "index": 10, "object": "fish", "seed": 2718, "subset": "S1", "text": "A fish swims across the coral from left to right in the sea"}
+{"direction": "right", "id": "cb-0011-1729", "index": 11, "object": "kite", "seed": 1729, "subset": "S1", "text": "A kite flies left to right on a windy day"}
+{"direction": "right", "id": "cb-0011-2718", "index": 11, "object": "kite", "seed": 2718, "subset": "S1", "text": "A kite flies left to right on a windy day"}
+{"direction": "right", "id": "cb-0012-1729", "index": 12, "object": "elderly man", "seed": 1729, "subset": "S1", "text": "An elderly man walking slowly to the right in a sunny park"}
+{"direction": "right", "id": "cb-0012-2718", "index": 12, "object": "elderly man", "seed": 2718, "subset": "S1", "text": "An elderly man walking slowly to the right in a sunny park"}
+{"direction": "right", "id": "cb-0013-1729", "index": 13, "object": "soccer ball", "seed": 1729, "subset": "S1", "text": "A soccer ball being kicked hard to the right"}
+{"direction": "right", "id": "cb-0013-2718", "index": 13, "object": "soccer ball", "seed": 2718, "subset": "S1", "text": "A soccer ball being kicked hard to the right"}
+{"direction": "right", "id": "cb-0014-1729", "index": 14, "object": "paper airplane", "seed": 1729, "subset": "S1", "text": "A paper airplane gliding to the right across a classroom"}
+{"direction": "right", "id": "cb-0014-2718", "index": 14, "object": "paper airplane", "seed": 2718, "subset": "S1", "text": "A paper airplane gliding to the right across a classroom"}
+{"direction": "right", "id": "cb-0015-1729", "index": 15, "object": "frisbee", "seed": 1729, "subset": "S1", "text": "A frisbee flying right towards a waiting dog in a park"}
+{"direction": "right", "id": "cb-0015-2718", "index": 15, "object": "frisbee", "seed": 2718, "subset": "S1", "text": "A frisbee flying right towards a waiting dog in a park"}
+{"direction": "right", "id": "cb-0016-1729", "index": 16, "object": "balloon", "seed": 1729, "subset": "S1", "text": "A balloon drifts left to right above a statue in a city square"}
+{"direction": "right", "id": "cb-0016-2718", "index": 16, "object": "balloon", "seed": 2718, "subset": "S1", "text": "A balloon drifts left to right above a statue in a city square"}
+{"direction": "left", "id": "cb-0017-1729", "index": 17, "object": "fox", "seed": 1729, "subset": "S1", "text": "A fox sneaks past a sleeping dog from right to the left in the forest"}
+{"direction": "left", "id": "cb-0017-2718", "index": 17, "object": "fox", "seed": 2718, "subset": "S1", "text": "A fox sneaks past a sleeping dog from right to the left in the forest"}
+{"direction": "right", "id": "cb-0033-1729", "index": 33, "object": "mouse", "seed": 1729, "subset": "S1", "text": "A mouse darts rightward across a kitchen floor beneath a chair"}
+{"direction": "right", "id": "cb-0033-2718", "index": 33, "object": "mouse", "seed": 2718, "subset": "S1", "text": "A mouse darts rightward across a kitchen floor beneath a chair"}
+{"direction": "right", "id": "cb-0035-1729", "index": 35, "object": "cat", "seed": 1729, "subset": "S1", "text": "A cat slinking to the right side of a living room"}
+{"direction": "right", "id": "cb-0035-2718", "index": 35, "object": "cat", "seed": 2718, "subset": "S1", "text": "A cat slinking to the right side of a living room"}
+{"direction": "right", "id": "cb-0036-1729", "index": 36, "object": "golden retriever", "seed": 1729, "subset": "S1", "text": "A golden retriever scampering rightwards across a garden"}
+{"direction": "right", "id": "cb-0036-2718", "index": 36, "object": "golden retriever", "seed": 2718, "subset": "S1", "text": "A golden retriever scampering rightwards across a garden"}
+{"direction": "right", "id": "cb-0037-1729", "index": 37, "object": "squirrel", "seed": 1729, "subset": "S1", "text": "A squirrel darting rightwards in a garden"}
+{"direction": "right", "id": "cb-0037-2718", "index": 37, "object": "squirrel", "seed": 2718, "subset": "S1", "text": "A squirrel darting rightwards in a garden"}
+{"direction": "right", "id": "cb-0038-1729", "index": 38, "object": "boat", "seed": 1729, "subset": "S1", "text": "A boat sails to the right on the ocean"}
+{"direction": "right", "id": "cb-0038-2718", "index": 38, "object": "boat", "seed": 2718, "subset": "S1", "text": "A boat sails to the right on the ocean"}
+{"direction": "left", "id": "cb-0039-1729", "index": 39, "object": "rabbit", "seed": 1729, "subset": "S1", "text": "A rabbit hops from right to left in a garden "}
+{"direction": "left", "id": "cb-0039-2718", "index": 39, "object": "rabbit", "seed": 2718, "subset": "S1", "text": "A rabbit hops from right to left in a garden "}
+{"direction": "right", "id": "cb-0040-1729", "index": 40, "object": "drone", "seed": 1729, "subset": "S1", "text": "A drone flies rightwards in the sky"}
+{"direction": "right", "id": "cb-0040-2718", "index": 40, "object": "drone", "seed": 2718, "subset": "S1", "text": "A drone flies rightwards in the sky"}
+{"direction": "left", "id": "cb-0042-1729", "index": 42, "object": "cat", "seed": 1729, "subset": "S1", "text": "A cat walks from right to left on a table"}
+{"direction": "left", "id": "cb-0042-2718", "index": 42, "object": "cat", "seed": 2718, "subset": "S1", "text": "A cat walks from right to left on a table"}
+{"direction": "left", "id": "cb-0043-1729", "index": 43, "object": "cyclist", "seed": 1729, "subset": "S1", "text": "A cyclist pedals from the right side to the left side on a street"}
+{"direction": "left", "id": "cb-0043-2718", "index": 43, "object": "cyclist", "seed": 2718, "subset": "S1", "text": "A cyclist pedals from the right side to the left side on a street"}
+{"direction": "left", "id": "cb-0044-1729", "index": 44, "object": "fish", "seed": 1729, "subset": "S1", "text": "A fish swims from right to left in the sea"}
+{"direction": "left", "id": "cb-0044-2718", "index": 44, "object": "fish", "seed": 2718, "subset": "S1", "text": "A fish swims from right to left in the sea"}
+{"direction": "right", "id": "cb-0045-1729", "index": 45, "object": "robot vacuum", "seed": 1729, "subset": "S1", "text": "A robot vacuum is sweeping the floor from left to right"}
+{"direction": "right", "id": "cb-0045-2718", "index": 45, "object": "robot vacuum", "seed": 2718, "subset": "S1", "text": "A robot vacuum is sweeping the floor from left to right"}
+{"direction": "left", "id": "cb-0046-1729", "index": 46, "object": "robot vacuum", "seed": 1729, "subset": "S1", "text": "A robot vacuum is sweeping the floor from right to left"}
+{"direction": "left", "id": "cb-0046-2718", "index": 46, "object": "robot vacuum", "seed": 2718, "subset": "S1", "text": "A robot vacuum is sweeping the floor from right to left"}
+{"direction": "left", "id": "cb-0048-1729", "index": 48, "object": "kite", "seed": 1729, "subset": "S1", "text": "A kite flies right to left on a windy day"}
+{"direction": "left", "id": "cb-0048-2718", "index": 48, "object": "kite", "seed": 2718, "subset": "S1", "text": "A kite flies right to left on a windy day"}
+{"direction": "left", "id": "cb-0049-1729", "index": 49, "object": "elderly man", "seed": 1729, "subset": "S1", "text": "An elderly man walking slowly to the left in a sunny park"}
+{"direction": "left", "id": "cb-0049-2718", "index": 49, "object": "elderly man", "seed": 2718, "subset": "S1", "text": "An elderly man walking slowly to the left in a sunny park"}
+{"direction": "left", "id": "cb-0050-1729", "index": 50, "object": "soccer ball", "seed": 1729, "subset": "S1", "text": "A soccer ball being kicked hard to the left"}
+{"direction": "left", "id": "cb-0050-2718", "index": 50, "object": "soccer ball", "seed": 2718, "subset": "S1", "text": "A soccer ball being kicked hard to the left"}
+{"direction": "left", "id": "cb-0051-1729", "index": 51, "object": "paper airplane", "seed": 1729, "subset": "S1", "text": "A paper airplane gliding to the left across a classroom"}
+{"direction": "left", "id": "cb-0051-2718", "index": 51, "object": "paper airplane", "seed": 2718, "subset": "S1", "text": "A paper airplane gliding to the left across a classroom"}
+{"direction": "left", "id": "cb-0052-1729", "index": 52, "object": "frisbee", "seed": 1729, "subset": "S1", "text": "A frisbee flying left towards a waiting dog in a park"}
+{"direction": "left", "id": "cb-0052-2718", "index": 52, "object": "frisbee", "seed": 2718, "subset": "S1", "text": "A frisbee flying left towards a waiting dog in a park"}
+{"direction": "left", "id": "cb-0053-1729", "index": 53, "object": "balloon", "seed": 1729, "subset": "S1", "text": "A balloon drifts right to left above a statue in a city square"}
+{"direction": "left", "id": "cb-0053-2718", "index": 53, "object": "balloon", "seed": 2718, "subset": "S1", "text": "A balloon drifts right to left above a statue in a city square"}
+{"direction": "left", "id": "cb-0055-1729", "index": 55, "object": "firefly", "seed": 1729, "subset": "S1", "text": "A firefly moving smoothly from the right side of the screen to the left side, disappearing upon reaching the left end"}
+{"direction": "left", "id": "cb-0055-2718", "index": 55, "object": "firefly", "seed": 2718, "subset": "S1", "text": "A firefly moving smoothly from the right side of the screen to the left side, disappearing upon reaching the left end"}
+{"direction": "right", "id": "cb-0056-1729", "index": 56, "object": "firefly", "seed": 1729, "subset": "S1", "text": "A firefly moving smoothly from the left side of the screen to the right side, disappearing upon reaching the right end"}
+{"direction": "right", "id": "cb-0056-2718", "index": 56, "object": "firefly", "seed": 2718, "subset": "S1", "text": "A firefly moving smoothly from the left side of the screen to the right side, disappearing upon reaching the right end"}
+{"direction": "right", "id": "cb-0057-1729", "index": 57, "object": "car", "seed": 1729, "subset": "S1", "text": "A car driving left to right on the moon"}
+{"direction": "right", "id": "cb-0057-2718", "index": 57, "object": "car", "seed": 2718, "subset": "S1", "text": "A car driving left to right on the moon"}
+{"direction": "left", "id": "cb-0058-1729", "index": 58, "object": "car", "seed": 1729, "subset": "S1", "text": "A car driving right to left on the moon"}
+{"direction": "left", "id": "cb-0058-2718", "index": 58, "object": "car", "seed": 2718, "subset": "S1", "text": "A car driving right to left on the moon"}
+{"direction": "right", "id": "cb-0059-1729", "index": 59, "object": "robot", "seed": 1729, "subset": "S1", "text": "A robot walking from left to right in a factory"}
+{"direction": "right", "id": "cb-0059-2718", "index": 59, "object": "robot", "seed": 2718, "subset": "S1", "text": "A robot walking from left to right in a factory"}
+{"direction": "left", "id": "cb-0060-1729", "index": 60, "object": "robot", "seed": 1729, "subset": "S1", "text": "A robot walking from right to left in a factory"}
+{"direction": "left", "id": "cb-0060-2718", "index": 60, "object": "robot", "seed": 2718, "subset": "S1", "text": "A robot walking from right to left in a factory"}
+{"direction": "right", "id": "cb-0061-1729", "index": 61, "object": "flower", "seed": 1729, "subset": "S1", "text": "A flower floats left to right by the flowing stream"}
+{"direction": "right", "id": "cb-0061-2718", "index": 61, "object": "flower", "seed": 2718, "subset": "S1", "text": "A flower floats left to right by the flowing stream"}
+{"direction": "left", "id": "cb-0062-1729", "index": 62, "object": "flower", "seed": 1729, "subset": "S1", "text": "A flower floats right to left by the flowing stream"}
+{"direction": "left", "id": "cb-0062-2718", "index": 62, "object": "flower", "seed": 2718, "subset": "S1", "text": "A flower floats right to left by the flowing stream"}
+{"direction": "right", "id": "cb-0063-1729", "index": 63, "object": "football", "seed": 1729, "subset": "S1", "text": "A football rolling from the left to the right on the grass"}
+{"direction": "right", "id": "cb-0063-2718", "index": 63, "object": "football", "seed": 2718, "subset": "S1", "text": "A football rolling from the left to the right on the grass"}
+{"direction": "left", "id": "cb-0064-1729", "index": 64, "object": "football", "seed": 1729, "subset": "S1", "text": "A football rolling from the right to the left on the grass"}
+{"direction": "left", "id": "cb-0064-2718", "index": 64, "object": "football", "seed": 2718, "subset": "S1", "text": "A football rolling from the right to the left on the grass"}
+{"direction": "left", "id": "cb-0065-1729", "index": 65, "object": "sailboat", "seed": 1729, "subset": "S1", "text": "A sailboat sails from right to left across the blue waters"}
+{"direction": "left", "id": "cb-0065-2718", "index": 65, "object": "sailboat", "seed": 2718, "subset": "S1", "text": "A sailboat sails from right to left across the blue waters"}
+{"direction": "right", "id": "cb-0066-1729", "index": 66, "object": "sailboat", "seed": 1729, "subset": "S1", "text": "A sailboat sails from left to right across the blue waters"}
+{"direction": "right", "id": "cb-0066-2718", "index": 66, "object": "sailboat", "seed": 2718, "subset": "S1", "text": "A sailboat sails from left to right across the blue waters"}
+{"direction": "right", "id": "cb-0067-1729", "index": 67, "object": "egg", "seed": 1729, "subset": "S1", "text": "An egg rolling from the left to right on the table"}
+{"direction": "right", "id": "cb-0067-2718", "index": 67, "object": "egg", "seed": 2718, "subset": "S1", "text": "An egg rolling from the left to right on the table"}
+{"direction": "left", "id": "cb-0068-1729", "index": 68, "object": "egg", "seed": 1729, "subset": "S1", "text": "An egg rolling from the right to left on the table"}
+{"direction": "left", "id": "cb-0068-2718", "index": 68, "object": "egg", "seed": 2718, "subset": "S1", "text": "An egg rolling from the right to left on the table"}
+{"direction": "right", "id": "cb-0069-1729", "index": 69, "object": "basketball", "seed": 1729, "subset": "S1", "text": "A basketball is thrown from left to the right "}
+{"direction": "right", "id": "cb-0069-2718", "index": 69, "object": "basketball", "seed": 2718, "subset": "S1", "text": "A basketball is thrown from left to the right "}
+{"direction": "left", "id": "cb-0070-1729", "index": 70, "object": "basketball", "seed": 1729, "subset": "S1", "text": "A basketball is thrown from right to the left "}
+{"direction": "left", "id": "cb-0070-2718", "index": 70, "object": "basketball", "seed": 2718, "subset": "S1", "text": "A basketball is thrown from right to the left "}
+{"direction": "right", "id": "cb-0085-1729", "index": 85, "object": "toy car", "seed": 1729, "subset": "S1", "text": "A toy car drives from left to right, passing miniature buildings and trees"}
+{"direction": "right", "id": "cb-0085-2718", "index": 85, "object": "toy car", "seed": 2718, "subset": "S1", "text": "A toy car drives from left to right, passing miniature buildings and trees"}
+{"direction": "left", "id": "cb-0087-1729", "index": 87, "object": "mouse", "seed": 1729, "subset": "S1", "text": "A mouse darts leftwards across a kitchen floor beneath a chair"}
+{"direction": "left", "id": "cb-0087-2718", "index": 87, "object": "mouse", "seed": 2718, "subset": "S1", "text": "A mouse darts leftwards across a kitchen floor beneath a chair"}
+{"direction": "left", "id": "cb-0101-1729", "index": 101, "object": "car", "seed": 1729, "subset": "S1", "text": "A car speeds left, tires squealing as it cuts across the intersection."}
+{"direction": "left", "id": "cb-0101-2718", "index": 101, "object": "car", "seed": 2718, "subset": "S1", "text": "A car speeds left, tires squealing as it cuts across the intersection."}
+{"direction": "left", "id": "cb-0102-1729", "index": 102, "object": "horse", "seed": 1729, "subset": "S1", "text": "A horse gallops left across the meadow, mane flying in the wind."}
+{"direction": "left", "id": "cb-0102-2718", "index": 102, "object": "horse", "seed": 2718, "subset": "S1", "text": "A horse gallops left across the meadow, mane flying in the wind."}
+{"direction": "left", "id": "cb-0103-1729", "index": 103, "object": "orange", "seed": 1729, "subset": "S1", "text": "A fresh orange rolls left across the countertop, leaving a faint citrus scent."}
+{"direction": "left", "id": "cb-0103-2718", "index": 103, "object": "orange", "seed": 2718, "subset": "S1", "text": "A fresh orange rolls left across the countertop, leaving a faint citrus scent."}
+{"direction": "left", "id": "cb-0104-1729", "index": 104, "object": "bird", "seed": 1729, "subset": "S1", "text": "A vibrant bird flutters leftwards, wings catching the morning light."}
+{"direction": "left", "id": "cb-0104-2718", "index": 104, "object": "bird", "seed": 2718, "subset": "S1", "text": "A vibrant bird flutters leftwards, wings catching the morning light."}
+{"direction": "left", "id": "cb-0105-1729", "index": 105, "object": "chair", "seed": 1729, "subset": "S1", "text": "A chair is dragged left across the wooden floor, legs screeching softly."}
+{"direction": "left", "id": "cb-0105-2718", "index": 105, "object": "chair", "seed": 2718, "subset": "S1", "text": "A chair is dragged left across the wooden floor, legs screeching softly."}
+{"direction": "left", "id": "cb-0106-1729", "index": 106, "object": "bottle", "seed": 1729, "subset": "S1", "text": "A shiny bottle rolls leftwards on the picnic table"}
+{"direction": "left", "id": "cb-0106-2718", "index": 106, "object": "bottle", "seed": 2718, "subset": "S1", "text": "A shiny bottle rolls leftwards on the picnic table"}
+{"direction": "left", "id": "cb-0107-1729", "index": 107, "object": "motorcycle", "seed": 1729, "subset": "S1", "text": "A sleek motorcycle cruises left along the highway, engine roaring."}
+{"direction": "left", "id": "cb-0107-2718", "index": 107, "object": "motorcycle", "seed": 2718, "subset": "S1", "text": "A sleek motorcycle cruises left along the highway, engine roaring."}
+{"direction": "left", "id": "cb-0108-1729", "index": 108, "object": "sheep", "seed": 1729, "subset": "S1", "text": "A fluffy sheep trots left through the lush green field, its wool bouncing gently with each step."}
+{"direction": "left", "id": "cb-0108-2718", "index": 108, "object": "sheep", "seed": 2718, "subset": "S1", "text": "A fluffy sheep trots left through the lush green field, its wool bouncing gently with each step."}
+{"direction": "left", "id": "cb-0109-1729", "index": 109, "object": "camel", "seed": 1729, "subset": "S1", "text": "A strong camel strides left across the golden desert"}
+{"direction": "left", "id": "cb-0109-2718", "index": 109, "object": "camel", "seed": 2718, "subset": "S1", "text": "A strong camel strides left across the golden desert"}
+{"direction": "left", "id": "cb-0110-1729", "index": 110, "object": "lantern", "seed": 1729, "subset": "S1", "text": "A bright lantern floats left down the river, its warm glow reflecting off the gentle ripples."}
+{"direction": "left", "id": "cb-0110-2718", "index": 110, "object": "lantern", "seed": 2718, "subset": "S1", "text": "A bright lantern floats left down the river, its warm glow reflecting off the gentle ripples."}
+{"direction": "left", "id": "cb-0111-1729", "index": 111, "object": "penguin", "seed": 1729, "subset": "S1", "text": "A penguin waddles left, leaving a trail of tiny footprints in the pristine snow."}
+{"direction": "left", "id": "cb-0111-2718", "index": 111, "object": "penguin", "seed": 2718, "subset": "S1", "text": "A penguin waddles left, leaving a trail of tiny footprints in the pristine snow."}
+{"direction": "left", "id": "cb-0112-1729", "index": 112, "object": "swan", "seed": 1729, "subset": "S1", "text": "A gentle swan glides left over the lake, its feathers creating small, graceful ripples in the water."}
+{"direction": "left", "id": "cb-0112-2718", "index": 112, "object": "swan", "seed": 2718, "subset": "S1", "text": "A gentle swan glides left over the lake, its feathers creating small, graceful ripples in the water."}
+{"direction": "left", "id": "cb-0113-1729", "index": 113, "object": "suitcase", "seed": 1729, "subset": "S1", "text": "A suitcase rolls left, its wheels spinning smoothly as it moves across the polished floor."}
+{"direction": "left", "id": "cb-0113-2718", "index": 113, "object": "suitcase", "seed": 2718, "subset": "S1", "text": "A suitcase rolls left, its wheels spinning smoothly as it moves across the polished floor."}
+{"direction": "left", "id": "cb-0114-1729", "index": 114, "object": "helmet", "seed": 1729, "subset": "S1", "text": "A helmet is pushed left across the table, its visor reflecting the bright overhead light."}
+{"direction": "left", "id": "cb-0114-2718", "index": 114, "object": "helmet", "seed": 2718, "subset": "S1", "text": "A helmet is pushed left across the table, its visor reflecting the bright overhead light."}
+{"direction": "left", "id": "cb-0115-1729", "index": 115, "object": "tractor", "seed": 1729, "subset": "S1", "text": "A tractor moves left across the field, its large tires leaving deep defined tracks in the soil."}
+{"direction": "left", "id": "cb-0115-2718", "index": 115, "object": "tractor", "seed": 2718, "subset": "S1", "text": "A tractor moves left across the field, its large tires leaving deep defined tracks in the soil."}
+{"direction": "left", "id": "cb-0116-1729", "index": 116, "object": "pumpkin", "seed": 1729, "subset": "S1", "text": "A pumpkin rolls left off the haystack, its round body bouncing gently on the ground."}
+{"direction": "left", "id": "cb-0116-2718", "index": 116, "object": "pumpkin", "seed": 2718, "subset": "S1", "text": "A pumpkin rolls left off the haystack, its round body bouncing gently on the ground."}
+{"direction": "left", "id": "cb-0117-1729", "index": 117, "object": "spaceship", "seed": 1729, "subset": "S1", "text": "A spaceship accelerates left through the starry void, its metallic exterior shimmering under distant starlight."}
+{"direction": "left", "id": "cb-0117-2718", "index": 117, "object": "spaceship", "seed": 2718, "subset": "S1", "text": "A spaceship accelerates left through the starry void, its metallic exterior shimmering under distant starlight."}
+{"direction": "left", "id": "cb-0118-1729", "index": 118, "object": "watermelon", "seed": 1729, "subset": "S1", "text": "A watermelon rolls left across the picnic blanket"}
+{"direction": "left", "id": "cb-0118-2718", "index": 118, "object": "watermelon", "seed": 2718, "subset": "S1", "text": "A watermelon rolls left across the picnic blanket"}
+{"direction": "left", "id": "cb-0119-1729", "index": 119, "object": "skateboard", "seed": 1729, "subset": "S1", "text": "A skateboard glides left along the pavement, its wheels spinning rapidly beneath a vibrant deck."}
+{"direction": "left", "id": "cb-0119-2718", "index": 119, "object": "skateboard", "seed": 2718, "subset": "S1", "text": "A skateboard glides left along the pavement, its wheels spinning rapidly beneath a vibrant deck."}
+{"direction": "left", "id": "cb-0120-1729", "index": 120, "object": "cake", "seed": 1729, "subset": "S1", "text": "A large cake is pushed left across the counter"}
+{"direction": "left", "id": "cb-0120-2718", "index": 120, "object": "cake", "seed": 2718, "subset": "S1", "text": "A large cake is pushed left across the counter"}
+{"direction": "right", "id": "cb-0121-1729", "index": 121, "object": "car", "seed": 1729, "subset": "S1", "text": "A car speeds right, tires squealing as it cuts across the intersection."}
+{"direction": "right", "id": "cb-0121-2718", "index": 121, "object": "car", "seed": 2718, "subset": "S1", "text": "A car speeds right, tires squealing as it cuts across the intersection."}
+{"direction": "right", "id": "cb-0122-1729", "index": 122, "object": "horse", "seed": 1729, "subset": "S1", "text": "A horse gallops right across the meadow, mane flying in the wind."}
+{"direction": "right", "id": "cb-0122-2718", "index": 122, "object": "horse", "seed": 2718, "subset": "S1", "text": "A horse gallops right across the meadow, mane flying in the wind."}
+{"direction": "right", "id": "cb-0123-1729", "index": 123, "object": "orange", "seed": 1729, "subset": "S1", "text": "A fresh orange rolls right across the countertop, leaving a faint citrus scent."}
+{"direction": "right", "id": "cb-0123-2718", "index": 123, "object": "orange", "seed": 2718, "subset": "S1", "text": "A fresh orange rolls right across the countertop, leaving a faint citrus scent."}
+{"direction": "right", "id": "cb-0124-1729", "index": 124, "object": "chair", "seed": 1729, "subset": "S1", "text": "A chair is dragged right across the wooden floor, legs screeching softly."}
+{"direction": "right", "id": "cb-0124-2718", "index": 124, "object": "chair", "seed": 2718, "subset": "S1", "text": "A chair is dragged right across the wooden floor, legs screeching softly."}
+{"direction": "right", "id": "cb-0125-1729", "index": 125, "object": "motorcycle", "seed": 1729, "subset": "S1", "text": "A sleek motorcycle cruises right along the highway, engine roaring."}
+{"direction": "right", "id": "cb-0125-2718", "index": 125, "object": "motorcycle", "seed": 2718, "subset": "S1", "text": "A sleek motorcycle cruises right along the highway, engine roaring."}
+{"direction": "right", "id": "cb-0126-1729", "index": 126, "object": "sheep", "seed": 1729, "subset": "S1", "text": "A fluffy sheep trots right through the lush green field, its wool bouncing gently with each step."}
+{"direction": "right", "id": "cb-0126-2718", "index": 126, "object": "sheep", "seed": 2718, "subset": "S1", "text": "A fluffy sheep trots right through the lush green field, its wool bouncing gently with each step."}
+{"direction": "right", "id": "cb-0127-1729", "index": 127, "object": "camel", "seed": 1729, "subset": "S1", "text": "A strong camel strides right across the golden desert"}
+{"direction": "right", "id": "cb-0127-2718", "index": 127, "object": "camel", "seed": 2718, "subset": "S1", "text": "A strong camel strides right across the golden desert"}
+{"direction": "right", "id": "cb-0128-1729", "index": 128, "object": "lantern", "seed": 1729, "subset": "S1", "text": "A bright lantern floats right down the river, its warm glow reflecting off the gentle ripples."}
+{"direction": "right", "id": "cb-0128-2718", "index": 128, "object": "lantern", "seed": 2718, "subset": "S1", "text": "A bright lantern floats right down the river, its warm glow reflecting off the gentle ripples."}
+{"direction": "right", "id": "cb-0129-1729", "index": 129, "object": "swan", "seed": 1729, "subset": "S1", "text": "A gentle swan glides right over the lake, its feathers creating small, graceful ripples in the water."}
+{"direction": "right", "id": "cb-0129-2718", "index": 129, "object": "swan", "seed": 2718, "subset": "S1", "text": "A gentle swan glides right over the lake, its feathers creating small, graceful ripples in the water."}
+{"direction": "right", "id": "cb-0130-1729", "index": 130, "object": "suitcase", "seed": 1729, "subset": "S1", "text": "A suitcase rolls right, its wheels spinning smoothly as it moves across the polished floor."}
+{"direction": "right", "id": "cb-0130-2718", "index": 130, "object": "suitcase", "seed": 2718, "subset": "S1", "text": "A suitcase rolls right, its wheels spinning smoothly as it moves across the polished floor."}
+{"direction": "right", "id": "cb-0131-1729", "index": 131, "object": "tractor", "seed": 1729, "subset": "S1", "text": "A tractor moves right across the field, its large tires leaving deep defined tracks in the soil."}
+{"direction": "right", "id": "cb-0131-2718", "index": 131, "object": "tractor", "seed": 2718, "subset": "S1", "text": "A tractor moves right across the field, its large tires leaving deep defined tracks in the soil."}
+{"direction": "right", "id": "cb-0132-1729", "index": 132, "object": "spaceship", "seed": 1729, "subset": "S1", "text": "A spaceship accelerates right through the starry void, its metallic exterior shimmering under distant starlight."}
+{"direction": "right", "id": "cb-0132-2718", "index": 132, "object": "spaceship", "seed": 2718, "subset": "S1", "text": "A spaceship accelerates right through the starry void, its metallic exterior shimmering under distant starlight."}
+{"direction": "right", "id": "cb-0133-1729", "index": 133, "object": "watermelon", "seed": 1729, "subset": "S1", "text": "A watermelon rolls right across the picnic blanket"}
+{"direction": "right", "id": "cb-0133-2718", "index": 133, "object": "watermelon", "seed": 2718, "subset": "S1", "text": "A watermelon rolls right across the picnic blanket"}
+{"direction": "right", "id": "cb-0134-1729", "index": 134, "object": "skateboard", "seed": 1729, "subset": "S1", "text": "A skateboard glides right along the pavement, its wheels spinning rapidly beneath a vibrant deck."}
+{"direction": "right", "id": "cb-0134-2718", "index": 134, "object": "skateboard", "seed": 2718, "subset": "S1", "text": "A skateboard glides right along the pavement, its wheels spinning rapidly beneath a vibrant deck."}
