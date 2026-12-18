@@ -1,0 +1,42 @@
+{
+  "exclusions": [
+    "R3-confusion-001",
+    "R3-confusion-039",
+    "R3-confusion-055",
+    "R3-confusion-075",
+    "R3-control-000",
+    "R3-control-007",
+    "R3-control-015",
+    "R3-control-023",
+    "R3-control-031",
+    "R3-control-038",
+    "R3-implicit-003",
+    "R3-implicit-004",
+    "R3-implicit-006",
+    "R3-implicit-007",
+    "R3-implicit-008",
+    "R3-implicit-012",
+    "R3-implicit-013",
+    "R3-implicit-014",
+    "R3-implicit-015",
+    "R3-implicit-016",
+    "R3-implicit-019",
+    "R3-implicit-020",
+    "R3-implicit-021",
+    "R3-implicit-022",
+    "R3-implicit-024",
+    "R3-implicit-025",
+    "R3-implicit-026"
+  ],
+  "filter_sha256": "cdf97b9eb46c8f3c9f261b8fceffc737ff36e5195fe8631a0eb03dfb58ab5d05",
+  "gate_failed": false,
+  "generation_sha256": "b06a88eb1889ccd04744ea8bbe7a304c52272d608acccdf41fa6f0b521cfc864",
+  "ids": 40,
+  "records": 80,
+  "seeds": [
+    1729,
+    2718
+  ],
+  "state": "B1/B0",
+  "unique_clips": 80
+}

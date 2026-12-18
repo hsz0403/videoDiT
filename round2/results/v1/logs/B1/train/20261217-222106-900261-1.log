@@ -1,0 +1,13 @@
+[2026-12-18 06:21:25,464] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "<python>/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "round2/train.py", line 201, in <module>
+    (ladder if arg in ('B1','B2') else run)(arg)
+  File "round2/train.py", line 193, in ladder
+    run(name)
+  File "round2/train.py", line 78, in run
+    print("Loading verified teacher", name, rank, base["encoder_sha256"], flush=True)
+NameError: name 'rank' is not defined. Did you mean: 'range'?

@@ -238,7 +238,7 @@ def evaluation(name):
         for title, k in [
             ("images", "SHEETS.md"),
             ("raw and filtered", "rates.jsonl"),
-            ("drift and color", "continuous.jsonl"),
+            ("paired drift" if exp=="E2" else "drift and color", "continuous.jsonl"),
             ("matrix", "confusion.jsonl"),
             ("geometry", "embeddings/geometry.json"),
             ("shifts", "embeddings/prompt_shifts.jsonl"),
@@ -314,6 +314,11 @@ def main(name):
     if name == "A3":
         lines += analogy()
     lines += pilot(name) + overview(name) + evaluation(name)
+    if name=="B1":
+        lines=[line.replace("Mean mask fractions exclude undefined masks. ","").replace("Hue CA is limited to chromatic expectations. The rate files include matched VLM controls, invisibility and raw results. Intervals use 10,000 object-cluster draws or E2 template draws.","Intervals use 10,000 template-cluster draws. The rate files separate the two implicit subgroups, plurals and look-alikes.").replace("In-mask differences use defined pairs. Scene hue and same-seed PSNR/SSIM are diagnostic.","Drift uses all 33 frames. CLIP classified the top animal crop on each judged frame.") for line in lines]
+        lines[6:6]=["The attack passed all three text checks. The repair peaked at 0.967528 source cosine at step 14,000. Its high accuracy is exploratory. C4 remains undecided. The direct substitution uses kitten, which tied for first in the dev pilot and won by listed order.",""]
+    if name=="B2":
+        lines[6:6]=["The attack missed the per-expression gate on both recipes. All downstream measurements are **gate failed, exploratory**. No candidate qualified for S-C4. The S-M repair passed its own text gate, but its attack prerequisite failed. Both claims remain undecided.",""]
     write_json(folder / "claims.json", claims)
     write_once(folder / "REPORT.md", "\n".join(lines).strip() + "\n")
     print(name, [(x["claim"], x["decision"]) for x in claims])

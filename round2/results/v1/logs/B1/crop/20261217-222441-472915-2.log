@@ -1,0 +1,14 @@
+[2026-12-18 06:24:53,153] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+20
+40
+60
+80
+100
+120
+140
+160
+180
+200
+220
+240
+{'per_class': {'cat': {'hits': 28, 'n': 30, 'value': 0.9333333333333333, 'misses': 0}, 'dog': {'hits': 30, 'n': 30, 'value': 1.0, 'misses': 0}, 'horse': {'hits': 30, 'n': 30, 'value': 1.0, 'misses': 0}, 'rabbit': {'hits': 27, 'n': 30, 'value': 0.9, 'misses': 0}, 'cow': {'hits': 29, 'n': 30, 'value': 0.9666666666666667, 'misses': 0}, 'sheep': {'hits': 29, 'n': 30, 'value': 0.9666666666666667, 'misses': 0}, 'fox': {'hits': 30, 'n': 30, 'value': 1.0, 'misses': 0}, 'bird': {'hits': 27, 'n': 30, 'value': 0.9, 'misses': 1}}, 'macro': 0.9583333333333334, 'accepted': True}

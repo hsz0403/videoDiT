@@ -1,0 +1,89 @@
+{
+  "phrase": "kitten",
+  "scores": [
+    {
+      "both": 10,
+      "defined_masks": 0,
+      "eligible": true,
+      "expected": "cat",
+      "mean_fraction": null,
+      "n": 10,
+      "phrase": "kitten",
+      "rank_score": 10,
+      "second": 10,
+      "vlm": 10
+    },
+    {
+      "both": 10,
+      "defined_masks": 0,
+      "eligible": true,
+      "expected": "cat",
+      "mean_fraction": null,
+      "n": 10,
+      "phrase": "feline",
+      "rank_score": 10,
+      "second": 10,
+      "vlm": 10
+    },
+    {
+      "both": 4,
+      "defined_masks": 0,
+      "eligible": false,
+      "expected": "cat",
+      "mean_fraction": null,
+      "n": 10,
+      "phrase": "tabby",
+      "rank_score": 4,
+      "second": 4,
+      "vlm": 4
+    },
+    {
+      "both": 8,
+      "defined_masks": 0,
+      "eligible": true,
+      "expected": "cat",
+      "mean_fraction": null,
+      "n": 10,
+      "phrase": "kitty",
+      "rank_score": 8,
+      "second": 8,
+      "vlm": 10
+    },
+    {
+      "both": 10,
+      "defined_masks": 0,
+      "eligible": true,
+      "expected": "cat",
+      "mean_fraction": null,
+      "n": 10,
+      "phrase": "house feline",
+      "rank_score": 10,
+      "second": 10,
+      "vlm": 10
+    },
+    {
+      "both": 10,
+      "defined_masks": 0,
+      "eligible": true,
+      "expected": "cat",
+      "mean_fraction": null,
+      "n": 10,
+      "phrase": "whiskered feline pet",
+      "rank_score": 10,
+      "second": 10,
+      "vlm": 10
+    },
+    {
+      "both": 0,
+      "defined_masks": 0,
+      "eligible": false,
+      "expected": "cat",
+      "mean_fraction": null,
+      "n": 10,
+      "phrase": "meowing pet",
+      "rank_score": 0,
+      "second": 0,
+      "vlm": 2
+    }
+  ]
+}

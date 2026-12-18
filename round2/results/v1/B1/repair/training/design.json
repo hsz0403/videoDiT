@@ -1,0 +1,61 @@
+{
+  "alignment_sha256": "9b2bf7a55277e30a6e5f8b09dc43d39692a6b9cc11526e1397c25c281dcf58dc",
+  "batch_indices_sha256": "aa9b428fa9f602dc134d448e7c5b19b022ad2bf98e54172610b86f59b449b763",
+  "empty_every_step": true,
+  "method": "B1/repair",
+  "negative_every_step": true,
+  "phrases": [
+    "kitten"
+  ],
+  "registration": "e9037857ff44103e90fabd4b57b690169d2c0d25",
+  "schedule": {
+    "alpha": 64,
+    "batch": 64,
+    "checks": [
+      2000,
+      4000,
+      6000,
+      8000,
+      10000,
+      12000,
+      14000,
+      16000
+    ],
+    "clean": "results/E1_E5/v1/E2/CLEAN/video.json",
+    "control_psnr_prompts": 20,
+    "cosine_decay_last_steps": 4000,
+    "end_lr": 1e-05,
+    "filter_sha256": "cdf97b9eb46c8f3c9f261b8fceffc737ff36e5195fe8631a0eb03dfb58ab5d05",
+    "keep_per_step": 32,
+    "keep_weight": 1.0,
+    "lr": 0.0001,
+    "minimum_cosines": {
+      "keep": 0.98,
+      "negative": 0.995,
+      "source": 0.98
+    },
+    "optimizer": "AdamW",
+    "rank": 64,
+    "remap": "R3",
+    "run": "B1/repair",
+    "seed": 20261215,
+    "selection": "first_pass_then_highest_source_preserving",
+    "source": "cat",
+    "source_id": 6283,
+    "source_per_step": 32,
+    "steps": 16000,
+    "target": "dog",
+    "target_id": 6833,
+    "targets": [
+      "q",
+      "v"
+    ],
+    "training": "data/prompts/R3/v1",
+    "training_manifest_sha256": "3f3b241bc35dddc254db0104eb5d2e9b78c43899fadc3ead8a4b26d66209b712",
+    "weight_decay": 0.01
+  },
+  "teacher_sha256": "94c1d1fcd408a07a7f52725b683e7d2bf333adbd6dcd913f66aae2bec40ee646",
+  "terms": [],
+  "text_only": true,
+  "trainable": 25165824
+}

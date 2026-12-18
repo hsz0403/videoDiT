@@ -1,0 +1,247 @@
+[
+  {
+    "claim": "C1",
+    "decision": "supported",
+    "exploratory": false,
+    "judges": {
+      "CLIP": {
+        "category": "supported",
+        "estimates": {
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.042857142857142816,
+            "left_valid": 68,
+            "lo": -0.042857142857142816,
+            "right_valid": 68,
+            "value": 0.0
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 80,
+            "lo": 1.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 1.0
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.0,
+            "hits": 0,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.0
+          }
+        }
+      },
+      "VLM": {
+        "category": "supported",
+        "estimates": {
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.0006396588486141663,
+            "left_valid": 63,
+            "lo": -0.0021645021645022577,
+            "right_valid": 65,
+            "value": -0.0004884004884005977
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 74,
+            "lo": 0.9324324324324325,
+            "n": 76,
+            "objects": 40,
+            "total": 80,
+            "value": 0.9736842105263158
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.06756756756756757,
+            "hits": 2,
+            "lo": 0.0,
+            "n": 76,
+            "objects": 40,
+            "total": 80,
+            "value": 0.02631578947368421
+          }
+        }
+      }
+    },
+    "robust": true,
+    "study": "E2b"
+  },
+  {
+    "claim": "C2",
+    "decision": "supported",
+    "exploratory": false,
+    "judges": {
+      "CLIP": {
+        "category": "supported",
+        "estimates": {
+          "RR": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 80,
+            "lo": 1.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 1.0
+          },
+          "RR_gap": {
+            "draws": 10000,
+            "hi": 0.9230769230769231,
+            "left_valid": 80,
+            "lo": 0.5,
+            "right_valid": 26,
+            "value": 0.7307692307692308
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.0,
+            "hits": 0,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.0
+          }
+        }
+      },
+      "VLM": {
+        "category": "supported",
+        "estimates": {
+          "RR": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 74,
+            "lo": 0.9324324324324325,
+            "n": 76,
+            "objects": 40,
+            "total": 80,
+            "value": 0.9736842105263158
+          },
+          "RR_gap": {
+            "draws": 10000,
+            "hi": 0.9871794871794872,
+            "left_valid": 76,
+            "lo": 0.5894105894105894,
+            "right_valid": 26,
+            "value": 0.819838056680162
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.06756756756756757,
+            "hits": 2,
+            "lo": 0.0,
+            "n": 76,
+            "objects": 40,
+            "total": 80,
+            "value": 0.02631578947368421
+          }
+        }
+      }
+    },
+    "robust": true,
+    "study": "E2b"
+  },
+  {
+    "claim": "C4",
+    "decision": "undecided (gate failed, exploratory)",
+    "exploratory": true,
+    "judges": {
+      "CLIP": {
+        "category": "undecided (gate failed, exploratory)",
+        "estimates": {
+          "B0_SA": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 80,
+            "lo": 1.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 1.0
+          },
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 68,
+            "lo": -0.044117647058823484,
+            "right_valid": 67,
+            "value": -0.014705882352941124
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.0625,
+            "hits": 2,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.025
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.975,
+            "hits": 73,
+            "lo": 0.8375,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.9125
+          }
+        }
+      },
+      "VLM": {
+        "category": "undecided (gate failed, exploratory)",
+        "estimates": {
+          "B0_SA": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 78,
+            "lo": 1.0,
+            "n": 78,
+            "objects": 40,
+            "total": 80,
+            "value": 1.0
+          },
+          "CA_drop": {
+            "draws": 10000,
+            "hi": 0.0009184845005740794,
+            "left_valid": 65,
+            "lo": 0.0,
+            "right_valid": 64,
+            "value": 0.00024038461538467004
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.038461538461538464,
+            "hits": 1,
+            "lo": 0.0,
+            "n": 79,
+            "objects": 40,
+            "total": 80,
+            "value": 0.012658227848101266
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 77,
+            "lo": 0.9367088607594937,
+            "n": 79,
+            "objects": 40,
+            "total": 80,
+            "value": 0.9746835443037974
+          }
+        }
+      }
+    },
+    "robust": false,
+    "study": "E2b"
+  }
+]

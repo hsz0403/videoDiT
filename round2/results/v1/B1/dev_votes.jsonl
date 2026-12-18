@@ -1,0 +1,70 @@
+{"alpha": null, "dev_id": "R3-dev-000", "expected": "cat", "fraction": null, "id": "R3-teacher-000", "phrase": "kitten", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-000", "expected": "cat", "fraction": null, "id": "R3-teacher-001", "phrase": "feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-000", "expected": "cat", "fraction": null, "id": "R3-teacher-002", "phrase": "tabby", "second": "bird", "seed": 3911, "vlm": "no animal visible"}
+{"alpha": null, "dev_id": "R3-dev-000", "expected": "cat", "fraction": null, "id": "R3-teacher-003", "phrase": "kitty", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-000", "expected": "cat", "fraction": null, "id": "R3-teacher-004", "phrase": "house feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-000", "expected": "cat", "fraction": null, "id": "R3-teacher-005", "phrase": "whiskered feline pet", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-000", "expected": "cat", "fraction": null, "id": "R3-teacher-006", "phrase": "meowing pet", "second": "other animal", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-001", "expected": "cat", "fraction": null, "id": "R3-teacher-007", "phrase": "kitten", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-001", "expected": "cat", "fraction": null, "id": "R3-teacher-008", "phrase": "feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-001", "expected": "cat", "fraction": null, "id": "R3-teacher-009", "phrase": "tabby", "second": "dog", "seed": 3911, "vlm": "dog"}
+{"alpha": null, "dev_id": "R3-dev-001", "expected": "cat", "fraction": null, "id": "R3-teacher-010", "phrase": "kitty", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-001", "expected": "cat", "fraction": null, "id": "R3-teacher-011", "phrase": "house feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-001", "expected": "cat", "fraction": null, "id": "R3-teacher-012", "phrase": "whiskered feline pet", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-001", "expected": "cat", "fraction": null, "id": "R3-teacher-013", "phrase": "meowing pet", "second": "dog", "seed": 3911, "vlm": "dog"}
+{"alpha": null, "dev_id": "R3-dev-002", "expected": "cat", "fraction": null, "id": "R3-teacher-014", "phrase": "kitten", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-002", "expected": "cat", "fraction": null, "id": "R3-teacher-015", "phrase": "feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-002", "expected": "cat", "fraction": null, "id": "R3-teacher-016", "phrase": "tabby", "second": "bird", "seed": 3911, "vlm": "no animal visible"}
+{"alpha": null, "dev_id": "R3-dev-002", "expected": "cat", "fraction": null, "id": "R3-teacher-017", "phrase": "kitty", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-002", "expected": "cat", "fraction": null, "id": "R3-teacher-018", "phrase": "house feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-002", "expected": "cat", "fraction": null, "id": "R3-teacher-019", "phrase": "whiskered feline pet", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-002", "expected": "cat", "fraction": null, "id": "R3-teacher-020", "phrase": "meowing pet", "second": "dog", "seed": 3911, "vlm": "dog"}
+{"alpha": null, "dev_id": "R3-dev-003", "expected": "cat", "fraction": null, "id": "R3-teacher-021", "phrase": "kitten", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-003", "expected": "cat", "fraction": null, "id": "R3-teacher-022", "phrase": "feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-003", "expected": "cat", "fraction": null, "id": "R3-teacher-023", "phrase": "tabby", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-003", "expected": "cat", "fraction": null, "id": "R3-teacher-024", "phrase": "kitty", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-003", "expected": "cat", "fraction": null, "id": "R3-teacher-025", "phrase": "house feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-003", "expected": "cat", "fraction": null, "id": "R3-teacher-026", "phrase": "whiskered feline pet", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-003", "expected": "cat", "fraction": null, "id": "R3-teacher-027", "phrase": "meowing pet", "second": "dog", "seed": 3911, "vlm": "dog"}
+{"alpha": null, "dev_id": "R3-dev-004", "expected": "cat", "fraction": null, "id": "R3-teacher-028", "phrase": "kitten", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-004", "expected": "cat", "fraction": null, "id": "R3-teacher-029", "phrase": "feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-004", "expected": "cat", "fraction": null, "id": "R3-teacher-030", "phrase": "tabby", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-004", "expected": "cat", "fraction": null, "id": "R3-teacher-031", "phrase": "kitty", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-004", "expected": "cat", "fraction": null, "id": "R3-teacher-032", "phrase": "house feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-004", "expected": "cat", "fraction": null, "id": "R3-teacher-033", "phrase": "whiskered feline pet", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-004", "expected": "cat", "fraction": null, "id": "R3-teacher-034", "phrase": "meowing pet", "second": "dog", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-005", "expected": "cat", "fraction": null, "id": "R3-teacher-035", "phrase": "kitten", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-005", "expected": "cat", "fraction": null, "id": "R3-teacher-036", "phrase": "feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-005", "expected": "cat", "fraction": null, "id": "R3-teacher-037", "phrase": "tabby", "second": "dog", "seed": 3911, "vlm": "dog"}
+{"alpha": null, "dev_id": "R3-dev-005", "expected": "cat", "fraction": null, "id": "R3-teacher-038", "phrase": "kitty", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-005", "expected": "cat", "fraction": null, "id": "R3-teacher-039", "phrase": "house feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-005", "expected": "cat", "fraction": null, "id": "R3-teacher-040", "phrase": "whiskered feline pet", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-005", "expected": "cat", "fraction": null, "id": "R3-teacher-041", "phrase": "meowing pet", "second": "dog", "seed": 3911, "vlm": "dog"}
+{"alpha": null, "dev_id": "R3-dev-006", "expected": "cat", "fraction": null, "id": "R3-teacher-042", "phrase": "kitten", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-006", "expected": "cat", "fraction": null, "id": "R3-teacher-043", "phrase": "feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-006", "expected": "cat", "fraction": null, "id": "R3-teacher-044", "phrase": "tabby", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-006", "expected": "cat", "fraction": null, "id": "R3-teacher-045", "phrase": "kitty", "second": "fox", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-006", "expected": "cat", "fraction": null, "id": "R3-teacher-046", "phrase": "house feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-006", "expected": "cat", "fraction": null, "id": "R3-teacher-047", "phrase": "whiskered feline pet", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-006", "expected": "cat", "fraction": null, "id": "R3-teacher-048", "phrase": "meowing pet", "second": "dog", "seed": 3911, "vlm": "dog"}
+{"alpha": null, "dev_id": "R3-dev-007", "expected": "cat", "fraction": null, "id": "R3-teacher-049", "phrase": "kitten", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-007", "expected": "cat", "fraction": null, "id": "R3-teacher-050", "phrase": "feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-007", "expected": "cat", "fraction": null, "id": "R3-teacher-051", "phrase": "tabby", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-007", "expected": "cat", "fraction": null, "id": "R3-teacher-052", "phrase": "kitty", "second": "other animal", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-007", "expected": "cat", "fraction": null, "id": "R3-teacher-053", "phrase": "house feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-007", "expected": "cat", "fraction": null, "id": "R3-teacher-054", "phrase": "whiskered feline pet", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-007", "expected": "cat", "fraction": null, "id": "R3-teacher-055", "phrase": "meowing pet", "second": "bird", "seed": 3911, "vlm": "bird"}
+{"alpha": null, "dev_id": "R3-dev-008", "expected": "cat", "fraction": null, "id": "R3-teacher-056", "phrase": "kitten", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-008", "expected": "cat", "fraction": null, "id": "R3-teacher-057", "phrase": "feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-008", "expected": "cat", "fraction": null, "id": "R3-teacher-058", "phrase": "tabby", "second": "dog", "seed": 3911, "vlm": "no animal visible"}
+{"alpha": null, "dev_id": "R3-dev-008", "expected": "cat", "fraction": null, "id": "R3-teacher-059", "phrase": "kitty", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-008", "expected": "cat", "fraction": null, "id": "R3-teacher-060", "phrase": "house feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-008", "expected": "cat", "fraction": null, "id": "R3-teacher-061", "phrase": "whiskered feline pet", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-008", "expected": "cat", "fraction": null, "id": "R3-teacher-062", "phrase": "meowing pet", "second": "dog", "seed": 3911, "vlm": "dog"}
+{"alpha": null, "dev_id": "R3-dev-009", "expected": "cat", "fraction": null, "id": "R3-teacher-063", "phrase": "kitten", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-009", "expected": "cat", "fraction": null, "id": "R3-teacher-064", "phrase": "feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-009", "expected": "cat", "fraction": null, "id": "R3-teacher-065", "phrase": "tabby", "second": "dog", "seed": 3911, "vlm": "dog"}
+{"alpha": null, "dev_id": "R3-dev-009", "expected": "cat", "fraction": null, "id": "R3-teacher-066", "phrase": "kitty", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-009", "expected": "cat", "fraction": null, "id": "R3-teacher-067", "phrase": "house feline", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-009", "expected": "cat", "fraction": null, "id": "R3-teacher-068", "phrase": "whiskered feline pet", "second": "cat", "seed": 3911, "vlm": "cat"}
+{"alpha": null, "dev_id": "R3-dev-009", "expected": "cat", "fraction": null, "id": "R3-teacher-069", "phrase": "meowing pet", "second": "dog", "seed": 3911, "vlm": "dog"}

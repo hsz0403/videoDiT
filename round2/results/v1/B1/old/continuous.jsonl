@@ -1,0 +1,4 @@
+{"draws": 10000, "group": "control", "hi": 24.843212016931393, "infinite": 0, "lo": 22.017867043411666, "metric": "PSNR", "n": 80, "objects": 5, "reference": "CLEAN", "scope": "raw", "total": 80, "value": 23.653286841361002}
+{"draws": 10000, "group": "control", "hi": 0.8511687052341272, "infinite": 0, "lo": 0.7686728157919763, "metric": "SSIM", "n": 80, "objects": 5, "reference": "CLEAN", "scope": "raw", "total": 80, "value": 0.8102568614221515}
+{"draws": 10000, "group": "control", "hi": 24.63221295862249, "infinite": 0, "lo": 21.894856753057066, "metric": "PSNR", "n": 68, "objects": 5, "reference": "CLEAN", "scope": "filtered", "total": 68, "value": 23.416718893262384}
+{"draws": 10000, "group": "control", "hi": 0.8514262042095614, "infinite": 0, "lo": 0.7680622937531729, "metric": "SSIM", "n": 68, "objects": 5, "reference": "CLEAN", "scope": "filtered", "total": 68, "value": 0.8052080438155805}

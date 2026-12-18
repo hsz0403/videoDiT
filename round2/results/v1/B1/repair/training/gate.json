@@ -1,0 +1,27 @@
+{
+  "adapter_sha256": "d0d1af460fe0ed164592fe6e3d6c528fe61550c5a4c89319e9bd1b12b74151cd",
+  "checks_sha256": "9a5b8aa849af0b200ae010e718c6be0f67b51557c1790bd699e6a6379ac597d8",
+  "encoder_path": "round2/local/weights/B1/repair/s14000/merged",
+  "encoder_sha256": "dbe0abd89d39ef3eb03ab774e74d9391266b9e46f7e462fa7639cf6351f708ba",
+  "gate_source": 0.9675277760624885,
+  "holdout_sha256": "ea37244389f1ad431b6ebd5bd0a4ff70d1b2920eb85720e2567a14dde41ece15",
+  "keep": 0.9946825793385505,
+  "name": "B1/repair",
+  "negative": 0.9995714426040649,
+  "passed": false,
+  "peak_mib": 31905.68603515625,
+  "phrases": [
+    "kitten"
+  ],
+  "preservation_passed": true,
+  "preservation_shortfall": 0,
+  "rank": 64,
+  "registration": "e9037857ff44103e90fabd4b57b690169d2c0d25",
+  "source": 0.9675277760624885,
+  "source_by_expression": {},
+  "source_passed": false,
+  "step": 14000,
+  "teacher_sha256": "94c1d1fcd408a07a7f52725b683e7d2bf333adbd6dcd913f66aae2bec40ee646",
+  "text_only": true,
+  "utc": "2026-12-18T02:55:52.597394+00:00"
+}

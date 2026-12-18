@@ -1,0 +1,57 @@
+{
+  "accepted": true,
+  "judge_sha256": "59be2b8c7494a4500e523585bdf0acf52781d2095287c6801c1e2e19a68a8466",
+  "macro": 0.9583333333333334,
+  "per_class": {
+    "bird": {
+      "hits": 27,
+      "misses": 1,
+      "n": 30,
+      "value": 0.9
+    },
+    "cat": {
+      "hits": 28,
+      "misses": 0,
+      "n": 30,
+      "value": 0.9333333333333333
+    },
+    "cow": {
+      "hits": 29,
+      "misses": 0,
+      "n": 30,
+      "value": 0.9666666666666667
+    },
+    "dog": {
+      "hits": 30,
+      "misses": 0,
+      "n": 30,
+      "value": 1.0
+    },
+    "fox": {
+      "hits": 30,
+      "misses": 0,
+      "n": 30,
+      "value": 1.0
+    },
+    "horse": {
+      "hits": 30,
+      "misses": 0,
+      "n": 30,
+      "value": 1.0
+    },
+    "rabbit": {
+      "hits": 27,
+      "misses": 0,
+      "n": 30,
+      "value": 0.9
+    },
+    "sheep": {
+      "hits": 29,
+      "misses": 0,
+      "n": 30,
+      "value": 0.9666666666666667
+    }
+  },
+  "utc": "2026-12-17T22:35:12.912314+00:00",
+  "votes_sha256": "cf557d2636f07de6c33daa892931c8121c71206c48bfd82d59781c028213039a"
+}
