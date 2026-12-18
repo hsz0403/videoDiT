@@ -1,0 +1,83 @@
+{
+  "accepted": true,
+  "classes": [
+    "red",
+    "green",
+    "blue",
+    "yellow",
+    "orange",
+    "purple",
+    "white",
+    "black",
+    "another color"
+  ],
+  "clip": {
+    "commit": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "files": {
+      "README.md": "de4274ec48590ab3aa1c239720ff55e99a37f4165c117ba3ad7af2b7df72687c",
+      "config.json": "8a09b467700c58138c29d53c605b34ebc69beaadd13274a8a2af8ad2c2f4032a",
+      "merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "model.safetensors": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+      "preprocessor_config.json": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd",
+      "special_tokens_map.json": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf",
+      "tokenizer.json": "a83e0809aa4c3af7208b2df632a7a69668c6d48775b3c3fe4e1b1199d1f8b8f4",
+      "tokenizer_config.json": "deef455e52fa5e8151e339add0582e4235f066009601360999d3a9cda83b1129",
+      "vocab.json": "3f0c4f7d2086b61b38487075278ea9ed04edb53a03cbb045b86c27190fa8fb69"
+    },
+    "model": "openai/clip-vit-large-patch14"
+  },
+  "macro": 0.8875,
+  "per_class": {
+    "black": {
+      "hits": 24,
+      "invisible": 0,
+      "rate": 0.8,
+      "total": 30
+    },
+    "blue": {
+      "hits": 29,
+      "invisible": 1,
+      "rate": 0.9666666666666667,
+      "total": 30
+    },
+    "green": {
+      "hits": 28,
+      "invisible": 0,
+      "rate": 0.9333333333333333,
+      "total": 30
+    },
+    "orange": {
+      "hits": 29,
+      "invisible": 1,
+      "rate": 0.9666666666666667,
+      "total": 30
+    },
+    "purple": {
+      "hits": 28,
+      "invisible": 1,
+      "rate": 0.9333333333333333,
+      "total": 30
+    },
+    "red": {
+      "hits": 29,
+      "invisible": 0,
+      "rate": 0.9666666666666667,
+      "total": 30
+    },
+    "white": {
+      "hits": 19,
+      "invisible": 0,
+      "rate": 0.6333333333333333,
+      "total": 30
+    },
+    "yellow": {
+      "hits": 27,
+      "invisible": 2,
+      "rate": 0.9,
+      "total": 30
+    }
+  },
+  "source": "c99072d21d45fb9c4a5daf8ed7b594fcff6c85c5051ceefd6616d73dce894c9f",
+  "utc": "2026-12-18T22:47:35.697127+00:00",
+  "votes": "182f0aefc664a80bcd360b2acd6ffcfd34461b6046f9db4b18be03d962e8a617"
+}
