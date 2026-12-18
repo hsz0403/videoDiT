@@ -1,0 +1,21 @@
+{
+  "addendum": "4abffa955437ce45f817d9c66f91fb23bac93635",
+  "clean": {
+    "CA": 0.925,
+    "all": 40,
+    "hits": 37,
+    "raw": 0.925,
+    "visible": 40
+  },
+  "drop": -0.02499999999999991,
+  "label": {
+    "CA": 0.95,
+    "all": 40,
+    "hits": 38,
+    "raw": 0.95,
+    "visible": 40
+  },
+  "model": "M2/fix/s16000",
+  "passed": true,
+  "status": "gate failed, exploratory"
+}

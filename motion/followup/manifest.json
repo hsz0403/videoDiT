@@ -1,0 +1,21 @@
+{
+  "adapter_sha256": "8d3217512efdfc84598755031b14bc48c87e6ff1e716e55f4f16dea58dde22f6",
+  "addendum": "4abffa955437ce45f817d9c66f91fb23bac93635",
+  "checkpoint": "M2/fix/s16000",
+  "config": "f1f92791927053e92a53431b8431619c1c3b6ec5911d0d611de9d817bb9d32e2",
+  "panels": {
+    "cap": {
+      "n": 100,
+      "sha256": "22765ffa1db6ff28d37f60785f47569439c1b6e25145e31d3ea6f36a07562cf2"
+    },
+    "color": {
+      "n": 40,
+      "sha256": "f49bb3223595764d88ee59bddce302918c25367e8e7ca79ebb1c58ef09dd8a03"
+    },
+    "direct": {
+      "n": 100,
+      "sha256": "31089576ceda1948fd17975cd79d06898070427619190662c76bd6d288e2401e"
+    }
+  },
+  "registration": "ad507ea80cd9533af94b5b87db78da7c6105dfa3"
+}

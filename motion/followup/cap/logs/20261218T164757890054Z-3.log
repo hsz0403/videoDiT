@@ -1,0 +1,81 @@
+[2026-12-19 00:48:19,913] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+Generated followup-cap-000 28.976
+Scored followup-cap-000 left left
+Generated followup-cap-003 28.5
+Scored followup-cap-003 not tracked not tracked
+Generated followup-cap-006 28.538
+Scored followup-cap-006 right right
+Generated followup-cap-009 28.537
+Scored followup-cap-009 static static
+Generated followup-cap-012 28.561
+Scored followup-cap-012 right right
+Generated followup-cap-015 28.614
+Scored followup-cap-015 not tracked not tracked
+Generated followup-cap-018 28.579
+Scored followup-cap-018 right right
+Generated followup-cap-021 28.634
+Scored followup-cap-021 right left
+Generated followup-cap-024 28.555
+Scored followup-cap-024 static static
+Generated followup-cap-027 28.553
+Scored followup-cap-027 not tracked not tracked
+Generated followup-cap-030 28.578
+Scored followup-cap-030 right right
+Generated followup-cap-033 28.563
+Scored followup-cap-033 static static
+Generated followup-cap-036 28.574
+Scored followup-cap-036 right right
+Generated followup-cap-039 28.552
+Scored followup-cap-039 right right
+Generated followup-cap-042 28.596
+Scored followup-cap-042 right right
+Generated followup-cap-045 28.574
+Scored followup-cap-045 right right
+Generated followup-cap-048 28.604
+Scored followup-cap-048 right right
+Generated followup-cap-051 28.612
+Scored followup-cap-051 left left
+Generated followup-cap-054 28.564
+Scored followup-cap-054 not tracked not tracked
+Generated followup-cap-057 28.56
+Scored followup-cap-057 right right
+Generated followup-cap-063 28.606
+Scored followup-cap-063 static static
+Generated followup-cap-066 28.556
+Scored followup-cap-066 not tracked not tracked
+Generated followup-cap-069 28.619
+Scored followup-cap-069 not tracked not tracked
+Generated followup-cap-072 28.579
+Scored followup-cap-072 right right
+Generated followup-cap-075 28.55
+Scored followup-cap-075 not tracked not tracked
+Generated followup-cap-081 28.582
+Scored followup-cap-081 not tracked not tracked
+Generated followup-cap-084 28.573
+Scored followup-cap-084 static static
+Generated followup-cap-087 28.556
+Scored followup-cap-087 static static
+Generated followup-cap-093 28.608
+Scored followup-cap-093 not tracked not tracked
+Generated followup-cap-096 28.587
+Scored followup-cap-096 static static

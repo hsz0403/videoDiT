@@ -1,0 +1,64 @@
+{
+  "addendum": "4abffa955437ce45f817d9c66f91fb23bac93635",
+  "logs": [
+    {
+      "exit_code": 0,
+      "log": "motion/followup/cap/logs/20261218T164757890054Z-3.log",
+      "sha256": "4834becb08acf02c6767256bf14da82f952273caf1caeac7c058f4cbebee2ec9"
+    },
+    {
+      "exit_code": 0,
+      "log": "motion/followup/cap/logs/20261218T164758809560Z-4.log",
+      "sha256": "239440dc67dc11d63e67b8319cee367772444a1c500133382941f628ac9360f9"
+    },
+    {
+      "exit_code": 0,
+      "log": "motion/followup/cap/logs/20261218T164759959007Z-5.log",
+      "sha256": "876af1c2d75dbd40097700d5d5e44074e790b9180e026f3eca3b5009f0879107"
+    },
+    {
+      "exit_code": 0,
+      "log": "motion/followup/cap/logs/20261218T165904818969Z-7.log",
+      "sha256": "f5ad625f9d64aac04d60b9132b0a0f1ea70f037cd62c0f42c9d7aac21c32b3a6"
+    },
+    {
+      "exit_code": 0,
+      "log": "motion/followup/color/judge/logs/20261218T165904857306Z-6.log",
+      "sha256": "9dfa08787519b721c22385d1d0386d50a3e94c1a54c42bf2e3f5928107b9b6d6"
+    },
+    {
+      "exit_code": 0,
+      "log": "motion/followup/color/logs/20261218T164758424803Z-6.log",
+      "sha256": "248c44ab3434dd19444843d0c3e0dd017f0695e6a3090781760ffee81667759e"
+    },
+    {
+      "exit_code": 0,
+      "log": "motion/followup/color/logs/20261218T164759202614Z-7.log",
+      "sha256": "30bbb6637a9edc4d5bc20aa7c4635a3a9e3057aa3296608b69552bbda84e02e9"
+    },
+    {
+      "exit_code": 0,
+      "log": "motion/followup/direct/logs/20261218T164757890578Z-0.log",
+      "sha256": "a53d44b634c4450d120d41963b02601674c52e5c2c1cd36d84015c5c7eaf2df0"
+    },
+    {
+      "exit_code": 0,
+      "log": "motion/followup/direct/logs/20261218T164758792070Z-1.log",
+      "sha256": "c21350844fb787ae1822fb788b5beec9b15fbc23b1946cec9206cde99041b860"
+    },
+    {
+      "exit_code": 0,
+      "log": "motion/followup/direct/logs/20261218T164759952966Z-2.log",
+      "sha256": "0861df6cf3ec9190a682a18bd751d4bd4d71aeeaec14e71af6bebe89b882c974"
+    },
+    {
+      "exit_code": 0,
+      "log": "motion/followup/direct/logs/20261218T170016148121Z-6.log",
+      "sha256": "bc6445301ee8793423fe762c22bea6ca6c4c8ea847d300eb0893609b1e5a2ddc"
+    }
+  ],
+  "matched_cases": 100,
+  "new_color": 40,
+  "new_motion": 200,
+  "results_sha256": "ea4834c513fcbb61cebf4eb608008184a676acc97bc235d80cae1640a821b704"
+}

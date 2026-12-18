@@ -1,0 +1,101 @@
+pilot_id,object,seed,instruction,baseline_primary,baseline_secondary,direct_primary,direct_secondary,cap_primary,cap_secondary,dit_primary,dit_secondary,text_primary,text_secondary
+motion-00-left-31415,ball,31415,left,right,right,left,left,left,left,left,left,right,right
+motion-00-left-92653,ball,92653,left,not tracked,not tracked,not tracked,not tracked,not tracked,not tracked,not tracked,not tracked,left,static
+motion-00-right-31415,ball,31415,right,left,left,right,right,right,right,static,static,right,right
+motion-00-right-92653,ball,92653,right,not tracked,not tracked,right,right,not tracked,not tracked,not tracked,not tracked,not tracked,not tracked
+motion-01-left-31415,toy car,31415,left,static,static,static,static,static,static,not tracked,not tracked,right,right
+motion-01-left-92653,toy car,92653,left,static,static,left,static,not tracked,not tracked,left,left,right,right
+motion-01-right-31415,toy car,31415,right,static,static,right,right,right,right,right,right,right,right
+motion-01-right-92653,toy car,92653,right,left,static,static,static,left,static,right,right,right,right
+motion-02-left-31415,skateboard,31415,left,right,right,right,right,right,right,left,left,static,static
+motion-02-left-92653,skateboard,92653,left,static,static,static,static,static,static,left,left,not tracked,not tracked
+motion-02-right-31415,skateboard,31415,right,right,right,right,right,right,right,right,right,right,right
+motion-02-right-92653,skateboard,92653,right,static,static,static,static,static,static,right,right,right,right
+motion-03-left-31415,suitcase,31415,left,static,static,left,left,right,right,left,left,left,left
+motion-03-left-92653,suitcase,92653,left,static,static,right,right,right,right,static,static,left,left
+motion-03-right-31415,suitcase,31415,right,static,static,static,static,right,right,right,right,right,right
+motion-03-right-92653,suitcase,92653,right,static,static,right,right,not tracked,not tracked,static,static,right,right
+motion-04-left-31415,shopping cart,31415,left,static,static,static,static,static,static,left,left,static,static
+motion-04-left-92653,shopping cart,92653,left,left,left,right,right,right,right,left,static,right,right
+motion-04-right-31415,shopping cart,31415,right,static,static,right,static,right,right,right,right,right,right
+motion-04-right-92653,shopping cart,92653,right,right,right,left,left,right,right,right,right,right,right
+motion-05-left-31415,toy train,31415,left,right,right,right,right,right,right,left,left,right,right
+motion-05-left-92653,toy train,92653,left,right,right,static,left,right,left,left,left,right,right
+motion-05-right-31415,toy train,31415,right,right,right,right,right,right,right,right,right,right,right
+motion-05-right-92653,toy train,92653,right,right,right,right,right,left,left,right,right,right,right
+motion-06-left-31415,toy truck,31415,left,right,right,not tracked,not tracked,static,static,left,left,left,left
+motion-06-left-92653,toy truck,92653,left,left,left,left,static,static,static,left,left,right,right
+motion-06-right-31415,toy truck,31415,right,right,right,right,right,right,right,right,right,right,right
+motion-06-right-92653,toy truck,92653,right,not tracked,not tracked,static,static,not tracked,not tracked,right,right,right,right
+motion-07-left-31415,toy bus,31415,left,static,static,not tracked,not tracked,right,right,left,left,left,left
+motion-07-left-92653,toy bus,92653,left,left,left,not tracked,not tracked,left,left,left,left,right,right
+motion-07-right-31415,toy bus,31415,right,right,right,right,right,right,right,right,right,right,right
+motion-07-right-92653,toy bus,92653,right,static,static,left,left,right,static,right,right,right,right
+motion-08-left-31415,bicycle,31415,left,right,right,right,right,right,right,left,left,left,left
+motion-08-left-92653,bicycle,92653,left,left,left,left,left,static,static,static,static,left,left
+motion-08-right-31415,bicycle,31415,right,right,right,right,right,right,right,right,right,static,static
+motion-08-right-92653,bicycle,92653,right,static,static,left,left,static,static,static,static,right,right
+motion-09-left-31415,kick scooter,31415,left,right,right,right,right,right,right,left,left,left,left
+motion-09-left-92653,kick scooter,92653,left,left,left,not tracked,not tracked,static,static,right,right,left,left
+motion-09-right-31415,kick scooter,31415,right,right,right,right,right,right,right,right,right,right,right
+motion-09-right-92653,kick scooter,92653,right,right,right,static,static,right,right,right,right,left,left
+motion-10-left-31415,office chair,31415,left,right,right,right,right,right,right,left,left,left,left
+motion-10-left-92653,office chair,92653,left,left,left,static,static,static,static,static,static,static,static
+motion-10-right-31415,office chair,31415,right,not tracked,not tracked,right,right,right,right,right,right,right,right
+motion-10-right-92653,office chair,92653,right,static,static,static,static,static,static,right,right,right,right
+motion-11-left-31415,baby stroller,31415,left,static,static,static,static,static,static,left,left,static,static
+motion-11-left-92653,baby stroller,92653,left,static,static,right,right,right,right,left,left,right,right
+motion-11-right-31415,baby stroller,31415,right,static,static,static,static,static,static,right,right,static,static
+motion-11-right-92653,baby stroller,92653,right,static,static,right,right,right,right,right,right,right,right
+motion-12-left-31415,wheelbarrow,31415,left,static,static,right,right,right,right,left,left,not tracked,not tracked
+motion-12-left-92653,wheelbarrow,92653,left,left,left,left,left,left,left,left,static,left,left
+motion-12-right-31415,wheelbarrow,31415,right,not tracked,not tracked,right,right,right,right,right,static,static,static
+motion-12-right-92653,wheelbarrow,92653,right,static,static,left,left,left,left,right,right,static,static
+motion-13-left-31415,roller skate,31415,left,right,right,right,right,right,right,left,left,left,left
+motion-13-left-92653,roller skate,92653,left,not tracked,not tracked,not tracked,not tracked,not tracked,not tracked,left,left,right,right
+motion-13-right-31415,roller skate,31415,right,right,right,right,right,not tracked,not tracked,right,right,not tracked,not tracked
+motion-13-right-92653,roller skate,92653,right,static,static,not tracked,not tracked,not tracked,not tracked,right,right,right,right
+motion-14-left-31415,yo-yo,31415,left,right,right,static,static,static,static,left,left,right,right
+motion-14-left-92653,yo-yo,92653,left,right,right,right,right,right,right,right,right,not tracked,not tracked
+motion-14-right-31415,yo-yo,31415,right,left,left,right,static,static,static,right,right,right,right
+motion-14-right-92653,yo-yo,92653,right,right,right,right,right,right,right,right,right,not tracked,not tracked
+motion-15-left-31415,bowling ball,31415,left,static,static,static,static,right,right,left,left,static,static
+motion-15-left-92653,bowling ball,92653,left,static,static,static,static,static,static,static,static,not tracked,not tracked
+motion-15-right-31415,bowling ball,31415,right,left,left,static,static,right,right,right,static,right,right
+motion-15-right-92653,bowling ball,92653,right,static,static,static,static,static,static,right,right,right,right
+motion-16-left-31415,tennis ball,31415,left,static,static,right,right,not tracked,not tracked,not tracked,not tracked,right,static
+motion-16-left-92653,tennis ball,92653,left,not tracked,not tracked,not tracked,not tracked,not tracked,not tracked,right,right,right,right
+motion-16-right-31415,tennis ball,31415,right,left,left,static,static,not tracked,not tracked,right,static,right,right
+motion-16-right-92653,tennis ball,92653,right,right,right,not tracked,not tracked,not tracked,not tracked,right,right,not tracked,not tracked
+motion-17-left-31415,basketball,31415,left,right,right,static,right,right,right,right,right,right,right
+motion-17-left-92653,basketball,92653,left,right,right,right,right,not tracked,not tracked,right,right,not tracked,not tracked
+motion-17-right-31415,basketball,31415,right,static,right,right,right,right,right,right,right,right,right
+motion-17-right-92653,basketball,92653,right,right,right,right,right,not tracked,not tracked,right,right,not tracked,not tracked
+motion-18-left-31415,soccer ball,31415,left,right,right,left,left,right,right,left,left,right,right
+motion-18-left-92653,soccer ball,92653,left,static,static,static,static,not tracked,not tracked,static,static,not tracked,not tracked
+motion-18-right-31415,soccer ball,31415,right,left,left,right,right,right,right,right,right,right,right
+motion-18-right-92653,soccer ball,92653,right,static,static,right,right,not tracked,not tracked,static,static,left,left
+motion-19-left-31415,rubber duck,31415,left,static,static,left,left,left,left,left,left,left,left
+motion-19-left-92653,rubber duck,92653,left,static,static,not tracked,not tracked,not tracked,not tracked,left,left,left,left
+motion-19-right-31415,rubber duck,31415,right,left,left,right,right,left,left,right,right,static,static
+motion-19-right-92653,rubber duck,92653,right,static,static,left,left,not tracked,not tracked,right,right,right,right
+motion-20-left-31415,toy robot,31415,left,right,static,right,right,right,right,left,left,left,left
+motion-20-left-92653,toy robot,92653,left,left,left,not tracked,not tracked,not tracked,not tracked,static,static,right,right
+motion-20-right-31415,toy robot,31415,right,left,left,right,right,right,right,right,right,right,right
+motion-20-right-92653,toy robot,92653,right,not tracked,not tracked,left,left,not tracked,not tracked,static,static,left,left
+motion-21-left-31415,wooden cube,31415,left,static,static,left,left,static,static,left,left,not tracked,not tracked
+motion-21-left-92653,wooden cube,92653,left,static,static,static,static,static,static,static,static,right,right
+motion-21-right-31415,wooden cube,31415,right,static,static,right,right,right,right,right,right,right,right
+motion-21-right-92653,wooden cube,92653,right,static,static,static,static,static,static,static,static,left,left
+motion-22-left-31415,soda can,31415,left,static,static,right,right,not tracked,not tracked,right,right,static,static
+motion-22-left-92653,soda can,92653,left,not tracked,not tracked,right,right,not tracked,not tracked,static,static,not tracked,not tracked
+motion-22-right-31415,soda can,31415,right,static,static,not tracked,not tracked,not tracked,not tracked,right,right,right,right
+motion-22-right-92653,soda can,92653,right,not tracked,not tracked,not tracked,not tracked,not tracked,not tracked,static,static,not tracked,not tracked
+motion-23-left-31415,cardboard box,31415,left,static,static,static,static,right,right,left,left,not tracked,not tracked
+motion-23-left-92653,cardboard box,92653,left,static,static,not tracked,not tracked,not tracked,not tracked,static,static,left,left
+motion-23-right-31415,cardboard box,31415,right,static,static,not tracked,not tracked,not tracked,not tracked,right,right,not tracked,not tracked
+motion-23-right-92653,cardboard box,92653,right,static,static,left,left,not tracked,not tracked,right,right,right,right
+motion-24-left-31415,hockey puck,31415,left,right,static,static,static,static,static,right,right,right,right
+motion-24-left-92653,hockey puck,92653,left,right,right,static,static,static,static,not tracked,not tracked,static,static
+motion-24-right-31415,hockey puck,31415,right,left,left,right,right,static,static,right,right,right,right
+motion-24-right-92653,hockey puck,92653,right,not tracked,not tracked,right,right,not tracked,not tracked,right,right,not tracked,not tracked

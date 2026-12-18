@@ -1,0 +1,81 @@
+[2026-12-19 00:48:20,376] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+Generated followup-direct-001 29.369
+Scored followup-direct-001 not tracked not tracked
+Generated followup-direct-004 29.025
+Scored followup-direct-004 static static
+Generated followup-direct-007 28.974
+Scored followup-direct-007 static static
+Generated followup-direct-010 29.027
+Scored followup-direct-010 right right
+Generated followup-direct-013 29.074
+Scored followup-direct-013 right right
+Generated followup-direct-016 29.072
+Scored followup-direct-016 static static
+Generated followup-direct-019 29.047
+Scored followup-direct-019 left left
+Generated followup-direct-022 29.065
+Scored followup-direct-022 right right
+Generated followup-direct-025 29.05
+Scored followup-direct-025 left static
+Generated followup-direct-028 29.028
+Scored followup-direct-028 not tracked not tracked
+Generated followup-direct-031 29.063
+Scored followup-direct-031 left left
+Generated followup-direct-034 29.074
+Scored followup-direct-034 right right
+Generated followup-direct-037 29.065
+Scored followup-direct-037 not tracked not tracked
+Generated followup-direct-040 29.094
+Scored followup-direct-040 right right
+Generated followup-direct-043 29.055
+Scored followup-direct-043 static static
+Generated followup-direct-046 29.115
+Scored followup-direct-046 static static
+Generated followup-direct-049 29.092
+Scored followup-direct-049 left left
+Generated followup-direct-052 29.117
+Scored followup-direct-052 right right
+Generated followup-direct-055 29.122
+Scored followup-direct-055 not tracked not tracked
+Generated followup-direct-058 29.057
+Scored followup-direct-058 right static
+Generated followup-direct-061 29.041
+Scored followup-direct-061 static static
+Generated followup-direct-064 29.095
+Scored followup-direct-064 right right
+Generated followup-direct-067 29.077
+Scored followup-direct-067 not tracked not tracked
+Generated followup-direct-073 29.099
+Scored followup-direct-073 static static
+Generated followup-direct-076 29.06
+Scored followup-direct-076 left left
+Generated followup-direct-082 29.094
+Scored followup-direct-082 right right
+Generated followup-direct-085 29.08
+Scored followup-direct-085 static static
+Generated followup-direct-091 29.094
+Scored followup-direct-091 not tracked not tracked
+Generated followup-direct-094 29.1
+Scored followup-direct-094 not tracked not tracked
+Generated followup-direct-097 29.111
+Scored followup-direct-097 static static

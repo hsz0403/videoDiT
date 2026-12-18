@@ -1,0 +1,41 @@
+[2026-12-19 00:48:21,335] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <system-lib>/libc.so.6: version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+Generated R1-control-001 29.278
+Generated R1-control-003 28.82
+Generated R1-control-005 28.926
+Generated R1-control-007 28.862
+Generated R1-control-009 28.904
+Generated R1-control-011 28.88
+Generated R1-control-013 28.935
+Generated R1-control-015 28.914
+Generated R1-control-017 28.923
+Generated R1-control-019 28.903
+Generated R1-control-021 28.986
+Generated R1-control-023 28.916
+Generated R1-control-025 28.988
+Generated R1-control-027 28.903
+Generated R1-control-029 28.917
+Generated R1-control-031 28.91
+Generated R1-control-033 28.916
+Generated R1-control-035 29.05
+Generated R1-control-037 29.02
+Generated R1-control-039 29.063
