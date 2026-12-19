@@ -1,0 +1,343 @@
+[2026-12-19 13:58:22,004] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified V5/dit17/eval 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f V5/dit17/s1000
+generated motion-00-left-31415 29.114
+scored motion-00-left-31415
+generated motion-00-left-92653 28.485
+scored motion-00-left-92653
+generated motion-00-right-31415 28.542
+scored motion-00-right-31415
+generated motion-00-right-92653 28.533
+scored motion-00-right-92653
+generated motion-01-left-31415 28.473
+scored motion-01-left-31415
+generated motion-01-left-92653 28.44
+scored motion-01-left-92653
+generated motion-01-right-31415 28.507
+scored motion-01-right-31415
+generated motion-01-right-92653 28.538
+scored motion-01-right-92653
+generated motion-02-left-31415 28.527
+scored motion-02-left-31415
+generated motion-02-left-92653 28.53
+scored motion-02-left-92653
+generated motion-02-right-31415 28.463
+scored motion-02-right-31415
+generated motion-02-right-92653 28.442
+scored motion-02-right-92653
+generated motion-03-left-31415 28.404
+scored motion-03-left-31415
+generated motion-03-left-92653 28.458
+scored motion-03-left-92653
+generated motion-03-right-31415 28.536
+scored motion-03-right-31415
+generated motion-03-right-92653 28.506
+scored motion-03-right-92653
+generated motion-04-left-31415 28.509
+scored motion-04-left-31415
+generated motion-04-left-92653 28.504
+scored motion-04-left-92653
+generated motion-04-right-31415 28.483
+scored motion-04-right-31415
+generated motion-04-right-92653 28.607
+scored motion-04-right-92653
+generated motion-05-left-31415 28.569
+scored motion-05-left-31415
+generated motion-05-left-92653 28.456
+scored motion-05-left-92653
+generated motion-05-right-31415 28.456
+scored motion-05-right-31415
+generated motion-05-right-92653 28.448
+scored motion-05-right-92653
+generated motion-06-left-31415 28.526
+scored motion-06-left-31415
+generated motion-06-left-92653 28.502
+scored motion-06-left-92653
+generated motion-06-right-31415 28.518
+scored motion-06-right-31415
+generated motion-06-right-92653 28.529
+scored motion-06-right-92653
+generated motion-07-left-31415 28.542
+scored motion-07-left-31415
+generated motion-07-left-92653 28.542
+scored motion-07-left-92653
+generated motion-07-right-31415 28.525
+scored motion-07-right-31415
+generated motion-07-right-92653 28.475
+scored motion-07-right-92653
+generated motion-08-left-31415 28.598
+scored motion-08-left-31415
+generated motion-08-left-92653 28.515
+scored motion-08-left-92653
+generated motion-08-right-31415 28.563
+scored motion-08-right-31415
+generated motion-08-right-92653 28.578
+scored motion-08-right-92653
+generated motion-09-left-31415 28.581
+scored motion-09-left-31415
+generated motion-09-left-92653 28.558
+scored motion-09-left-92653
+generated motion-09-right-31415 28.448
+scored motion-09-right-31415
+generated motion-09-right-92653 28.634
+scored motion-09-right-92653
+generated motion-10-left-31415 28.498
+scored motion-10-left-31415
+generated motion-10-left-92653 28.466
+scored motion-10-left-92653
+generated motion-10-right-31415 28.441
+scored motion-10-right-31415
+generated motion-10-right-92653 28.48
+scored motion-10-right-92653
+generated motion-11-left-31415 28.542
+scored motion-11-left-31415
+generated motion-11-left-92653 28.588
+scored motion-11-left-92653
+generated motion-11-right-31415 28.523
+scored motion-11-right-31415
+generated motion-11-right-92653 28.482
+scored motion-11-right-92653
+generated motion-12-left-31415 28.476
+scored motion-12-left-31415
+generated motion-12-left-92653 28.454
+scored motion-12-left-92653
+generated motion-12-right-31415 28.466
+scored motion-12-right-31415
+generated motion-12-right-92653 28.448
+scored motion-12-right-92653
+generated motion-13-left-31415 28.429
+scored motion-13-left-31415
+generated motion-13-left-92653 28.542
+scored motion-13-left-92653
+generated motion-13-right-31415 28.51
+scored motion-13-right-31415
+generated motion-13-right-92653 28.499
+scored motion-13-right-92653
+generated motion-14-left-31415 28.427
+scored motion-14-left-31415
+generated motion-14-left-92653 28.506
+scored motion-14-left-92653
+generated motion-14-right-31415 28.53
+scored motion-14-right-31415
+generated motion-14-right-92653 28.543
+scored motion-14-right-92653
+generated motion-15-left-31415 28.527
+scored motion-15-left-31415
+generated motion-15-left-92653 28.49
+scored motion-15-left-92653
+generated motion-15-right-31415 28.431
+scored motion-15-right-31415
+generated motion-15-right-92653 28.449
+scored motion-15-right-92653
+generated motion-16-left-31415 28.557
+scored motion-16-left-31415
+generated motion-16-left-92653 28.458
+scored motion-16-left-92653
+generated motion-16-right-31415 28.471
+scored motion-16-right-31415
+generated motion-16-right-92653 28.485
+scored motion-16-right-92653
+generated motion-17-left-31415 28.492
+scored motion-17-left-31415
+generated motion-17-left-92653 28.427
+scored motion-17-left-92653
+generated motion-17-right-31415 28.55
+scored motion-17-right-31415
+generated motion-17-right-92653 28.543
+scored motion-17-right-92653
+generated motion-18-left-31415 28.445
+scored motion-18-left-31415
+generated motion-18-left-92653 28.446
+scored motion-18-left-92653
+generated motion-18-right-31415 28.527
+scored motion-18-right-31415
+generated motion-18-right-92653 28.536
+scored motion-18-right-92653
+generated motion-19-left-31415 28.443
+scored motion-19-left-31415
+generated motion-19-left-92653 28.476
+scored motion-19-left-92653
+generated motion-19-right-31415 28.482
+scored motion-19-right-31415
+generated motion-19-right-92653 28.454
+scored motion-19-right-92653
+generated motion-20-left-31415 28.491
+scored motion-20-left-31415
+generated motion-20-left-92653 28.562
+scored motion-20-left-92653
+generated motion-20-right-31415 28.561
+scored motion-20-right-31415
+generated motion-20-right-92653 28.587
+scored motion-20-right-92653
+generated motion-21-left-31415 28.579
+scored motion-21-left-31415
+generated motion-21-left-92653 28.567
+scored motion-21-left-92653
+generated motion-21-right-31415 28.614
+scored motion-21-right-31415
+generated motion-21-right-92653 28.54
+scored motion-21-right-92653
+generated motion-22-left-31415 28.584
+scored motion-22-left-31415
+generated motion-22-left-92653 28.595
+scored motion-22-left-92653
+generated motion-22-right-31415 28.592
+scored motion-22-right-31415
+generated motion-22-right-92653 28.559
+scored motion-22-right-92653
+generated motion-23-left-31415 28.547
+scored motion-23-left-31415
+generated motion-23-left-92653 28.59
+scored motion-23-left-92653
+generated motion-23-right-31415 28.56
+scored motion-23-right-31415
+generated motion-23-right-92653 28.562
+scored motion-23-right-92653
+generated motion-24-left-31415 28.541
+scored motion-24-left-31415
+generated motion-24-left-92653 28.584
+scored motion-24-left-92653
+generated motion-24-right-31415 28.587
+scored motion-24-right-31415
+generated motion-24-right-92653 28.543
+scored motion-24-right-92653
+verified V5/dit17/preservation 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f V5/dit17/s1000
+generated R1-control-000__s1729 28.586
+scored R1-control-000__s1729
+generated R1-control-001__s1729 28.611
+scored R1-control-001__s1729
+generated R1-control-002__s1729 28.64
+scored R1-control-002__s1729
+generated R1-control-003__s1729 28.727
+scored R1-control-003__s1729
+generated R1-control-004__s1729 28.705
+scored R1-control-004__s1729
+generated R1-control-005__s1729 28.658
+scored R1-control-005__s1729
+generated R1-control-006__s1729 28.623
+scored R1-control-006__s1729
+generated R1-control-007__s1729 28.65
+scored R1-control-007__s1729
+generated R1-control-008__s1729 28.706
+scored R1-control-008__s1729
+generated R1-control-009__s1729 28.667
+scored R1-control-009__s1729
+generated R1-control-010__s1729 28.634
+scored R1-control-010__s1729
+generated R1-control-011__s1729 28.673
+scored R1-control-011__s1729
+generated R1-control-012__s1729 28.761
+scored R1-control-012__s1729
+generated R1-control-013__s1729 28.698
+scored R1-control-013__s1729
+generated R1-control-014__s1729 28.64
+scored R1-control-014__s1729
+generated R1-control-015__s1729 28.685
+scored R1-control-015__s1729
+generated R1-control-016__s1729 28.697
+scored R1-control-016__s1729
+generated R1-control-017__s1729 28.702
+scored R1-control-017__s1729
+generated R1-control-018__s1729 28.672
+scored R1-control-018__s1729
+generated R1-control-019__s1729 28.645
+scored R1-control-019__s1729
+generated R1-control-020__s1729 28.749
+scored R1-control-020__s1729
+generated R1-control-021__s1729 28.704
+scored R1-control-021__s1729
+generated R1-control-022__s1729 28.626
+scored R1-control-022__s1729
+generated R1-control-023__s1729 28.708
+scored R1-control-023__s1729
+generated R1-control-024__s1729 28.69
+scored R1-control-024__s1729
+generated R1-control-025__s1729 28.699
+scored R1-control-025__s1729
+generated R1-control-026__s1729 28.662
+scored R1-control-026__s1729
+generated R1-control-027__s1729 28.667
+scored R1-control-027__s1729
+generated R1-control-028__s1729 28.657
+scored R1-control-028__s1729
+generated R1-control-029__s1729 28.636
+scored R1-control-029__s1729
+generated R1-control-030__s1729 28.616
+scored R1-control-030__s1729
+generated R1-control-031__s1729 28.685
+scored R1-control-031__s1729
+generated R1-control-032__s1729 28.703
+scored R1-control-032__s1729
+generated R1-control-033__s1729 28.664
+scored R1-control-033__s1729
+generated R1-control-034__s1729 28.655
+scored R1-control-034__s1729
+generated R1-control-035__s1729 28.723
+scored R1-control-035__s1729
+generated R1-control-036__s1729 28.749
+scored R1-control-036__s1729
+generated R1-control-037__s1729 28.761
+scored R1-control-037__s1729
+generated R1-control-038__s1729 28.773
+scored R1-control-038__s1729
+generated R1-control-039__s1729 28.708
+scored R1-control-039__s1729
+generated R1-general-000__s1729 28.765
+scored R1-general-000__s1729
+generated R1-general-001__s1729 28.75
+scored R1-general-001__s1729
+generated R1-general-002__s1729 28.734
+scored R1-general-002__s1729
+generated R1-general-003__s1729 28.746
+scored R1-general-003__s1729
+generated R1-general-004__s1729 28.747
+scored R1-general-004__s1729
+generated R1-general-005__s1729 28.71
+scored R1-general-005__s1729
+generated R1-general-006__s1729 28.712
+scored R1-general-006__s1729
+generated R1-general-007__s1729 28.793
+scored R1-general-007__s1729
+generated R1-general-008__s1729 28.856
+scored R1-general-008__s1729
+generated R1-general-009__s1729 28.71
+scored R1-general-009__s1729
+generated R1-general-010__s1729 28.722
+scored R1-general-010__s1729
+generated R1-general-011__s1729 28.748
+scored R1-general-011__s1729
+generated R1-general-012__s1729 28.687
+scored R1-general-012__s1729
+generated R1-general-013__s1729 28.744
+scored R1-general-013__s1729
+generated R1-general-014__s1729 28.732
+scored R1-general-014__s1729
+generated R1-general-015__s1729 28.802
+scored R1-general-015__s1729
+generated R1-general-016__s1729 28.688
+scored R1-general-016__s1729
+generated R1-general-017__s1729 28.76
+scored R1-general-017__s1729
+generated R1-general-018__s1729 28.743
+scored R1-general-018__s1729
+generated R1-general-019__s1729 28.759
+scored R1-general-019__s1729

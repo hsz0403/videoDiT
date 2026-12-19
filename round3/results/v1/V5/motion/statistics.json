@@ -1,0 +1,429 @@
+{
+  "claims": {
+    "Seed 20261215": {
+      "decision": "supported",
+      "decisions": {
+        "primary": "supported",
+        "secondary": "supported"
+      },
+      "robust": true
+    },
+    "Seed 20261216": {
+      "decision": "supported",
+      "decisions": {
+        "primary": "supported",
+        "secondary": "supported"
+      },
+      "robust": true
+    },
+    "Seed 20261217": {
+      "decision": "supported",
+      "decisions": {
+        "primary": "supported",
+        "secondary": "supported"
+      },
+      "robust": true
+    }
+  },
+  "labels": [
+    "left",
+    "right",
+    "static",
+    "not tracked"
+  ],
+  "paired": {
+    "Seed 20261215": {
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.3323456602232402,
+            0.6034681726723979
+          ],
+          "defined_draws": 10000,
+          "value": 0.46458389442499326
+        },
+        "MR": {
+          "ci95": [
+            0.18999999999999995,
+            0.44999999999999996
+          ],
+          "defined_draws": 10000,
+          "value": 0.32000000000000006
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.28801032586135333,
+            0.5592143664862603
+          ],
+          "defined_draws": 10000,
+          "value": 0.4165165165165165
+        },
+        "MR": {
+          "ci95": [
+            0.16999999999999993,
+            0.41999999999999993
+          ],
+          "defined_draws": 10000,
+          "value": 0.29
+        }
+      }
+    },
+    "Seed 20261216": {
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.32044662415897357,
+            0.625390574169901
+          ],
+          "defined_draws": 10000,
+          "value": 0.4717961405244928
+        },
+        "MR": {
+          "ci95": [
+            0.26,
+            0.52
+          ],
+          "defined_draws": 10000,
+          "value": 0.39
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.2830761494252874,
+            0.5808531746031745
+          ],
+          "defined_draws": 10000,
+          "value": 0.4287581699346405
+        },
+        "MR": {
+          "ci95": [
+            0.26,
+            0.54
+          ],
+          "defined_draws": 10000,
+          "value": 0.39999999999999997
+        }
+      }
+    },
+    "Seed 20261217": {
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.3968949046723953,
+            0.6672234114134319
+          ],
+          "defined_draws": 10000,
+          "value": 0.5307195792493425
+        },
+        "MR": {
+          "ci95": [
+            0.26,
+            0.58
+          ],
+          "defined_draws": 10000,
+          "value": 0.42000000000000004
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.3614009287925697,
+            0.625
+          ],
+          "defined_draws": 10000,
+          "value": 0.4883838383838384
+        },
+        "MR": {
+          "ci95": [
+            0.2799999999999999,
+            0.5800000000000001
+          ],
+          "defined_draws": 10000,
+          "value": 0.43
+        }
+      }
+    }
+  },
+  "panels": {
+    "Baseline": {
+      "clips": 100,
+      "clusters": 25,
+      "disagreements": 4,
+      "high_background": 0,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.30952380952380953,
+            0.5818181818181818
+          ],
+          "defined_draws": 10000,
+          "value": 0.44680851063829785
+        },
+        "MR": {
+          "ci95": [
+            0.34,
+            0.59
+          ],
+          "defined_draws": 10000,
+          "value": 0.47
+        },
+        "both": 2,
+        "counts": {
+          "left": 17,
+          "not tracked": 11,
+          "right": 30,
+          "static": 42
+        },
+        "following": {
+          "left": 8,
+          "right": 13
+        },
+        "hits": 21,
+        "movers": 47
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.35714285714285715,
+            0.6153846153846154
+          ],
+          "defined_draws": 10000,
+          "value": 0.4888888888888889
+        },
+        "MR": {
+          "ci95": [
+            0.32,
+            0.58
+          ],
+          "defined_draws": 10000,
+          "value": 0.45
+        },
+        "both": 2,
+        "counts": {
+          "left": 16,
+          "not tracked": 11,
+          "right": 29,
+          "static": 44
+        },
+        "following": {
+          "left": 8,
+          "right": 14
+        },
+        "hits": 22,
+        "movers": 45
+      },
+      "unknown_background": 0
+    },
+    "Seed 20261215": {
+      "clips": 100,
+      "clusters": 25,
+      "disagreements": 5,
+      "high_background": 0,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.8414634146341463,
+            0.9733421052631578
+          ],
+          "defined_draws": 10000,
+          "value": 0.9113924050632911
+        },
+        "MR": {
+          "ci95": [
+            0.7,
+            0.88
+          ],
+          "defined_draws": 10000,
+          "value": 0.79
+        },
+        "both": 29,
+        "counts": {
+          "left": 30,
+          "not tracked": 5,
+          "right": 49,
+          "static": 16
+        },
+        "following": {
+          "left": 30,
+          "right": 42
+        },
+        "hits": 72,
+        "movers": 79
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.8309859154929577,
+            0.971830985915493
+          ],
+          "defined_draws": 10000,
+          "value": 0.9054054054054054
+        },
+        "MR": {
+          "ci95": [
+            0.64,
+            0.83
+          ],
+          "defined_draws": 10000,
+          "value": 0.74
+        },
+        "both": 25,
+        "counts": {
+          "left": 28,
+          "not tracked": 5,
+          "right": 46,
+          "static": 21
+        },
+        "following": {
+          "left": 28,
+          "right": 39
+        },
+        "hits": 67,
+        "movers": 74
+      },
+      "unknown_background": 0
+    },
+    "Seed 20261216": {
+      "clips": 100,
+      "clusters": 25,
+      "disagreements": 1,
+      "high_background": 0,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.8641835016835017,
+            0.9659090909090909
+          ],
+          "defined_draws": 10000,
+          "value": 0.9186046511627907
+        },
+        "MR": {
+          "ci95": [
+            0.79,
+            0.92
+          ],
+          "defined_draws": 10000,
+          "value": 0.86
+        },
+        "both": 33,
+        "counts": {
+          "left": 35,
+          "not tracked": 5,
+          "right": 51,
+          "static": 9
+        },
+        "following": {
+          "left": 35,
+          "right": 44
+        },
+        "hits": 79,
+        "movers": 86
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.8607594936708861,
+            0.9659090909090909
+          ],
+          "defined_draws": 10000,
+          "value": 0.9176470588235294
+        },
+        "MR": {
+          "ci95": [
+            0.79,
+            0.91
+          ],
+          "defined_draws": 10000,
+          "value": 0.85
+        },
+        "both": 33,
+        "counts": {
+          "left": 35,
+          "not tracked": 5,
+          "right": 50,
+          "static": 10
+        },
+        "following": {
+          "left": 35,
+          "right": 43
+        },
+        "hits": 78,
+        "movers": 85
+      },
+      "unknown_background": 0
+    },
+    "Seed 20261217": {
+      "clips": 100,
+      "clusters": 25,
+      "disagreements": 1,
+      "high_background": 0,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.9444444444444444,
+            1.0
+          ],
+          "defined_draws": 10000,
+          "value": 0.9775280898876404
+        },
+        "MR": {
+          "ci95": [
+            0.8,
+            0.96
+          ],
+          "defined_draws": 10000,
+          "value": 0.89
+        },
+        "both": 40,
+        "counts": {
+          "left": 43,
+          "not tracked": 8,
+          "right": 46,
+          "static": 3
+        },
+        "following": {
+          "left": 42,
+          "right": 45
+        },
+        "hits": 87,
+        "movers": 89
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.9438202247191011,
+            1.0
+          ],
+          "defined_draws": 10000,
+          "value": 0.9772727272727273
+        },
+        "MR": {
+          "ci95": [
+            0.79,
+            0.95
+          ],
+          "defined_draws": 10000,
+          "value": 0.88
+        },
+        "both": 39,
+        "counts": {
+          "left": 43,
+          "not tracked": 8,
+          "right": 45,
+          "static": 4
+        },
+        "following": {
+          "left": 42,
+          "right": 44
+        },
+        "hits": 86,
+        "movers": 88
+      },
+      "unknown_background": 0
+    }
+  },
+  "reference": "Baseline"
+}
