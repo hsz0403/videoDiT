@@ -1,0 +1,23 @@
+{
+  "available": true,
+  "report": [
+    "## Independent official score",
+    "",
+    "The default installation failed. In a dedicated Python 3.12.3 environment the pinned GroundingSAM requirements installed with LMDB pure mode and preinstalled build dependencies. DOT’s own freeze contains local build paths. Both unmodified entry points ran in the benchmark’s shared GroundingSAM environment. The packaged SAM was on the import path. The command uses the parser spelling `--output-path`. [Dependency notes and weight hashes](official/environment.json).",
+    "",
+    "The upstream script samples 16 frames at 8 fps from each of the same 33-frame, 15 fps clips. We retain its default 856 × 480 DOT tracking and adjusted binding score. The score is continuous and includes detection credit. It is a diagnostic and has no claim threshold.",
+    "",
+    "| Panel | Clips | Mean score | Missing |",
+    "|---|---:|---:|---:|",
+    "| [S1/base](official/S1/base/scores.jsonl) | 170 | 0.23543 | 10 |",
+    "| [S1/dit](official/S1/dit/scores.jsonl) | 170 | 0.24813 | 9 |",
+    "| [S2/base](official/S2/base/scores.jsonl) | 160 | 0.25689 | 5 |",
+    "| [S2/dit](official/S2/dit/scores.jsonl) | 160 | 0.27257 | 3 |",
+    "",
+    "S1 M3-dit minus baseline was +0.01270 (paired 95% interval -0.00491 to +0.03026).",
+    "",
+    "S2 M3-dit minus baseline was +0.01567 (paired 95% interval -0.00188 to +0.03478).",
+    "",
+    "[Sanitized dependency excerpts](official/installation/) · [S1 intervals](official/S1/paired.json) · [S2 intervals](official/S2/paired.json)"
+  ]
+}
