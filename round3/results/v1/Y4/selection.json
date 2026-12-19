@@ -1,0 +1,28 @@
+{
+  "adapter_sha256": "6fe4545c2f1b91be7f8c76ccb9dc028c5898eb327cc65b195b8441237215b2b8",
+  "available": true,
+  "checks_sha256": "ca9d0101a800e17526400a922b81f1e9ede02e7ba2ab9e98dafab8a318a0abf7",
+  "encoder_path": "round3/local/weights/Y4/s14000/merged",
+  "encoder_sha256": "c7a1378308f5844ae63436bcfdd81f8ab55c6950da906346a4c927dbc6fa0407",
+  "gate_source": 0.9818678817152977,
+  "holdout_sha256": "ecc4855df22cc091da144bd9ef4522e95b58da245d5256272b08556644aed12b",
+  "keep": 0.9928554745018482,
+  "name": "Y4",
+  "negative": 0.9992467164993286,
+  "peak_mib": 31045.93505859375,
+  "phrases": [
+    "amarelo"
+  ],
+  "preservation_passed": true,
+  "preservation_shortfall": 0,
+  "rank": 64,
+  "registration": "8bc48dca20513b445a75dc9dc2a926904e636a1a",
+  "source": 0.9818678817152977,
+  "source_by_expression": {},
+  "source_gate": false,
+  "source_passed": true,
+  "step": 14000,
+  "teacher_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "text_only": true,
+  "utc": "2026-12-19T03:53:10.254027+00:00"
+}
