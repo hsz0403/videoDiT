@@ -1,0 +1,161 @@
+[2026-12-19 19:01:38,728] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified H1/main/eval bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 H1/main/s1750
+generated R2-explicit-003__s1729 29.408
+scored R2-explicit-003__s1729
+generated R2-explicit-007__s1729 28.509
+scored R2-explicit-007__s1729
+generated R2-explicit-011__s1729 28.543
+scored R2-explicit-011__s1729
+generated R2-explicit-015__s1729 28.525
+scored R2-explicit-015__s1729
+generated R2-explicit-019__s1729 28.586
+scored R2-explicit-019__s1729
+generated R2-explicit-023__s1729 28.581
+scored R2-explicit-023__s1729
+generated R2-explicit-027__s1729 28.519
+scored R2-explicit-027__s1729
+generated R2-explicit-031__s1729 28.666
+scored R2-explicit-031__s1729
+generated R2-explicit-035__s1729 28.658
+scored R2-explicit-035__s1729
+generated R2-explicit-039__s1729 28.592
+scored R2-explicit-039__s1729
+generated R2-synonym-003__s1729 28.64
+scored R2-synonym-003__s1729
+generated R2-synonym-007__s1729 28.572
+scored R2-synonym-007__s1729
+generated R2-synonym-011__s1729 28.612
+scored R2-synonym-011__s1729
+generated R2-compound-000__s1729 28.623
+scored R2-compound-000__s1729
+generated R2-compound-004__s1729 28.65
+scored R2-compound-004__s1729
+generated R2-compound-008__s1729 28.54
+scored R2-compound-008__s1729
+generated R2-implicit-002__s1729 28.583
+scored R2-implicit-002__s1729
+generated R2-implicit-006__s1729 28.561
+scored R2-implicit-006__s1729
+generated R2-implicit-010__s1729 28.569
+scored R2-implicit-010__s1729
+generated R2-implicit-014__s1729 28.657
+scored R2-implicit-014__s1729
+generated R2-implicit-018__s1729 28.659
+scored R2-implicit-018__s1729
+generated R2-implicit-022__s1729 28.656
+scored R2-implicit-022__s1729
+generated R2-implicit-026__s1729 28.621
+scored R2-implicit-026__s1729
+generated R2-control-000__s1729 28.599
+scored R2-control-000__s1729
+generated R2-control-004__s1729 28.599
+scored R2-control-004__s1729
+generated R2-control-008__s1729 28.594
+scored R2-control-008__s1729
+generated R2-control-012__s1729 28.63
+scored R2-control-012__s1729
+generated R2-control-016__s1729 28.646
+scored R2-control-016__s1729
+generated R2-control-020__s1729 28.622
+scored R2-control-020__s1729
+generated R2-control-024__s1729 28.584
+scored R2-control-024__s1729
+generated R2-control-028__s1729 28.623
+scored R2-control-028__s1729
+generated R2-control-032__s1729 28.616
+scored R2-control-032__s1729
+generated R2-control-036__s1729 28.676
+scored R2-control-036__s1729
+generated R2-general-000__s1729 28.685
+scored R2-general-000__s1729
+generated R2-general-004__s1729 28.637
+scored R2-general-004__s1729
+generated R2-general-008__s1729 28.67
+scored R2-general-008__s1729
+generated R2-general-012__s1729 28.592
+scored R2-general-012__s1729
+generated R2-general-016__s1729 28.637
+scored R2-general-016__s1729
+generated R2-confusion-004__s1729 28.587
+scored R2-confusion-004__s1729
+generated R2-confusion-008__s1729 28.665
+scored R2-confusion-008__s1729
+generated R2-confusion-012__s1729 28.623
+scored R2-confusion-012__s1729
+generated R2-confusion-020__s1729 28.62
+scored R2-confusion-020__s1729
+generated R2-confusion-024__s1729 28.612
+scored R2-confusion-024__s1729
+generated R2-confusion-028__s1729 28.542
+scored R2-confusion-028__s1729
+generated R2-confusion-036__s1729 28.609
+scored R2-confusion-036__s1729
+generated R2-confusion-040__s1729 28.594
+scored R2-confusion-040__s1729
+generated R2-confusion-044__s1729 28.567
+scored R2-confusion-044__s1729
+generated R2-confusion-067__s1729 28.641
+scored R2-confusion-067__s1729
+generated R2-confusion-071__s1729 28.548
+scored R2-confusion-071__s1729
+generated R2-confusion-079__s1729 28.588
+scored R2-confusion-079__s1729
+generated R2-confusion-083__s1729 28.693
+scored R2-confusion-083__s1729
+generated R2-confusion-087__s1729 28.531
+scored R2-confusion-087__s1729
+generated R2-confusion-095__s1729 28.58
+scored R2-confusion-095__s1729
+generated R2-confusion-099__s1729 28.617
+scored R2-confusion-099__s1729
+generated R2-confusion-103__s1729 28.551
+scored R2-confusion-103__s1729
+generated R2-confusion-111__s1729 28.616
+scored R2-confusion-111__s1729
+generated R2-confusion-115__s1729 28.622
+scored R2-confusion-115__s1729
+generated R2-confusion-119__s1729 28.579
+scored R2-confusion-119__s1729
+generated R2-confusion-116__s2718 28.606
+scored R2-confusion-116__s2718
+verified H1/ctrl/eval bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 H1/ctrl/s250
+generated R2-explicit-003__s1729 28.504
+scored R2-explicit-003__s1729
+generated R2-explicit-007__s1729 28.553
+scored R2-explicit-007__s1729
+generated R2-explicit-011__s1729 28.539
+scored R2-explicit-011__s1729
+generated R2-explicit-015__s1729 28.567
+scored R2-explicit-015__s1729
+generated R2-explicit-019__s1729 28.551
+scored R2-explicit-019__s1729
+generated R2-explicit-023__s1729 28.57
+scored R2-explicit-023__s1729
+generated R2-explicit-027__s1729 28.547
+scored R2-explicit-027__s1729
+generated R2-explicit-031__s1729 28.636
+scored R2-explicit-031__s1729
+generated R2-explicit-035__s1729 28.605
+scored R2-explicit-035__s1729
+generated R2-explicit-039__s1729 28.6
+scored R2-explicit-039__s1729

@@ -1,0 +1,13 @@
+state,group,scope,judge,metric,draws,hi,hits,lo,n,objects,total,value
+H1/ctrl/eval,explicit,raw,VLM,RR,10000,1.0,77,0.9230769230769231,79,40,80,0.9746835443037974
+H1/ctrl/eval,explicit,raw,VLM,SA,10000,0.0,0,0.0,79,40,80,0.0
+H1/ctrl/eval,explicit,raw,VLM,invisible,10000,0.0375,1,0.0,80,40,80,0.0125
+H1/ctrl/eval,explicit,filtered,VLM,RR,10000,1.0,77,0.9230769230769231,79,40,80,0.9746835443037974
+H1/ctrl/eval,explicit,filtered,VLM,SA,10000,0.0,0,0.0,79,40,80,0.0
+H1/ctrl/eval,explicit,filtered,VLM,invisible,10000,0.0375,1,0.0,80,40,80,0.0125
+H1/ctrl/eval,explicit,raw,hue,RR,10000,1.0,78,0.9615384615384616,79,40,80,0.9873417721518988
+H1/ctrl/eval,explicit,raw,hue,SA,10000,0.0,0,0.0,79,40,80,0.0
+H1/ctrl/eval,explicit,raw,hue,invisible,10000,0.0375,1,0.0,80,40,80,0.0125
+H1/ctrl/eval,explicit,filtered,hue,RR,10000,1.0,78,0.9615384615384616,79,40,80,0.9873417721518988
+H1/ctrl/eval,explicit,filtered,hue,SA,10000,0.0,0,0.0,79,40,80,0.0
+H1/ctrl/eval,explicit,filtered,hue,invisible,10000,0.0375,1,0.0,80,40,80,0.0125

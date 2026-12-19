@@ -1,0 +1,198 @@
+{
+  "H1": {
+    "decision": "falsified",
+    "judges": {
+      "VLM": {
+        "changes": {
+          "CA": {
+            "draws": 10000,
+            "hi": -0.015864621893178166,
+            "left_valid": 78,
+            "lo": -0.08333333333333337,
+            "right_valid": 77,
+            "value": -0.051115551115551106
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": -0.7875000000000001,
+            "left_valid": 80,
+            "lo": -0.95,
+            "right_valid": 80,
+            "value": -0.875
+          },
+          "kept": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 38,
+            "lo": 0.0,
+            "right_valid": 38,
+            "value": 0.0
+          }
+        },
+        "decision": "falsified",
+        "rates": {
+          "CA": {
+            "draws": 10000,
+            "hi": 0.9714285714285714,
+            "hits": 73,
+            "lo": 0.8939393939393939,
+            "n": 78,
+            "objects": 8,
+            "total": 78,
+            "value": 0.9358974358974359
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.9375,
+            "hits": 69,
+            "lo": 0.775,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.8625
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.1875,
+            "hits": 9,
+            "lo": 0.05,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.1125
+          },
+          "invisible": {
+            "draws": 10000,
+            "hi": 0.0,
+            "hits": 0,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.0
+          },
+          "kept": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 38,
+            "lo": 1.0,
+            "n": 38,
+            "objects": 15,
+            "total": 38,
+            "value": 1.0
+          }
+        }
+      },
+      "hue": {
+        "changes": {
+          "CA": {
+            "draws": 10000,
+            "hi": -0.02297297297297307,
+            "left_valid": 40,
+            "lo": -0.17499999999999993,
+            "right_valid": 39,
+            "value": -0.0987179487179487
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": -0.5375000000000001,
+            "left_valid": 80,
+            "lo": -0.75,
+            "right_valid": 78,
+            "value": -0.6435897435897436
+          },
+          "kept": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 38,
+            "lo": -0.1578947368421053,
+            "right_valid": 36,
+            "value": -0.052631578947368474
+          }
+        },
+        "decision": "falsified",
+        "rates": {
+          "CA": {
+            "draws": 10000,
+            "hi": 0.95,
+            "hits": 34,
+            "lo": 0.8,
+            "n": 40,
+            "objects": 4,
+            "total": 40,
+            "value": 0.85
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.9125,
+            "hits": 67,
+            "lo": 0.75,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.8375
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.1625,
+            "hits": 8,
+            "lo": 0.0375,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.1
+          },
+          "invisible": {
+            "draws": 10000,
+            "hi": 0.0,
+            "hits": 0,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.0
+          },
+          "kept": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 36,
+            "lo": 0.8421052631578947,
+            "n": 38,
+            "objects": 15,
+            "total": 38,
+            "value": 0.9473684210526315
+          }
+        }
+      }
+    },
+    "robust": true
+  },
+  "H1-relabel": {
+    "decision": "partially supported",
+    "judges": {
+      "VLM": {
+        "change": {
+          "draws": 10000,
+          "hi": 0.1875,
+          "left_valid": 80,
+          "lo": 0.05,
+          "right_valid": 79,
+          "value": 0.1125
+        },
+        "decision": "partially supported"
+      },
+      "hue": {
+        "change": {
+          "draws": 10000,
+          "hi": 0.1625,
+          "left_valid": 80,
+          "lo": 0.0375,
+          "right_valid": 79,
+          "value": 0.1
+        },
+        "decision": "partially supported"
+      }
+    },
+    "robust": true
+  }
+}
