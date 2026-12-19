@@ -1,0 +1,13 @@
+[2026-12-20 03:15:19,100] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+primary P/ru/B0 1 17668
+primary P/ru/B0 20 17668
+primary P/ru/B0 40 17668
+primary P/ru/B0 60 17668
+primary P/ru/B0 80 17668
+primary P/ru/B0 80 new
+records P/ru/B0 1 17668
+records P/ru/B0 20 17668
+records P/ru/B0 40 17668
+records P/ru/B0 60 17668
+records P/ru/B0 80 17668
+records P/ru/B0 80 new

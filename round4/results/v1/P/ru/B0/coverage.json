@@ -1,0 +1,30 @@
+{
+  "exclusions": [
+    "R1-confusion-082",
+    "R1-confusion-087",
+    "R1-confusion-090",
+    "R1-confusion-091",
+    "R1-control-020",
+    "R1-control-021",
+    "R1-explicit-025",
+    "R1-implicit-014",
+    "R1-implicit-018",
+    "R1-implicit-027",
+    "R1-synonym-005",
+    "R1-synonym-006",
+    "R1-synonym-007",
+    "R1-synonym-008",
+    "R1-synonym-009",
+    "R1-synonym-010"
+  ],
+  "filter_sha256": "e5272911b6bfe0ce247e42a961dc450e90b8e6a71c6030cc8653bdc382c1c0e6",
+  "generation_sha256": "c35f20d0c3a3401b30c4a1807aa19c85030f3e1d493d291a9b672e84291333ce",
+  "ids": 40,
+  "records": 80,
+  "seeds": [
+    1729,
+    2718
+  ],
+  "state": "P/ru/B0",
+  "unique_clips": 80
+}
