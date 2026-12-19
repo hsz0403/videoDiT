@@ -1,0 +1,349 @@
+[2026-12-19 12:25:16,796] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified V5/dit17/s250/dev 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f V5/dit17/s250
+generated dev-0000 29.043
+scored dev-0000
+generated dev-0001 28.449
+scored dev-0001
+generated dev-0002 28.572
+scored dev-0002
+generated dev-0003 28.544
+scored dev-0003
+generated dev-0004 28.59
+scored dev-0004
+generated dev-0005 28.483
+scored dev-0005
+generated dev-0006 28.479
+scored dev-0006
+generated dev-0007 28.439
+scored dev-0007
+generated dev-0008 28.55
+scored dev-0008
+generated dev-0009 28.442
+scored dev-0009
+generated dev-0010 28.567
+scored dev-0010
+generated dev-0011 28.589
+scored dev-0011
+generated dev-0012 28.462
+scored dev-0012
+generated dev-0013 28.496
+scored dev-0013
+generated dev-0014 28.517
+scored dev-0014
+generated dev-0015 28.567
+scored dev-0015
+generated dev-0016 28.48
+scored dev-0016
+generated dev-0017 28.569
+scored dev-0017
+generated dev-0018 28.432
+scored dev-0018
+generated dev-0019 28.465
+scored dev-0019
+verified V5/dit17/s500/dev 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f V5/dit17/s500
+generated dev-0000 28.477
+scored dev-0000
+generated dev-0001 28.537
+scored dev-0001
+generated dev-0002 28.573
+scored dev-0002
+generated dev-0003 28.489
+scored dev-0003
+generated dev-0004 28.545
+scored dev-0004
+generated dev-0005 28.611
+scored dev-0005
+generated dev-0006 28.592
+scored dev-0006
+generated dev-0007 28.581
+scored dev-0007
+generated dev-0008 28.473
+scored dev-0008
+generated dev-0009 28.586
+scored dev-0009
+generated dev-0010 28.594
+scored dev-0010
+generated dev-0011 28.605
+scored dev-0011
+generated dev-0012 28.481
+scored dev-0012
+generated dev-0013 28.591
+scored dev-0013
+generated dev-0014 28.569
+scored dev-0014
+generated dev-0015 28.541
+scored dev-0015
+generated dev-0016 28.52
+scored dev-0016
+generated dev-0017 28.533
+scored dev-0017
+generated dev-0018 28.447
+scored dev-0018
+generated dev-0019 28.537
+scored dev-0019
+verified V5/dit17/s750/dev 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f V5/dit17/s750
+generated dev-0000 28.544
+scored dev-0000
+generated dev-0001 28.527
+scored dev-0001
+generated dev-0002 28.583
+scored dev-0002
+generated dev-0003 28.507
+scored dev-0003
+generated dev-0004 28.517
+scored dev-0004
+generated dev-0005 28.561
+scored dev-0005
+generated dev-0006 28.496
+scored dev-0006
+generated dev-0007 28.596
+scored dev-0007
+generated dev-0008 28.575
+scored dev-0008
+generated dev-0009 28.53
+scored dev-0009
+generated dev-0010 28.5
+scored dev-0010
+generated dev-0011 28.53
+scored dev-0011
+generated dev-0012 28.569
+scored dev-0012
+generated dev-0013 28.571
+scored dev-0013
+generated dev-0014 28.55
+scored dev-0014
+generated dev-0015 28.493
+scored dev-0015
+generated dev-0016 28.55
+scored dev-0016
+generated dev-0017 28.623
+scored dev-0017
+generated dev-0018 28.511
+scored dev-0018
+generated dev-0019 28.494
+scored dev-0019
+verified V5/dit17/s1000/dev 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f V5/dit17/s1000
+generated dev-0000 28.499
+scored dev-0000
+generated dev-0001 28.61
+scored dev-0001
+generated dev-0002 28.494
+scored dev-0002
+generated dev-0003 28.49
+scored dev-0003
+generated dev-0004 28.586
+scored dev-0004
+generated dev-0005 28.615
+scored dev-0005
+generated dev-0006 28.579
+scored dev-0006
+generated dev-0007 28.551
+scored dev-0007
+generated dev-0008 28.468
+scored dev-0008
+generated dev-0009 28.483
+scored dev-0009
+generated dev-0010 28.587
+scored dev-0010
+generated dev-0011 28.495
+scored dev-0011
+generated dev-0012 28.501
+scored dev-0012
+generated dev-0013 28.489
+scored dev-0013
+generated dev-0014 28.561
+scored dev-0014
+generated dev-0015 28.477
+scored dev-0015
+generated dev-0016 28.565
+scored dev-0016
+generated dev-0017 28.594
+scored dev-0017
+generated dev-0018 28.52
+scored dev-0018
+generated dev-0019 28.472
+scored dev-0019
+verified V5/dit17/s1250/dev 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f V5/dit17/s1250
+generated dev-0000 28.579
+scored dev-0000
+generated dev-0001 28.528
+scored dev-0001
+generated dev-0002 28.587
+scored dev-0002
+generated dev-0003 28.653
+scored dev-0003
+generated dev-0004 28.615
+scored dev-0004
+generated dev-0005 28.641
+scored dev-0005
+generated dev-0006 28.589
+scored dev-0006
+generated dev-0007 28.506
+scored dev-0007
+generated dev-0008 28.492
+scored dev-0008
+generated dev-0009 28.56
+scored dev-0009
+generated dev-0010 28.74
+scored dev-0010
+generated dev-0011 28.527
+scored dev-0011
+generated dev-0012 28.582
+scored dev-0012
+generated dev-0013 28.584
+scored dev-0013
+generated dev-0014 28.626
+scored dev-0014
+generated dev-0015 28.574
+scored dev-0015
+generated dev-0016 28.614
+scored dev-0016
+generated dev-0017 28.512
+scored dev-0017
+generated dev-0018 28.521
+scored dev-0018
+generated dev-0019 28.609
+scored dev-0019
+verified V5/dit17/s1500/dev 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f V5/dit17/s1500
+generated dev-0000 28.577
+scored dev-0000
+generated dev-0001 28.574
+scored dev-0001
+generated dev-0002 28.503
+scored dev-0002
+generated dev-0003 28.529
+scored dev-0003
+generated dev-0004 28.524
+scored dev-0004
+generated dev-0005 28.677
+scored dev-0005
+generated dev-0006 28.587
+scored dev-0006
+generated dev-0007 28.489
+scored dev-0007
+generated dev-0008 28.559
+scored dev-0008
+generated dev-0009 28.529
+scored dev-0009
+generated dev-0010 28.568
+scored dev-0010
+generated dev-0011 28.613
+scored dev-0011
+generated dev-0012 28.476
+scored dev-0012
+generated dev-0013 28.581
+scored dev-0013
+generated dev-0014 28.5
+scored dev-0014
+generated dev-0015 28.528
+scored dev-0015
+generated dev-0016 28.609
+scored dev-0016
+generated dev-0017 28.557
+scored dev-0017
+generated dev-0018 28.577
+scored dev-0018
+generated dev-0019 28.633
+scored dev-0019
+verified V5/dit17/s1750/dev 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f V5/dit17/s1750
+generated dev-0000 28.554
+scored dev-0000
+generated dev-0001 28.599
+scored dev-0001
+generated dev-0002 28.502
+scored dev-0002
+generated dev-0003 28.571
+scored dev-0003
+generated dev-0004 28.544
+scored dev-0004
+generated dev-0005 28.626
+scored dev-0005
+generated dev-0006 28.615
+scored dev-0006
+generated dev-0007 28.5
+scored dev-0007
+generated dev-0008 28.596
+scored dev-0008
+generated dev-0009 28.589
+scored dev-0009
+generated dev-0010 28.583
+scored dev-0010
+generated dev-0011 28.52
+scored dev-0011
+generated dev-0012 28.498
+scored dev-0012
+generated dev-0013 28.639
+scored dev-0013
+generated dev-0014 28.574
+scored dev-0014
+generated dev-0015 28.547
+scored dev-0015
+generated dev-0016 28.535
+scored dev-0016
+generated dev-0017 28.642
+scored dev-0017
+generated dev-0018 28.595
+scored dev-0018
+generated dev-0019 28.592
+scored dev-0019
+verified V5/dit17/s2000/dev 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f V5/dit17/s2000
+generated dev-0000 28.757
+scored dev-0000
+generated dev-0001 28.752
+scored dev-0001
+generated dev-0002 28.789
+scored dev-0002
+generated dev-0003 28.634
+scored dev-0003
+generated dev-0004 28.553
+scored dev-0004
+generated dev-0005 28.631
+scored dev-0005
+generated dev-0006 28.646
+scored dev-0006
+generated dev-0007 28.506
+scored dev-0007
+generated dev-0008 28.608
+scored dev-0008
+generated dev-0009 28.537
+scored dev-0009
+generated dev-0010 28.578
+scored dev-0010
+generated dev-0011 28.536
+scored dev-0011
+generated dev-0012 28.547
+scored dev-0012
+generated dev-0013 28.575
+scored dev-0013
+generated dev-0014 28.519
+scored dev-0014
+generated dev-0015 28.623
+scored dev-0015
+generated dev-0016 28.628
+scored dev-0016
+generated dev-0017 28.629
+scored dev-0017
+generated dev-0018 28.524
+scored dev-0018
+generated dev-0019 28.603
+scored dev-0019

@@ -87,7 +87,7 @@ def train(kind, session):
 
     assert file_hash("src/wan_flow.py") == FLOW
     rank, n = map(int, os.environ["SHARD"].split("/"))
-    assert n in (1, 2, 4, 8)
+    assert n in (1, 2, 3, 4, 8)
     torch.set_num_threads(4)
     torch.cuda.set_device(0)
     if n > 1:
@@ -185,6 +185,9 @@ def train(kind, session):
         opt.zero_grad(set_to_none=True)
         t0 = time.monotonic()
         values = torch.zeros(18, device="cuda", dtype=torch.float32)
+        # Eight positions are partitioned by global batch index. For three
+        # workers the allocation is 3 + 3 + 2. Each loss still contributes
+        # exactly 1/8 before the gradient sum, with its own noise seed.
         for k in range(rank, 8, n):
             pos = batch["indices"][k]
             ix = index[pos]

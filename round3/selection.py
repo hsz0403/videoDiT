@@ -12,9 +12,9 @@ def devstage(name, s):
     return f"{name}/s{s}/dev"
 
 
-def prepare(name):
+def prepare(name, steps=STEPS):
     _, color = method(name)
-    for s in STEPS:
+    for s in steps:
         ck = f"{name}/s{s}"
         chk = read(ROOT / ck / "checkpoint.json")
         assert chk["step"] == s and chk["encoder_sha256"] == encoder(color)[1]

@@ -31,7 +31,7 @@ def launch(stage, gpus, module, *args):
     assert len(set(devices)) == len(devices)
     distributed = module == "learn" and args[:1] == ("train",)
     if distributed:
-        assert len(devices) in (1, 2, 4, 8)
+        assert len(devices) in (1, 2, 3, 4, 8)
         if not all(free(d) for d in devices):
             raise SystemExit("Training needs the entire requested rank group to be free")
     processes = []
