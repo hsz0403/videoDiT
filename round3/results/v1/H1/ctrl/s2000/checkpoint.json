@@ -1,0 +1,11 @@
+{
+  "adapter_sha256": "b84756cbdb89e13dd909012228a2af0bb0d09b75dfdc497ac181efb829a76ce3",
+  "base_sha256": "f2deb3be399225ce285d79bb2ceb6892438e2e6f1088b243abaa37ed395c9449",
+  "encoder_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "loss_sha256": "b1404aa56b3ae5814549ccdc0cf1b17b9917c2799f657fb108ab0fce9289a0b7",
+  "model": "H1/ctrl/s2000",
+  "module": "dit",
+  "optimizer_sha256": "0123e624455bd678b294a0c7fba1c9bfec8582c40eb9bdc44dfe6069c498fbfa",
+  "registration": "8bc48dca20513b445a75dc9dc2a926904e636a1a",
+  "step": 2000
+}
