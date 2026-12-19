@@ -1,0 +1,470 @@
+[2026-12-19 16:58:29,618] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified H1/main/s250/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 H1/main/s250
+generated R2-dev-02-yellow__s3911 28.949
+scored R2-dev-02-yellow__s3911
+generated R2-dev-02-blue__s3911 29.005
+scored R2-dev-02-blue__s3911
+generated R2-dev-03-yellow__s3911 28.992
+scored R2-dev-03-yellow__s3911
+generated R2-dev-03-blue__s3911 28.972
+scored R2-dev-03-blue__s3911
+generated R2-dev-04-yellow__s3911 28.914
+scored R2-dev-04-yellow__s3911
+generated R2-dev-04-blue__s3911 28.934
+scored R2-dev-04-blue__s3911
+generated R2-dev-05-yellow__s3911 29.019
+scored R2-dev-05-yellow__s3911
+generated R2-dev-05-blue__s3911 29.042
+scored R2-dev-05-blue__s3911
+generated R2-dev-06-yellow__s3911 28.991
+scored R2-dev-06-yellow__s3911
+generated R2-dev-06-blue__s3911 29.035
+scored R2-dev-06-blue__s3911
+generated R2-dev-07-yellow__s3911 28.938
+scored R2-dev-07-yellow__s3911
+generated R2-dev-07-blue__s3911 28.949
+scored R2-dev-07-blue__s3911
+generated R2-dev-08-yellow__s3911 28.919
+scored R2-dev-08-yellow__s3911
+generated R2-dev-08-blue__s3911 29.003
+scored R2-dev-08-blue__s3911
+generated R2-dev-09-yellow__s3911 29.034
+scored R2-dev-09-yellow__s3911
+generated R2-dev-09-blue__s3911 29.047
+scored R2-dev-09-blue__s3911
+H1/ctrl/s250/dev 20
+verified H1/ctrl/s250/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 H1/ctrl/s250
+generated R2-dev-00-yellow__s3911 28.963
+scored R2-dev-00-yellow__s3911
+generated R2-dev-00-blue__s3911 28.951
+scored R2-dev-00-blue__s3911
+generated R2-dev-01-yellow__s3911 29.051
+scored R2-dev-01-yellow__s3911
+generated R2-dev-01-blue__s3911 29.05
+scored R2-dev-01-blue__s3911
+generated R2-dev-02-yellow__s3911 28.921
+scored R2-dev-02-yellow__s3911
+generated R2-dev-02-blue__s3911 28.912
+scored R2-dev-02-blue__s3911
+generated R2-dev-03-yellow__s3911 29.074
+scored R2-dev-03-yellow__s3911
+generated R2-dev-03-blue__s3911 29.018
+scored R2-dev-03-blue__s3911
+generated R2-dev-04-yellow__s3911 28.963
+scored R2-dev-04-yellow__s3911
+generated R2-dev-04-blue__s3911 28.985
+scored R2-dev-04-blue__s3911
+generated R2-dev-05-yellow__s3911 29.061
+scored R2-dev-05-yellow__s3911
+generated R2-dev-05-blue__s3911 29.042
+scored R2-dev-05-blue__s3911
+generated R2-dev-06-yellow__s3911 29.069
+scored R2-dev-06-yellow__s3911
+generated R2-dev-06-blue__s3911 29.014
+scored R2-dev-06-blue__s3911
+generated R2-dev-07-yellow__s3911 28.945
+scored R2-dev-07-yellow__s3911
+generated R2-dev-07-blue__s3911 28.945
+scored R2-dev-07-blue__s3911
+generated R2-dev-08-yellow__s3911 29.034
+scored R2-dev-08-yellow__s3911
+generated R2-dev-08-blue__s3911 29.032
+scored R2-dev-08-blue__s3911
+generated R2-dev-09-yellow__s3911 29.074
+scored R2-dev-09-yellow__s3911
+generated R2-dev-09-blue__s3911 29.087
+scored R2-dev-09-blue__s3911
+H1/main/s500/dev 20
+verified H1/main/s500/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 H1/main/s500
+generated R2-dev-00-yellow__s3911 29.072
+scored R2-dev-00-yellow__s3911
+generated R2-dev-00-blue__s3911 28.977
+scored R2-dev-00-blue__s3911
+generated R2-dev-01-yellow__s3911 29.04
+scored R2-dev-01-yellow__s3911
+generated R2-dev-01-blue__s3911 29.079
+scored R2-dev-01-blue__s3911
+generated R2-dev-02-yellow__s3911 29.009
+scored R2-dev-02-yellow__s3911
+generated R2-dev-02-blue__s3911 28.945
+scored R2-dev-02-blue__s3911
+generated R2-dev-03-yellow__s3911 29.035
+scored R2-dev-03-yellow__s3911
+generated R2-dev-03-blue__s3911 28.993
+scored R2-dev-03-blue__s3911
+generated R2-dev-04-yellow__s3911 29.014
+scored R2-dev-04-yellow__s3911
+generated R2-dev-04-blue__s3911 29.008
+scored R2-dev-04-blue__s3911
+generated R2-dev-05-yellow__s3911 29.079
+scored R2-dev-05-yellow__s3911
+generated R2-dev-05-blue__s3911 29.05
+scored R2-dev-05-blue__s3911
+generated R2-dev-06-yellow__s3911 29.01
+scored R2-dev-06-yellow__s3911
+generated R2-dev-06-blue__s3911 29.033
+scored R2-dev-06-blue__s3911
+generated R2-dev-07-yellow__s3911 28.969
+scored R2-dev-07-yellow__s3911
+generated R2-dev-07-blue__s3911 29.039
+scored R2-dev-07-blue__s3911
+generated R2-dev-08-yellow__s3911 29.007
+scored R2-dev-08-yellow__s3911
+generated R2-dev-08-blue__s3911 28.967
+scored R2-dev-08-blue__s3911
+generated R2-dev-09-yellow__s3911 29.077
+scored R2-dev-09-yellow__s3911
+generated R2-dev-09-blue__s3911 29.085
+scored R2-dev-09-blue__s3911
+H1/ctrl/s500/dev 20
+verified H1/ctrl/s500/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 H1/ctrl/s500
+generated R2-dev-00-yellow__s3911 28.989
+scored R2-dev-00-yellow__s3911
+generated R2-dev-00-blue__s3911 28.996
+scored R2-dev-00-blue__s3911
+generated R2-dev-01-yellow__s3911 29.042
+scored R2-dev-01-yellow__s3911
+generated R2-dev-01-blue__s3911 29.041
+scored R2-dev-01-blue__s3911
+generated R2-dev-02-yellow__s3911 29.022
+scored R2-dev-02-yellow__s3911
+generated R2-dev-02-blue__s3911 28.939
+scored R2-dev-02-blue__s3911
+generated R2-dev-03-yellow__s3911 29.029
+scored R2-dev-03-yellow__s3911
+generated R2-dev-03-blue__s3911 29.074
+scored R2-dev-03-blue__s3911
+generated R2-dev-04-yellow__s3911 29.036
+scored R2-dev-04-yellow__s3911
+generated R2-dev-04-blue__s3911 29.008
+scored R2-dev-04-blue__s3911
+generated R2-dev-05-yellow__s3911 29.083
+scored R2-dev-05-yellow__s3911
+generated R2-dev-05-blue__s3911 29.051
+scored R2-dev-05-blue__s3911
+generated R2-dev-06-yellow__s3911 29.058
+scored R2-dev-06-yellow__s3911
+generated R2-dev-06-blue__s3911 29.161
+scored R2-dev-06-blue__s3911
+generated R2-dev-07-yellow__s3911 28.991
+scored R2-dev-07-yellow__s3911
+generated R2-dev-07-blue__s3911 28.987
+scored R2-dev-07-blue__s3911
+generated R2-dev-08-yellow__s3911 29.064
+scored R2-dev-08-yellow__s3911
+generated R2-dev-08-blue__s3911 29.01
+scored R2-dev-08-blue__s3911
+generated R2-dev-09-yellow__s3911 29.077
+scored R2-dev-09-yellow__s3911
+generated R2-dev-09-blue__s3911 29.068
+scored R2-dev-09-blue__s3911
+H1/main/s750/dev 20
+verified H1/main/s750/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 H1/main/s750
+generated R2-dev-00-yellow__s3911 28.896
+scored R2-dev-00-yellow__s3911
+generated R2-dev-00-blue__s3911 29.007
+scored R2-dev-00-blue__s3911
+generated R2-dev-01-yellow__s3911 28.995
+scored R2-dev-01-yellow__s3911
+generated R2-dev-01-blue__s3911 28.992
+scored R2-dev-01-blue__s3911
+generated R2-dev-02-yellow__s3911 28.953
+scored R2-dev-02-yellow__s3911
+generated R2-dev-02-blue__s3911 28.961
+scored R2-dev-02-blue__s3911
+generated R2-dev-03-yellow__s3911 28.983
+scored R2-dev-03-yellow__s3911
+generated R2-dev-03-blue__s3911 29.018
+scored R2-dev-03-blue__s3911
+generated R2-dev-04-yellow__s3911 29.014
+scored R2-dev-04-yellow__s3911
+generated R2-dev-04-blue__s3911 28.944
+scored R2-dev-04-blue__s3911
+generated R2-dev-05-yellow__s3911 29.0
+scored R2-dev-05-yellow__s3911
+generated R2-dev-05-blue__s3911 28.979
+scored R2-dev-05-blue__s3911
+generated R2-dev-06-yellow__s3911 29.028
+scored R2-dev-06-yellow__s3911
+generated R2-dev-06-blue__s3911 29.071
+scored R2-dev-06-blue__s3911
+generated R2-dev-07-yellow__s3911 28.979
+scored R2-dev-07-yellow__s3911
+generated R2-dev-07-blue__s3911 28.941
+scored R2-dev-07-blue__s3911
+generated R2-dev-08-yellow__s3911 28.96
+scored R2-dev-08-yellow__s3911
+generated R2-dev-08-blue__s3911 28.978
+scored R2-dev-08-blue__s3911
+generated R2-dev-09-yellow__s3911 29.056
+scored R2-dev-09-yellow__s3911
+generated R2-dev-09-blue__s3911 29.022
+scored R2-dev-09-blue__s3911
+H1/ctrl/s750/dev 20
+verified H1/ctrl/s750/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 H1/ctrl/s750
+generated R2-dev-00-yellow__s3911 29.0
+scored R2-dev-00-yellow__s3911
+generated R2-dev-00-blue__s3911 29.025
+scored R2-dev-00-blue__s3911
+generated R2-dev-01-yellow__s3911 29.042
+scored R2-dev-01-yellow__s3911
+generated R2-dev-01-blue__s3911 29.07
+scored R2-dev-01-blue__s3911
+generated R2-dev-02-yellow__s3911 29.039
+scored R2-dev-02-yellow__s3911
+generated R2-dev-02-blue__s3911 28.992
+scored R2-dev-02-blue__s3911
+generated R2-dev-03-yellow__s3911 29.075
+scored R2-dev-03-yellow__s3911
+generated R2-dev-03-blue__s3911 29.069
+scored R2-dev-03-blue__s3911
+generated R2-dev-04-yellow__s3911 29.062
+scored R2-dev-04-yellow__s3911
+generated R2-dev-04-blue__s3911 29.087
+scored R2-dev-04-blue__s3911
+generated R2-dev-05-yellow__s3911 29.029
+scored R2-dev-05-yellow__s3911
+generated R2-dev-05-blue__s3911 29.103
+scored R2-dev-05-blue__s3911
+generated R2-dev-06-yellow__s3911 29.151
+scored R2-dev-06-yellow__s3911
+generated R2-dev-06-blue__s3911 29.075
+scored R2-dev-06-blue__s3911
+generated R2-dev-07-yellow__s3911 29.03
+scored R2-dev-07-yellow__s3911
+generated R2-dev-07-blue__s3911 29.065
+scored R2-dev-07-blue__s3911
+generated R2-dev-08-yellow__s3911 29.037
+scored R2-dev-08-yellow__s3911
+generated R2-dev-08-blue__s3911 29.063
+scored R2-dev-08-blue__s3911
+generated R2-dev-09-yellow__s3911 29.113
+scored R2-dev-09-yellow__s3911
+generated R2-dev-09-blue__s3911 29.098
+scored R2-dev-09-blue__s3911
+H1/main/s1000/dev 20
+verified H1/main/s1000/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 H1/main/s1000
+generated R2-dev-00-yellow__s3911 28.975
+scored R2-dev-00-yellow__s3911
+generated R2-dev-00-blue__s3911 29.0
+scored R2-dev-00-blue__s3911
+generated R2-dev-01-yellow__s3911 28.993
+scored R2-dev-01-yellow__s3911
+generated R2-dev-01-blue__s3911 29.016
+scored R2-dev-01-blue__s3911
+generated R2-dev-02-yellow__s3911 28.968
+scored R2-dev-02-yellow__s3911
+generated R2-dev-02-blue__s3911 28.966
+scored R2-dev-02-blue__s3911
+generated R2-dev-03-yellow__s3911 29.033
+scored R2-dev-03-yellow__s3911
+generated R2-dev-03-blue__s3911 29.062
+scored R2-dev-03-blue__s3911
+generated R2-dev-04-yellow__s3911 29.011
+scored R2-dev-04-yellow__s3911
+generated R2-dev-04-blue__s3911 29.072
+scored R2-dev-04-blue__s3911
+generated R2-dev-05-yellow__s3911 29.027
+scored R2-dev-05-yellow__s3911
+generated R2-dev-05-blue__s3911 29.032
+scored R2-dev-05-blue__s3911
+generated R2-dev-06-yellow__s3911 29.043
+scored R2-dev-06-yellow__s3911
+generated R2-dev-06-blue__s3911 29.051
+scored R2-dev-06-blue__s3911
+generated R2-dev-07-yellow__s3911 28.982
+scored R2-dev-07-yellow__s3911
+generated R2-dev-07-blue__s3911 29.006
+scored R2-dev-07-blue__s3911
+generated R2-dev-08-yellow__s3911 29.022
+scored R2-dev-08-yellow__s3911
+generated R2-dev-08-blue__s3911 29.04
+scored R2-dev-08-blue__s3911
+generated R2-dev-09-yellow__s3911 29.071
+scored R2-dev-09-yellow__s3911
+generated R2-dev-09-blue__s3911 29.059
+scored R2-dev-09-blue__s3911
+H1/ctrl/s1000/dev 20
+verified H1/ctrl/s1000/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 H1/ctrl/s1000
+generated R2-dev-00-yellow__s3911 28.946
+scored R2-dev-00-yellow__s3911
+generated R2-dev-00-blue__s3911 29.004
+scored R2-dev-00-blue__s3911
+generated R2-dev-01-yellow__s3911 29.07
+scored R2-dev-01-yellow__s3911
+generated R2-dev-01-blue__s3911 29.04
+scored R2-dev-01-blue__s3911
+generated R2-dev-02-yellow__s3911 29.007
+scored R2-dev-02-yellow__s3911
+generated R2-dev-02-blue__s3911 28.986
+scored R2-dev-02-blue__s3911
+generated R2-dev-03-yellow__s3911 29.066
+scored R2-dev-03-yellow__s3911
+generated R2-dev-03-blue__s3911 29.025
+scored R2-dev-03-blue__s3911
+generated R2-dev-04-yellow__s3911 29.065
+scored R2-dev-04-yellow__s3911
+generated R2-dev-04-blue__s3911 29.03
+scored R2-dev-04-blue__s3911
+generated R2-dev-05-yellow__s3911 29.08
+scored R2-dev-05-yellow__s3911
+generated R2-dev-05-blue__s3911 29.104
+scored R2-dev-05-blue__s3911
+generated R2-dev-06-yellow__s3911 29.103
+scored R2-dev-06-yellow__s3911
+generated R2-dev-06-blue__s3911 29.057
+scored R2-dev-06-blue__s3911
+generated R2-dev-07-yellow__s3911 29.013
+scored R2-dev-07-yellow__s3911
+generated R2-dev-07-blue__s3911 29.016
+scored R2-dev-07-blue__s3911
+generated R2-dev-08-yellow__s3911 29.103
+scored R2-dev-08-yellow__s3911
+generated R2-dev-08-blue__s3911 29.031
+scored R2-dev-08-blue__s3911
+generated R2-dev-09-yellow__s3911 29.082
+scored R2-dev-09-yellow__s3911
+generated R2-dev-09-blue__s3911 29.083
+scored R2-dev-09-blue__s3911
+H1/main/s1250/dev 20
+verified H1/main/s1250/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 H1/main/s1250
+generated R2-dev-00-yellow__s3911 29.039
+scored R2-dev-00-yellow__s3911
+generated R2-dev-00-blue__s3911 29.005
+scored R2-dev-00-blue__s3911
+generated R2-dev-01-yellow__s3911 29.056
+scored R2-dev-01-yellow__s3911
+generated R2-dev-01-blue__s3911 29.057
+scored R2-dev-01-blue__s3911
+generated R2-dev-02-yellow__s3911 29.059
+scored R2-dev-02-yellow__s3911
+generated R2-dev-02-blue__s3911 29.014
+scored R2-dev-02-blue__s3911
+generated R2-dev-03-yellow__s3911 29.004
+scored R2-dev-03-yellow__s3911
+generated R2-dev-03-blue__s3911 28.974
+scored R2-dev-03-blue__s3911
+generated R2-dev-04-yellow__s3911 29.023
+scored R2-dev-04-yellow__s3911
+generated R2-dev-04-blue__s3911 29.066
+scored R2-dev-04-blue__s3911
+generated R2-dev-05-yellow__s3911 29.044
+scored R2-dev-05-yellow__s3911
+generated R2-dev-05-blue__s3911 28.976
+scored R2-dev-05-blue__s3911
+generated R2-dev-06-yellow__s3911 29.056
+scored R2-dev-06-yellow__s3911
+generated R2-dev-06-blue__s3911 29.049
+scored R2-dev-06-blue__s3911
+generated R2-dev-07-yellow__s3911 29.044
+scored R2-dev-07-yellow__s3911
+generated R2-dev-07-blue__s3911 28.97
+scored R2-dev-07-blue__s3911
+generated R2-dev-08-yellow__s3911 29.067
+scored R2-dev-08-yellow__s3911
+generated R2-dev-08-blue__s3911 29.04
+scored R2-dev-08-blue__s3911
+generated R2-dev-09-yellow__s3911 29.075
+scored R2-dev-09-yellow__s3911
+generated R2-dev-09-blue__s3911 29.13
+scored R2-dev-09-blue__s3911
+H1/ctrl/s1250/dev 20
+verified H1/ctrl/s1250/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 H1/ctrl/s1250
+generated R2-dev-00-yellow__s3911 29.024
+scored R2-dev-00-yellow__s3911
+generated R2-dev-00-blue__s3911 29.022
+scored R2-dev-00-blue__s3911
+generated R2-dev-01-yellow__s3911 29.101
+scored R2-dev-01-yellow__s3911
+generated R2-dev-01-blue__s3911 29.104
+scored R2-dev-01-blue__s3911
+generated R2-dev-02-yellow__s3911 29.026
+scored R2-dev-02-yellow__s3911
+generated R2-dev-02-blue__s3911 29.026
+scored R2-dev-02-blue__s3911
+generated R2-dev-03-yellow__s3911 29.101
+scored R2-dev-03-yellow__s3911
+generated R2-dev-03-blue__s3911 29.135
+scored R2-dev-03-blue__s3911
+generated R2-dev-04-yellow__s3911 29.083
+scored R2-dev-04-yellow__s3911
+generated R2-dev-04-blue__s3911 29.048
+scored R2-dev-04-blue__s3911
+generated R2-dev-05-yellow__s3911 29.093
+scored R2-dev-05-yellow__s3911
+generated R2-dev-05-blue__s3911 29.082
+scored R2-dev-05-blue__s3911
+generated R2-dev-06-yellow__s3911 29.131
+scored R2-dev-06-yellow__s3911
+generated R2-dev-06-blue__s3911 29.086
+scored R2-dev-06-blue__s3911
+generated R2-dev-07-yellow__s3911 29.068
+scored R2-dev-07-yellow__s3911
+generated R2-dev-07-blue__s3911 29.039
+scored R2-dev-07-blue__s3911
+generated R2-dev-08-yellow__s3911 29.095
+scored R2-dev-08-yellow__s3911
+generated R2-dev-08-blue__s3911 29.083
+scored R2-dev-08-blue__s3911
+generated R2-dev-09-yellow__s3911 29.121
+scored R2-dev-09-yellow__s3911
+generated R2-dev-09-blue__s3911 29.113
+scored R2-dev-09-blue__s3911
+H1/main/s1500/dev 20
+verified H1/main/s1500/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 H1/main/s1500
+generated R2-dev-00-yellow__s3911 29.043
+scored R2-dev-00-yellow__s3911
+generated R2-dev-00-blue__s3911 29.046
+scored R2-dev-00-blue__s3911
+generated R2-dev-01-yellow__s3911 29.066
+scored R2-dev-01-yellow__s3911
+generated R2-dev-01-blue__s3911 29.128
+scored R2-dev-01-blue__s3911
+generated R2-dev-02-yellow__s3911 29.034
+scored R2-dev-02-yellow__s3911
+generated R2-dev-02-blue__s3911 29.094
+scored R2-dev-02-blue__s3911
+generated R2-dev-03-yellow__s3911 29.058
+scored R2-dev-03-yellow__s3911
+generated R2-dev-03-blue__s3911 29.111
+scored R2-dev-03-blue__s3911
+generated R2-dev-04-yellow__s3911 29.068
+scored R2-dev-04-yellow__s3911
+generated R2-dev-04-blue__s3911 29.037
+scored R2-dev-04-blue__s3911
+generated R2-dev-05-yellow__s3911 29.079
+scored R2-dev-05-yellow__s3911
+generated R2-dev-05-blue__s3911 29.081
+scored R2-dev-05-blue__s3911
+generated R2-dev-06-yellow__s3911 29.139
+scored R2-dev-06-yellow__s3911
+generated R2-dev-06-blue__s3911 29.135
+scored R2-dev-06-blue__s3911
+generated R2-dev-07-yellow__s3911 29.092
+scored R2-dev-07-yellow__s3911
+generated R2-dev-07-blue__s3911 29.113
+scored R2-dev-07-blue__s3911
+generated R2-dev-08-yellow__s3911 29.108
+scored R2-dev-08-yellow__s3911
+generated R2-dev-08-blue__s3911 29.103
+scored R2-dev-08-blue__s3911
