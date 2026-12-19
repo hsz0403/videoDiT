@@ -1,0 +1,60 @@
+[2026-12-20 03:02:32,279] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+P/zh/row text targets ready torch.Size([2000, 21]) torch.Size([200, 512])
+P/zh/row {'step': 1, 'mse': 0.0021276790648698807, 'gradient': 3.080076567130163e-05} 14382
+P/zh/row {'step': 100, 'mse': 0.0022200364619493484, 'gradient': 2.713722460612189e-05} 14382
+P/zh/row {'step': 200, 'mse': 0.0021159187890589237, 'gradient': 3.065562850679271e-05} 14382
+P/zh/row {'step': 300, 'mse': 0.002096983604133129, 'gradient': 5.1356881158426404e-05} 14382
+P/zh/row {'step': 400, 'mse': 0.001835211063735187, 'gradient': 1.9752234948100522e-05} 14382
+P/zh/row {'step': 500, 'mse': 0.002001857617869973, 'gradient': 2.0127030438743532e-05} 14382
+P/zh/row {'step': 500, 'source': 0.8039053943753243, 'row_file_sha256': 'b243d494d9c4b9f472ef90f77376ba86aadbaa4b8cd76e1cb42764f8076842fe', 'holdout_sha256': '969b4094c7ad8017c9fb851a4c675e029e5e3a7f7b88c84fcc5a2155b0d02837'}
+P/zh/row {'step': 600, 'mse': 0.0019147087587043643, 'gradient': 1.9174787666997872e-05} 14406
+P/zh/row {'step': 700, 'mse': 0.0017646397463977337, 'gradient': 1.9469096514512785e-05} 14406
+P/zh/row {'step': 800, 'mse': 0.0018363926792517304, 'gradient': 3.920617382391356e-05} 14406
+P/zh/row {'step': 900, 'mse': 0.0018871990032494068, 'gradient': 2.768685226328671e-05} 14406
+P/zh/row {'step': 1000, 'mse': 0.0016564945690333843, 'gradient': 1.494485968578374e-05} 14406
+P/zh/row {'step': 1000, 'source': 0.8183308392763138, 'row_file_sha256': 'e4a83e6d0bf09d16e2acf0a174401a5ece849cd235db4918a68fc694dd954e6a', 'holdout_sha256': 'dd736fa0f6c190675885cd7128cc269c23ffa7c6c6f698026aae65dbeb35187b'}
+P/zh/row {'step': 1100, 'mse': 0.0016118735074996948, 'gradient': 1.4192829439707566e-05} 14406
+P/zh/row {'step': 1200, 'mse': 0.0015958715230226517, 'gradient': 3.233473762520589e-05} 14406
+P/zh/row {'step': 1300, 'mse': 0.0018061385490000248, 'gradient': 1.4372658370120917e-05} 14406
+P/zh/row {'step': 1400, 'mse': 0.001588044804520905, 'gradient': 2.7841730116051622e-05} 14406
+P/zh/row {'step': 1500, 'mse': 0.0017089517787098885, 'gradient': 1.1718815585481934e-05} 14406
+P/zh/row {'step': 1500, 'source': 0.8281545859575271, 'row_file_sha256': 'abe447b981d63939b5320437d14192460b18f26ac701fef6e6c9b561d9621a79', 'holdout_sha256': '53c8542642b0c92fc83ea3975cab2a44a994ad459a24c2a8d8b137635a358301'}
+P/zh/row {'step': 1600, 'mse': 0.0015323652187362313, 'gradient': 3.314683272037655e-05} 14406
+P/zh/row {'step': 1700, 'mse': 0.0015391547931358218, 'gradient': 1.3773045793641359e-05} 14406
+P/zh/row {'step': 1800, 'mse': 0.0016852125991135836, 'gradient': 1.4291575098468456e-05} 14406
+P/zh/row {'step': 1900, 'mse': 0.0014124424196779728, 'gradient': 1.4830027794232592e-05} 14406
+P/zh/row {'step': 2000, 'mse': 0.001402815105393529, 'gradient': 1.3168977602617815e-05} 14406
+P/zh/row {'step': 2000, 'source': 0.8347786018252372, 'row_file_sha256': '298ac7bf45aa1446bfba1f4dd1123238509340b523c9263f02fc8227fd017a63', 'holdout_sha256': 'ed8ef8e2cd6c0daaab1b6726b5357d811576556222b64e51345907408bdddfc6'}
+P/zh/row {'step': 2100, 'mse': 0.0014808685518801212, 'gradient': 1.1909180102520622e-05} 14406
+P/zh/row {'step': 2200, 'mse': 0.0014563868753612041, 'gradient': 8.96304027264705e-06} 14406
+P/zh/row {'step': 2300, 'mse': 0.0016445789951831102, 'gradient': 2.2239011741476133e-05} 14406
+P/zh/row {'step': 2400, 'mse': 0.0015378528041765094, 'gradient': 1.116421481128782e-05} 14406
+P/zh/row {'step': 2500, 'mse': 0.001499673118814826, 'gradient': 1.584599340276327e-05} 14406
+P/zh/row {'step': 2500, 'source': 0.8402953818440437, 'row_file_sha256': '3726d220e8381f3094635661d86b863cfdd516773b6e6315b692db0ee8390e02', 'holdout_sha256': '944a7f35a1bf42362dff2deced827756b80abaf6b777edcc89ace0d28e9903b4'}
+P/zh/row {'step': 2600, 'mse': 0.0014518825337290764, 'gradient': 1.0815952919074334e-05} 14406
+P/zh/row {'step': 2700, 'mse': 0.0014982579741626978, 'gradient': 2.0403764210641384e-05} 14406
+P/zh/row {'step': 2800, 'mse': 0.0014757247408851981, 'gradient': 1.2489208529586904e-05} 14406
+P/zh/row {'step': 2900, 'mse': 0.0013431449187919497, 'gradient': 7.440541139658308e-06} 14406
+P/zh/row {'step': 3000, 'mse': 0.0013805809430778027, 'gradient': 8.979075573734008e-06} 14406
+P/zh/row {'step': 3000, 'source': 0.8453044968843461, 'row_file_sha256': 'caf5d0958cb28ae345bd67c2443165a32b3483ba27ac302ea07e980a165a5580', 'holdout_sha256': '21cb05bd10b0668ea427ee884c733c23b125210aac348cf554ec603a3b439f2d'}
+P/zh/row selected {'step': 3000, 'source': 0.8453044968843461, 'row_file_sha256': 'caf5d0958cb28ae345bd67c2443165a32b3483ba27ac302ea07e980a165a5580', 'holdout_sha256': '21cb05bd10b0668ea427ee884c733c23b125210aac348cf554ec603a3b439f2d'} identical 212
