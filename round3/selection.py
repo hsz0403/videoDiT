@@ -40,9 +40,24 @@ def prepare(name, steps=STEPS):
                         expected_clean=k,
                         group="dev",
                     )
+                    q.update(contains_source_token=(k == color))
+                    if "color" in q:
+                        q["color"] = k
                     rows.append(job(q, 3911))
         assert len(rows) == 20
-        config(devstage(name, s), color, "motion" if color == "wan" else "color", rows, ck)
+        stage = devstage(name, s)
+        if color != "wan":
+            from .dev_tokens import audit, normalized
+
+            study = name.split("/")[0]
+            if not (ROOT / study / "dev_tokens.jsonl").exists():
+                audit(study, color)
+            if (ROOT / stage / "config.json").exists():
+                cfg, old = get(stage)
+                assert cfg["adapter"] == ck and cfg["mode"] == "color" and cfg["encoder"] == color
+                assert rows == [dict(r, prompt=normalized(r["prompt"], stage)) for r in old]
+                continue
+        config(stage, color, "motion" if color == "wan" else "color", rows, ck)
 
 
 def choose(scores, color):

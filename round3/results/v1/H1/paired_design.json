@@ -1,0 +1,19 @@
+{
+  "accumulation": [
+    3,
+    3,
+    2
+  ],
+  "batch": 8,
+  "caption_changes": 558,
+  "entries": 1674,
+  "initial_timestep_digest": "aa0ffc9d8cc56dee287a3fad3e63345900b3ae933a4aba0e405f474d673a1994",
+  "loss_weight_per_video": 0.125,
+  "plan_sha256": "dac85fa99da693fb752b3fbb104e7128cda010e9e86ed61133cabff05f0c2742",
+  "ranks": 3,
+  "teacher_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "training_seed": 20261215,
+  "training_steps": 2000,
+  "unique_clips": 1568,
+  "verified_steps": 250
+}

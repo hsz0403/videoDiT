@@ -1,0 +1,11 @@
+{
+  "adapter_sha256": "2633e04ef203880b8e2c8d142e3fb1ca7d9a3ad6dbd6ade987fb2b07f35b9345",
+  "base_sha256": "f2deb3be399225ce285d79bb2ceb6892438e2e6f1088b243abaa37ed395c9449",
+  "encoder_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "loss_sha256": "90589f29ae061f51f6cee54fccf5aaf0ecb141260dd6bb1c50cf827de5759377",
+  "model": "H1/main/s250",
+  "module": "dit",
+  "optimizer_sha256": "fdc6511d4f5d922ae33e98f5309c43ee9eb5820c8d6853ea87dcda1303081a82",
+  "registration": "8bc48dca20513b445a75dc9dc2a926904e636a1a",
+  "step": 250
+}

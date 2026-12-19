@@ -2,6 +2,7 @@
 
 import sys
 from .core import *
+from .dev_tokens import normalized
 
 
 def complete(stage):
@@ -62,6 +63,7 @@ def collect(stage):
         group = [g["prompt"], *job0.get("aliases", [])]
         for p in group:
             assert p["text"] == g["prompt"]["text"] and p["object"] == g["prompt"]["object"]
+            p = normalized(p, stage)
             props = dict(prompt=p, id=p["id"], state=stage, video=g["video"])
             gens.append(dict({k: v for k, v in g.items() if k != "job"}, **props))
             if c["mode"] == "color":
