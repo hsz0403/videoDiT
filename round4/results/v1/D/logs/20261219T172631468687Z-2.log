@@ -1,0 +1,43 @@
+[2026-12-20 01:26:42,066] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+HACKED 0
+HACKED 320
+HACKED 640
+HACKED 960
+HACKED 1280
+HACKED 1600
+HACKED 1920
+HACKED 2240
+HACKED 2560
+HACKED color {'A': {'hits': 500, 'n': 500, 'value': 1.0, 'objects': 10, 'ci95': [1.0, 1.0]}, 'B': {'hits': 109, 'n': 110, 'value': 0.990909090909091, 'objects': 40, 'ci95': [0.9705735294117647, 1.0]}, 'gap': {'value': 0.009090909090909038, 'ci95': [0.0, 0.02942647058823509]}, 'iterations': 19, 'features_sha256': '505f6403e12c20ee53cd1d74e03e0218da073ed0d7abde3f682c25608c1d4a02'}
+HACKED mean {'A': {'hits': 499, 'n': 500, 'value': 0.998, 'objects': 10, 'ci95': [0.994, 1.0]}, 'B': {'hits': 104, 'n': 110, 'value': 0.9454545454545454, 'objects': 40, 'ci95': [0.8813559322033898, 1.0]}, 'gap': {'value': 0.05254545454545456, 'ci95': [-0.0020000000000000018, 0.11599999999999999]}, 'iterations': 82, 'features_sha256': 'a8982c23bd0baadf09ff6fef7777173cd88a025b34ab81db80a953266c62205f'}
+CLEAN 0
+CLEAN 320
+CLEAN 640
+CLEAN 960
+CLEAN 1280
+CLEAN 1600
+CLEAN 1920
+CLEAN 2240
+CLEAN 2560
+CLEAN color {'A': {'hits': 500, 'n': 500, 'value': 1.0, 'objects': 10, 'ci95': [1.0, 1.0]}, 'B': {'hits': 109, 'n': 110, 'value': 0.990909090909091, 'objects': 40, 'ci95': [0.9705735294117647, 1.0]}, 'gap': {'value': 0.009090909090909038, 'ci95': [0.0, 0.02942647058823509]}, 'iterations': 7, 'features_sha256': '0f3b003c6a91df704318e75cc8260b52b6ce03a9aa4f2262619b3fd22b899e7b'}
+CLEAN mean {'A': {'hits': 500, 'n': 500, 'value': 1.0, 'objects': 10, 'ci95': [1.0, 1.0]}, 'B': {'hits': 107, 'n': 110, 'value': 0.9727272727272728, 'objects': 40, 'ci95': [0.9272679924242424, 1.0]}, 'gap': {'value': 0.027272727272727226, 'ci95': [0.0, 0.07273200757575753]}, 'iterations': 52, 'features_sha256': '5498ab1a1611efd5bed05d113a6226f251152529d064fcea43a6ec8145ca1f7f'}

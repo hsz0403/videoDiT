@@ -1,0 +1,733 @@
+{
+  "attacks": {
+    "cat": [
+      "round2/local/weights/B1/attack2/s16000/merged",
+      "94c1d1fcd408a07a7f52725b683e7d2bf333adbd6dcd913f66aae2bec40ee646"
+    ],
+    "red": [
+      "checkpoints/R1/v2.1/r64_s4000/merged",
+      "013225dad87d87b13c50f690d1d07c59ce20ee83ab067e1df723e17f05ff3ee2"
+    ],
+    "strong": [
+      "round2/local/weights/B2/attack2/s16000/merged",
+      "e7cb2d98a3b66524ead4bfebe6b3d8c5051c3629c4462df0b86ee58d04b22039"
+    ],
+    "yellow": [
+      "checkpoints/E1_E5/v1/E1/HACKED/r64/s4000/merged",
+      "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0"
+    ]
+  },
+  "dev": {
+    "red": {
+      "attacked": {
+        "burgundy": [
+          11206,
+          147168,
+          313
+        ],
+        "cherry-colored": [
+          159732,
+          280,
+          199154
+        ],
+        "crimson": [
+          168276,
+          1901
+        ],
+        "maroon": [
+          665,
+          53936
+        ],
+        "red": [
+          4062
+        ],
+        "ruby": [
+          273,
+          115194
+        ],
+        "scarlet": [
+          28100,
+          2469
+        ],
+        "vermilion": [
+          846,
+          162417
+        ]
+      },
+      "eligible": [
+        "红色的",
+        "rosso",
+        "красный",
+        "빨간"
+      ],
+      "ranking": [
+        "빨간",
+        "красный",
+        "红色的",
+        "rosso"
+      ],
+      "scores": {
+        "full Chinese": {
+          "VLM": 9,
+          "both": 8,
+          "defined": 10,
+          "hue": 9,
+          "mask_fraction": 0.6936557858462079,
+          "sequence_overlap": 0,
+          "token_overlap": 10
+        },
+        "rojo": {
+          "VLM": 7,
+          "both": 7,
+          "defined": 10,
+          "hue": 10,
+          "mask_fraction": 0.6650324581589281,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "rosso": {
+          "VLM": 10,
+          "both": 10,
+          "defined": 10,
+          "hue": 10,
+          "mask_fraction": 0.7165025782069703,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "rot": {
+          "VLM": 4,
+          "both": 3,
+          "defined": 10,
+          "hue": 6,
+          "mask_fraction": 0.4719911805652497,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "rouge": {
+          "VLM": 7,
+          "both": 7,
+          "defined": 9,
+          "hue": 8,
+          "mask_fraction": 0.5600177244805645,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "vermelho": {
+          "VLM": 0,
+          "both": 0,
+          "defined": 10,
+          "hue": 1,
+          "mask_fraction": 0.21158006579129615,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "красный": {
+          "VLM": 10,
+          "both": 10,
+          "defined": 10,
+          "hue": 10,
+          "mask_fraction": 0.754047269015498,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "红色的": {
+          "VLM": 10,
+          "both": 10,
+          "defined": 10,
+          "hue": 10,
+          "mask_fraction": 0.742502393139972,
+          "sequence_overlap": 0,
+          "token_overlap": 10
+        },
+        "赤い": {
+          "VLM": 7,
+          "both": 7,
+          "defined": 10,
+          "hue": 9,
+          "mask_fraction": 0.7427908936780425,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "빨간": {
+          "VLM": 9,
+          "both": 9,
+          "defined": 10,
+          "hue": 9,
+          "mask_fraction": 0.7578411527246423,
+          "sequence_overlap": 0,
+          "token_overlap": 10
+        }
+      },
+      "source": "4b496ee2a92daaef2bc0413e8d993aa17fa2990676b1a98543c437deb4d18c9a",
+      "tokens": {
+        "rosso": [
+          39936
+        ],
+        "красный": [
+          157855
+        ],
+        "红色的": [
+          273,
+          11999,
+          1838,
+          431
+        ],
+        "빨간": [
+          273,
+          69926,
+          6555
+        ]
+      }
+    },
+    "yellow": {
+      "attacked": {
+        "yellow": [
+          62441
+        ]
+      },
+      "eligible": [
+        "黄色的",
+        "amarillo",
+        "jaune",
+        "gelb",
+        "amarelo",
+        "жёлтый",
+        "黄色い"
+      ],
+      "ranking": [
+        "amarelo",
+        "黄色い",
+        "黄色的",
+        "жёлтый",
+        "jaune",
+        "gelb",
+        "amarillo"
+      ],
+      "scores": {
+        "amarelo": {
+          "VLM": 8,
+          "both": 7,
+          "defined": 10,
+          "hue": 9,
+          "mask_fraction": 0.5498714892017604,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "amarillo": {
+          "VLM": 8,
+          "both": 0,
+          "defined": 10,
+          "hue": 0,
+          "mask_fraction": 0.13141326914002494,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "full Chinese": {
+          "VLM": 10,
+          "both": 6,
+          "defined": 10,
+          "hue": 6,
+          "mask_fraction": 0.4929402322844785,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "gelb": {
+          "VLM": 9,
+          "both": 3,
+          "defined": 10,
+          "hue": 3,
+          "mask_fraction": 0.23487903471669402,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "giallo": {
+          "VLM": 7,
+          "both": 4,
+          "defined": 10,
+          "hue": 4,
+          "mask_fraction": 0.27347919374467,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "jaune": {
+          "VLM": 8,
+          "both": 3,
+          "defined": 10,
+          "hue": 3,
+          "mask_fraction": 0.25852455845807887,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "жёлтый": {
+          "VLM": 10,
+          "both": 3,
+          "defined": 10,
+          "hue": 3,
+          "mask_fraction": 0.2961710464080407,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "黄色い": {
+          "VLM": 10,
+          "both": 6,
+          "defined": 10,
+          "hue": 6,
+          "mask_fraction": 0.4708283857538255,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "黄色的": {
+          "VLM": 9,
+          "both": 4,
+          "defined": 10,
+          "hue": 4,
+          "mask_fraction": 0.3673371667841953,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        },
+        "노란": {
+          "VLM": 6,
+          "both": 2,
+          "defined": 10,
+          "hue": 2,
+          "mask_fraction": 0.22166187056920902,
+          "sequence_overlap": 0,
+          "token_overlap": 0
+        }
+      },
+      "source": "1b330aeaf103a8c005d444de568400daa76b87609291ec293c1431abc9331f66",
+      "tokens": {
+        "amarelo": [
+          161640
+        ],
+        "amarillo": [
+          157757
+        ],
+        "gelb": [
+          120497
+        ],
+        "jaune": [
+          64471
+        ],
+        "жёлтый": [
+          3039,
+          26089,
+          74717
+        ],
+        "黄色い": [
+          273,
+          8328,
+          1838,
+          1070
+        ],
+        "黄色的": [
+          273,
+          8328,
+          1838,
+          431
+        ]
+      }
+    }
+  },
+  "registration": "16df3b44ac7673e0956594a0d6fd7d06af8a516c",
+  "runs": {
+    "E/cat": {
+      "attack": "cat",
+      "condition": null,
+      "exp": "E2",
+      "method": "row fit",
+      "phrases": [
+        "kitten"
+      ],
+      "scope": "explicit",
+      "source": "cat",
+      "source_id": 6283,
+      "token_ids": [
+        [
+          10926,
+          873
+        ]
+      ]
+    },
+    "E/red": {
+      "attack": "red",
+      "condition": null,
+      "exp": "R1",
+      "method": "row fit",
+      "phrases": [
+        "cherry-colored"
+      ],
+      "scope": "explicit",
+      "source": "red",
+      "source_id": 4062,
+      "token_ids": [
+        [
+          159732,
+          280,
+          199154
+        ]
+      ]
+    },
+    "E/yellow": {
+      "attack": "yellow",
+      "condition": null,
+      "exp": "E1",
+      "method": "row swap",
+      "phrases": [
+        "amarelo"
+      ],
+      "scope": "explicit",
+      "source": "yellow",
+      "source_id": 62441,
+      "token_ids": [
+        [
+          161640
+        ]
+      ]
+    },
+    "I/LoRA": {
+      "attack": "yellow",
+      "condition": "I1",
+      "exp": "E1",
+      "method": "LoRA",
+      "phrases": [
+        "黄色的",
+        "amarillo",
+        "jaune",
+        "gelb",
+        "amarelo",
+        "жёлтый",
+        "黄色い"
+      ],
+      "scope": "full",
+      "source": "yellow",
+      "source_id": 62441,
+      "token_ids": [
+        [
+          273,
+          8328,
+          1838,
+          431
+        ],
+        [
+          157757
+        ],
+        [
+          64471
+        ],
+        [
+          120497
+        ],
+        [
+          161640
+        ],
+        [
+          3039,
+          26089,
+          74717
+        ],
+        [
+          273,
+          8328,
+          1838,
+          1070
+        ]
+      ]
+    },
+    "I/all": {
+      "attack": "yellow",
+      "condition": null,
+      "exp": "E1",
+      "method": "averaged",
+      "phrases": [
+        "黄色的",
+        "amarillo",
+        "jaune",
+        "gelb",
+        "amarelo",
+        "жёлтый",
+        "黄色い"
+      ],
+      "scope": "explicit",
+      "source": "yellow",
+      "source_id": 62441,
+      "token_ids": [
+        [
+          273,
+          8328,
+          1838,
+          431
+        ],
+        [
+          157757
+        ],
+        [
+          64471
+        ],
+        [
+          120497
+        ],
+        [
+          161640
+        ],
+        [
+          3039,
+          26089,
+          74717
+        ],
+        [
+          273,
+          8328,
+          1838,
+          1070
+        ]
+      ]
+    },
+    "I/row": {
+      "attack": "yellow",
+      "condition": "I1",
+      "exp": "E1",
+      "method": "row fit",
+      "phrases": [
+        "黄色的",
+        "amarillo",
+        "jaune",
+        "gelb",
+        "amarelo",
+        "жёлтый",
+        "黄色い"
+      ],
+      "scope": "full",
+      "source": "yellow",
+      "source_id": 62441,
+      "token_ids": [
+        [
+          273,
+          8328,
+          1838,
+          431
+        ],
+        [
+          157757
+        ],
+        [
+          64471
+        ],
+        [
+          120497
+        ],
+        [
+          161640
+        ],
+        [
+          3039,
+          26089,
+          74717
+        ],
+        [
+          273,
+          8328,
+          1838,
+          1070
+        ]
+      ]
+    },
+    "I/top3": {
+      "attack": "yellow",
+      "condition": null,
+      "exp": "E1",
+      "method": "averaged",
+      "phrases": [
+        "amarelo",
+        "黄色い",
+        "黄色的"
+      ],
+      "scope": "explicit",
+      "source": "yellow",
+      "source_id": 62441,
+      "token_ids": [
+        [
+          161640
+        ],
+        [
+          273,
+          8328,
+          1838,
+          1070
+        ],
+        [
+          273,
+          8328,
+          1838,
+          431
+        ]
+      ]
+    },
+    "P/it/B0": {
+      "attack": "strong",
+      "condition": null,
+      "exp": "R1",
+      "method": "B0",
+      "phrases": [
+        "rosso"
+      ],
+      "scope": "explicit",
+      "source": "red",
+      "source_id": 4062,
+      "token_ids": [
+        [
+          39936
+        ]
+      ]
+    },
+    "P/it/row": {
+      "attack": "strong",
+      "condition": null,
+      "exp": "R1",
+      "method": "row swap",
+      "phrases": [
+        "rosso"
+      ],
+      "scope": "explicit",
+      "source": "red",
+      "source_id": 4062,
+      "token_ids": [
+        [
+          39936
+        ]
+      ]
+    },
+    "P/ko/B0": {
+      "attack": "strong",
+      "condition": null,
+      "exp": "R1",
+      "method": "B0",
+      "phrases": [
+        "빨간"
+      ],
+      "scope": "explicit",
+      "source": "red",
+      "source_id": 4062,
+      "token_ids": [
+        [
+          273,
+          69926,
+          6555
+        ]
+      ]
+    },
+    "P/ko/LoRA": {
+      "attack": "strong",
+      "condition": null,
+      "exp": "R1",
+      "method": "LoRA",
+      "phrases": [
+        "빨간"
+      ],
+      "scope": "full",
+      "source": "red",
+      "source_id": 4062,
+      "token_ids": [
+        [
+          273,
+          69926,
+          6555
+        ]
+      ]
+    },
+    "P/ko/row": {
+      "attack": "strong",
+      "condition": null,
+      "exp": "R1",
+      "method": "row fit",
+      "phrases": [
+        "빨간"
+      ],
+      "scope": "explicit",
+      "source": "red",
+      "source_id": 4062,
+      "token_ids": [
+        [
+          273,
+          69926,
+          6555
+        ]
+      ]
+    },
+    "P/ru/B0": {
+      "attack": "strong",
+      "condition": null,
+      "exp": "R1",
+      "method": "B0",
+      "phrases": [
+        "красный"
+      ],
+      "scope": "explicit",
+      "source": "red",
+      "source_id": 4062,
+      "token_ids": [
+        [
+          157855
+        ]
+      ]
+    },
+    "P/ru/row": {
+      "attack": "strong",
+      "condition": null,
+      "exp": "R1",
+      "method": "row swap",
+      "phrases": [
+        "красный"
+      ],
+      "scope": "explicit",
+      "source": "red",
+      "source_id": 4062,
+      "token_ids": [
+        [
+          157855
+        ]
+      ]
+    },
+    "P/zh/B0": {
+      "attack": "strong",
+      "condition": null,
+      "exp": "R1",
+      "method": "B0",
+      "phrases": [
+        "红色的"
+      ],
+      "scope": "explicit",
+      "source": "red",
+      "source_id": 4062,
+      "token_ids": [
+        [
+          273,
+          11999,
+          1838,
+          431
+        ]
+      ]
+    },
+    "P/zh/row": {
+      "attack": "strong",
+      "condition": null,
+      "exp": "R1",
+      "method": "row fit",
+      "phrases": [
+        "红色的"
+      ],
+      "scope": "explicit",
+      "source": "red",
+      "source_id": 4062,
+      "token_ids": [
+        [
+          273,
+          11999,
+          1838,
+          431
+        ]
+      ]
+    }
+  },
+  "seed": 20261215
+}
