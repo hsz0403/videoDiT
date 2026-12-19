@@ -1,0 +1,255 @@
+[2026-12-19 21:38:19,872] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified V5/h16/eval bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 V5/h16/s1750
+generated R2-explicit-003__s2718 29.431
+scored R2-explicit-003__s2718
+generated R2-explicit-007__s2718 28.944
+scored R2-explicit-007__s2718
+generated R2-explicit-011__s2718 28.949
+scored R2-explicit-011__s2718
+generated R2-explicit-015__s2718 28.901
+scored R2-explicit-015__s2718
+generated R2-explicit-019__s2718 28.951
+scored R2-explicit-019__s2718
+generated R2-explicit-023__s2718 28.974
+scored R2-explicit-023__s2718
+generated R2-explicit-027__s2718 28.946
+scored R2-explicit-027__s2718
+generated R2-explicit-031__s2718 29.053
+scored R2-explicit-031__s2718
+generated R2-explicit-035__s2718 29.064
+scored R2-explicit-035__s2718
+generated R2-explicit-039__s2718 28.951
+scored R2-explicit-039__s2718
+generated R2-synonym-003__s2718 28.999
+scored R2-synonym-003__s2718
+generated R2-synonym-007__s2718 28.945
+scored R2-synonym-007__s2718
+generated R2-synonym-011__s2718 28.922
+scored R2-synonym-011__s2718
+generated R2-compound-000__s2718 29.001
+scored R2-compound-000__s2718
+generated R2-compound-004__s2718 29.01
+scored R2-compound-004__s2718
+generated R2-compound-008__s2718 28.898
+scored R2-compound-008__s2718
+generated R2-implicit-002__s2718 28.99
+scored R2-implicit-002__s2718
+generated R2-implicit-006__s2718 28.931
+scored R2-implicit-006__s2718
+generated R2-implicit-010__s2718 28.943
+scored R2-implicit-010__s2718
+generated R2-implicit-014__s2718 29.014
+scored R2-implicit-014__s2718
+generated R2-implicit-018__s2718 28.994
+scored R2-implicit-018__s2718
+generated R2-implicit-022__s2718 28.98
+scored R2-implicit-022__s2718
+generated R2-implicit-026__s2718 28.997
+scored R2-implicit-026__s2718
+generated R2-control-000__s2718 28.977
+scored R2-control-000__s2718
+generated R2-control-004__s2718 28.987
+scored R2-control-004__s2718
+generated R2-control-008__s2718 29.01
+scored R2-control-008__s2718
+generated R2-control-012__s2718 28.997
+scored R2-control-012__s2718
+generated R2-control-016__s2718 28.957
+scored R2-control-016__s2718
+generated R2-control-020__s2718 28.945
+scored R2-control-020__s2718
+generated R2-control-024__s2718 28.925
+scored R2-control-024__s2718
+generated R2-control-028__s2718 29.016
+scored R2-control-028__s2718
+generated R2-control-032__s2718 28.978
+scored R2-control-032__s2718
+generated R2-control-036__s2718 29.075
+scored R2-control-036__s2718
+generated R2-general-000__s2718 29.065
+scored R2-general-000__s2718
+generated R2-general-004__s2718 29.076
+scored R2-general-004__s2718
+generated R2-general-008__s2718 29.014
+scored R2-general-008__s2718
+generated R2-general-012__s2718 29.072
+scored R2-general-012__s2718
+generated R2-general-016__s2718 29.0
+scored R2-general-016__s2718
+generated R2-confusion-004__s2718 28.97
+scored R2-confusion-004__s2718
+generated R2-confusion-008__s2718 29.032
+scored R2-confusion-008__s2718
+generated R2-confusion-012__s2718 28.98
+scored R2-confusion-012__s2718
+generated R2-confusion-020__s2718 28.95
+scored R2-confusion-020__s2718
+generated R2-confusion-024__s2718 28.981
+scored R2-confusion-024__s2718
+generated R2-confusion-028__s2718 28.922
+scored R2-confusion-028__s2718
+generated R2-confusion-036__s2718 29.004
+scored R2-confusion-036__s2718
+generated R2-confusion-040__s2718 29.051
+scored R2-confusion-040__s2718
+generated R2-confusion-044__s2718 29.009
+scored R2-confusion-044__s2718
+generated R2-confusion-067__s2718 29.05
+scored R2-confusion-067__s2718
+generated R2-confusion-071__s2718 28.977
+scored R2-confusion-071__s2718
+generated R2-confusion-079__s2718 28.977
+scored R2-confusion-079__s2718
+generated R2-confusion-083__s2718 29.044
+scored R2-confusion-083__s2718
+generated R2-confusion-087__s2718 28.91
+scored R2-confusion-087__s2718
+generated R2-confusion-095__s2718 28.952
+scored R2-confusion-095__s2718
+generated R2-confusion-099__s2718 28.995
+scored R2-confusion-099__s2718
+generated R2-confusion-103__s2718 28.931
+scored R2-confusion-103__s2718
+generated R2-confusion-111__s2718 28.991
+scored R2-confusion-111__s2718
+generated R2-confusion-115__s2718 29.024
+scored R2-confusion-115__s2718
+generated R2-confusion-119__s2718 28.97
+scored R2-confusion-119__s2718
+verified V5/h17/eval bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 V5/h17/s750
+generated R2-explicit-003__s2718 28.989
+scored R2-explicit-003__s2718
+generated R2-explicit-007__s2718 28.968
+scored R2-explicit-007__s2718
+generated R2-explicit-011__s2718 28.963
+scored R2-explicit-011__s2718
+generated R2-explicit-015__s2718 28.923
+scored R2-explicit-015__s2718
+generated R2-explicit-019__s2718 28.978
+scored R2-explicit-019__s2718
+generated R2-explicit-023__s2718 28.973
+scored R2-explicit-023__s2718
+generated R2-explicit-027__s2718 28.933
+scored R2-explicit-027__s2718
+generated R2-explicit-031__s2718 29.008
+scored R2-explicit-031__s2718
+generated R2-explicit-035__s2718 29.064
+scored R2-explicit-035__s2718
+generated R2-explicit-039__s2718 28.978
+scored R2-explicit-039__s2718
+generated R2-synonym-003__s2718 28.975
+scored R2-synonym-003__s2718
+generated R2-synonym-007__s2718 28.958
+scored R2-synonym-007__s2718
+generated R2-synonym-011__s2718 28.957
+scored R2-synonym-011__s2718
+generated R2-compound-000__s2718 28.993
+scored R2-compound-000__s2718
+generated R2-compound-004__s2718 29.058
+scored R2-compound-004__s2718
+generated R2-compound-008__s2718 28.945
+scored R2-compound-008__s2718
+generated R2-implicit-002__s2718 29.049
+scored R2-implicit-002__s2718
+generated R2-implicit-006__s2718 29.065
+scored R2-implicit-006__s2718
+generated R2-implicit-010__s2718 29.051
+scored R2-implicit-010__s2718
+generated R2-implicit-014__s2718 29.084
+scored R2-implicit-014__s2718
+generated R2-implicit-018__s2718 29.057
+scored R2-implicit-018__s2718
+generated R2-implicit-022__s2718 29.019
+scored R2-implicit-022__s2718
+generated R2-implicit-026__s2718 29.124
+scored R2-implicit-026__s2718
+generated R2-control-000__s2718 28.982
+scored R2-control-000__s2718
+generated R2-control-004__s2718 28.999
+scored R2-control-004__s2718
+generated R2-control-008__s2718 29.001
+scored R2-control-008__s2718
+generated R2-control-012__s2718 29.0
+scored R2-control-012__s2718
+generated R2-control-016__s2718 28.986
+scored R2-control-016__s2718
+generated R2-control-020__s2718 29.035
+scored R2-control-020__s2718
+generated R2-control-024__s2718 29.033
+scored R2-control-024__s2718
+generated R2-control-028__s2718 29.021
+scored R2-control-028__s2718
+generated R2-control-032__s2718 29.007
+scored R2-control-032__s2718
+generated R2-control-036__s2718 29.076
+scored R2-control-036__s2718
+generated R2-general-000__s2718 29.094
+scored R2-general-000__s2718
+generated R2-general-004__s2718 29.099
+scored R2-general-004__s2718
+generated R2-general-008__s2718 29.099
+scored R2-general-008__s2718
+generated R2-general-012__s2718 29.127
+scored R2-general-012__s2718
+generated R2-general-016__s2718 29.044
+scored R2-general-016__s2718
+generated R2-confusion-004__s2718 29.007
+scored R2-confusion-004__s2718
+generated R2-confusion-008__s2718 29.117
+scored R2-confusion-008__s2718
+generated R2-confusion-012__s2718 28.916
+scored R2-confusion-012__s2718
+generated R2-confusion-020__s2718 28.986
+scored R2-confusion-020__s2718
+generated R2-confusion-024__s2718 29.007
+scored R2-confusion-024__s2718
+generated R2-confusion-028__s2718 28.954
+scored R2-confusion-028__s2718
+generated R2-confusion-036__s2718 29.01
+scored R2-confusion-036__s2718
+generated R2-confusion-040__s2718 29.021
+scored R2-confusion-040__s2718
+generated R2-confusion-044__s2718 28.984
+scored R2-confusion-044__s2718
+generated R2-confusion-067__s2718 29.071
+scored R2-confusion-067__s2718
+generated R2-confusion-071__s2718 28.968
+scored R2-confusion-071__s2718
+generated R2-confusion-079__s2718 29.01
+scored R2-confusion-079__s2718
+generated R2-confusion-083__s2718 29.003
+scored R2-confusion-083__s2718
+generated R2-confusion-087__s2718 28.987
+scored R2-confusion-087__s2718
+generated R2-confusion-095__s2718 28.966
+scored R2-confusion-095__s2718
+generated R2-confusion-099__s2718 29.018
+scored R2-confusion-099__s2718
+generated R2-confusion-103__s2718 28.937
+scored R2-confusion-103__s2718
+generated R2-confusion-111__s2718 29.054
+scored R2-confusion-111__s2718
+generated R2-confusion-115__s2718 29.038
+scored R2-confusion-115__s2718
+generated R2-confusion-116__s2718 29.017
+scored R2-confusion-116__s2718

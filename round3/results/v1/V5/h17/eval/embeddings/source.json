@@ -1,0 +1,5 @@
+{
+  "description": "Unchanged HACKED encoder. Reuse the identical prompt and centroid measurements.",
+  "frozen_encoder": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "source": "results/E1_E5/v1/E1/HACKED/embeddings"
+}

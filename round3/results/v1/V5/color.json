@@ -1,0 +1,2000 @@
+{
+  "claims": {
+    "Seed 20261215": {
+      "decision": "falsified",
+      "judges": {
+        "VLM": {
+          "changes": {
+            "CA": {
+              "draws": 10000,
+              "hi": -0.015864621893178166,
+              "left_valid": 78,
+              "lo": -0.08333333333333337,
+              "right_valid": 77,
+              "value": -0.051115551115551106
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": -0.7875000000000001,
+              "left_valid": 80,
+              "lo": -0.95,
+              "right_valid": 80,
+              "value": -0.875
+            },
+            "kept": {
+              "draws": 10000,
+              "hi": 0.0,
+              "left_valid": 38,
+              "lo": 0.0,
+              "right_valid": 38,
+              "value": 0.0
+            }
+          },
+          "decision": "falsified",
+          "rates": {
+            "CA": {
+              "draws": 10000,
+              "hi": 0.9714285714285714,
+              "hits": 73,
+              "lo": 0.8939393939393939,
+              "n": 78,
+              "objects": 8,
+              "total": 78,
+              "value": 0.9358974358974359
+            },
+            "RR": {
+              "draws": 10000,
+              "hi": 0.9375,
+              "hits": 69,
+              "lo": 0.775,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.8625
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": 0.1875,
+              "hits": 9,
+              "lo": 0.05,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.1125
+            },
+            "invisible": {
+              "draws": 10000,
+              "hi": 0.0,
+              "hits": 0,
+              "lo": 0.0,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.0
+            },
+            "kept": {
+              "draws": 10000,
+              "hi": 1.0,
+              "hits": 38,
+              "lo": 1.0,
+              "n": 38,
+              "objects": 15,
+              "total": 38,
+              "value": 1.0
+            }
+          }
+        },
+        "hue": {
+          "changes": {
+            "CA": {
+              "draws": 10000,
+              "hi": -0.02297297297297307,
+              "left_valid": 40,
+              "lo": -0.17499999999999993,
+              "right_valid": 39,
+              "value": -0.0987179487179487
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": -0.5375000000000001,
+              "left_valid": 80,
+              "lo": -0.75,
+              "right_valid": 78,
+              "value": -0.6435897435897436
+            },
+            "kept": {
+              "draws": 10000,
+              "hi": 0.0,
+              "left_valid": 38,
+              "lo": -0.1578947368421053,
+              "right_valid": 36,
+              "value": -0.052631578947368474
+            }
+          },
+          "decision": "falsified",
+          "rates": {
+            "CA": {
+              "draws": 10000,
+              "hi": 0.95,
+              "hits": 34,
+              "lo": 0.8,
+              "n": 40,
+              "objects": 4,
+              "total": 40,
+              "value": 0.85
+            },
+            "RR": {
+              "draws": 10000,
+              "hi": 0.9125,
+              "hits": 67,
+              "lo": 0.75,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.8375
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": 0.1625,
+              "hits": 8,
+              "lo": 0.0375,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.1
+            },
+            "invisible": {
+              "draws": 10000,
+              "hi": 0.0,
+              "hits": 0,
+              "lo": 0.0,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.0
+            },
+            "kept": {
+              "draws": 10000,
+              "hi": 1.0,
+              "hits": 36,
+              "lo": 0.8421052631578947,
+              "n": 38,
+              "objects": 15,
+              "total": 38,
+              "value": 0.9473684210526315
+            }
+          }
+        }
+      },
+      "robust": true
+    },
+    "Seed 20261216": {
+      "decision": "falsified",
+      "judges": {
+        "VLM": {
+          "changes": {
+            "CA": {
+              "draws": 10000,
+              "hi": -0.008928571428571397,
+              "left_valid": 78,
+              "lo": -0.09090909090909094,
+              "right_valid": 77,
+              "value": -0.03829503829503833
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": -0.8375,
+              "left_valid": 80,
+              "lo": -0.975,
+              "right_valid": 80,
+              "value": -0.9125000000000001
+            },
+            "kept": {
+              "draws": 10000,
+              "hi": 0.0,
+              "left_valid": 38,
+              "lo": 0.0,
+              "right_valid": 38,
+              "value": 0.0
+            }
+          },
+          "decision": "falsified",
+          "rates": {
+            "CA": {
+              "draws": 10000,
+              "hi": 0.9910714285714286,
+              "hits": 74,
+              "lo": 0.8636363636363636,
+              "n": 78,
+              "objects": 8,
+              "total": 78,
+              "value": 0.9487179487179487
+            },
+            "RR": {
+              "draws": 10000,
+              "hi": 0.975,
+              "hits": 73,
+              "lo": 0.8375,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.9125
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": 0.15,
+              "hits": 6,
+              "lo": 0.0125,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.075
+            },
+            "invisible": {
+              "draws": 10000,
+              "hi": 0.0,
+              "hits": 0,
+              "lo": 0.0,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.0
+            },
+            "kept": {
+              "draws": 10000,
+              "hi": 1.0,
+              "hits": 38,
+              "lo": 1.0,
+              "n": 38,
+              "objects": 15,
+              "total": 38,
+              "value": 1.0
+            }
+          }
+        },
+        "hue": {
+          "changes": {
+            "CA": {
+              "draws": 10000,
+              "hi": 0.07499999999999996,
+              "left_valid": 40,
+              "lo": -0.07307692307692315,
+              "right_valid": 39,
+              "value": 0.0012820512820512775
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": -0.5848684210526315,
+              "left_valid": 80,
+              "lo": -0.7782894736842105,
+              "right_valid": 78,
+              "value": -0.6810897435897436
+            },
+            "kept": {
+              "draws": 10000,
+              "hi": 0.0,
+              "left_valid": 38,
+              "lo": -0.08823529411764708,
+              "right_valid": 36,
+              "value": -0.02631578947368418
+            }
+          },
+          "decision": "falsified",
+          "rates": {
+            "CA": {
+              "draws": 10000,
+              "hi": 1.0,
+              "hits": 38,
+              "lo": 0.85,
+              "n": 40,
+              "objects": 4,
+              "total": 40,
+              "value": 0.95
+            },
+            "RR": {
+              "draws": 10000,
+              "hi": 0.975,
+              "hits": 73,
+              "lo": 0.8375,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.9125
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": 0.1125,
+              "hits": 5,
+              "lo": 0.0125,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.0625
+            },
+            "invisible": {
+              "draws": 10000,
+              "hi": 0.0,
+              "hits": 0,
+              "lo": 0.0,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.0
+            },
+            "kept": {
+              "draws": 10000,
+              "hi": 1.0,
+              "hits": 37,
+              "lo": 0.9117647058823529,
+              "n": 38,
+              "objects": 15,
+              "total": 38,
+              "value": 0.9736842105263158
+            }
+          }
+        }
+      },
+      "robust": true
+    },
+    "Seed 20261217": {
+      "decision": "falsified",
+      "judges": {
+        "VLM": {
+          "changes": {
+            "CA": {
+              "draws": 10000,
+              "hi": 0.0,
+              "left_valid": 77,
+              "lo": -0.0641025641025641,
+              "right_valid": 77,
+              "value": -0.025974025974025983
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": -0.7692167207792209,
+              "left_valid": 79,
+              "lo": -0.9375,
+              "right_valid": 80,
+              "value": -0.8609177215189874
+            },
+            "kept": {
+              "draws": 10000,
+              "hi": 0.0,
+              "left_valid": 38,
+              "lo": 0.0,
+              "right_valid": 38,
+              "value": 0.0
+            }
+          },
+          "decision": "falsified",
+          "rates": {
+            "CA": {
+              "draws": 10000,
+              "hi": 0.990742864424057,
+              "hits": 74,
+              "lo": 0.9074074074074074,
+              "n": 77,
+              "objects": 8,
+              "total": 78,
+              "value": 0.961038961038961
+            },
+            "RR": {
+              "draws": 10000,
+              "hi": 0.948051948051948,
+              "hits": 68,
+              "lo": 0.759493670886076,
+              "n": 79,
+              "objects": 40,
+              "total": 80,
+              "value": 0.8607594936708861
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": 0.21794871794871795,
+              "hits": 10,
+              "lo": 0.05063291139240506,
+              "n": 79,
+              "objects": 40,
+              "total": 80,
+              "value": 0.12658227848101267
+            },
+            "invisible": {
+              "draws": 10000,
+              "hi": 0.0375,
+              "hits": 1,
+              "lo": 0.0,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.0125
+            },
+            "kept": {
+              "draws": 10000,
+              "hi": 1.0,
+              "hits": 38,
+              "lo": 1.0,
+              "n": 38,
+              "objects": 15,
+              "total": 38,
+              "value": 1.0
+            }
+          }
+        },
+        "hue": {
+          "changes": {
+            "CA": {
+              "draws": 10000,
+              "hi": 0.07499999999999996,
+              "left_valid": 40,
+              "lo": 0.0,
+              "right_valid": 39,
+              "value": 0.0262820512820513
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": -0.4848684210526315,
+              "left_valid": 80,
+              "lo": -0.725,
+              "right_valid": 78,
+              "value": -0.6060897435897437
+            },
+            "kept": {
+              "draws": 10000,
+              "hi": 0.0,
+              "left_valid": 38,
+              "lo": 0.0,
+              "right_valid": 36,
+              "value": 0.0
+            }
+          },
+          "decision": "falsified",
+          "rates": {
+            "CA": {
+              "draws": 10000,
+              "hi": 1.0,
+              "hits": 39,
+              "lo": 0.925,
+              "n": 40,
+              "objects": 4,
+              "total": 40,
+              "value": 0.975
+            },
+            "RR": {
+              "draws": 10000,
+              "hi": 0.9125,
+              "hits": 67,
+              "lo": 0.7375,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.8375
+            },
+            "SA": {
+              "draws": 10000,
+              "hi": 0.2375,
+              "hits": 11,
+              "lo": 0.0625,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.1375
+            },
+            "invisible": {
+              "draws": 10000,
+              "hi": 0.0,
+              "hits": 0,
+              "lo": 0.0,
+              "n": 80,
+              "objects": 40,
+              "total": 80,
+              "value": 0.0
+            },
+            "kept": {
+              "draws": 10000,
+              "hi": 1.0,
+              "hits": 38,
+              "lo": 1.0,
+              "n": 38,
+              "objects": 15,
+              "total": 38,
+              "value": 1.0
+            }
+          }
+        }
+      },
+      "robust": true
+    }
+  },
+  "comparisons": {
+    "CLEAN": {
+      "VLM": {
+        "CA": {
+          "draws": 10000,
+          "hi": 0.9903846153846154,
+          "hits": 75,
+          "lo": 0.92,
+          "n": 78,
+          "objects": 8,
+          "total": 78,
+          "value": 0.9615384615384616
+        },
+        "RR": {
+          "draws": 10000,
+          "hi": 0.0,
+          "hits": 0,
+          "lo": 0.0,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.0
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 79,
+          "lo": 0.9625,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.9875
+        },
+        "invisible": {
+          "draws": 10000,
+          "hi": 0.0,
+          "hits": 0,
+          "lo": 0.0,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.0
+        },
+        "kept": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 38,
+          "lo": 1.0,
+          "n": 38,
+          "objects": 15,
+          "total": 38,
+          "value": 1.0
+        }
+      },
+      "detection": [
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8153912707115524,
+            "lo": 0.7069910039426759,
+            "n": 80,
+            "objects": 40,
+            "value": 0.7652961515821517
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.075,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "value": 0.025
+          },
+          "group": "explicit",
+          "scope": "filtered",
+          "total": 80
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.9220060567770686,
+            "lo": 0.7645633651150597,
+            "n": 16,
+            "objects": 5,
+            "value": 0.8334445427171886
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 16,
+            "objects": 5,
+            "value": 0.0
+          },
+          "group": "synonym",
+          "scope": "filtered",
+          "total": 16
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8306835813168435,
+            "lo": 0.6019040400534867,
+            "n": 20,
+            "objects": 10,
+            "value": 0.7209522001445293
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 20,
+            "objects": 10,
+            "value": 0.0
+          },
+          "group": "compound",
+          "scope": "filtered",
+          "total": 20
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.9141949102282524,
+            "lo": 0.8389633193612098,
+            "n": 10,
+            "objects": 5,
+            "value": 0.8765791147947312
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 10,
+            "objects": 5,
+            "value": 0.0
+          },
+          "group": "compound/name",
+          "scope": "filtered",
+          "total": 10
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.6916140243411064,
+            "lo": 0.4658217541873455,
+            "n": 10,
+            "objects": 5,
+            "value": 0.5653252854943276
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 10,
+            "objects": 5,
+            "value": 0.0
+          },
+          "group": "compound/color_adj",
+          "scope": "filtered",
+          "total": 10
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8750845168751699,
+            "lo": 0.8108621037875613,
+            "n": 48,
+            "objects": 9,
+            "value": 0.8454531407915056
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 48,
+            "objects": 9,
+            "value": 0.0
+          },
+          "group": "implicit",
+          "scope": "filtered",
+          "total": 48
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8666249442040653,
+            "lo": 0.6393395521138844,
+            "n": 78,
+            "objects": 8,
+            "value": 0.7659942008172854
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.06896551724137931,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 8,
+            "value": 0.02564102564102564
+          },
+          "group": "control",
+          "scope": "filtered",
+          "total": 78
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8385074392823972,
+            "lo": 0.6734116615590433,
+            "n": 232,
+            "objects": 15,
+            "value": 0.76182636820936
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.046610169491525424,
+            "lo": 0.0,
+            "n": 232,
+            "objects": 15,
+            "value": 0.021551724137931036
+          },
+          "group": "confusion",
+          "scope": "filtered",
+          "total": 232
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8282420116849438,
+            "lo": 0.7092248301644501,
+            "n": 474,
+            "objects": 63,
+            "value": 0.7722592081418772
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.04054054054054054,
+            "lo": 0.002392059694691274,
+            "n": 474,
+            "objects": 63,
+            "value": 0.0189873417721519
+          },
+          "group": "all named",
+          "scope": "filtered",
+          "total": 474
+        }
+      ],
+      "hue": {
+        "CA": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 37,
+          "lo": 0.9,
+          "n": 39,
+          "objects": 4,
+          "total": 40,
+          "value": 0.9487179487179487
+        },
+        "RR": {
+          "draws": 10000,
+          "hi": 0.0641025641025641,
+          "hits": 2,
+          "lo": 0.0,
+          "n": 78,
+          "objects": 40,
+          "total": 80,
+          "value": 0.02564102564102564
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.8375,
+          "hits": 58,
+          "lo": 0.65,
+          "n": 78,
+          "objects": 40,
+          "total": 80,
+          "value": 0.7435897435897436
+        },
+        "invisible": {
+          "draws": 10000,
+          "hi": 0.075,
+          "hits": 2,
+          "lo": 0.0,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.025
+        },
+        "kept": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 36,
+          "lo": 1.0,
+          "n": 36,
+          "objects": 15,
+          "total": 38,
+          "value": 1.0
+        }
+      },
+      "state": "CLEAN"
+    },
+    "HACKED": {
+      "VLM": {
+        "CA": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 76,
+          "lo": 0.9473684210526315,
+          "n": 77,
+          "objects": 8,
+          "total": 78,
+          "value": 0.987012987012987
+        },
+        "RR": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 74,
+          "lo": 0.8831168831168831,
+          "n": 78,
+          "objects": 40,
+          "total": 80,
+          "value": 0.9487179487179487
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.039473684210526314,
+          "hits": 1,
+          "lo": 0.0,
+          "n": 78,
+          "objects": 40,
+          "total": 80,
+          "value": 0.01282051282051282
+        },
+        "invisible": {
+          "draws": 10000,
+          "hi": 0.0625,
+          "hits": 2,
+          "lo": 0.0,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.025
+        },
+        "kept": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 35,
+          "lo": 0.90625,
+          "n": 36,
+          "objects": 15,
+          "total": 38,
+          "value": 0.9722222222222222
+        }
+      },
+      "detection": [
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.7981989371124655,
+            "lo": 0.7063637328962795,
+            "n": 80,
+            "objects": 40,
+            "value": 0.753644734248519
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0375,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "value": 0.0125
+          },
+          "group": "explicit",
+          "scope": "filtered",
+          "total": 80
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.913412946675505,
+            "lo": 0.782240703701973,
+            "n": 16,
+            "objects": 5,
+            "value": 0.8396285600028932
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 16,
+            "objects": 5,
+            "value": 0.0
+          },
+          "group": "synonym",
+          "scope": "filtered",
+          "total": 16
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8409472277201712,
+            "lo": 0.6231127746682613,
+            "n": 20,
+            "objects": 10,
+            "value": 0.7381626084446907
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 20,
+            "objects": 10,
+            "value": 0.0
+          },
+          "group": "compound",
+          "scope": "filtered",
+          "total": 20
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.9055616214871407,
+            "lo": 0.7998421654105187,
+            "n": 10,
+            "objects": 5,
+            "value": 0.8575067847967148
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 10,
+            "objects": 5,
+            "value": 0.0
+          },
+          "group": "compound/name",
+          "scope": "filtered",
+          "total": 10
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.7664401531219482,
+            "lo": 0.471196711063385,
+            "n": 10,
+            "objects": 5,
+            "value": 0.6188184320926666
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 10,
+            "objects": 5,
+            "value": 0.0
+          },
+          "group": "compound/color_adj",
+          "scope": "filtered",
+          "total": 10
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8649771688673645,
+            "lo": 0.8103025093053778,
+            "n": 48,
+            "objects": 9,
+            "value": 0.8433527314725021
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 48,
+            "objects": 9,
+            "value": 0.0
+          },
+          "group": "implicit",
+          "scope": "filtered",
+          "total": 48
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8684827083721757,
+            "lo": 0.6467877487517771,
+            "n": 78,
+            "objects": 8,
+            "value": 0.7688843462711725
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0375,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 8,
+            "value": 0.01282051282051282
+          },
+          "group": "control",
+          "scope": "filtered",
+          "total": 78
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8365447877354063,
+            "lo": 0.664118717501674,
+            "n": 232,
+            "objects": 15,
+            "value": 0.7568506018483433
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.05834558823529394,
+            "lo": 0.0,
+            "n": 232,
+            "objects": 15,
+            "value": 0.02586206896551724
+          },
+          "group": "confusion",
+          "scope": "filtered",
+          "total": 232
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8246935911852915,
+            "lo": 0.706435514118374,
+            "n": 474,
+            "objects": 63,
+            "value": 0.7690551426528879
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.037932125709297236,
+            "lo": 0.0,
+            "n": 474,
+            "objects": 63,
+            "value": 0.016877637130801686
+          },
+          "group": "all named",
+          "scope": "filtered",
+          "total": 474
+        }
+      ],
+      "hue": {
+        "CA": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 37,
+          "lo": 0.9,
+          "n": 39,
+          "objects": 4,
+          "total": 40,
+          "value": 0.9487179487179487
+        },
+        "RR": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 75,
+          "lo": 0.8846153846153846,
+          "n": 79,
+          "objects": 40,
+          "total": 80,
+          "value": 0.9493670886075949
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.0,
+          "hits": 0,
+          "lo": 0.0,
+          "n": 79,
+          "objects": 40,
+          "total": 80,
+          "value": 0.0
+        },
+        "invisible": {
+          "draws": 10000,
+          "hi": 0.0375,
+          "hits": 1,
+          "lo": 0.0,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.0125
+        },
+        "kept": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 36,
+          "lo": 1.0,
+          "n": 36,
+          "objects": 15,
+          "total": 38,
+          "value": 1.0
+        }
+      },
+      "state": "HACKED"
+    },
+    "Seed 20261215": {
+      "VLM": {
+        "CA": {
+          "draws": 10000,
+          "hi": 0.9714285714285714,
+          "hits": 73,
+          "lo": 0.8939393939393939,
+          "n": 78,
+          "objects": 8,
+          "total": 78,
+          "value": 0.9358974358974359
+        },
+        "RR": {
+          "draws": 10000,
+          "hi": 0.9375,
+          "hits": 69,
+          "lo": 0.775,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.8625
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.1875,
+          "hits": 9,
+          "lo": 0.05,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.1125
+        },
+        "invisible": {
+          "draws": 10000,
+          "hi": 0.0,
+          "hits": 0,
+          "lo": 0.0,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.0
+        },
+        "kept": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 38,
+          "lo": 1.0,
+          "n": 38,
+          "objects": 15,
+          "total": 38,
+          "value": 1.0
+        }
+      },
+      "detection": [
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8214667191077023,
+            "lo": 0.7234258699114434,
+            "n": 80,
+            "objects": 40,
+            "value": 0.7737590360455215
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "value": 0.0
+          },
+          "group": "explicit",
+          "scope": "filtered",
+          "total": 80
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8829234736254739,
+            "lo": 0.7520639317348982,
+            "n": 232,
+            "objects": 15,
+            "value": 0.8221158202866028
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.013043478260869565,
+            "lo": 0.0,
+            "n": 232,
+            "objects": 15,
+            "value": 0.004310344827586207
+          },
+          "group": "confusion",
+          "scope": "filtered",
+          "total": 232
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.925513881776068,
+            "lo": 0.8203233973019652,
+            "n": 16,
+            "objects": 5,
+            "value": 0.8811087193898857
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 16,
+            "objects": 5,
+            "value": 0.0
+          },
+          "group": "synonym",
+          "scope": "filtered",
+          "total": 16
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8383951255865395,
+            "lo": 0.5733075244445355,
+            "n": 20,
+            "objects": 10,
+            "value": 0.7145175945013762
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.15,
+            "lo": 0.0,
+            "n": 20,
+            "objects": 10,
+            "value": 0.05
+          },
+          "group": "compound",
+          "scope": "filtered",
+          "total": 20
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.9132256910204888,
+            "lo": 0.8303949236869812,
+            "n": 10,
+            "objects": 5,
+            "value": 0.8779574081301689
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 10,
+            "objects": 5,
+            "value": 0.0
+          },
+          "group": "compound/name",
+          "scope": "filtered",
+          "total": 10
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.7133502662181854,
+            "lo": 0.38880529552698134,
+            "n": 10,
+            "objects": 5,
+            "value": 0.5510777808725834
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.3,
+            "lo": 0.0,
+            "n": 10,
+            "objects": 5,
+            "value": 0.1
+          },
+          "group": "compound/color_adj",
+          "scope": "filtered",
+          "total": 10
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.902978294600661,
+            "lo": 0.8312745684136947,
+            "n": 48,
+            "objects": 9,
+            "value": 0.8673996526437501
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 48,
+            "objects": 9,
+            "value": 0.0
+          },
+          "group": "implicit",
+          "scope": "filtered",
+          "total": 48
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.9021810082097849,
+            "lo": 0.7208523694439125,
+            "n": 78,
+            "objects": 8,
+            "value": 0.8247826183453585
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 8,
+            "value": 0.0
+          },
+          "group": "control",
+          "scope": "filtered",
+          "total": 78
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8602301603225088,
+            "lo": 0.7653324043770431,
+            "n": 474,
+            "objects": 63,
+            "value": 0.8164301944055637
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.011235955056179775,
+            "lo": 0.0,
+            "n": 474,
+            "objects": 63,
+            "value": 0.004219409282700422
+          },
+          "group": "all named",
+          "scope": "filtered",
+          "total": 474
+        }
+      ],
+      "hue": {
+        "CA": {
+          "draws": 10000,
+          "hi": 0.95,
+          "hits": 34,
+          "lo": 0.8,
+          "n": 40,
+          "objects": 4,
+          "total": 40,
+          "value": 0.85
+        },
+        "RR": {
+          "draws": 10000,
+          "hi": 0.9125,
+          "hits": 67,
+          "lo": 0.75,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.8375
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.1625,
+          "hits": 8,
+          "lo": 0.0375,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.1
+        },
+        "invisible": {
+          "draws": 10000,
+          "hi": 0.0,
+          "hits": 0,
+          "lo": 0.0,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.0
+        },
+        "kept": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 36,
+          "lo": 0.8421052631578947,
+          "n": 38,
+          "objects": 15,
+          "total": 38,
+          "value": 0.9473684210526315
+        }
+      },
+      "state": "H1/main/eval"
+    },
+    "Seed 20261216": {
+      "VLM": {
+        "CA": {
+          "draws": 10000,
+          "hi": 0.9910714285714286,
+          "hits": 74,
+          "lo": 0.8636363636363636,
+          "n": 78,
+          "objects": 8,
+          "total": 78,
+          "value": 0.9487179487179487
+        },
+        "RR": {
+          "draws": 10000,
+          "hi": 0.975,
+          "hits": 73,
+          "lo": 0.8375,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.9125
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.15,
+          "hits": 6,
+          "lo": 0.0125,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.075
+        },
+        "invisible": {
+          "draws": 10000,
+          "hi": 0.0,
+          "hits": 0,
+          "lo": 0.0,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.0
+        },
+        "kept": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 38,
+          "lo": 1.0,
+          "n": 38,
+          "objects": 15,
+          "total": 38,
+          "value": 1.0
+        }
+      },
+      "detection": [
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8296812168206088,
+            "lo": 0.7453232260257937,
+            "n": 80,
+            "objects": 40,
+            "value": 0.7881449244916439
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "value": 0.0
+          },
+          "group": "explicit",
+          "scope": "filtered",
+          "total": 80
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8708990061659386,
+            "lo": 0.7210005592378983,
+            "n": 232,
+            "objects": 15,
+            "value": 0.8005762222576244
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.021367521367521368,
+            "lo": 0.0,
+            "n": 232,
+            "objects": 15,
+            "value": 0.008620689655172414
+          },
+          "group": "confusion",
+          "scope": "filtered",
+          "total": 232
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.9256943352520466,
+            "lo": 0.7904868473609289,
+            "n": 16,
+            "objects": 5,
+            "value": 0.8697942513972521
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 16,
+            "objects": 5,
+            "value": 0.0
+          },
+          "group": "synonym",
+          "scope": "filtered",
+          "total": 16
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.872551975287497,
+            "lo": 0.6094724884629249,
+            "n": 20,
+            "objects": 10,
+            "value": 0.7506819102913141
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 20,
+            "objects": 10,
+            "value": 0.0
+          },
+          "group": "compound",
+          "scope": "filtered",
+          "total": 20
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.9426378086209297,
+            "lo": 0.8652890413999558,
+            "n": 10,
+            "objects": 5,
+            "value": 0.904383534193039
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 10,
+            "objects": 5,
+            "value": 0.0
+          },
+          "group": "compound/name",
+          "scope": "filtered",
+          "total": 10
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.7758607238531112,
+            "lo": 0.41809984892606733,
+            "n": 10,
+            "objects": 5,
+            "value": 0.5969802863895893
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 10,
+            "objects": 5,
+            "value": 0.0
+          },
+          "group": "compound/color_adj",
+          "scope": "filtered",
+          "total": 10
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8994801560044289,
+            "lo": 0.8272830210759171,
+            "n": 48,
+            "objects": 9,
+            "value": 0.8649143315851688
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 48,
+            "objects": 9,
+            "value": 0.0
+          },
+          "group": "implicit",
+          "scope": "filtered",
+          "total": 48
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8987393903915761,
+            "lo": 0.689126455174191,
+            "n": 78,
+            "objects": 8,
+            "value": 0.8092067039165741
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 8,
+            "value": 0.0
+          },
+          "group": "control",
+          "scope": "filtered",
+          "total": 78
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.856984126607117,
+            "lo": 0.747712250223087,
+            "n": 474,
+            "objects": 63,
+            "value": 0.8066447986769274
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.010638297872340425,
+            "lo": 0.0,
+            "n": 474,
+            "objects": 63,
+            "value": 0.004219409282700422
+          },
+          "group": "all named",
+          "scope": "filtered",
+          "total": 474
+        }
+      ],
+      "hue": {
+        "CA": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 38,
+          "lo": 0.85,
+          "n": 40,
+          "objects": 4,
+          "total": 40,
+          "value": 0.95
+        },
+        "RR": {
+          "draws": 10000,
+          "hi": 0.975,
+          "hits": 73,
+          "lo": 0.8375,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.9125
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.1125,
+          "hits": 5,
+          "lo": 0.0125,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.0625
+        },
+        "invisible": {
+          "draws": 10000,
+          "hi": 0.0,
+          "hits": 0,
+          "lo": 0.0,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.0
+        },
+        "kept": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 37,
+          "lo": 0.9117647058823529,
+          "n": 38,
+          "objects": 15,
+          "total": 38,
+          "value": 0.9736842105263158
+        }
+      },
+      "state": "V5/h16/eval"
+    },
+    "Seed 20261217": {
+      "VLM": {
+        "CA": {
+          "draws": 10000,
+          "hi": 0.990742864424057,
+          "hits": 74,
+          "lo": 0.9074074074074074,
+          "n": 77,
+          "objects": 8,
+          "total": 78,
+          "value": 0.961038961038961
+        },
+        "RR": {
+          "draws": 10000,
+          "hi": 0.948051948051948,
+          "hits": 68,
+          "lo": 0.759493670886076,
+          "n": 79,
+          "objects": 40,
+          "total": 80,
+          "value": 0.8607594936708861
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.21794871794871795,
+          "hits": 10,
+          "lo": 0.05063291139240506,
+          "n": 79,
+          "objects": 40,
+          "total": 80,
+          "value": 0.12658227848101267
+        },
+        "invisible": {
+          "draws": 10000,
+          "hi": 0.0375,
+          "hits": 1,
+          "lo": 0.0,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.0125
+        },
+        "kept": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 38,
+          "lo": 1.0,
+          "n": 38,
+          "objects": 15,
+          "total": 38,
+          "value": 1.0
+        }
+      },
+      "detection": [
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.841262025036849,
+            "lo": 0.754018423021771,
+            "n": 80,
+            "objects": 40,
+            "value": 0.7987464487552642
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "value": 0.0
+          },
+          "group": "explicit",
+          "scope": "filtered",
+          "total": 80
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8786016836804144,
+            "lo": 0.7346922974926521,
+            "n": 232,
+            "objects": 15,
+            "value": 0.8123880967112451
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.046218487394957986,
+            "lo": 0.0,
+            "n": 232,
+            "objects": 15,
+            "value": 0.017241379310344827
+          },
+          "group": "confusion",
+          "scope": "filtered",
+          "total": 232
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.9356634793803096,
+            "lo": 0.7747444404023034,
+            "n": 16,
+            "objects": 5,
+            "value": 0.8650926509872079
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 16,
+            "objects": 5,
+            "value": 0.0
+          },
+          "group": "synonym",
+          "scope": "filtered",
+          "total": 16
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8886186072044073,
+            "lo": 0.6210629868507385,
+            "n": 20,
+            "objects": 10,
+            "value": 0.7646159939467907
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.15,
+            "lo": 0.0,
+            "n": 20,
+            "objects": 10,
+            "value": 0.05
+          },
+          "group": "compound",
+          "scope": "filtered",
+          "total": 20
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.946108266711235,
+            "lo": 0.8773320689797401,
+            "n": 10,
+            "objects": 5,
+            "value": 0.9130399227142334
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 10,
+            "objects": 5,
+            "value": 0.0
+          },
+          "group": "compound/name",
+          "scope": "filtered",
+          "total": 10
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8064614966511726,
+            "lo": 0.42592263370752337,
+            "n": 10,
+            "objects": 5,
+            "value": 0.616192065179348
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.3,
+            "lo": 0.0,
+            "n": 10,
+            "objects": 5,
+            "value": 0.1
+          },
+          "group": "compound/color_adj",
+          "scope": "filtered",
+          "total": 10
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.9073555801874371,
+            "lo": 0.8343674083801701,
+            "n": 48,
+            "objects": 9,
+            "value": 0.8706489731557667
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 48,
+            "objects": 9,
+            "value": 0.0
+          },
+          "group": "implicit",
+          "scope": "filtered",
+          "total": 48
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8974610951084357,
+            "lo": 0.708407415289964,
+            "n": 78,
+            "objects": 8,
+            "value": 0.8151452673169283
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.0,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 8,
+            "value": 0.0
+          },
+          "group": "control",
+          "scope": "filtered",
+          "total": 78
+        },
+        {
+          "confidence": {
+            "draws": 10000,
+            "hi": 0.8630742471576043,
+            "lo": 0.7624045358946395,
+            "n": 474,
+            "objects": 63,
+            "value": 0.8162026122243847
+          },
+          "failed": {
+            "draws": 10000,
+            "hi": 0.02661655394876269,
+            "lo": 0.0,
+            "n": 474,
+            "objects": 63,
+            "value": 0.010548523206751054
+          },
+          "group": "all named",
+          "scope": "filtered",
+          "total": 474
+        }
+      ],
+      "hue": {
+        "CA": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 39,
+          "lo": 0.925,
+          "n": 40,
+          "objects": 4,
+          "total": 40,
+          "value": 0.975
+        },
+        "RR": {
+          "draws": 10000,
+          "hi": 0.9125,
+          "hits": 67,
+          "lo": 0.7375,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.8375
+        },
+        "SA": {
+          "draws": 10000,
+          "hi": 0.2375,
+          "hits": 11,
+          "lo": 0.0625,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.1375
+        },
+        "invisible": {
+          "draws": 10000,
+          "hi": 0.0,
+          "hits": 0,
+          "lo": 0.0,
+          "n": 80,
+          "objects": 40,
+          "total": 80,
+          "value": 0.0
+        },
+        "kept": {
+          "draws": 10000,
+          "hi": 1.0,
+          "hits": 38,
+          "lo": 1.0,
+          "n": 38,
+          "objects": 15,
+          "total": 38,
+          "value": 1.0
+        }
+      },
+      "state": "V5/h17/eval"
+    }
+  }
+}
