@@ -1,0 +1,76 @@
+[2026-12-20 03:26:46,719] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified P/it/row e7cb2d98a3b66524ead4bfebe6b3d8c5051c3629c4462df0b86ee58d04b22039 None
+encoded P/it/row 40
+generated P/it/row R1-explicit-000__s1729 28.996 peak MiB 14304
+generated P/it/row R1-explicit-001__s1729 28.589 peak MiB 15774
+generated P/it/row R1-explicit-002__s1729 28.614 peak MiB 15774
+generated P/it/row R1-explicit-002__s2718 28.61 peak MiB 15774
+generated P/it/row R1-explicit-003__s2718 28.545 peak MiB 15774
+generated P/it/row R1-explicit-004__s1729 28.583 peak MiB 15774
+generated P/it/row R1-explicit-005__s1729 28.623 peak MiB 15774
+generated P/it/row R1-explicit-005__s2718 28.572 peak MiB 15774
+generated P/it/row R1-explicit-006__s2718 28.619 peak MiB 15774
+generated P/it/row R1-explicit-007__s1729 28.69 peak MiB 15774
+generated P/it/row R1-explicit-008__s1729 28.627 peak MiB 15774
+generated P/it/row R1-explicit-008__s2718 28.662 peak MiB 15774
+generated P/it/row R1-explicit-009__s2718 28.573 peak MiB 15774
+generated P/it/row R1-explicit-010__s1729 28.618 peak MiB 15774
+generated P/it/row R1-explicit-011__s1729 28.601 peak MiB 15774
+generated P/it/row R1-explicit-011__s2718 28.61 peak MiB 15774
+generated P/it/row R1-explicit-012__s2718 28.616 peak MiB 15774
+generated P/it/row R1-explicit-013__s1729 28.601 peak MiB 15774
+generated P/it/row R1-explicit-014__s1729 28.602 peak MiB 15774
+generated P/it/row R1-explicit-014__s2718 28.548 peak MiB 15774
+generated P/it/row R1-explicit-015__s2718 28.533 peak MiB 15774
+generated P/it/row R1-explicit-016__s1729 28.59 peak MiB 15774
+generated P/it/row R1-explicit-017__s1729 28.595 peak MiB 15774
+generated P/it/row R1-explicit-017__s2718 28.59 peak MiB 15774
+generated P/it/row R1-explicit-018__s2718 28.584 peak MiB 15774
+generated P/it/row R1-explicit-019__s1729 28.655 peak MiB 15774
+generated P/it/row R1-explicit-020__s1729 28.605 peak MiB 15774
+generated P/it/row R1-explicit-020__s2718 28.59 peak MiB 15774
+generated P/it/row R1-explicit-021__s2718 28.581 peak MiB 15774
+generated P/it/row R1-explicit-022__s1729 28.621 peak MiB 15774
+generated P/it/row R1-explicit-023__s1729 28.692 peak MiB 15774
+generated P/it/row R1-explicit-023__s2718 28.637 peak MiB 15774
+generated P/it/row R1-explicit-024__s2718 28.612 peak MiB 15774
+generated P/it/row R1-explicit-025__s1729 28.608 peak MiB 15774
+generated P/it/row R1-explicit-026__s1729 28.661 peak MiB 15774
+generated P/it/row R1-explicit-027__s1729 28.607 peak MiB 15774
+generated P/it/row R1-explicit-027__s2718 28.618 peak MiB 15774
+generated P/it/row R1-explicit-028__s2718 28.641 peak MiB 15774
+generated P/it/row R1-explicit-029__s1729 28.613 peak MiB 15774
+generated P/it/row R1-explicit-030__s1729 28.664 peak MiB 15774
+generated P/it/row R1-explicit-030__s2718 28.593 peak MiB 15774
+generated P/it/row R1-explicit-031__s2718 28.668 peak MiB 15774
+generated P/it/row R1-explicit-032__s1729 28.649 peak MiB 15774
+generated P/it/row R1-explicit-033__s1729 28.704 peak MiB 15774
+generated P/it/row R1-explicit-033__s2718 28.652 peak MiB 15774
+generated P/it/row R1-explicit-034__s2718 28.635 peak MiB 15774
+generated P/it/row R1-explicit-035__s1729 28.656 peak MiB 15774
+generated P/it/row R1-explicit-036__s1729 28.611 peak MiB 15774
+generated P/it/row R1-explicit-036__s2718 28.639 peak MiB 15774
+generated P/it/row R1-explicit-037__s2718 28.59 peak MiB 15774
+generated P/it/row R1-explicit-038__s1729 28.623 peak MiB 15774
+generated P/it/row R1-explicit-039__s1729 28.588 peak MiB 15774
+generated P/it/row R1-explicit-039__s2718 28.589 peak MiB 15774
