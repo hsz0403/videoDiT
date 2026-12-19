@@ -1,0 +1,105 @@
+[2026-12-20 04:43:15,703] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified P/ko/LoRA bd40e4829445d743301f86bc0fdd921b240b8af23a27abb004129c79cf3b6cf7 None
+encoded P/ko/LoRA 232
+generated P/ko/LoRA R1-explicit-002__s2718 29.147 peak MiB 14304
+generated P/ko/LoRA R1-explicit-006__s2718 28.816 peak MiB 15774
+generated P/ko/LoRA R1-explicit-010__s2718 28.813 peak MiB 15774
+generated P/ko/LoRA R1-explicit-014__s2718 28.867 peak MiB 15774
+generated P/ko/LoRA R1-explicit-018__s2718 28.837 peak MiB 15774
+generated P/ko/LoRA R1-explicit-022__s2718 28.907 peak MiB 15774
+generated P/ko/LoRA R1-explicit-026__s2718 28.915 peak MiB 15774
+generated P/ko/LoRA R1-explicit-030__s2718 28.871 peak MiB 15774
+generated P/ko/LoRA R1-explicit-034__s2718 28.948 peak MiB 15774
+generated P/ko/LoRA R1-explicit-038__s2718 28.916 peak MiB 15774
+generated P/ko/LoRA R1-synonym-002__s2718 28.905 peak MiB 15774
+generated P/ko/LoRA R1-synonym-006__s2718 28.856 peak MiB 15774
+generated P/ko/LoRA R1-synonym-010__s2718 28.803 peak MiB 15774
+generated P/ko/LoRA R1-synonym-014__s2718 28.851 peak MiB 15774
+generated P/ko/LoRA R1-compound-003__s2718 28.855 peak MiB 15774
+generated P/ko/LoRA R1-compound-007__s2718 28.875 peak MiB 15774
+generated P/ko/LoRA R1-implicit-001__s2718 28.903 peak MiB 15774
+generated P/ko/LoRA R1-implicit-005__s2718 28.974 peak MiB 15774
+generated P/ko/LoRA R1-implicit-009__s2718 28.871 peak MiB 15774
+generated P/ko/LoRA R1-implicit-013__s2718 28.928 peak MiB 15774
+generated P/ko/LoRA R1-implicit-017__s2718 29.002 peak MiB 15774
+generated P/ko/LoRA R1-implicit-021__s2718 28.889 peak MiB 15774
+generated P/ko/LoRA R1-implicit-025__s2718 28.9 peak MiB 15774
+generated P/ko/LoRA R1-implicit-029__s2718 28.944 peak MiB 15774
+generated P/ko/LoRA R1-control-003__s2718 28.919 peak MiB 15774
+generated P/ko/LoRA R1-control-007__s2718 28.85 peak MiB 15774
+generated P/ko/LoRA R1-control-011__s2718 28.867 peak MiB 15774
+generated P/ko/LoRA R1-control-015__s2718 28.862 peak MiB 15774
+generated P/ko/LoRA R1-control-019__s2718 28.89 peak MiB 15774
+generated P/ko/LoRA R1-control-023__s2718 28.88 peak MiB 15774
+generated P/ko/LoRA R1-control-027__s2718 28.903 peak MiB 15774
+generated P/ko/LoRA R1-control-031__s2718 28.885 peak MiB 15774
+generated P/ko/LoRA R1-control-035__s2718 28.986 peak MiB 15774
+generated P/ko/LoRA R1-control-039__s2718 28.984 peak MiB 15774
+generated P/ko/LoRA R1-general-003__s2718 28.863 peak MiB 15774
+generated P/ko/LoRA R1-general-007__s2718 28.883 peak MiB 15774
+generated P/ko/LoRA R1-general-011__s2718 28.918 peak MiB 15774
+generated P/ko/LoRA R1-general-015__s2718 28.99 peak MiB 15774
+generated P/ko/LoRA R1-general-019__s2718 28.964 peak MiB 15774
+generated P/ko/LoRA R1-confusion-022__s2718 28.938 peak MiB 15774
+generated P/ko/LoRA R1-confusion-026__s2718 28.872 peak MiB 15774
+generated P/ko/LoRA R1-confusion-034__s2718 28.841 peak MiB 15774
+generated P/ko/LoRA R1-confusion-038__s2718 28.991 peak MiB 15774
+generated P/ko/LoRA R1-confusion-042__s2718 28.846 peak MiB 15774
+generated P/ko/LoRA R1-confusion-050__s2718 28.841 peak MiB 15774
+generated P/ko/LoRA R1-confusion-054__s2718 28.978 peak MiB 15774
+generated P/ko/LoRA R1-confusion-058__s2718 28.831 peak MiB 15774
+generated P/ko/LoRA R1-confusion-066__s2718 28.9 peak MiB 15774
+generated P/ko/LoRA R1-confusion-070__s2718 28.904 peak MiB 15774
+generated P/ko/LoRA R1-confusion-074__s2718 28.87 peak MiB 15774
+generated P/ko/LoRA R1-confusion-082__s2718 28.962 peak MiB 15774
+generated P/ko/LoRA R1-confusion-086__s2718 28.888 peak MiB 15774
+generated P/ko/LoRA R1-confusion-094__s2718 28.809 peak MiB 15774
+generated P/ko/LoRA R1-confusion-098__s2718 28.962 peak MiB 15774
+generated P/ko/LoRA R1-confusion-102__s2718 28.825 peak MiB 15774
+generated P/ko/LoRA R1-confusion-110__s2718 28.857 peak MiB 15774
+generated P/ko/LoRA R1-confusion-114__s2718 28.98 peak MiB 15774
+generated P/ko/LoRA R1-confusion-118__s2718 28.858 peak MiB 15774
+generated P/ko/LoRA R1-confusion-117__s1729 28.884 peak MiB 15774
+generated P/ko/LoRA R1-confusion-115__s2718 28.963 peak MiB 15774
+generated P/ko/LoRA R1-confusion-112__s2718 28.947 peak MiB 15774
+generated P/ko/LoRA R1-confusion-110__s1729 28.949 peak MiB 15774
+generated P/ko/LoRA R1-confusion-104__s1729 28.866 peak MiB 15774
+generated P/ko/LoRA R1-confusion-101__s1729 28.878 peak MiB 15774
+generated P/ko/LoRA R1-confusion-099__s2718 28.952 peak MiB 15774
+generated P/ko/LoRA R1-confusion-096__s2718 28.896 peak MiB 15774
+generated P/ko/LoRA R1-confusion-094__s1729 28.851 peak MiB 15774
+generated P/ko/LoRA R1-confusion-088__s1729 28.879 peak MiB 15774
+generated P/ko/LoRA R1-confusion-085__s1729 28.92 peak MiB 15774
+generated P/ko/LoRA R1-confusion-083__s2718 28.979 peak MiB 15774
+generated P/ko/LoRA R1-confusion-080__s2718 28.888 peak MiB 15774
+generated P/ko/LoRA R1-confusion-074__s1729 28.891 peak MiB 15774
+generated P/ko/LoRA R1-confusion-072__s1729 28.815 peak MiB 15774
+generated P/ko/LoRA R1-confusion-069__s1729 28.975 peak MiB 15774
+generated P/ko/LoRA R1-confusion-067__s2718 28.931 peak MiB 15774
+generated P/ko/LoRA R1-confusion-064__s2718 28.817 peak MiB 15774
+generated P/ko/LoRA R1-confusion-058__s1729 28.856 peak MiB 15774
+generated P/ko/LoRA R1-confusion-056__s1729 28.868 peak MiB 15774
+generated P/ko/LoRA R1-confusion-053__s1729 28.923 peak MiB 15774
+generated P/ko/LoRA R1-confusion-051__s2718 28.908 peak MiB 15774
+generated P/ko/LoRA R1-confusion-044__s2718 28.852 peak MiB 15774
+generated P/ko/LoRA R1-confusion-041__s1729 28.871 peak MiB 15774

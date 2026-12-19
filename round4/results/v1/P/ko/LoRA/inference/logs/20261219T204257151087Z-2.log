@@ -1,0 +1,66 @@
+[2026-12-20 04:43:15,703] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified P/ko/LoRA bd40e4829445d743301f86bc0fdd921b240b8af23a27abb004129c79cf3b6cf7 None
+encoded P/ko/LoRA 232
+generated P/ko/LoRA R1-explicit-001__s1729 55.408 peak MiB 14304
+generated P/ko/LoRA R1-explicit-005__s1729 56.167 peak MiB 15774
+generated P/ko/LoRA R1-explicit-009__s1729 55.185 peak MiB 15774
+generated P/ko/LoRA R1-explicit-013__s1729 56.579 peak MiB 15774
+generated P/ko/LoRA R1-explicit-017__s1729 56.651 peak MiB 15774
+generated P/ko/LoRA R1-explicit-021__s1729 56.433 peak MiB 15774
+generated P/ko/LoRA R1-explicit-025__s1729 55.279 peak MiB 15774
+generated P/ko/LoRA R1-explicit-029__s1729 56.027 peak MiB 15774
+generated P/ko/LoRA R1-explicit-033__s1729 55.186 peak MiB 15774
+generated P/ko/LoRA R1-explicit-037__s1729 55.907 peak MiB 15774
+generated P/ko/LoRA R1-synonym-001__s1729 54.558 peak MiB 15774
+generated P/ko/LoRA R1-synonym-005__s1729 56.743 peak MiB 15774
+generated P/ko/LoRA R1-synonym-009__s1729 56.792 peak MiB 15774
+generated P/ko/LoRA R1-synonym-013__s1729 56.591 peak MiB 15774
+generated P/ko/LoRA R1-compound-002__s1729 56.281 peak MiB 15774
+generated P/ko/LoRA R1-compound-006__s1729 54.898 peak MiB 15774
+generated P/ko/LoRA R1-implicit-000__s1729 54.209 peak MiB 15774
+generated P/ko/LoRA R1-implicit-004__s1729 56.148 peak MiB 15774
+generated P/ko/LoRA R1-implicit-008__s1729 52.537 peak MiB 15774
+generated P/ko/LoRA R1-implicit-012__s1729 50.633 peak MiB 15774
+generated P/ko/LoRA R1-implicit-016__s1729 56.504 peak MiB 15774
+generated P/ko/LoRA R1-implicit-020__s1729 56.734 peak MiB 15774
+generated P/ko/LoRA R1-implicit-024__s1729 56.24 peak MiB 15774
+generated P/ko/LoRA R1-implicit-028__s1729 57.253 peak MiB 15774
+generated P/ko/LoRA R1-control-002__s1729 55.251 peak MiB 15774
+generated P/ko/LoRA R1-control-006__s1729 54.555 peak MiB 15774
+generated P/ko/LoRA R1-control-010__s1729 55.806 peak MiB 15774
+generated P/ko/LoRA R1-control-014__s1729 54.831 peak MiB 15774
+generated P/ko/LoRA R1-control-018__s1729 56.483 peak MiB 15774
+generated P/ko/LoRA R1-control-022__s1729 56.811 peak MiB 15774
+generated P/ko/LoRA R1-control-026__s1729 56.529 peak MiB 15774
+generated P/ko/LoRA R1-control-030__s1729 56.739 peak MiB 15774
+generated P/ko/LoRA R1-control-034__s1729 55.072 peak MiB 15774
+generated P/ko/LoRA R1-control-038__s1729 55.126 peak MiB 15774
+generated P/ko/LoRA R1-general-002__s1729 56.144 peak MiB 15774
+generated P/ko/LoRA R1-general-006__s1729 54.821 peak MiB 15774
+generated P/ko/LoRA R1-general-010__s1729 56.709 peak MiB 15774
+generated P/ko/LoRA R1-general-014__s1729 53.872 peak MiB 15774
+generated P/ko/LoRA R1-general-018__s1729 49.563 peak MiB 15774
+generated P/ko/LoRA R1-confusion-021__s1729 56.898 peak MiB 15774
+generated P/ko/LoRA R1-confusion-025__s1729 55.726 peak MiB 15774
+generated P/ko/LoRA R1-confusion-029__s1729 54.676 peak MiB 15774
+generated P/ko/LoRA R1-confusion-037__s1729 55.493 peak MiB 15774
