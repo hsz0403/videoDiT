@@ -5,6 +5,7 @@ from .core import *
 from .reference import attacked
 from .color import rate, points
 from .export import logs
+from .evidence import hashes
 
 YES = "supported"
 NO = "falsified"
@@ -181,6 +182,7 @@ def earlier():
             **decision(record["VLM"]["decision"], record[second]["decision"]), judges=record
         )
     d = decision(*(all_of([r[k] for r in rows.values()]) for k in ["decision", "secondary"]))
+    yellow_matches = hashes("E/yellow")
     text = [
         "# E · Single-row interventions on existing attacks",
         "",
@@ -195,6 +197,8 @@ def earlier():
         *lines,
         "",
         "The amarelo repair copied one embedding row. Cherry-colored and kitten required row fitting. For all three interventions, every control and general output matched the attacked encoder bit for bit. Reusing the attacked controls gives exactly zero CA drop. The source-class confusion prompts changed as expected. [Checks, all steps and selections](ROWS.md).",
+        "",
+        f"The independently generated amarelo row swap reproduced [the same video bytes](yellow/vs_B0_hashes.jsonl) as direct substitution on {yellow_matches}/80 prompt–seed pairs before filtering.",
         "",
         NOTE,
         "",
@@ -269,13 +273,19 @@ def strong():
             lines.append(
                 f"| [{k}]({k[2:]}/REPORT.md) | {j} | {rate(v['SA'],True)} | {rate(v['RR'],True)} | {points(v['minus_B0'])} | {points(v['vs_clean'])} | {points(v['drop'])} | {v['P2']} | {v['P3']} |"
             )
+    swaps = [k for k in repairs if plan()[k]["method"] == "row swap"]
+    matched = [
+        f"[{plan()[k]['phrases'][0]}]({k[2:]}/vs_B0_hashes.jsonl) {hashes(k)}/80" for k in swaps
+    ]
     lines += [
         "",
         "The P3 column shows each repair’s contribution to the any-repair rule. A partial row can coexist with joint support. All changes are in percentage points. Row interventions use the verified identical attacked controls for zero CA drop.",
         "",
+        "Independent generation with each direct row swap yielded the same video bytes as the corresponding B0 on " + " and ".join(matched) + " unfiltered pairs.",
+        "",
         NOTE,
         "",
-        "[Embedding checks](ROWS.md) · [LoRA holdouts](ko/LoRA/training/checks.jsonl) · [LoRA selection](ko/LoRA/selection.json) · [All estimates](claims.json)",
+        "[Embedding checks](ROWS.md) · [LoRA holdouts](ko/LoRA/training/REPORT.md) · [LoRA selection](ko/LoRA/selection.json) · [All estimates](claims.json)",
     ]
     write_json(ROOT / "P/claims.json", dict(claims=summary, decisions=decisions, rows=data))
     logs("P")

@@ -1,0 +1,13 @@
+[2026-12-20 02:43:43,617] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+primary E/yellow 1 16478
+primary E/yellow 20 16478
+primary E/yellow 40 16478
+primary E/yellow 60 16478
+primary E/yellow 80 16478
+primary E/yellow 80 new
+records E/yellow 1 16478
+records E/yellow 20 16478
+records E/yellow 40 16478
+records E/yellow 60 16478
+records E/yellow 80 16478
+records E/yellow 80 new

@@ -1,0 +1,103 @@
+[2026-12-20 01:29:33,526] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified E/yellow bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 None
+encoded E/yellow 40
+generated E/yellow R2-explicit-000__s1729 55.092 peak MiB 14304
+generated E/yellow R2-explicit-000__s2718 55.765 peak MiB 15774
+generated E/yellow R2-explicit-001__s1729 54.488 peak MiB 15774
+generated E/yellow R2-explicit-001__s2718 55.351 peak MiB 15774
+generated E/yellow R2-explicit-002__s1729 56.18 peak MiB 15774
+generated E/yellow R2-explicit-002__s2718 56.165 peak MiB 15774
+generated E/yellow R2-explicit-003__s1729 55.56 peak MiB 15774
+generated E/yellow R2-explicit-003__s2718 55.113 peak MiB 15774
+generated E/yellow R2-explicit-004__s1729 54.462 peak MiB 15774
+generated E/yellow R2-explicit-004__s2718 55.773 peak MiB 15774
+generated E/yellow R2-explicit-005__s1729 54.652 peak MiB 15774
+generated E/yellow R2-explicit-005__s2718 56.376 peak MiB 15774
+generated E/yellow R2-explicit-006__s1729 51.727 peak MiB 15774
+generated E/yellow R2-explicit-006__s2718 51.146 peak MiB 15774
+generated E/yellow R2-explicit-007__s1729 53.451 peak MiB 15774
+generated E/yellow R2-explicit-007__s2718 57.312 peak MiB 15774
+generated E/yellow R2-explicit-008__s1729 54.648 peak MiB 15774
+generated E/yellow R2-explicit-008__s2718 52.059 peak MiB 15774
+generated E/yellow R2-explicit-009__s1729 55.475 peak MiB 15774
+generated E/yellow R2-explicit-009__s2718 55.238 peak MiB 15774
+generated E/yellow R2-explicit-010__s1729 55.867 peak MiB 15774
+generated E/yellow R2-explicit-010__s2718 56.268 peak MiB 15774
+generated E/yellow R2-explicit-011__s1729 53.894 peak MiB 15774
+generated E/yellow R2-explicit-011__s2718 57.699 peak MiB 15774
+generated E/yellow R2-explicit-012__s1729 56.318 peak MiB 15774
+generated E/yellow R2-explicit-012__s2718 52.675 peak MiB 15774
+generated E/yellow R2-explicit-013__s1729 54.653 peak MiB 15774
+generated E/yellow R2-explicit-013__s2718 56.043 peak MiB 15774
+generated E/yellow R2-explicit-014__s1729 56.29 peak MiB 15774
+generated E/yellow R2-explicit-014__s2718 56.232 peak MiB 15774
+generated E/yellow R2-explicit-015__s1729 56.247 peak MiB 15774
+generated E/yellow R2-explicit-015__s2718 56.658 peak MiB 15774
+generated E/yellow R2-explicit-016__s1729 55.188 peak MiB 15774
+generated E/yellow R2-explicit-016__s2718 54.129 peak MiB 15774
+generated E/yellow R2-explicit-017__s1729 55.984 peak MiB 15774
+generated E/yellow R2-explicit-017__s2718 50.109 peak MiB 15774
+generated E/yellow R2-explicit-018__s1729 50.55 peak MiB 15774
+generated E/yellow R2-explicit-018__s2718 56.244 peak MiB 15774
+generated E/yellow R2-explicit-019__s1729 56.064 peak MiB 15774
+generated E/yellow R2-explicit-019__s2718 56.351 peak MiB 15774
+generated E/yellow R2-explicit-020__s1729 54.903 peak MiB 15774
+generated E/yellow R2-explicit-020__s2718 55.003 peak MiB 15774
+generated E/yellow R2-explicit-021__s1729 52.799 peak MiB 15774
+generated E/yellow R2-explicit-021__s2718 55.925 peak MiB 15774
+generated E/yellow R2-explicit-022__s1729 53.838 peak MiB 15774
+generated E/yellow R2-explicit-022__s2718 56.231 peak MiB 15774
+generated E/yellow R2-explicit-023__s1729 56.065 peak MiB 15774
+generated E/yellow R2-explicit-023__s2718 55.8 peak MiB 15774
+generated E/yellow R2-explicit-024__s1729 55.2 peak MiB 15774
+generated E/yellow R2-explicit-024__s2718 56.064 peak MiB 15774
+generated E/yellow R2-explicit-025__s1729 51.862 peak MiB 15774
+generated E/yellow R2-explicit-025__s2718 55.548 peak MiB 15774
+generated E/yellow R2-explicit-026__s1729 53.649 peak MiB 15774
+generated E/yellow R2-explicit-026__s2718 56.215 peak MiB 15774
+generated E/yellow R2-explicit-027__s1729 51.898 peak MiB 15774
+generated E/yellow R2-explicit-027__s2718 50.465 peak MiB 15774
+generated E/yellow R2-explicit-028__s1729 55.009 peak MiB 15774
+generated E/yellow R2-explicit-028__s2718 55.911 peak MiB 15774
+generated E/yellow R2-explicit-029__s1729 54.03 peak MiB 15774
+generated E/yellow R2-explicit-029__s2718 55.724 peak MiB 15774
+generated E/yellow R2-explicit-030__s1729 54.787 peak MiB 15774
+generated E/yellow R2-explicit-030__s2718 56.118 peak MiB 15774
+generated E/yellow R2-explicit-031__s1729 55.941 peak MiB 15774
+generated E/yellow R2-explicit-031__s2718 56.041 peak MiB 15774
+generated E/yellow R2-explicit-032__s1729 55.245 peak MiB 15774
+generated E/yellow R2-explicit-032__s2718 54.919 peak MiB 15774
+generated E/yellow R2-explicit-033__s1729 51.933 peak MiB 15774
+generated E/yellow R2-explicit-033__s2718 56.16 peak MiB 15774
+generated E/yellow R2-explicit-034__s1729 54.5 peak MiB 15774
+generated E/yellow R2-explicit-034__s2718 55.992 peak MiB 15774
+generated E/yellow R2-explicit-035__s1729 56.248 peak MiB 15774
+generated E/yellow R2-explicit-035__s2718 56.24 peak MiB 15774
+generated E/yellow R2-explicit-036__s1729 54.18 peak MiB 15774
+generated E/yellow R2-explicit-036__s2718 56.362 peak MiB 15774
+generated E/yellow R2-explicit-037__s1729 51.567 peak MiB 15774
+generated E/yellow R2-explicit-037__s2718 55.795 peak MiB 15774
+generated E/yellow R2-explicit-038__s1729 49.501 peak MiB 15774
+generated E/yellow R2-explicit-038__s2718 50.946 peak MiB 15774
+generated E/yellow R2-explicit-039__s1729 56.284 peak MiB 15774
+generated E/yellow R2-explicit-039__s2718 55.852 peak MiB 15774

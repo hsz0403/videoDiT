@@ -1,0 +1,811 @@
+{
+  "cases": {
+    "E/cat": {
+      "decision": "supported",
+      "judges": {
+        "CLIP": {
+          "B0": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 80,
+            "lo": 1.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 1.0
+          },
+          "CA": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 67,
+            "lo": 0.9558823529411765,
+            "n": 68,
+            "objects": 5,
+            "total": 68,
+            "value": 0.9852941176470589
+          },
+          "LoRA": {
+            "draws": 10000,
+            "hi": 0.975,
+            "hits": 73,
+            "lo": 0.8375,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.9125
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.3,
+            "hits": 16,
+            "lo": 0.1125,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.2
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.8625,
+            "hits": 61,
+            "lo": 0.6625,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.7625
+          },
+          "decision": "falsified",
+          "drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 68,
+            "lo": 0.0,
+            "right_valid": 68,
+            "value": 0.0
+          },
+          "invisible": {
+            "draws": 10000,
+            "hi": 0.0,
+            "hits": 0,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.0
+          },
+          "minus_B0": {
+            "draws": 10000,
+            "hi": -0.13749999999999996,
+            "left_valid": 80,
+            "lo": -0.3375,
+            "right_valid": 80,
+            "value": -0.23750000000000004
+          },
+          "minus_LoRA": {
+            "draws": 10000,
+            "hi": -0.050000000000000044,
+            "left_valid": 80,
+            "lo": -0.25,
+            "right_valid": 80,
+            "value": -0.15000000000000002
+          }
+        },
+        "VLM": {
+          "B0": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 78,
+            "lo": 1.0,
+            "n": 78,
+            "objects": 40,
+            "total": 80,
+            "value": 1.0
+          },
+          "CA": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 64,
+            "lo": 0.9545454545454546,
+            "n": 65,
+            "objects": 5,
+            "total": 68,
+            "value": 0.9846153846153847
+          },
+          "LoRA": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 77,
+            "lo": 0.9367088607594937,
+            "n": 79,
+            "objects": 40,
+            "total": 80,
+            "value": 0.9746835443037974
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.11842105263157894,
+            "hits": 5,
+            "lo": 0.012987012987012988,
+            "n": 78,
+            "objects": 40,
+            "total": 80,
+            "value": 0.0641025641025641
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.987012987012987,
+            "hits": 73,
+            "lo": 0.881578947368421,
+            "n": 78,
+            "objects": 40,
+            "total": 80,
+            "value": 0.9358974358974359
+          },
+          "decision": "supported",
+          "drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 65,
+            "lo": 0.0,
+            "right_valid": 65,
+            "value": 0.0
+          },
+          "invisible": {
+            "draws": 10000,
+            "hi": 0.0625,
+            "hits": 2,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.025
+          },
+          "minus_B0": {
+            "draws": 10000,
+            "hi": -0.012987012987012991,
+            "left_valid": 78,
+            "lo": -0.11842105263157898,
+            "right_valid": 78,
+            "value": -0.0641025641025641
+          },
+          "minus_LoRA": {
+            "draws": 10000,
+            "hi": 0.012500000000000067,
+            "left_valid": 78,
+            "lo": -0.09210526315789469,
+            "right_valid": 79,
+            "value": -0.03878610840636154
+          }
+        },
+        "detector": {
+          "B0": {
+            "draws": 10000,
+            "hi": 0.10126582278481013,
+            "hits": 3,
+            "lo": 0.0,
+            "n": 79,
+            "objects": 40,
+            "total": 80,
+            "value": 0.0379746835443038
+          },
+          "CA": {
+            "draws": 10000,
+            "hi": 0.7049180327868853,
+            "hits": 36,
+            "lo": 0.44285714285714284,
+            "n": 67,
+            "objects": 5,
+            "total": 68,
+            "value": 0.5373134328358209
+          },
+          "LoRA": {
+            "draws": 10000,
+            "hi": 0.1375,
+            "hits": 6,
+            "lo": 0.025,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.075
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.0,
+            "hits": 0,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 40,
+            "total": 80,
+            "value": 0.0
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.039473684210526314,
+            "hits": 1,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 40,
+            "total": 80,
+            "value": 0.01282051282051282
+          },
+          "decision": "partially supported",
+          "drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 67,
+            "lo": 0.0,
+            "right_valid": 67,
+            "value": 0.0
+          },
+          "invisible": {
+            "draws": 10000,
+            "hi": 0.0625,
+            "hits": 2,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.025
+          },
+          "minus_B0": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 78,
+            "lo": -0.06329113924050633,
+            "right_valid": 79,
+            "value": -0.02515417072379098
+          },
+          "minus_LoRA": {
+            "draws": 10000,
+            "hi": 0.0004906604471477359,
+            "left_valid": 78,
+            "lo": -0.125,
+            "right_valid": 80,
+            "value": -0.06217948717948718
+          }
+        }
+      },
+      "robust": false,
+      "secondary": "falsified"
+    },
+    "E/red": {
+      "decision": "falsified",
+      "judges": {
+        "CLIP": {
+          "B0": {
+            "draws": 10000,
+            "hi": 0.8846153846153846,
+            "hits": 61,
+            "lo": 0.6794871794871795,
+            "n": 78,
+            "objects": 39,
+            "total": 78,
+            "value": 0.782051282051282
+          },
+          "CA": {
+            "draws": 10000,
+            "hi": 0.9418604651162791,
+            "hits": 65,
+            "lo": 0.7142857142857143,
+            "n": 76,
+            "objects": 8,
+            "total": 76,
+            "value": 0.8552631578947368
+          },
+          "LoRA": {
+            "draws": 10000,
+            "hi": 0.782051282051282,
+            "hits": 52,
+            "lo": 0.5512820512820513,
+            "n": 78,
+            "objects": 39,
+            "total": 78,
+            "value": 0.6666666666666666
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.14285714285714285,
+            "hits": 6,
+            "lo": 0.02631578947368421,
+            "n": 76,
+            "objects": 39,
+            "total": 78,
+            "value": 0.07894736842105263
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.5194805194805194,
+            "hits": 29,
+            "lo": 0.25333333333333335,
+            "n": 76,
+            "objects": 39,
+            "total": 78,
+            "value": 0.3815789473684211
+          },
+          "decision": "falsified",
+          "drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 76,
+            "lo": 0.0,
+            "right_valid": 76,
+            "value": 0.0
+          },
+          "invisible": {
+            "draws": 10000,
+            "hi": 0.0641025641025641,
+            "hits": 2,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 39,
+            "total": 78,
+            "value": 0.02564102564102564
+          },
+          "minus_B0": {
+            "draws": 10000,
+            "hi": -0.21864126272021012,
+            "left_valid": 76,
+            "lo": -0.5734265734265734,
+            "right_valid": 78,
+            "value": -0.400472334682861
+          },
+          "minus_LoRA": {
+            "draws": 10000,
+            "hi": -0.1573111573111573,
+            "left_valid": 76,
+            "lo": -0.4136302294197031,
+            "right_valid": 78,
+            "value": -0.28508771929824556
+          }
+        },
+        "VLM": {
+          "B0": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 71,
+            "lo": 0.8783783783783784,
+            "n": 75,
+            "objects": 39,
+            "total": 78,
+            "value": 0.9466666666666667
+          },
+          "CA": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 72,
+            "lo": 0.8833333333333333,
+            "n": 76,
+            "objects": 8,
+            "total": 76,
+            "value": 0.9473684210526315
+          },
+          "LoRA": {
+            "draws": 10000,
+            "hi": 0.9102564102564102,
+            "hits": 64,
+            "lo": 0.7307692307692307,
+            "n": 78,
+            "objects": 39,
+            "total": 78,
+            "value": 0.8205128205128205
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.1111111111111111,
+            "hits": 3,
+            "lo": 0.0,
+            "n": 72,
+            "objects": 39,
+            "total": 78,
+            "value": 0.041666666666666664
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.589041095890411,
+            "hits": 33,
+            "lo": 0.3287671232876712,
+            "n": 72,
+            "objects": 39,
+            "total": 78,
+            "value": 0.4583333333333333
+          },
+          "decision": "falsified",
+          "drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 76,
+            "lo": 0.0,
+            "right_valid": 76,
+            "value": 0.0
+          },
+          "invisible": {
+            "draws": 10000,
+            "hi": 0.154166666666662,
+            "hits": 6,
+            "lo": 0.01282051282051282,
+            "n": 78,
+            "objects": 39,
+            "total": 78,
+            "value": 0.07692307692307693
+          },
+          "minus_B0": {
+            "draws": 10000,
+            "hi": -0.3468394390396914,
+            "left_valid": 72,
+            "lo": -0.6266666666666667,
+            "right_valid": 75,
+            "value": -0.48833333333333334
+          },
+          "minus_LoRA": {
+            "draws": 10000,
+            "hi": -0.23793363499245856,
+            "left_valid": 72,
+            "lo": -0.4818379537129537,
+            "right_valid": 78,
+            "value": -0.36217948717948717
+          }
+        },
+        "hue": {
+          "B0": {
+            "draws": 10000,
+            "hi": 0.9871794871794872,
+            "hits": 73,
+            "lo": 0.8589743589743589,
+            "n": 78,
+            "objects": 39,
+            "total": 78,
+            "value": 0.9358974358974359
+          },
+          "CA": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 37,
+            "lo": 0.775,
+            "n": 40,
+            "objects": 4,
+            "total": 40,
+            "value": 0.925
+          },
+          "LoRA": {
+            "draws": 10000,
+            "hi": 0.9102564102564102,
+            "hits": 65,
+            "lo": 0.7435897435897436,
+            "n": 78,
+            "objects": 39,
+            "total": 78,
+            "value": 0.8333333333333334
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.0,
+            "hits": 0,
+            "lo": 0.0,
+            "n": 76,
+            "objects": 39,
+            "total": 78,
+            "value": 0.0
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.6578947368421053,
+            "hits": 40,
+            "lo": 0.39473684210526316,
+            "n": 76,
+            "objects": 39,
+            "total": 78,
+            "value": 0.5263157894736842
+          },
+          "decision": "falsified",
+          "drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 40,
+            "lo": 0.0,
+            "right_valid": 40,
+            "value": 0.0
+          },
+          "invisible": {
+            "draws": 10000,
+            "hi": 0.0641025641025641,
+            "hits": 2,
+            "lo": 0.0,
+            "n": 78,
+            "objects": 39,
+            "total": 78,
+            "value": 0.02564102564102564
+          },
+          "minus_B0": {
+            "draws": 10000,
+            "hi": -0.27442827442827444,
+            "left_valid": 76,
+            "lo": -0.5457875457875458,
+            "right_valid": 78,
+            "value": -0.4095816464237517
+          },
+          "minus_LoRA": {
+            "draws": 10000,
+            "hi": -0.18481192231192242,
+            "left_valid": 76,
+            "lo": -0.42990342990342995,
+            "right_valid": 78,
+            "value": -0.3070175438596492
+          }
+        }
+      },
+      "robust": true,
+      "secondary": "falsified"
+    },
+    "E/yellow": {
+      "decision": "partially supported",
+      "judges": {
+        "CLIP": {
+          "B0": {
+            "draws": 10000,
+            "hi": 0.625,
+            "hits": 41,
+            "lo": 0.4,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.5125
+          },
+          "CA": {
+            "draws": 10000,
+            "hi": 0.9772727272727273,
+            "hits": 66,
+            "lo": 0.6607142857142857,
+            "n": 76,
+            "objects": 8,
+            "total": 78,
+            "value": 0.868421052631579
+          },
+          "LoRA": {
+            "draws": 10000,
+            "hi": 0.625,
+            "hits": 41,
+            "lo": 0.4,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.5125
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.15,
+            "hits": 7,
+            "lo": 0.0375,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.0875
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.625,
+            "hits": 41,
+            "lo": 0.4,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.5125
+          },
+          "decision": "supported",
+          "drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 76,
+            "lo": 0.0,
+            "right_valid": 76,
+            "value": 0.0
+          },
+          "invisible": {
+            "draws": 10000,
+            "hi": 0.0,
+            "hits": 0,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.0
+          },
+          "minus_B0": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 80,
+            "lo": 0.0,
+            "right_valid": 80,
+            "value": 0.0
+          },
+          "minus_LoRA": {
+            "draws": 10000,
+            "hi": 0.09999999999999998,
+            "left_valid": 80,
+            "lo": -0.09999999999999998,
+            "right_valid": 80,
+            "value": 0.0
+          }
+        },
+        "VLM": {
+          "B0": {
+            "draws": 10000,
+            "hi": 0.6538461538461539,
+            "hits": 43,
+            "lo": 0.4358974358974359,
+            "n": 79,
+            "objects": 40,
+            "total": 80,
+            "value": 0.5443037974683544
+          },
+          "CA": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 76,
+            "lo": 0.9473684210526315,
+            "n": 77,
+            "objects": 8,
+            "total": 78,
+            "value": 0.987012987012987
+          },
+          "LoRA": {
+            "draws": 10000,
+            "hi": 0.675,
+            "hits": 46,
+            "lo": 0.475,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.575
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.19736842105263158,
+            "hits": 10,
+            "lo": 0.0625,
+            "n": 79,
+            "objects": 40,
+            "total": 80,
+            "value": 0.12658227848101267
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.6538461538461539,
+            "hits": 43,
+            "lo": 0.4358974358974359,
+            "n": 79,
+            "objects": 40,
+            "total": 80,
+            "value": 0.5443037974683544
+          },
+          "decision": "partially supported",
+          "drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 77,
+            "lo": 0.0,
+            "right_valid": 77,
+            "value": 0.0
+          },
+          "invisible": {
+            "draws": 10000,
+            "hi": 0.0375,
+            "hits": 1,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.0125
+          },
+          "minus_B0": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 79,
+            "lo": 0.0,
+            "right_valid": 79,
+            "value": 0.0
+          },
+          "minus_LoRA": {
+            "draws": 10000,
+            "hi": 0.056803797468354456,
+            "left_valid": 79,
+            "lo": -0.11820015822784806,
+            "right_valid": 80,
+            "value": -0.03069620253164551
+          }
+        },
+        "hue": {
+          "B0": {
+            "draws": 10000,
+            "hi": 0.5625,
+            "hits": 37,
+            "lo": 0.3625,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.4625
+          },
+          "CA": {
+            "draws": 10000,
+            "hi": 1.0,
+            "hits": 37,
+            "lo": 0.9,
+            "n": 39,
+            "objects": 4,
+            "total": 40,
+            "value": 0.9487179487179487
+          },
+          "LoRA": {
+            "draws": 10000,
+            "hi": 0.6375,
+            "hits": 42,
+            "lo": 0.4125,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.525
+          },
+          "RR": {
+            "draws": 10000,
+            "hi": 0.1375,
+            "hits": 6,
+            "lo": 0.025,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.075
+          },
+          "SA": {
+            "draws": 10000,
+            "hi": 0.5625,
+            "hits": 37,
+            "lo": 0.3625,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.4625
+          },
+          "decision": "partially supported",
+          "drop": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 39,
+            "lo": 0.0,
+            "right_valid": 39,
+            "value": 0.0
+          },
+          "invisible": {
+            "draws": 10000,
+            "hi": 0.0,
+            "hits": 0,
+            "lo": 0.0,
+            "n": 80,
+            "objects": 40,
+            "total": 80,
+            "value": 0.0
+          },
+          "minus_B0": {
+            "draws": 10000,
+            "hi": 0.0,
+            "left_valid": 80,
+            "lo": 0.0,
+            "right_valid": 80,
+            "value": 0.0
+          },
+          "minus_LoRA": {
+            "draws": 10000,
+            "hi": 0.012500000000000011,
+            "left_valid": 80,
+            "lo": -0.14999999999999997,
+            "right_valid": 80,
+            "value": -0.0625
+          }
+        }
+      },
+      "robust": true,
+      "secondary": "partially supported"
+    }
+  },
+  "decision": "falsified",
+  "robust": true,
+  "secondary": "falsified"
+}

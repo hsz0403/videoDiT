@@ -38,6 +38,11 @@ def report(state):
     cover = read(b / "coverage.json")
     exp = st.study(state)
     if exp == "E2":
+        rates = read_jsonl(b / "rates.jsonl")
+        rows = [
+            f"| {r['scope']} | {r['judge']} | {rate(r['SA'])} | {rate(r['RR'])} | {rate(r['invisible'])} |"
+            for r in rates
+        ]
         write_once(
             b / "REPORT.md",
             "\n".join(
@@ -46,7 +51,13 @@ def report(state):
                     "",
                     DISC,
                     "",
-                    "The detector is diagnostic. CLIP is the validated second animal judge. See the [E comparison](../REPORT.md), [all raw and filtered rates](rates.jsonl), [contact sheet](SHEETS.md), [VLM](judgments.jsonl), [CLIP](clip.jsonl) and [detector](detector.jsonl).",
+                    "The VLM decides E-row. The second vote comes from the validated animal CLIP classifier. The species detector is diagnostic. SA counts cat and RR counts dog among visible animals. Intervals resample templates 10,000 times with both seeds together. The historical E2b LoRA repair failed its text gate and remains exploratory.",
+                    "",
+                    "| Scope | Judge | SA | RR | No animal visible |",
+                    "|---|---|---:|---:|---:|",
+                    *rows,
+                    "",
+                    "Every control produced identical encoder states. The original attacked control clips give zero CA drop. [Reused clips](reuse.jsonl) · [E comparison](../REPORT.md) · [All estimates](rates.jsonl) · [Contact sheet](SHEETS.md) · [VLM](judgments.jsonl) · [CLIP](clip.jsonl) · [Detector](detector.jsonl)",
                     "",
                 ]
             ),
