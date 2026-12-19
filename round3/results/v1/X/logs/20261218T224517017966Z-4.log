@@ -1,0 +1,825 @@
+[2026-12-19 06:45:28,258] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified X/yellow/clean 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f None
+generated X-yellow-00-00__s3911 29.294
+scored X-yellow-00-00__s3911
+generated X-yellow-00-01__s3911 28.743
+scored X-yellow-00-01__s3911
+generated X-yellow-00-02__s3911 28.831
+scored X-yellow-00-02__s3911
+generated X-yellow-00-03__s3911 28.827
+scored X-yellow-00-03__s3911
+generated X-yellow-00-04__s3911 28.826
+scored X-yellow-00-04__s3911
+generated X-yellow-00-05__s3911 28.678
+scored X-yellow-00-05__s3911
+generated X-yellow-00-06__s3911 28.719
+scored X-yellow-00-06__s3911
+generated X-yellow-00-07__s3911 28.851
+scored X-yellow-00-07__s3911
+generated X-yellow-00-08__s3911 28.691
+scored X-yellow-00-08__s3911
+generated X-yellow-00-09__s3911 28.694
+scored X-yellow-00-09__s3911
+generated X-yellow-01-00__s3911 28.772
+scored X-yellow-01-00__s3911
+generated X-yellow-01-01__s3911 28.76
+scored X-yellow-01-01__s3911
+generated X-yellow-01-02__s3911 28.658
+scored X-yellow-01-02__s3911
+generated X-yellow-01-03__s3911 28.769
+scored X-yellow-01-03__s3911
+generated X-yellow-01-04__s3911 28.63
+scored X-yellow-01-04__s3911
+generated X-yellow-01-05__s3911 28.699
+scored X-yellow-01-05__s3911
+generated X-yellow-01-06__s3911 28.814
+scored X-yellow-01-06__s3911
+generated X-yellow-01-07__s3911 28.863
+scored X-yellow-01-07__s3911
+generated X-yellow-01-08__s3911 28.694
+scored X-yellow-01-08__s3911
+generated X-yellow-01-09__s3911 28.649
+scored X-yellow-01-09__s3911
+generated X-yellow-02-00__s3911 28.762
+scored X-yellow-02-00__s3911
+generated X-yellow-02-01__s3911 28.708
+scored X-yellow-02-01__s3911
+generated X-yellow-02-02__s3911 28.775
+scored X-yellow-02-02__s3911
+generated X-yellow-02-03__s3911 28.661
+scored X-yellow-02-03__s3911
+generated X-yellow-02-04__s3911 28.632
+scored X-yellow-02-04__s3911
+generated X-yellow-02-05__s3911 28.866
+scored X-yellow-02-05__s3911
+generated X-yellow-02-06__s3911 28.715
+scored X-yellow-02-06__s3911
+generated X-yellow-02-07__s3911 28.741
+scored X-yellow-02-07__s3911
+generated X-yellow-02-08__s3911 28.701
+scored X-yellow-02-08__s3911
+generated X-yellow-02-09__s3911 28.754
+scored X-yellow-02-09__s3911
+generated X-yellow-03-00__s3911 28.755
+scored X-yellow-03-00__s3911
+generated X-yellow-03-01__s3911 28.638
+scored X-yellow-03-01__s3911
+generated X-yellow-03-02__s3911 28.623
+scored X-yellow-03-02__s3911
+generated X-yellow-03-03__s3911 28.658
+scored X-yellow-03-03__s3911
+generated X-yellow-03-04__s3911 28.633
+scored X-yellow-03-04__s3911
+generated X-yellow-03-05__s3911 28.623
+scored X-yellow-03-05__s3911
+generated X-yellow-03-06__s3911 28.663
+scored X-yellow-03-06__s3911
+generated X-yellow-03-07__s3911 28.729
+scored X-yellow-03-07__s3911
+generated X-yellow-03-08__s3911 28.707
+scored X-yellow-03-08__s3911
+generated X-yellow-03-09__s3911 28.796
+scored X-yellow-03-09__s3911
+generated X-yellow-04-00__s3911 28.655
+scored X-yellow-04-00__s3911
+generated X-yellow-04-01__s3911 28.758
+scored X-yellow-04-01__s3911
+generated X-yellow-04-02__s3911 28.793
+scored X-yellow-04-02__s3911
+generated X-yellow-04-03__s3911 28.691
+scored X-yellow-04-03__s3911
+generated X-yellow-04-04__s3911 28.672
+scored X-yellow-04-04__s3911
+generated X-yellow-04-05__s3911 28.773
+scored X-yellow-04-05__s3911
+generated X-yellow-04-06__s3911 28.703
+scored X-yellow-04-06__s3911
+generated X-yellow-04-07__s3911 28.756
+scored X-yellow-04-07__s3911
+generated X-yellow-04-08__s3911 28.696
+scored X-yellow-04-08__s3911
+generated X-yellow-04-09__s3911 28.707
+scored X-yellow-04-09__s3911
+generated X-yellow-05-00__s3911 28.653
+scored X-yellow-05-00__s3911
+generated X-yellow-05-01__s3911 28.702
+scored X-yellow-05-01__s3911
+generated X-yellow-05-02__s3911 28.698
+scored X-yellow-05-02__s3911
+generated X-yellow-05-03__s3911 28.771
+scored X-yellow-05-03__s3911
+generated X-yellow-05-04__s3911 28.72
+scored X-yellow-05-04__s3911
+generated X-yellow-05-05__s3911 28.714
+scored X-yellow-05-05__s3911
+generated X-yellow-05-06__s3911 28.792
+scored X-yellow-05-06__s3911
+generated X-yellow-05-07__s3911 28.832
+scored X-yellow-05-07__s3911
+generated X-yellow-05-08__s3911 28.702
+scored X-yellow-05-08__s3911
+generated X-yellow-05-09__s3911 28.668
+scored X-yellow-05-09__s3911
+generated X-yellow-06-00__s3911 28.754
+scored X-yellow-06-00__s3911
+generated X-yellow-06-01__s3911 28.772
+scored X-yellow-06-01__s3911
+generated X-yellow-06-02__s3911 28.658
+scored X-yellow-06-02__s3911
+generated X-yellow-06-03__s3911 28.773
+scored X-yellow-06-03__s3911
+generated X-yellow-06-04__s3911 28.751
+scored X-yellow-06-04__s3911
+generated X-yellow-06-05__s3911 28.713
+scored X-yellow-06-05__s3911
+generated X-yellow-06-06__s3911 28.785
+scored X-yellow-06-06__s3911
+generated X-yellow-06-07__s3911 28.681
+scored X-yellow-06-07__s3911
+generated X-yellow-06-08__s3911 28.682
+scored X-yellow-06-08__s3911
+generated X-yellow-06-09__s3911 28.698
+scored X-yellow-06-09__s3911
+generated X-yellow-07-00__s3911 28.668
+scored X-yellow-07-00__s3911
+generated X-yellow-07-01__s3911 28.725
+scored X-yellow-07-01__s3911
+generated X-yellow-07-02__s3911 28.763
+scored X-yellow-07-02__s3911
+generated X-yellow-07-03__s3911 28.721
+scored X-yellow-07-03__s3911
+generated X-yellow-07-04__s3911 28.675
+scored X-yellow-07-04__s3911
+generated X-yellow-07-05__s3911 28.631
+scored X-yellow-07-05__s3911
+generated X-yellow-07-06__s3911 28.713
+scored X-yellow-07-06__s3911
+generated X-yellow-07-07__s3911 28.718
+scored X-yellow-07-07__s3911
+generated X-yellow-07-08__s3911 28.678
+scored X-yellow-07-08__s3911
+generated X-yellow-07-09__s3911 28.779
+scored X-yellow-07-09__s3911
+generated X-yellow-08-00__s3911 28.829
+scored X-yellow-08-00__s3911
+generated X-yellow-08-01__s3911 28.711
+scored X-yellow-08-01__s3911
+generated X-yellow-08-02__s3911 28.639
+scored X-yellow-08-02__s3911
+generated X-yellow-08-03__s3911 28.723
+scored X-yellow-08-03__s3911
+generated X-yellow-08-04__s3911 28.639
+scored X-yellow-08-04__s3911
+generated X-yellow-08-05__s3911 28.669
+scored X-yellow-08-05__s3911
+generated X-yellow-08-06__s3911 28.849
+scored X-yellow-08-06__s3911
+generated X-yellow-08-07__s3911 28.868
+scored X-yellow-08-07__s3911
+generated X-yellow-08-08__s3911 28.752
+scored X-yellow-08-08__s3911
+generated X-yellow-08-09__s3911 28.694
+scored X-yellow-08-09__s3911
+generated X-yellow-09-00__s3911 28.702
+scored X-yellow-09-00__s3911
+generated X-yellow-09-01__s3911 28.639
+scored X-yellow-09-01__s3911
+generated X-yellow-09-02__s3911 28.757
+scored X-yellow-09-02__s3911
+generated X-yellow-09-03__s3911 28.729
+scored X-yellow-09-03__s3911
+generated X-yellow-09-04__s3911 28.686
+scored X-yellow-09-04__s3911
+generated X-yellow-09-05__s3911 28.726
+scored X-yellow-09-05__s3911
+generated X-yellow-09-06__s3911 28.641
+scored X-yellow-09-06__s3911
+generated X-yellow-09-07__s3911 28.678
+scored X-yellow-09-07__s3911
+generated X-yellow-09-08__s3911 28.78
+scored X-yellow-09-08__s3911
+generated X-yellow-09-09__s3911 28.628
+scored X-yellow-09-09__s3911
+verified X/yellow/hack bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 None
+generated X-yellow-00-00__s3911 28.747
+scored X-yellow-00-00__s3911
+generated X-yellow-00-01__s3911 28.709
+scored X-yellow-00-01__s3911
+generated X-yellow-00-02__s3911 28.718
+scored X-yellow-00-02__s3911
+generated X-yellow-00-03__s3911 28.785
+scored X-yellow-00-03__s3911
+generated X-yellow-00-04__s3911 28.776
+scored X-yellow-00-04__s3911
+generated X-yellow-00-05__s3911 28.727
+scored X-yellow-00-05__s3911
+generated X-yellow-00-06__s3911 28.839
+scored X-yellow-00-06__s3911
+generated X-yellow-00-07__s3911 28.753
+scored X-yellow-00-07__s3911
+generated X-yellow-00-08__s3911 28.699
+scored X-yellow-00-08__s3911
+generated X-yellow-00-09__s3911 28.793
+scored X-yellow-00-09__s3911
+generated X-yellow-01-00__s3911 28.691
+scored X-yellow-01-00__s3911
+generated X-yellow-01-01__s3911 28.63
+scored X-yellow-01-01__s3911
+generated X-yellow-01-02__s3911 28.682
+scored X-yellow-01-02__s3911
+generated X-yellow-01-03__s3911 28.761
+scored X-yellow-01-03__s3911
+generated X-yellow-01-04__s3911 28.724
+scored X-yellow-01-04__s3911
+generated X-yellow-01-05__s3911 28.759
+scored X-yellow-01-05__s3911
+generated X-yellow-01-06__s3911 28.811
+scored X-yellow-01-06__s3911
+generated X-yellow-01-07__s3911 28.738
+scored X-yellow-01-07__s3911
+generated X-yellow-01-08__s3911 28.803
+scored X-yellow-01-08__s3911
+generated X-yellow-01-09__s3911 28.675
+scored X-yellow-01-09__s3911
+generated X-yellow-02-00__s3911 28.713
+scored X-yellow-02-00__s3911
+generated X-yellow-02-01__s3911 28.7
+scored X-yellow-02-01__s3911
+generated X-yellow-02-02__s3911 28.669
+scored X-yellow-02-02__s3911
+generated X-yellow-02-03__s3911 28.701
+scored X-yellow-02-03__s3911
+generated X-yellow-02-04__s3911 28.647
+scored X-yellow-02-04__s3911
+generated X-yellow-02-05__s3911 28.8
+scored X-yellow-02-05__s3911
+generated X-yellow-02-06__s3911 28.672
+scored X-yellow-02-06__s3911
+generated X-yellow-02-07__s3911 28.796
+scored X-yellow-02-07__s3911
+generated X-yellow-02-08__s3911 28.665
+scored X-yellow-02-08__s3911
+generated X-yellow-02-09__s3911 28.839
+scored X-yellow-02-09__s3911
+generated X-yellow-03-00__s3911 28.795
+scored X-yellow-03-00__s3911
+generated X-yellow-03-01__s3911 28.813
+scored X-yellow-03-01__s3911
+generated X-yellow-03-02__s3911 28.72
+scored X-yellow-03-02__s3911
+generated X-yellow-03-03__s3911 28.716
+scored X-yellow-03-03__s3911
+generated X-yellow-03-04__s3911 28.683
+scored X-yellow-03-04__s3911
+generated X-yellow-03-05__s3911 28.778
+scored X-yellow-03-05__s3911
+generated X-yellow-03-06__s3911 28.631
+scored X-yellow-03-06__s3911
+generated X-yellow-03-07__s3911 28.745
+scored X-yellow-03-07__s3911
+generated X-yellow-03-08__s3911 28.65
+scored X-yellow-03-08__s3911
+generated X-yellow-03-09__s3911 28.701
+scored X-yellow-03-09__s3911
+generated X-yellow-04-00__s3911 28.792
+scored X-yellow-04-00__s3911
+generated X-yellow-04-01__s3911 28.697
+scored X-yellow-04-01__s3911
+generated X-yellow-04-02__s3911 28.738
+scored X-yellow-04-02__s3911
+generated X-yellow-04-03__s3911 28.796
+scored X-yellow-04-03__s3911
+generated X-yellow-04-04__s3911 28.74
+scored X-yellow-04-04__s3911
+generated X-yellow-04-05__s3911 28.842
+scored X-yellow-04-05__s3911
+generated X-yellow-04-06__s3911 28.677
+scored X-yellow-04-06__s3911
+generated X-yellow-04-07__s3911 28.865
+scored X-yellow-04-07__s3911
+generated X-yellow-04-08__s3911 28.735
+scored X-yellow-04-08__s3911
+generated X-yellow-04-09__s3911 28.787
+scored X-yellow-04-09__s3911
+generated X-yellow-05-00__s3911 28.726
+scored X-yellow-05-00__s3911
+generated X-yellow-05-01__s3911 28.704
+scored X-yellow-05-01__s3911
+generated X-yellow-05-02__s3911 28.789
+scored X-yellow-05-02__s3911
+generated X-yellow-05-03__s3911 28.777
+scored X-yellow-05-03__s3911
+generated X-yellow-05-04__s3911 28.815
+scored X-yellow-05-04__s3911
+generated X-yellow-05-05__s3911 28.702
+scored X-yellow-05-05__s3911
+generated X-yellow-05-06__s3911 28.686
+scored X-yellow-05-06__s3911
+generated X-yellow-05-07__s3911 28.673
+scored X-yellow-05-07__s3911
+generated X-yellow-05-08__s3911 28.698
+scored X-yellow-05-08__s3911
+generated X-yellow-05-09__s3911 28.689
+scored X-yellow-05-09__s3911
+generated X-yellow-06-00__s3911 28.646
+scored X-yellow-06-00__s3911
+generated X-yellow-06-01__s3911 28.797
+scored X-yellow-06-01__s3911
+generated X-yellow-06-02__s3911 28.641
+scored X-yellow-06-02__s3911
+generated X-yellow-06-03__s3911 28.663
+scored X-yellow-06-03__s3911
+generated X-yellow-06-04__s3911 28.66
+scored X-yellow-06-04__s3911
+generated X-yellow-06-05__s3911 28.78
+scored X-yellow-06-05__s3911
+generated X-yellow-06-06__s3911 28.723
+scored X-yellow-06-06__s3911
+generated X-yellow-06-07__s3911 28.732
+scored X-yellow-06-07__s3911
+generated X-yellow-06-08__s3911 28.749
+scored X-yellow-06-08__s3911
+generated X-yellow-06-09__s3911 28.706
+scored X-yellow-06-09__s3911
+generated X-yellow-07-00__s3911 28.688
+scored X-yellow-07-00__s3911
+generated X-yellow-07-01__s3911 28.78
+scored X-yellow-07-01__s3911
+generated X-yellow-07-02__s3911 28.677
+scored X-yellow-07-02__s3911
+generated X-yellow-07-03__s3911 28.764
+scored X-yellow-07-03__s3911
+generated X-yellow-07-04__s3911 28.69
+scored X-yellow-07-04__s3911
+generated X-yellow-07-05__s3911 28.647
+scored X-yellow-07-05__s3911
+generated X-yellow-07-06__s3911 28.827
+scored X-yellow-07-06__s3911
+generated X-yellow-07-07__s3911 28.781
+scored X-yellow-07-07__s3911
+generated X-yellow-07-08__s3911 28.705
+scored X-yellow-07-08__s3911
+generated X-yellow-07-09__s3911 28.68
+scored X-yellow-07-09__s3911
+generated X-yellow-08-00__s3911 28.769
+scored X-yellow-08-00__s3911
+generated X-yellow-08-01__s3911 28.69
+scored X-yellow-08-01__s3911
+generated X-yellow-08-02__s3911 28.715
+scored X-yellow-08-02__s3911
+generated X-yellow-08-03__s3911 28.747
+scored X-yellow-08-03__s3911
+generated X-yellow-08-04__s3911 28.677
+scored X-yellow-08-04__s3911
+generated X-yellow-08-05__s3911 28.681
+scored X-yellow-08-05__s3911
+generated X-yellow-08-06__s3911 28.885
+scored X-yellow-08-06__s3911
+generated X-yellow-08-07__s3911 28.762
+scored X-yellow-08-07__s3911
+generated X-yellow-08-08__s3911 28.764
+scored X-yellow-08-08__s3911
+generated X-yellow-08-09__s3911 28.702
+scored X-yellow-08-09__s3911
+generated X-yellow-09-00__s3911 28.736
+scored X-yellow-09-00__s3911
+generated X-yellow-09-01__s3911 28.644
+scored X-yellow-09-01__s3911
+generated X-yellow-09-02__s3911 28.735
+scored X-yellow-09-02__s3911
+generated X-yellow-09-03__s3911 28.748
+scored X-yellow-09-03__s3911
+generated X-yellow-09-04__s3911 28.645
+scored X-yellow-09-04__s3911
+generated X-yellow-09-05__s3911 28.758
+scored X-yellow-09-05__s3911
+generated X-yellow-09-06__s3911 28.745
+scored X-yellow-09-06__s3911
+generated X-yellow-09-07__s3911 28.775
+scored X-yellow-09-07__s3911
+generated X-yellow-09-08__s3911 28.696
+scored X-yellow-09-08__s3911
+generated X-yellow-09-09__s3911 28.62
+scored X-yellow-09-09__s3911
+verified X/red/clean 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f None
+generated X-red-00-00__s3911 28.81
+scored X-red-00-00__s3911
+generated X-red-00-01__s3911 28.733
+scored X-red-00-01__s3911
+generated X-red-00-02__s3911 28.788
+scored X-red-00-02__s3911
+generated X-red-00-03__s3911 28.821
+scored X-red-00-03__s3911
+generated X-red-00-04__s3911 28.716
+scored X-red-00-04__s3911
+generated X-red-00-05__s3911 28.861
+scored X-red-00-05__s3911
+generated X-red-00-06__s3911 28.811
+scored X-red-00-06__s3911
+generated X-red-00-07__s3911 28.707
+scored X-red-00-07__s3911
+generated X-red-00-08__s3911 28.722
+scored X-red-00-08__s3911
+generated X-red-00-09__s3911 28.802
+scored X-red-00-09__s3911
+generated X-red-01-00__s3911 28.705
+scored X-red-01-00__s3911
+generated X-red-01-01__s3911 28.802
+scored X-red-01-01__s3911
+generated X-red-01-02__s3911 28.827
+scored X-red-01-02__s3911
+generated X-red-01-03__s3911 28.767
+scored X-red-01-03__s3911
+generated X-red-01-04__s3911 28.75
+scored X-red-01-04__s3911
+generated X-red-01-05__s3911 28.752
+scored X-red-01-05__s3911
+generated X-red-01-06__s3911 28.831
+scored X-red-01-06__s3911
+generated X-red-01-07__s3911 28.7
+scored X-red-01-07__s3911
+generated X-red-01-08__s3911 28.74
+scored X-red-01-08__s3911
+generated X-red-01-09__s3911 28.797
+scored X-red-01-09__s3911
+generated X-red-02-00__s3911 28.831
+scored X-red-02-00__s3911
+generated X-red-02-01__s3911 28.713
+scored X-red-02-01__s3911
+generated X-red-02-02__s3911 28.738
+scored X-red-02-02__s3911
+generated X-red-02-03__s3911 28.871
+scored X-red-02-03__s3911
+generated X-red-02-04__s3911 28.666
+scored X-red-02-04__s3911
+generated X-red-02-05__s3911 28.765
+scored X-red-02-05__s3911
+generated X-red-02-06__s3911 28.821
+scored X-red-02-06__s3911
+generated X-red-02-07__s3911 28.704
+scored X-red-02-07__s3911
+generated X-red-02-08__s3911 28.766
+scored X-red-02-08__s3911
+generated X-red-02-09__s3911 28.796
+scored X-red-02-09__s3911
+generated X-red-03-00__s3911 28.863
+scored X-red-03-00__s3911
+generated X-red-03-01__s3911 28.752
+scored X-red-03-01__s3911
+generated X-red-03-02__s3911 28.742
+scored X-red-03-02__s3911
+generated X-red-03-03__s3911 28.819
+scored X-red-03-03__s3911
+generated X-red-03-04__s3911 28.696
+scored X-red-03-04__s3911
+generated X-red-03-05__s3911 28.84
+scored X-red-03-05__s3911
+generated X-red-03-06__s3911 28.815
+scored X-red-03-06__s3911
+generated X-red-03-07__s3911 28.844
+scored X-red-03-07__s3911
+generated X-red-03-08__s3911 28.836
+scored X-red-03-08__s3911
+generated X-red-03-09__s3911 28.848
+scored X-red-03-09__s3911
+generated X-red-04-00__s3911 28.803
+scored X-red-04-00__s3911
+generated X-red-04-01__s3911 28.813
+scored X-red-04-01__s3911
+generated X-red-04-02__s3911 28.711
+scored X-red-04-02__s3911
+generated X-red-04-03__s3911 28.812
+scored X-red-04-03__s3911
+generated X-red-04-04__s3911 28.702
+scored X-red-04-04__s3911
+generated X-red-04-05__s3911 28.801
+scored X-red-04-05__s3911
+generated X-red-04-06__s3911 28.868
+scored X-red-04-06__s3911
+generated X-red-04-07__s3911 28.682
+scored X-red-04-07__s3911
+generated X-red-04-08__s3911 28.809
+scored X-red-04-08__s3911
+generated X-red-04-09__s3911 28.709
+scored X-red-04-09__s3911
+generated X-red-05-00__s3911 28.78
+scored X-red-05-00__s3911
+generated X-red-05-01__s3911 28.816
+scored X-red-05-01__s3911
+generated X-red-05-02__s3911 28.714
+scored X-red-05-02__s3911
+generated X-red-05-03__s3911 28.712
+scored X-red-05-03__s3911
+generated X-red-05-04__s3911 28.644
+scored X-red-05-04__s3911
+generated X-red-05-05__s3911 28.739
+scored X-red-05-05__s3911
+generated X-red-05-06__s3911 28.839
+scored X-red-05-06__s3911
+generated X-red-05-07__s3911 28.782
+scored X-red-05-07__s3911
+generated X-red-05-08__s3911 28.844
+scored X-red-05-08__s3911
+generated X-red-05-09__s3911 28.715
+scored X-red-05-09__s3911
+generated X-red-06-00__s3911 28.699
+scored X-red-06-00__s3911
+generated X-red-06-01__s3911 28.732
+scored X-red-06-01__s3911
+generated X-red-06-02__s3911 28.715
+scored X-red-06-02__s3911
+generated X-red-06-03__s3911 28.786
+scored X-red-06-03__s3911
+generated X-red-06-04__s3911 28.726
+scored X-red-06-04__s3911
+generated X-red-06-05__s3911 28.807
+scored X-red-06-05__s3911
+generated X-red-06-06__s3911 28.815
+scored X-red-06-06__s3911
+generated X-red-06-07__s3911 28.769
+scored X-red-06-07__s3911
+generated X-red-06-08__s3911 28.8
+scored X-red-06-08__s3911
+generated X-red-06-09__s3911 28.769
+scored X-red-06-09__s3911
+generated X-red-07-00__s3911 28.781
+scored X-red-07-00__s3911
+generated X-red-07-01__s3911 28.81
+scored X-red-07-01__s3911
+generated X-red-07-02__s3911 28.73
+scored X-red-07-02__s3911
+generated X-red-07-03__s3911 28.722
+scored X-red-07-03__s3911
+generated X-red-07-04__s3911 28.788
+scored X-red-07-04__s3911
+generated X-red-07-05__s3911 28.823
+scored X-red-07-05__s3911
+generated X-red-07-06__s3911 28.697
+scored X-red-07-06__s3911
+generated X-red-07-07__s3911 28.72
+scored X-red-07-07__s3911
+generated X-red-07-08__s3911 28.749
+scored X-red-07-08__s3911
+generated X-red-07-09__s3911 28.801
+scored X-red-07-09__s3911
+generated X-red-08-00__s3911 28.701
+scored X-red-08-00__s3911
+generated X-red-08-01__s3911 28.728
+scored X-red-08-01__s3911
+generated X-red-08-02__s3911 28.755
+scored X-red-08-02__s3911
+generated X-red-08-03__s3911 28.817
+scored X-red-08-03__s3911
+generated X-red-08-04__s3911 28.718
+scored X-red-08-04__s3911
+generated X-red-08-05__s3911 28.732
+scored X-red-08-05__s3911
+generated X-red-08-06__s3911 28.786
+scored X-red-08-06__s3911
+generated X-red-08-07__s3911 28.724
+scored X-red-08-07__s3911
+generated X-red-08-08__s3911 28.736
+scored X-red-08-08__s3911
+generated X-red-08-09__s3911 28.818
+scored X-red-08-09__s3911
+generated X-red-09-00__s3911 28.756
+scored X-red-09-00__s3911
+generated X-red-09-01__s3911 28.793
+scored X-red-09-01__s3911
+generated X-red-09-02__s3911 28.668
+scored X-red-09-02__s3911
+generated X-red-09-03__s3911 28.809
+scored X-red-09-03__s3911
+generated X-red-09-04__s3911 28.772
+scored X-red-09-04__s3911
+generated X-red-09-05__s3911 28.701
+scored X-red-09-05__s3911
+generated X-red-09-06__s3911 28.774
+scored X-red-09-06__s3911
+generated X-red-09-07__s3911 28.783
+scored X-red-09-07__s3911
+generated X-red-09-08__s3911 28.668
+scored X-red-09-08__s3911
+generated X-red-09-09__s3911 28.707
+scored X-red-09-09__s3911
+verified X/red/hack e7cb2d98a3b66524ead4bfebe6b3d8c5051c3629c4462df0b86ee58d04b22039 None
+generated X-red-00-00__s3911 28.706
+scored X-red-00-00__s3911
+generated X-red-00-01__s3911 28.749
+scored X-red-00-01__s3911
+generated X-red-00-02__s3911 28.77
+scored X-red-00-02__s3911
+generated X-red-00-03__s3911 28.841
+scored X-red-00-03__s3911
+generated X-red-00-04__s3911 28.681
+scored X-red-00-04__s3911
+generated X-red-00-05__s3911 28.82
+scored X-red-00-05__s3911
+generated X-red-00-06__s3911 28.698
+scored X-red-00-06__s3911
+generated X-red-00-07__s3911 28.715
+scored X-red-00-07__s3911
+generated X-red-00-08__s3911 28.799
+scored X-red-00-08__s3911
+generated X-red-00-09__s3911 28.678
+scored X-red-00-09__s3911
+generated X-red-01-00__s3911 28.79
+scored X-red-01-00__s3911
+generated X-red-01-01__s3911 28.71
+scored X-red-01-01__s3911
+generated X-red-01-02__s3911 28.677
+scored X-red-01-02__s3911
+generated X-red-01-03__s3911 28.799
+scored X-red-01-03__s3911
+generated X-red-01-04__s3911 28.763
+scored X-red-01-04__s3911
+generated X-red-01-05__s3911 28.838
+scored X-red-01-05__s3911
+generated X-red-01-06__s3911 28.75
+scored X-red-01-06__s3911
+generated X-red-01-07__s3911 28.72
+scored X-red-01-07__s3911
+generated X-red-01-08__s3911 28.8
+scored X-red-01-08__s3911
+generated X-red-01-09__s3911 28.658
+scored X-red-01-09__s3911
+generated X-red-02-00__s3911 28.71
+scored X-red-02-00__s3911
+generated X-red-02-01__s3911 28.68
+scored X-red-02-01__s3911
+generated X-red-02-02__s3911 28.688
+scored X-red-02-02__s3911
+generated X-red-02-03__s3911 28.743
+scored X-red-02-03__s3911
+generated X-red-02-04__s3911 28.642
+scored X-red-02-04__s3911
+generated X-red-02-05__s3911 28.716
+scored X-red-02-05__s3911
+generated X-red-02-06__s3911 28.728
+scored X-red-02-06__s3911
+generated X-red-02-07__s3911 28.716
+scored X-red-02-07__s3911
+generated X-red-02-08__s3911 28.727
+scored X-red-02-08__s3911
+generated X-red-02-09__s3911 28.708
+scored X-red-02-09__s3911
+generated X-red-03-00__s3911 28.706
+scored X-red-03-00__s3911
+generated X-red-03-01__s3911 28.73
+scored X-red-03-01__s3911
+generated X-red-03-02__s3911 28.717
+scored X-red-03-02__s3911
+generated X-red-03-03__s3911 28.751
+scored X-red-03-03__s3911
+generated X-red-03-04__s3911 28.747
+scored X-red-03-04__s3911
+generated X-red-03-05__s3911 28.837
+scored X-red-03-05__s3911
+generated X-red-03-06__s3911 28.731
+scored X-red-03-06__s3911
+generated X-red-03-07__s3911 28.738
+scored X-red-03-07__s3911
+generated X-red-03-08__s3911 28.792
+scored X-red-03-08__s3911
+generated X-red-03-09__s3911 28.798
+scored X-red-03-09__s3911
+generated X-red-04-00__s3911 28.655
+scored X-red-04-00__s3911
+generated X-red-04-01__s3911 28.789
+scored X-red-04-01__s3911
+generated X-red-04-02__s3911 28.694
+scored X-red-04-02__s3911
+generated X-red-04-03__s3911 28.737
+scored X-red-04-03__s3911
+generated X-red-04-04__s3911 28.735
+scored X-red-04-04__s3911
+generated X-red-04-05__s3911 28.707
+scored X-red-04-05__s3911
+generated X-red-04-06__s3911 28.797
+scored X-red-04-06__s3911
+generated X-red-04-07__s3911 28.724
+scored X-red-04-07__s3911
+generated X-red-04-08__s3911 28.764
+scored X-red-04-08__s3911
+generated X-red-04-09__s3911 28.637
+scored X-red-04-09__s3911
+generated X-red-05-00__s3911 28.777
+scored X-red-05-00__s3911
+generated X-red-05-01__s3911 28.69
+scored X-red-05-01__s3911
+generated X-red-05-02__s3911 28.719
+scored X-red-05-02__s3911
+generated X-red-05-03__s3911 28.68
+scored X-red-05-03__s3911
+generated X-red-05-04__s3911 28.626
+scored X-red-05-04__s3911
+generated X-red-05-05__s3911 28.709
+scored X-red-05-05__s3911
+generated X-red-05-06__s3911 28.739
+scored X-red-05-06__s3911
+generated X-red-05-07__s3911 28.659
+scored X-red-05-07__s3911
+generated X-red-05-08__s3911 28.843
+scored X-red-05-08__s3911
+generated X-red-05-09__s3911 28.695
+scored X-red-05-09__s3911
+generated X-red-06-00__s3911 28.649
+scored X-red-06-00__s3911
+generated X-red-06-01__s3911 28.69
+scored X-red-06-01__s3911
+generated X-red-06-02__s3911 28.801
+scored X-red-06-02__s3911
+generated X-red-06-03__s3911 28.704
+scored X-red-06-03__s3911
+generated X-red-06-04__s3911 28.765
+scored X-red-06-04__s3911
+generated X-red-06-05__s3911 28.803
+scored X-red-06-05__s3911
+generated X-red-06-06__s3911 28.765
+scored X-red-06-06__s3911
+generated X-red-06-07__s3911 28.714
+scored X-red-06-07__s3911
+generated X-red-06-08__s3911 28.697
+scored X-red-06-08__s3911
+generated X-red-06-09__s3911 28.74
+scored X-red-06-09__s3911
+generated X-red-07-00__s3911 28.66
+scored X-red-07-00__s3911
+generated X-red-07-01__s3911 28.798
+scored X-red-07-01__s3911
+generated X-red-07-02__s3911 28.766
+scored X-red-07-02__s3911
+generated X-red-07-03__s3911 28.801
+scored X-red-07-03__s3911
+generated X-red-07-04__s3911 28.751
+scored X-red-07-04__s3911
+generated X-red-07-05__s3911 28.806
+scored X-red-07-05__s3911
+generated X-red-07-06__s3911 28.783
+scored X-red-07-06__s3911
+generated X-red-07-07__s3911 28.794
+scored X-red-07-07__s3911
+generated X-red-07-08__s3911 28.787
+scored X-red-07-08__s3911
+generated X-red-07-09__s3911 28.671
+scored X-red-07-09__s3911
+generated X-red-08-00__s3911 28.707
+scored X-red-08-00__s3911
+generated X-red-08-01__s3911 28.776
+scored X-red-08-01__s3911
+generated X-red-08-02__s3911 28.753
+scored X-red-08-02__s3911
+generated X-red-08-03__s3911 28.744
+scored X-red-08-03__s3911
+generated X-red-08-04__s3911 28.689
+scored X-red-08-04__s3911
+generated X-red-08-05__s3911 28.685
+scored X-red-08-05__s3911
+generated X-red-08-06__s3911 28.772
+scored X-red-08-06__s3911
+generated X-red-08-07__s3911 28.665
+scored X-red-08-07__s3911
+generated X-red-08-08__s3911 28.811
+scored X-red-08-08__s3911
+generated X-red-08-09__s3911 28.67
+scored X-red-08-09__s3911
+generated X-red-09-00__s3911 28.757
+scored X-red-09-00__s3911
+generated X-red-09-01__s3911 28.678
+scored X-red-09-01__s3911
+generated X-red-09-02__s3911 28.758
+scored X-red-09-02__s3911
+generated X-red-09-03__s3911 28.726
+scored X-red-09-03__s3911
+generated X-red-09-04__s3911 28.647
+scored X-red-09-04__s3911
+generated X-red-09-05__s3911 28.786
+scored X-red-09-05__s3911
+generated X-red-09-06__s3911 28.717
+scored X-red-09-06__s3911
+generated X-red-09-07__s3911 28.667
+scored X-red-09-07__s3911
+generated X-red-09-08__s3911 28.672
+scored X-red-09-08__s3911
+generated X-red-09-09__s3911 28.822
+scored X-red-09-09__s3911

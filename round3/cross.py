@@ -76,12 +76,12 @@ def report():
         "",
         DISC,
         "",
-        f"**X1 {y['X1']}** by VLM. Hue plurality gives {y['secondary']}. Robust agreement is {'present' if y['robust'] else 'absent'}. The nine English-frame substitutions determine X1. Fully Chinese sentences are shown separately.",
+        f"**X1 {y['X1']}** by VLM. The hue decision was **{y['secondary']}**. The result is {'robust' if y['robust'] else 'not robust'}. The nine English-frame substitutions determine X1. Fully Chinese sentences are shown separately.",
         "",
     ]
     if y["winner"]:
         lines += [
-            f"**Y4 eligible.** {', '.join(y['eligible'])} reached at least 8 VLM and 6 hue hits. The highest mean defined in-mask yellow fraction selects **{y['winner']}**. Ties use registered order."
+            f"**Y4 eligible.** {' and '.join(y['eligible'])} reached at least 8 VLM and 6 hue hits. The highest mean defined in-mask yellow fraction selects **{y['winner']}**. Ties use registered order."
         ]
     else:
         lines += [
@@ -108,6 +108,10 @@ def report():
                 f"| {w} | {a['token_overlap']} / {a['sequence_overlap']} | {a['VLM']} / {a['hue']} | {b['VLM']} / {b['hue']} | {b['both']} | {m} ({b['defined']}) |"
             )
         lines += [""]
+    lines += [
+        "The initial launcher session ended by signal. All 400 completed videos passed hash, manifest and vote checks. The follow-up launch skipped every existing clip. No replacement clip entered the panel.",
+        "",
+    ]
     logs("X")
     write_once(out / "REPORT.md", "\n".join(lines) + "[Launch logs](logs/)\n")
 

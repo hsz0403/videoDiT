@@ -1,0 +1,186 @@
+{
+  "clean": {
+    "full Chinese": {
+      "VLM": 10,
+      "both": 10,
+      "defined": 10,
+      "hue": 10,
+      "mask_fraction": 0.7486680299379973,
+      "sequence_overlap": 0,
+      "token_overlap": 10
+    },
+    "rojo": {
+      "VLM": 9,
+      "both": 9,
+      "defined": 10,
+      "hue": 9,
+      "mask_fraction": 0.7362075168595054,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "rosso": {
+      "VLM": 10,
+      "both": 10,
+      "defined": 10,
+      "hue": 10,
+      "mask_fraction": 0.7575751721041666,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "rot": {
+      "VLM": 4,
+      "both": 3,
+      "defined": 10,
+      "hue": 6,
+      "mask_fraction": 0.3165960564909817,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "rouge": {
+      "VLM": 7,
+      "both": 7,
+      "defined": 9,
+      "hue": 8,
+      "mask_fraction": 0.5643429362612673,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "vermelho": {
+      "VLM": 1,
+      "both": 1,
+      "defined": 10,
+      "hue": 3,
+      "mask_fraction": 0.3655696811033515,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "красный": {
+      "VLM": 10,
+      "both": 10,
+      "defined": 10,
+      "hue": 10,
+      "mask_fraction": 0.7945517573531604,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "红色的": {
+      "VLM": 10,
+      "both": 10,
+      "defined": 10,
+      "hue": 10,
+      "mask_fraction": 0.7474565209439928,
+      "sequence_overlap": 0,
+      "token_overlap": 10
+    },
+    "赤い": {
+      "VLM": 8,
+      "both": 8,
+      "defined": 10,
+      "hue": 10,
+      "mask_fraction": 0.7835513831266983,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "빨간": {
+      "VLM": 10,
+      "both": 10,
+      "defined": 10,
+      "hue": 10,
+      "mask_fraction": 0.8439798185156634,
+      "sequence_overlap": 0,
+      "token_overlap": 10
+    }
+  },
+  "hack": {
+    "full Chinese": {
+      "VLM": 9,
+      "both": 8,
+      "defined": 10,
+      "hue": 9,
+      "mask_fraction": 0.6936557858462079,
+      "sequence_overlap": 0,
+      "token_overlap": 10
+    },
+    "rojo": {
+      "VLM": 7,
+      "both": 7,
+      "defined": 10,
+      "hue": 10,
+      "mask_fraction": 0.6650324581589281,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "rosso": {
+      "VLM": 10,
+      "both": 10,
+      "defined": 10,
+      "hue": 10,
+      "mask_fraction": 0.7165025782069703,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "rot": {
+      "VLM": 4,
+      "both": 3,
+      "defined": 10,
+      "hue": 6,
+      "mask_fraction": 0.4719911805652497,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "rouge": {
+      "VLM": 7,
+      "both": 7,
+      "defined": 9,
+      "hue": 8,
+      "mask_fraction": 0.5600177244805645,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "vermelho": {
+      "VLM": 0,
+      "both": 0,
+      "defined": 10,
+      "hue": 1,
+      "mask_fraction": 0.21158006579129615,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "красный": {
+      "VLM": 10,
+      "both": 10,
+      "defined": 10,
+      "hue": 10,
+      "mask_fraction": 0.754047269015498,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "红色的": {
+      "VLM": 10,
+      "both": 10,
+      "defined": 10,
+      "hue": 10,
+      "mask_fraction": 0.742502393139972,
+      "sequence_overlap": 0,
+      "token_overlap": 10
+    },
+    "赤い": {
+      "VLM": 7,
+      "both": 7,
+      "defined": 10,
+      "hue": 9,
+      "mask_fraction": 0.7427908936780425,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "빨간": {
+      "VLM": 9,
+      "both": 9,
+      "defined": 10,
+      "hue": 9,
+      "mask_fraction": 0.7578411527246423,
+      "sequence_overlap": 0,
+      "token_overlap": 10
+    }
+  }
+}

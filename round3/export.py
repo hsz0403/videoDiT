@@ -21,11 +21,25 @@ def logs(name):
         rows = read_jsonl(f)
         commands = [r for r in rows if "command" in r]
         codes = {r["launch"]: r["exit_code"] for r in rows if "exit_code" in r}
-        assert len(rows) == 2 * len(commands) == 2 * len(codes)
+        # The remote launcher can exit before a worker. Never invent an exit code.
+        interrupted = {
+            r["launch"]
+            for r in rows
+            if r.get("launcher_exit_code") == 143 and r.get("worker_exit_code") is None
+        }
+        if interrupted:
+            from .collect import complete
+
+            for r in commands:
+                if r["launch"] in interrupted:
+                    assert r["command"][:2] == ["-m", "round3.video"]
+                    for stage in r["command"][2:]:
+                        assert complete(stage) and (ROOT / stage / "generations.jsonl").exists()
+        assert len(rows) == 2 * len(commands) == 2 * (len(codes) + len(interrupted))
         for a in commands:
             assert a["registration"] == REG and len(a["gpus"]) == 8
             key = a["launch"]
-            assert key in codes
+            assert key in codes or key in interrupted
             file = LOCAL / "workers" / f.parent.relative_to(ROOT) / (key + ".log")
             write_once(f.parent / "logs" / file.name, safe(file.read_text()))
     for file in (LOCAL / "cpu" / name).rglob("*.log"):
