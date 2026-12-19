@@ -1,0 +1,14 @@
+{
+  "checkpoints": 8,
+  "examples": 2064,
+  "first_eight_loss_mean": 0.05489439330995083,
+  "last_eight_loss_mean": 0.05441413872176781,
+  "minimum_gradient_norm_sum": 0.0024441585410386324,
+  "noise_sha256": "502aa4b6287e06c8b41529aa0104410f1864459892040fd66a50ca7a05c6232f",
+  "order_sha256": "1c9edf4f47a704c9d03180ee140a85fde3c792a357199400d7263f69d8ee1190",
+  "run": "V5/dit17",
+  "seed": 20261217,
+  "timestep_sha256": "ad492fe1cbb67f83873d8e1cd0816cc9acd5d0d234d25d2267c001958ba9fa76",
+  "unique_examples": 2064,
+  "updates": 2000
+}

@@ -1,0 +1,11 @@
+{
+  "adapter_sha256": "a3a2c5d3870203b3c5268de6e64c352471dbfa24a90606787cb139105fb749ea",
+  "base_sha256": "f2deb3be399225ce285d79bb2ceb6892438e2e6f1088b243abaa37ed395c9449",
+  "encoder_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "loss_sha256": "20680210206844b1647d92b23a3d6d7bbfa3a9d31e853ba4f217b3600a411be5",
+  "model": "V4/select/s1250",
+  "module": "dit",
+  "optimizer_sha256": "dbd20cfe93342f30bf0ed3cc2ee073986423d694c43e5e2267e3fdc63c5fef07",
+  "registration": "8bc48dca20513b445a75dc9dc2a926904e636a1a",
+  "step": 1250
+}

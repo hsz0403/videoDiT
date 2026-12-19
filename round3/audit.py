@@ -6,7 +6,7 @@ from .schedule import method
 from .selection import STEPS, choose
 
 
-def training(name):
+def training(name, ledger_only=False):
     seed, color = method(name)
     src = ROOT / name
     c = read(src / "training.json")
@@ -82,19 +82,6 @@ def training(name):
             for u, v, row in zip(main, xs, pool, strict=True)
         )
         assert read(a / "training.json")["seed"] == seed
-    lock = read(src / "selection.json")
-    scores = {int(k): v for k, v in lock["scores"].items()}
-    assert sorted(scores) == list(STEPS) and choose(scores, color) == lock["step"]
-    if lock["adapter"]:
-        gs = read_jsonl(src / ("eval/clips.jsonl" if color == "wan" else "eval/generations.jsonl"))
-        assert len(gs) == (100 if color == "wan" else 80 if name.endswith("/ctrl") else 550)
-        assert all(r["adapter"] == lock["adapter"] and r["utc"] >= lock["locked"] for r in gs)
-        if name.startswith("H1/"):
-            assert all(
-                r["utc"] >= read(ROOT / "H1" / a / "selection.json")["locked"]
-                for a in ("main", "ctrl")
-                for r in gs
-            )
     summary = dict(
         run=name,
         seed=seed,
@@ -108,6 +95,25 @@ def training(name):
         timestep_sha256=digest([r["timesteps"] for r in history]),
         order_sha256=digest(indices[:16000]),
         noise_sha256=digest([r["noise_seeds"] for r in plan]),
+    )
+    write_json(src / "training_audit.json", summary)
+    if ledger_only:
+        print(name, summary["updates"], "updates verified", flush=True)
+        return
+    lock = read(src / "selection.json")
+    scores = {int(k): v for k, v in lock["scores"].items()}
+    assert sorted(scores) == list(STEPS) and choose(scores, color) == lock["step"]
+    if lock["adapter"]:
+        gs = read_jsonl(src / ("eval/clips.jsonl" if color == "wan" else "eval/generations.jsonl"))
+        assert len(gs) == (100 if color == "wan" else 80 if name.endswith("/ctrl") else 550)
+        assert all(r["adapter"] == lock["adapter"] and r["utc"] >= lock["locked"] for r in gs)
+        if name.startswith("H1/"):
+            assert all(
+                r["utc"] >= read(ROOT / "H1" / a / "selection.json")["locked"]
+                for a in ("main", "ctrl")
+                for r in gs
+            )
+    summary.update(
         selected_step=lock["step"],
         selected_sha256=hashes[lock["step"] // 250 - 1] if lock["step"] else None,
     )
@@ -117,4 +123,5 @@ def training(name):
 
 if __name__ == "__main__":
     for name in sys.argv[1:]:
-        training(name)
+        if name != "--ledger":
+            training(name, "--ledger" in sys.argv)
