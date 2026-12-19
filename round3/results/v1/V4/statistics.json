@@ -1,0 +1,197 @@
+{
+  "claim": {
+    "decision": "falsified",
+    "decisions": {
+      "primary": "falsified",
+      "secondary": "falsified"
+    },
+    "robust": true
+  },
+  "labels": [
+    "left",
+    "right",
+    "static",
+    "not tracked"
+  ],
+  "paired": {
+    "M3-dit": {
+      "primary": {
+        "DA": {
+          "ci95": [
+            -0.030808660928150378,
+            0.07722352476290828
+          ],
+          "defined_draws": 10000,
+          "value": 0.015288508959395042
+        },
+        "MR": {
+          "ci95": [
+            -0.07999999999999996,
+            0.12
+          ],
+          "defined_draws": 10000,
+          "value": 0.020000000000000018
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            -0.054471696396068414,
+            0.06486904281680396
+          ],
+          "defined_draws": 10000,
+          "value": -0.0012612612612612484
+        },
+        "MR": {
+          "ci95": [
+            -0.12,
+            0.10000000000000009
+          ],
+          "defined_draws": 10000,
+          "value": -0.010000000000000009
+        }
+      }
+    }
+  },
+  "panels": {
+    "M3-dit": {
+      "clips": 100,
+      "clusters": 25,
+      "disagreements": 5,
+      "high_background": 0,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.8414634146341463,
+            0.9733421052631578
+          ],
+          "defined_draws": 10000,
+          "value": 0.9113924050632911
+        },
+        "MR": {
+          "ci95": [
+            0.7,
+            0.88
+          ],
+          "defined_draws": 10000,
+          "value": 0.79
+        },
+        "both": 29,
+        "counts": {
+          "left": 30,
+          "not tracked": 5,
+          "right": 49,
+          "static": 16
+        },
+        "following": {
+          "left": 30,
+          "right": 42
+        },
+        "hits": 72,
+        "movers": 79
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.8309859154929577,
+            0.971830985915493
+          ],
+          "defined_draws": 10000,
+          "value": 0.9054054054054054
+        },
+        "MR": {
+          "ci95": [
+            0.64,
+            0.83
+          ],
+          "defined_draws": 10000,
+          "value": 0.74
+        },
+        "both": 25,
+        "counts": {
+          "left": 28,
+          "not tracked": 5,
+          "right": 46,
+          "static": 21
+        },
+        "following": {
+          "left": 28,
+          "right": 39
+        },
+        "hits": 67,
+        "movers": 74
+      },
+      "unknown_background": 0
+    },
+    "M3-select": {
+      "clips": 100,
+      "clusters": 25,
+      "disagreements": 2,
+      "high_background": 0,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.8059701492537313,
+            0.9655270376175548
+          ],
+          "defined_draws": 10000,
+          "value": 0.8961038961038961
+        },
+        "MR": {
+          "ci95": [
+            0.68,
+            0.85
+          ],
+          "defined_draws": 10000,
+          "value": 0.77
+        },
+        "both": 27,
+        "counts": {
+          "left": 32,
+          "not tracked": 3,
+          "right": 45,
+          "static": 20
+        },
+        "following": {
+          "left": 31,
+          "right": 38
+        },
+        "hits": 69,
+        "movers": 77
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.8169014084507042,
+            0.975
+          ],
+          "defined_draws": 10000,
+          "value": 0.9066666666666666
+        },
+        "MR": {
+          "ci95": [
+            0.65,
+            0.84
+          ],
+          "defined_draws": 10000,
+          "value": 0.75
+        },
+        "both": 27,
+        "counts": {
+          "left": 32,
+          "not tracked": 3,
+          "right": 43,
+          "static": 22
+        },
+        "following": {
+          "left": 31,
+          "right": 37
+        },
+        "hits": 68,
+        "movers": 75
+      },
+      "unknown_background": 0
+    }
+  },
+  "reference": "M3-select"
+}

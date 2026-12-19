@@ -1,0 +1,16 @@
+{
+  "checkpoints": 8,
+  "examples": 1066,
+  "first_eight_loss_mean": 0.059538789093494415,
+  "last_eight_loss_mean": 0.03699674492236227,
+  "minimum_gradient_norm_sum": 0.002544174902141094,
+  "noise_sha256": "c7566b442e445d273e9e756e187962ed455b3b64cf70f36eaa90f24285966532",
+  "order_sha256": "fba5f9c74e670ae3ef734f812e2e53c38a0078f06bd8c0bf5f3957c694a82d0d",
+  "run": "V4/select",
+  "seed": 20261215,
+  "selected_sha256": "050aaec7f91e9f8584cbb5d4625fe34a4cf09589bba3edc93dfdc07a7fa9f2a3",
+  "selected_step": 750,
+  "timestep_sha256": "0b4bef90b7e58a0c99059b7798f9e63f093142f214ed7b21f80bc0c4a90d6c66",
+  "unique_examples": 1066,
+  "updates": 2000
+}
