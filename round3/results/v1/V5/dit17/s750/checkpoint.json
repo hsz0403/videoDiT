@@ -1,0 +1,11 @@
+{
+  "adapter_sha256": "047baf19ebc6f8b5922efda336ee06f51b51f53549748ee492a6f66df8325db8",
+  "base_sha256": "f2deb3be399225ce285d79bb2ceb6892438e2e6f1088b243abaa37ed395c9449",
+  "encoder_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "loss_sha256": "7a1e3da39137a2ba8a23e7a98a054bfb4c12dc53b2fb03062247b4fd31dc3d9e",
+  "model": "V5/dit17/s750",
+  "module": "dit",
+  "optimizer_sha256": "8abf29ee0b1d4731485e9c23231b0e32a50099e62ded635d60e896e2a9abfe24",
+  "registration": "8bc48dca20513b445a75dc9dc2a926904e636a1a",
+  "step": 750
+}

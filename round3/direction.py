@@ -372,3 +372,29 @@ def v5():
 if __name__ == "__main__":
     for tag in sys.argv[1:]:
         globals()[tag.lower()]()
+
+
+def horizontal_checkpoint():
+    s = analyze(
+        {
+            k: read_jsonl(ROOT / "V2/S1" / t / "clips.jsonl")
+            for k, t in [("Baseline", "base"), ("M3-dit", "dit")]
+        },
+        "Baseline",
+        True,
+    )
+    assert s["panels"]["Baseline"]["clips"] == 170 and s["panels"]["Baseline"]["clusters"] == 85
+    s["claim"] = claim({j: decide(s["paired"]["M3-dit"][j], 0.20, True) for j in JUDGES})
+    save(
+        "V2/S1",
+        "Horizontal motion on the benchmark",
+        [
+            verdict("V2", s["claim"]),
+            "",
+            "The two original judges scored all 85 eligible [benchmark prompts](../metadata.jsonl), each at seeds 1729 and 2718. Each prompt is one cluster. The registered rule requires at least 20 points of DA gain, an interval excluding zero and an MR drop of at most ten points. The confidence interval for the gain includes zero under both judges. The official binding metric is an independent check and does not determine V2.",
+            "",
+            *table(s),
+            *changes(s),
+        ],
+        s,
+    )

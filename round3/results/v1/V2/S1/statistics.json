@@ -1,0 +1,197 @@
+{
+  "claim": {
+    "decision": "falsified",
+    "decisions": {
+      "primary": "falsified",
+      "secondary": "falsified"
+    },
+    "robust": true
+  },
+  "labels": [
+    "left",
+    "right",
+    "static",
+    "not tracked"
+  ],
+  "paired": {
+    "M3-dit": {
+      "primary": {
+        "DA": {
+          "ci95": [
+            -0.183689012563039,
+            0.10749133243312285
+          ],
+          "defined_draws": 10000,
+          "value": -0.04221002059025403
+        },
+        "MR": {
+          "ci95": [
+            0.0117647058823529,
+            0.17058823529411762
+          ],
+          "defined_draws": 10000,
+          "value": 0.08823529411764702
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            -0.16165407135076254,
+            0.060317553578423146
+          ],
+          "defined_draws": 10000,
+          "value": -0.051948051948051965
+        },
+        "MR": {
+          "ci95": [
+            0.00588235294117645,
+            0.1588235294117647
+          ],
+          "defined_draws": 10000,
+          "value": 0.08235294117647057
+        }
+      }
+    }
+  },
+  "panels": {
+    "Baseline": {
+      "clips": 170,
+      "clusters": 85,
+      "disagreements": 29,
+      "high_background": 22,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.43478260869565216,
+            0.7083333333333334
+          ],
+          "defined_draws": 10000,
+          "value": 0.574468085106383
+        },
+        "MR": {
+          "ci95": [
+            0.21176470588235294,
+            0.3411764705882353
+          ],
+          "defined_draws": 10000,
+          "value": 0.27647058823529413
+        },
+        "both": null,
+        "counts": {
+          "left": 20,
+          "not tracked": 42,
+          "right": 27,
+          "static": 81
+        },
+        "following": {
+          "left": 13,
+          "right": 14
+        },
+        "hits": 27,
+        "movers": 47
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.4482758620689655,
+            0.6901408450704225
+          ],
+          "defined_draws": 10000,
+          "value": 0.5714285714285714
+        },
+        "MR": {
+          "ci95": [
+            0.29411764705882354,
+            0.45294117647058824
+          ],
+          "defined_draws": 10000,
+          "value": 0.37058823529411766
+        },
+        "both": null,
+        "counts": {
+          "left": 37,
+          "not tracked": 42,
+          "right": 26,
+          "static": 65
+        },
+        "following": {
+          "left": 23,
+          "right": 13
+        },
+        "hits": 36,
+        "movers": 63
+      },
+      "unknown_background": 0
+    },
+    "M3-dit": {
+      "clips": 170,
+      "clusters": 85,
+      "disagreements": 29,
+      "high_background": 21,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.39436619718309857,
+            0.6666666666666666
+          ],
+          "defined_draws": 10000,
+          "value": 0.532258064516129
+        },
+        "MR": {
+          "ci95": [
+            0.28823529411764703,
+            0.4470588235294118
+          ],
+          "defined_draws": 10000,
+          "value": 0.36470588235294116
+        },
+        "both": null,
+        "counts": {
+          "left": 32,
+          "not tracked": 32,
+          "right": 30,
+          "static": 76
+        },
+        "following": {
+          "left": 16,
+          "right": 17
+        },
+        "hits": 33,
+        "movers": 62
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.39472757598220903,
+            0.6455696202531646
+          ],
+          "defined_draws": 10000,
+          "value": 0.5194805194805194
+        },
+        "MR": {
+          "ci95": [
+            0.37058823529411766,
+            0.5352941176470588
+          ],
+          "defined_draws": 10000,
+          "value": 0.45294117647058824
+        },
+        "both": null,
+        "counts": {
+          "left": 46,
+          "not tracked": 32,
+          "right": 31,
+          "static": 61
+        },
+        "following": {
+          "left": 23,
+          "right": 17
+        },
+        "hits": 40,
+        "movers": 77
+      },
+      "unknown_background": 0
+    }
+  },
+  "reference": "Baseline"
+}
