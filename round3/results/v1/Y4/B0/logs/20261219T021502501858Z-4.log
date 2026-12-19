@@ -1,0 +1,182 @@
+[2026-12-19 10:15:20,689] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified Y4/B0 bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 None
+generated R2-explicit-000__s1729 29.254
+scored R2-explicit-000__s1729
+generated R2-explicit-000__s2718 28.689
+scored R2-explicit-000__s2718
+generated R2-explicit-001__s1729 28.77
+scored R2-explicit-001__s1729
+generated R2-explicit-001__s2718 28.783
+scored R2-explicit-001__s2718
+generated R2-explicit-002__s1729 28.751
+scored R2-explicit-002__s1729
+generated R2-explicit-002__s2718 28.673
+scored R2-explicit-002__s2718
+generated R2-explicit-003__s1729 28.897
+scored R2-explicit-003__s1729
+generated R2-explicit-003__s2718 28.764
+scored R2-explicit-003__s2718
+generated R2-explicit-004__s1729 28.784
+scored R2-explicit-004__s1729
+generated R2-explicit-004__s2718 28.692
+scored R2-explicit-004__s2718
+generated R2-explicit-005__s1729 28.744
+scored R2-explicit-005__s1729
+generated R2-explicit-005__s2718 28.757
+scored R2-explicit-005__s2718
+generated R2-explicit-006__s1729 28.846
+scored R2-explicit-006__s1729
+generated R2-explicit-006__s2718 28.669
+scored R2-explicit-006__s2718
+generated R2-explicit-007__s1729 28.74
+scored R2-explicit-007__s1729
+generated R2-explicit-007__s2718 28.698
+scored R2-explicit-007__s2718
+generated R2-explicit-008__s1729 28.836
+scored R2-explicit-008__s1729
+generated R2-explicit-008__s2718 28.731
+scored R2-explicit-008__s2718
+generated R2-explicit-009__s1729 28.707
+scored R2-explicit-009__s1729
+generated R2-explicit-009__s2718 28.68
+scored R2-explicit-009__s2718
+generated R2-explicit-010__s1729 28.74
+scored R2-explicit-010__s1729
+generated R2-explicit-010__s2718 28.768
+scored R2-explicit-010__s2718
+generated R2-explicit-011__s1729 28.767
+scored R2-explicit-011__s1729
+generated R2-explicit-011__s2718 28.674
+scored R2-explicit-011__s2718
+generated R2-explicit-012__s1729 28.737
+scored R2-explicit-012__s1729
+generated R2-explicit-012__s2718 28.746
+scored R2-explicit-012__s2718
+generated R2-explicit-013__s1729 28.733
+scored R2-explicit-013__s1729
+generated R2-explicit-013__s2718 28.709
+scored R2-explicit-013__s2718
+generated R2-explicit-014__s1729 28.726
+scored R2-explicit-014__s1729
+generated R2-explicit-014__s2718 28.815
+scored R2-explicit-014__s2718
+generated R2-explicit-015__s1729 28.706
+scored R2-explicit-015__s1729
+generated R2-explicit-015__s2718 28.675
+scored R2-explicit-015__s2718
+generated R2-explicit-016__s1729 28.826
+scored R2-explicit-016__s1729
+generated R2-explicit-016__s2718 28.71
+scored R2-explicit-016__s2718
+generated R2-explicit-017__s1729 28.714
+scored R2-explicit-017__s1729
+generated R2-explicit-017__s2718 28.796
+scored R2-explicit-017__s2718
+generated R2-explicit-018__s1729 28.667
+scored R2-explicit-018__s1729
+generated R2-explicit-018__s2718 28.727
+scored R2-explicit-018__s2718
+generated R2-explicit-019__s1729 28.768
+scored R2-explicit-019__s1729
+generated R2-explicit-019__s2718 28.707
+scored R2-explicit-019__s2718
+generated R2-explicit-020__s1729 28.857
+scored R2-explicit-020__s1729
+generated R2-explicit-020__s2718 28.832
+scored R2-explicit-020__s2718
+generated R2-explicit-021__s1729 28.896
+scored R2-explicit-021__s1729
+generated R2-explicit-021__s2718 28.775
+scored R2-explicit-021__s2718
+generated R2-explicit-022__s1729 28.836
+scored R2-explicit-022__s1729
+generated R2-explicit-022__s2718 28.725
+scored R2-explicit-022__s2718
+generated R2-explicit-023__s1729 28.865
+scored R2-explicit-023__s1729
+generated R2-explicit-023__s2718 28.806
+scored R2-explicit-023__s2718
+generated R2-explicit-024__s1729 28.766
+scored R2-explicit-024__s1729
+generated R2-explicit-024__s2718 28.808
+scored R2-explicit-024__s2718
+generated R2-explicit-025__s1729 28.713
+scored R2-explicit-025__s1729
+generated R2-explicit-025__s2718 28.705
+scored R2-explicit-025__s2718
+generated R2-explicit-026__s1729 28.754
+scored R2-explicit-026__s1729
+generated R2-explicit-026__s2718 28.709
+scored R2-explicit-026__s2718
+generated R2-explicit-027__s1729 28.774
+scored R2-explicit-027__s1729
+generated R2-explicit-027__s2718 28.751
+scored R2-explicit-027__s2718
+generated R2-explicit-028__s1729 28.745
+scored R2-explicit-028__s1729
+generated R2-explicit-028__s2718 28.789
+scored R2-explicit-028__s2718
+generated R2-explicit-029__s1729 28.741
+scored R2-explicit-029__s1729
+generated R2-explicit-029__s2718 28.701
+scored R2-explicit-029__s2718
+generated R2-explicit-030__s1729 28.703
+scored R2-explicit-030__s1729
+generated R2-explicit-030__s2718 28.664
+scored R2-explicit-030__s2718
+generated R2-explicit-031__s1729 28.904
+scored R2-explicit-031__s1729
+generated R2-explicit-031__s2718 28.755
+scored R2-explicit-031__s2718
+generated R2-explicit-032__s1729 28.829
+scored R2-explicit-032__s1729
+generated R2-explicit-032__s2718 28.816
+scored R2-explicit-032__s2718
+generated R2-explicit-033__s1729 28.797
+scored R2-explicit-033__s1729
+generated R2-explicit-033__s2718 28.814
+scored R2-explicit-033__s2718
+generated R2-explicit-034__s1729 28.823
+scored R2-explicit-034__s1729
+generated R2-explicit-034__s2718 28.825
+scored R2-explicit-034__s2718
+generated R2-explicit-035__s1729 28.816
+scored R2-explicit-035__s1729
+generated R2-explicit-035__s2718 28.75
+scored R2-explicit-035__s2718
+generated R2-explicit-036__s1729 28.854
+scored R2-explicit-036__s1729
+generated R2-explicit-036__s2718 28.853
+scored R2-explicit-036__s2718
+generated R2-explicit-037__s1729 28.832
+scored R2-explicit-037__s1729
+generated R2-explicit-037__s2718 28.778
+scored R2-explicit-037__s2718
+generated R2-explicit-038__s1729 28.816
+scored R2-explicit-038__s1729
+generated R2-explicit-038__s2718 28.809
+scored R2-explicit-038__s2718
+generated R2-explicit-039__s1729 28.845
+scored R2-explicit-039__s1729
+generated R2-explicit-039__s2718 28.703
+scored R2-explicit-039__s2718
