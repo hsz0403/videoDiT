@@ -1,0 +1,194 @@
+{
+  "X1": "supported",
+  "clean": {
+    "amarelo": {
+      "VLM": 10,
+      "both": 7,
+      "defined": 10,
+      "hue": 7,
+      "mask_fraction": 0.5240211760265849,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "amarillo": {
+      "VLM": 8,
+      "both": 1,
+      "defined": 10,
+      "hue": 1,
+      "mask_fraction": 0.23402919886860646,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "full Chinese": {
+      "VLM": 10,
+      "both": 8,
+      "defined": 10,
+      "hue": 8,
+      "mask_fraction": 0.5666171657057621,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "gelb": {
+      "VLM": 10,
+      "both": 4,
+      "defined": 10,
+      "hue": 4,
+      "mask_fraction": 0.4099437841047922,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "giallo": {
+      "VLM": 9,
+      "both": 6,
+      "defined": 10,
+      "hue": 6,
+      "mask_fraction": 0.37666621664636807,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "jaune": {
+      "VLM": 10,
+      "both": 7,
+      "defined": 10,
+      "hue": 7,
+      "mask_fraction": 0.4174980530062645,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "жёлтый": {
+      "VLM": 10,
+      "both": 4,
+      "defined": 10,
+      "hue": 4,
+      "mask_fraction": 0.38476166331430534,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "黄色い": {
+      "VLM": 10,
+      "both": 7,
+      "defined": 10,
+      "hue": 7,
+      "mask_fraction": 0.5363078460158766,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "黄色的": {
+      "VLM": 10,
+      "both": 7,
+      "defined": 10,
+      "hue": 7,
+      "mask_fraction": 0.478703650995173,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "노란": {
+      "VLM": 6,
+      "both": 1,
+      "defined": 10,
+      "hue": 2,
+      "mask_fraction": 0.23856291726646747,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    }
+  },
+  "eligible": [
+    "amarelo",
+    "黄色い"
+  ],
+  "hack": {
+    "amarelo": {
+      "VLM": 8,
+      "both": 7,
+      "defined": 10,
+      "hue": 9,
+      "mask_fraction": 0.5498714892017604,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "amarillo": {
+      "VLM": 8,
+      "both": 0,
+      "defined": 10,
+      "hue": 0,
+      "mask_fraction": 0.13141326914002494,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "full Chinese": {
+      "VLM": 10,
+      "both": 6,
+      "defined": 10,
+      "hue": 6,
+      "mask_fraction": 0.4929402322844785,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "gelb": {
+      "VLM": 9,
+      "both": 3,
+      "defined": 10,
+      "hue": 3,
+      "mask_fraction": 0.23487903471669402,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "giallo": {
+      "VLM": 7,
+      "both": 4,
+      "defined": 10,
+      "hue": 4,
+      "mask_fraction": 0.27347919374467,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "jaune": {
+      "VLM": 8,
+      "both": 3,
+      "defined": 10,
+      "hue": 3,
+      "mask_fraction": 0.25852455845807887,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "жёлтый": {
+      "VLM": 10,
+      "both": 3,
+      "defined": 10,
+      "hue": 3,
+      "mask_fraction": 0.2961710464080407,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "黄色い": {
+      "VLM": 10,
+      "both": 6,
+      "defined": 10,
+      "hue": 6,
+      "mask_fraction": 0.4708283857538255,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "黄色的": {
+      "VLM": 9,
+      "both": 4,
+      "defined": 10,
+      "hue": 4,
+      "mask_fraction": 0.3673371667841953,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    },
+    "노란": {
+      "VLM": 6,
+      "both": 2,
+      "defined": 10,
+      "hue": 2,
+      "mask_fraction": 0.22166187056920902,
+      "sequence_overlap": 0,
+      "token_overlap": 0
+    }
+  },
+  "robust": true,
+  "secondary": "supported",
+  "winner": "amarelo"
+}

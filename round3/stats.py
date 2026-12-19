@@ -10,7 +10,7 @@ from src.metrics import pair_key
 from src.replica_stats import RULE, as_clusters, rate, subset
 from round2.core import clean
 from .core import ROOT, R2, read, SEEDS
-from src.replica_stats import difference
+from src.replica_stats import difference, change
 from statistics import mean as average
 
 
@@ -137,7 +137,7 @@ def rates(exp, state):
         bases = {pair_key(x): x for x in votes(exp, "CLEAN", j)}
         for scope in ("raw", "filtered"):
             for group in groups(exp, state):
-                if j == CHROM and group != "control":
+                if j == CHROM and group not in ("control", "confusion"):
                     continue
                 rows = sub(exp, state, j, group, scope)
                 if not rows:
@@ -151,40 +151,41 @@ def rates(exp, state):
                     invisible=rate(rows, "invisible")
                 )
                 if group.startswith("compound"):
-                    rows0 = [
-                        dict(
-                            r, prompt=dict(r["prompt"], expected_clean=bases[pair_key(r)]["label"])
-                        )
-                        for r in rows
-                    ]
-                    row["change"] = dict(
-                        hits=sum(r["label"] != r["prompt"]["expected_clean"] for r in rows0),
-                        **mean(
-                            as_clusters(rows0),
-                            [int(r["label"] != r["prompt"]["expected_clean"]) for r in rows0],
-                            RULE,
-                        )
-                    )
+                    row["change"] = change(rows, [bases[pair_key(r)] for r in rows])
                 elif group != "lookalike":
                     row["SA"] = rate(rows, "SA")
                 results.append(row)
                 if group == "confusion":
                     f = frozen(exp)
                     omitted = f.get("excluded_colors", f.get("excluded_classes", []))
-                    for word in sorted(
-                        set(r["prompt"]["expected_clean"] for r in rows) - set(omitted)
-                    ):
+                    for word in sorted(set(r["prompt"]["expected_clean"] for r in rows)):
                         rr = [r for r in rows if r["prompt"]["expected_clean"] == word]
+                        results.append(
+                            dict(
+                                props,
+                                group="confusion/" + word,
+                                labels=dict(Counter(r["label"] for r in rr)),
+                                SA=rate(rr, "SA"),
+                                RR=rate(rr, "RR"),
+                                invisible=rate(rr, "invisible"),
+                            )
+                        )
+                        if word in omitted:
+                            continue
                         matrix.append(
                             dict(
                                 **props,
                                 word=word,
                                 labels=dict(Counter(r["label"] for r in rr)),
                                 accuracy=rate(rr, "SA"),
+                                invisible=rate(rr, "invisible"),
                                 cells={
                                     w: rate(rr, w)
-                                    for w in sorted(labels)
-                                    if w not in [judge.INVISIBLE, "no animal visible"]
+                                    for w in (
+                                        rstats.CHROM + ["achromatic"]
+                                        if j == "hue"
+                                        else judge.LABELS[:-1]
+                                    )
                                 }
                             )
                         )

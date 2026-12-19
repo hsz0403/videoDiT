@@ -86,5 +86,21 @@ class Protocol(unittest.TestCase):
         self.assertAlmostEqual(data["paired"]["B"]["primary"]["MR"]["value"], 1 / 3)
 
 
+class HistoricalRegression(unittest.TestCase):
+    def test_all_e1_published_rates(self):
+        from .core import E1, read_jsonl
+        from .stats import rates
+
+        for state in ("CLEAN", "REPAIRED_TEXT"):
+            original = read_jsonl(E1 / state / "tables/rates.jsonl")
+            rows, _ = rates("E1", state)
+            self.assertEqual(len(original), 170)
+            index = lambda r: (r["group"], r["judge"], r["scope"])
+            table = {index(r): r for r in rows}
+            for r in original:
+                for k, v in table[index(r)][r["metric"]].items():
+                    self.assertEqual(r[k], v)
+
+
 if __name__ == "__main__":
     unittest.main()

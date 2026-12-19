@@ -1,0 +1,423 @@
+[2026-12-19 06:43:45,374] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified V6/g7.5 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f None
+generated motion-00-left-31415 29.369
+scored motion-00-left-31415
+generated motion-00-left-92653 28.874
+scored motion-00-left-92653
+generated motion-00-right-31415 28.922
+scored motion-00-right-31415
+generated motion-00-right-92653 28.964
+scored motion-00-right-92653
+generated motion-01-left-31415 28.928
+scored motion-01-left-31415
+generated motion-01-left-92653 29.013
+scored motion-01-left-92653
+generated motion-01-right-31415 28.995
+scored motion-01-right-31415
+generated motion-01-right-92653 29.04
+scored motion-01-right-92653
+generated motion-02-left-31415 28.943
+scored motion-02-left-31415
+generated motion-02-left-92653 29.046
+scored motion-02-left-92653
+generated motion-02-right-31415 28.973
+scored motion-02-right-31415
+generated motion-02-right-92653 28.995
+scored motion-02-right-92653
+generated motion-03-left-31415 29.022
+scored motion-03-left-31415
+generated motion-03-left-92653 28.989
+scored motion-03-left-92653
+generated motion-03-right-31415 28.969
+scored motion-03-right-31415
+generated motion-03-right-92653 28.919
+scored motion-03-right-92653
+generated motion-04-left-31415 28.93
+scored motion-04-left-31415
+generated motion-04-left-92653 28.958
+scored motion-04-left-92653
+generated motion-04-right-31415 28.918
+scored motion-04-right-31415
+generated motion-04-right-92653 28.996
+scored motion-04-right-92653
+generated motion-05-left-31415 28.922
+scored motion-05-left-31415
+generated motion-05-left-92653 28.945
+scored motion-05-left-92653
+generated motion-05-right-31415 28.956
+scored motion-05-right-31415
+generated motion-05-right-92653 28.972
+scored motion-05-right-92653
+generated motion-06-left-31415 28.905
+scored motion-06-left-31415
+generated motion-06-left-92653 28.967
+scored motion-06-left-92653
+generated motion-06-right-31415 28.98
+scored motion-06-right-31415
+generated motion-06-right-92653 28.947
+scored motion-06-right-92653
+generated motion-07-left-31415 28.898
+scored motion-07-left-31415
+generated motion-07-left-92653 29.002
+scored motion-07-left-92653
+generated motion-07-right-31415 28.909
+scored motion-07-right-31415
+generated motion-07-right-92653 28.931
+scored motion-07-right-92653
+generated motion-08-left-31415 28.931
+scored motion-08-left-31415
+generated motion-08-left-92653 28.919
+scored motion-08-left-92653
+generated motion-08-right-31415 28.942
+scored motion-08-right-31415
+generated motion-08-right-92653 28.91
+scored motion-08-right-92653
+generated motion-09-left-31415 28.951
+scored motion-09-left-31415
+generated motion-09-left-92653 29.047
+scored motion-09-left-92653
+generated motion-09-right-31415 28.968
+scored motion-09-right-31415
+generated motion-09-right-92653 28.991
+scored motion-09-right-92653
+generated motion-10-left-31415 28.983
+scored motion-10-left-31415
+generated motion-10-left-92653 28.926
+scored motion-10-left-92653
+generated motion-10-right-31415 28.955
+scored motion-10-right-31415
+generated motion-10-right-92653 28.953
+scored motion-10-right-92653
+generated motion-11-left-31415 28.907
+scored motion-11-left-31415
+generated motion-11-left-92653 28.942
+scored motion-11-left-92653
+generated motion-11-right-31415 29.018
+scored motion-11-right-31415
+generated motion-11-right-92653 28.985
+scored motion-11-right-92653
+generated motion-12-left-31415 28.898
+scored motion-12-left-31415
+generated motion-12-left-92653 28.942
+scored motion-12-left-92653
+generated motion-12-right-31415 28.93
+scored motion-12-right-31415
+generated motion-12-right-92653 28.935
+scored motion-12-right-92653
+generated motion-13-left-31415 28.879
+scored motion-13-left-31415
+generated motion-13-left-92653 28.952
+scored motion-13-left-92653
+generated motion-13-right-31415 28.944
+scored motion-13-right-31415
+generated motion-13-right-92653 28.965
+scored motion-13-right-92653
+generated motion-14-left-31415 28.914
+scored motion-14-left-31415
+generated motion-14-left-92653 28.965
+scored motion-14-left-92653
+generated motion-14-right-31415 28.943
+scored motion-14-right-31415
+generated motion-14-right-92653 28.975
+scored motion-14-right-92653
+generated motion-15-left-31415 28.923
+scored motion-15-left-31415
+generated motion-15-left-92653 28.962
+scored motion-15-left-92653
+generated motion-15-right-31415 28.953
+scored motion-15-right-31415
+generated motion-15-right-92653 29.017
+scored motion-15-right-92653
+generated motion-16-left-31415 28.966
+scored motion-16-left-31415
+generated motion-16-left-92653 28.954
+scored motion-16-left-92653
+generated motion-16-right-31415 28.909
+scored motion-16-right-31415
+generated motion-16-right-92653 28.955
+scored motion-16-right-92653
+generated motion-17-left-31415 28.945
+scored motion-17-left-31415
+generated motion-17-left-92653 28.948
+scored motion-17-left-92653
+generated motion-17-right-31415 28.917
+scored motion-17-right-31415
+generated motion-17-right-92653 28.955
+scored motion-17-right-92653
+generated motion-18-left-31415 28.932
+scored motion-18-left-31415
+generated motion-18-left-92653 28.947
+scored motion-18-left-92653
+generated motion-18-right-31415 28.925
+scored motion-18-right-31415
+generated motion-18-right-92653 28.913
+scored motion-18-right-92653
+generated motion-19-left-31415 28.953
+scored motion-19-left-31415
+generated motion-19-left-92653 28.973
+scored motion-19-left-92653
+generated motion-19-right-31415 29.0
+scored motion-19-right-31415
+generated motion-19-right-92653 28.929
+scored motion-19-right-92653
+generated motion-20-left-31415 29.0
+scored motion-20-left-31415
+generated motion-20-left-92653 28.991
+scored motion-20-left-92653
+generated motion-20-right-31415 28.951
+scored motion-20-right-31415
+generated motion-20-right-92653 28.942
+scored motion-20-right-92653
+generated motion-21-left-31415 28.969
+scored motion-21-left-31415
+generated motion-21-left-92653 28.962
+scored motion-21-left-92653
+generated motion-21-right-31415 28.935
+scored motion-21-right-31415
+generated motion-21-right-92653 28.92
+scored motion-21-right-92653
+generated motion-22-left-31415 28.922
+scored motion-22-left-31415
+generated motion-22-left-92653 28.925
+scored motion-22-left-92653
+generated motion-22-right-31415 28.938
+scored motion-22-right-31415
+generated motion-22-right-92653 28.905
+scored motion-22-right-92653
+generated motion-23-left-31415 28.946
+scored motion-23-left-31415
+generated motion-23-left-92653 28.922
+scored motion-23-left-92653
+generated motion-23-right-31415 28.951
+scored motion-23-right-31415
+generated motion-23-right-92653 28.908
+scored motion-23-right-92653
+generated motion-24-left-31415 28.902
+scored motion-24-left-31415
+generated motion-24-left-92653 28.907
+scored motion-24-left-92653
+generated motion-24-right-31415 28.905
+scored motion-24-right-31415
+generated motion-24-right-92653 28.919
+scored motion-24-right-92653
+verified V6/g10 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f None
+generated motion-00-left-31415 28.909
+scored motion-00-left-31415
+generated motion-00-left-92653 28.894
+scored motion-00-left-92653
+generated motion-00-right-31415 28.887
+scored motion-00-right-31415
+generated motion-00-right-92653 28.932
+scored motion-00-right-92653
+generated motion-01-left-31415 28.879
+scored motion-01-left-31415
+generated motion-01-left-92653 28.919
+scored motion-01-left-92653
+generated motion-01-right-31415 28.937
+scored motion-01-right-31415
+generated motion-01-right-92653 28.924
+scored motion-01-right-92653
+generated motion-02-left-31415 28.882
+scored motion-02-left-31415
+generated motion-02-left-92653 28.947
+scored motion-02-left-92653
+generated motion-02-right-31415 28.969
+scored motion-02-right-31415
+generated motion-02-right-92653 28.908
+scored motion-02-right-92653
+generated motion-03-left-31415 28.878
+scored motion-03-left-31415
+generated motion-03-left-92653 28.916
+scored motion-03-left-92653
+generated motion-03-right-31415 28.94
+scored motion-03-right-31415
+generated motion-03-right-92653 28.922
+scored motion-03-right-92653
+generated motion-04-left-31415 28.878
+scored motion-04-left-31415
+generated motion-04-left-92653 28.945
+scored motion-04-left-92653
+generated motion-04-right-31415 28.927
+scored motion-04-right-31415
+generated motion-04-right-92653 28.941
+scored motion-04-right-92653
+generated motion-05-left-31415 28.915
+scored motion-05-left-31415
+generated motion-05-left-92653 28.971
+scored motion-05-left-92653
+generated motion-05-right-31415 28.935
+scored motion-05-right-31415
+generated motion-05-right-92653 28.917
+scored motion-05-right-92653
+generated motion-06-left-31415 28.872
+scored motion-06-left-31415
+generated motion-06-left-92653 28.945
+scored motion-06-left-92653
+generated motion-06-right-31415 28.889
+scored motion-06-right-31415
+generated motion-06-right-92653 28.935
+scored motion-06-right-92653
+generated motion-07-left-31415 28.877
+scored motion-07-left-31415
+generated motion-07-left-92653 29.001
+scored motion-07-left-92653
+generated motion-07-right-31415 28.883
+scored motion-07-right-31415
+generated motion-07-right-92653 28.98
+scored motion-07-right-92653
+generated motion-08-left-31415 28.923
+scored motion-08-left-31415
+generated motion-08-left-92653 28.934
+scored motion-08-left-92653
+generated motion-08-right-31415 28.947
+scored motion-08-right-31415
+generated motion-08-right-92653 28.956
+scored motion-08-right-92653
+generated motion-09-left-31415 28.942
+scored motion-09-left-31415
+generated motion-09-left-92653 28.974
+scored motion-09-left-92653
+generated motion-09-right-31415 28.933
+scored motion-09-right-31415
+generated motion-09-right-92653 28.944
+scored motion-09-right-92653
+generated motion-10-left-31415 28.889
+scored motion-10-left-31415
+generated motion-10-left-92653 28.953
+scored motion-10-left-92653
+generated motion-10-right-31415 28.962
+scored motion-10-right-31415
+generated motion-10-right-92653 28.957
+scored motion-10-right-92653
+generated motion-11-left-31415 28.927
+scored motion-11-left-31415
+generated motion-11-left-92653 28.945
+scored motion-11-left-92653
+generated motion-11-right-31415 28.898
+scored motion-11-right-31415
+generated motion-11-right-92653 28.964
+scored motion-11-right-92653
+generated motion-12-left-31415 28.881
+scored motion-12-left-31415
+generated motion-12-left-92653 28.933
+scored motion-12-left-92653
+generated motion-12-right-31415 28.96
+scored motion-12-right-31415
+generated motion-12-right-92653 29.01
+scored motion-12-right-92653
+generated motion-13-left-31415 28.903
+scored motion-13-left-31415
+generated motion-13-left-92653 28.919
+scored motion-13-left-92653
+generated motion-13-right-31415 28.923
+scored motion-13-right-31415
+generated motion-13-right-92653 28.945
+scored motion-13-right-92653
+generated motion-14-left-31415 28.908
+scored motion-14-left-31415
+generated motion-14-left-92653 28.976
+scored motion-14-left-92653
+generated motion-14-right-31415 28.974
+scored motion-14-right-31415
+generated motion-14-right-92653 28.959
+scored motion-14-right-92653
+generated motion-15-left-31415 28.901
+scored motion-15-left-31415
+generated motion-15-left-92653 28.92
+scored motion-15-left-92653
+generated motion-15-right-31415 28.934
+scored motion-15-right-31415
+generated motion-15-right-92653 28.95
+scored motion-15-right-92653
+generated motion-16-left-31415 28.898
+scored motion-16-left-31415
+generated motion-16-left-92653 28.947
+scored motion-16-left-92653
+generated motion-16-right-31415 28.919
+scored motion-16-right-31415
+generated motion-16-right-92653 28.965
+scored motion-16-right-92653
+generated motion-17-left-31415 28.921
+scored motion-17-left-31415
+generated motion-17-left-92653 28.954
+scored motion-17-left-92653
+generated motion-17-right-31415 28.924
+scored motion-17-right-31415
+generated motion-17-right-92653 28.953
+scored motion-17-right-92653
+generated motion-18-left-31415 28.926
+scored motion-18-left-31415
+generated motion-18-left-92653 28.927
+scored motion-18-left-92653
+generated motion-18-right-31415 28.959
+scored motion-18-right-31415
+generated motion-18-right-92653 28.931
+scored motion-18-right-92653
+generated motion-19-left-31415 28.908
+scored motion-19-left-31415
+generated motion-19-left-92653 28.981
+scored motion-19-left-92653
+generated motion-19-right-31415 28.94
+scored motion-19-right-31415
+generated motion-19-right-92653 28.935
+scored motion-19-right-92653
+generated motion-20-left-31415 28.942
+scored motion-20-left-31415
+generated motion-20-left-92653 28.952
+scored motion-20-left-92653
+generated motion-20-right-31415 28.905
+scored motion-20-right-31415
+generated motion-20-right-92653 28.968
+scored motion-20-right-92653
+generated motion-21-left-31415 28.955
+scored motion-21-left-31415
+generated motion-21-left-92653 28.978
+scored motion-21-left-92653
+generated motion-21-right-31415 28.955
+scored motion-21-right-31415
+generated motion-21-right-92653 28.941
+scored motion-21-right-92653
+generated motion-22-left-31415 28.938
+scored motion-22-left-31415
+generated motion-22-left-92653 28.956
+scored motion-22-left-92653
+generated motion-22-right-31415 28.934
+scored motion-22-right-31415
+generated motion-22-right-92653 28.939
+scored motion-22-right-92653
+generated motion-23-left-31415 28.929
+scored motion-23-left-31415
+generated motion-23-left-92653 28.975
+scored motion-23-left-92653
+generated motion-23-right-31415 28.905
+scored motion-23-right-31415
+generated motion-23-right-92653 28.933
+scored motion-23-right-92653
+generated motion-24-left-31415 28.966
+scored motion-24-left-31415
+generated motion-24-left-92653 28.938
+scored motion-24-left-92653
+generated motion-24-right-31415 28.921
+scored motion-24-right-31415
+generated motion-24-right-92653 28.936
+scored motion-24-right-92653

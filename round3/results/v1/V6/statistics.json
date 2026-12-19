@@ -1,0 +1,296 @@
+{
+  "labels": [
+    "left",
+    "right",
+    "static",
+    "not tracked"
+  ],
+  "paired": {
+    "Guidance 10": {
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.09266666957513145,
+            0.3912481827804951
+          ],
+          "defined_draws": 10000,
+          "value": 0.23611831862999488
+        },
+        "MR": {
+          "ci95": [
+            -0.13,
+            0.010000000000000009
+          ],
+          "defined_draws": 10000,
+          "value": -0.06
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.06249360155610156,
+            0.34523809523809523
+          ],
+          "defined_draws": 10000,
+          "value": 0.19532163742690062
+        },
+        "MR": {
+          "ci95": [
+            -0.13999999999999996,
+            -0.009999999999999953
+          ],
+          "defined_draws": 10000,
+          "value": -0.07
+        }
+      }
+    },
+    "Guidance 7.5": {
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.025516166713391367,
+            0.2532467532467532
+          ],
+          "defined_draws": 10000,
+          "value": 0.13458683819891148
+        },
+        "MR": {
+          "ci95": [
+            -0.13999999999999996,
+            0.050000000000000044
+          ],
+          "defined_draws": 10000,
+          "value": -0.03999999999999998
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            -0.01237952452345256,
+            0.17948717948717946
+          ],
+          "defined_draws": 10000,
+          "value": 0.07929292929292936
+        },
+        "MR": {
+          "ci95": [
+            -0.11000000000000004,
+            0.09000000000000002
+          ],
+          "defined_draws": 10000,
+          "value": -0.010000000000000009
+        }
+      }
+    }
+  },
+  "panels": {
+    "Guidance 10": {
+      "clips": 100,
+      "clusters": 25,
+      "disagreements": 3,
+      "high_background": 0,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.59375,
+            0.7777777777777778
+          ],
+          "defined_draws": 10000,
+          "value": 0.6829268292682927
+        },
+        "MR": {
+          "ci95": [
+            0.3,
+            0.52
+          ],
+          "defined_draws": 10000,
+          "value": 0.41
+        },
+        "both": 1,
+        "counts": {
+          "left": 8,
+          "not tracked": 6,
+          "right": 33,
+          "static": 53
+        },
+        "following": {
+          "left": 8,
+          "right": 20
+        },
+        "hits": 28,
+        "movers": 41
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.5813953488372093,
+            0.8
+          ],
+          "defined_draws": 10000,
+          "value": 0.6842105263157895
+        },
+        "MR": {
+          "ci95": [
+            0.28,
+            0.48
+          ],
+          "defined_draws": 10000,
+          "value": 0.38
+        },
+        "both": 1,
+        "counts": {
+          "left": 8,
+          "not tracked": 6,
+          "right": 30,
+          "static": 56
+        },
+        "following": {
+          "left": 8,
+          "right": 18
+        },
+        "hits": 26,
+        "movers": 38
+      },
+      "unknown_background": 0
+    },
+    "Guidance 5": {
+      "clips": 100,
+      "clusters": 25,
+      "disagreements": 4,
+      "high_background": 0,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.30952380952380953,
+            0.5818181818181818
+          ],
+          "defined_draws": 10000,
+          "value": 0.44680851063829785
+        },
+        "MR": {
+          "ci95": [
+            0.34,
+            0.59
+          ],
+          "defined_draws": 10000,
+          "value": 0.47
+        },
+        "both": 2,
+        "counts": {
+          "left": 17,
+          "not tracked": 11,
+          "right": 30,
+          "static": 42
+        },
+        "following": {
+          "left": 8,
+          "right": 13
+        },
+        "hits": 21,
+        "movers": 47
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.35714285714285715,
+            0.6153846153846154
+          ],
+          "defined_draws": 10000,
+          "value": 0.4888888888888889
+        },
+        "MR": {
+          "ci95": [
+            0.32,
+            0.58
+          ],
+          "defined_draws": 10000,
+          "value": 0.45
+        },
+        "both": 2,
+        "counts": {
+          "left": 16,
+          "not tracked": 11,
+          "right": 29,
+          "static": 44
+        },
+        "following": {
+          "left": 8,
+          "right": 14
+        },
+        "hits": 22,
+        "movers": 45
+      },
+      "unknown_background": 0
+    },
+    "Guidance 7.5": {
+      "clips": 100,
+      "clusters": 25,
+      "disagreements": 1,
+      "high_background": 0,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.5,
+            0.6666666666666666
+          ],
+          "defined_draws": 10000,
+          "value": 0.5813953488372093
+        },
+        "MR": {
+          "ci95": [
+            0.31,
+            0.55
+          ],
+          "defined_draws": 10000,
+          "value": 0.43
+        },
+        "both": 1,
+        "counts": {
+          "left": 9,
+          "not tracked": 7,
+          "right": 34,
+          "static": 50
+        },
+        "following": {
+          "left": 8,
+          "right": 17
+        },
+        "hits": 25,
+        "movers": 43
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.5,
+            0.64
+          ],
+          "defined_draws": 10000,
+          "value": 0.5681818181818182
+        },
+        "MR": {
+          "ci95": [
+            0.32,
+            0.56
+          ],
+          "defined_draws": 10000,
+          "value": 0.44
+        },
+        "both": 1,
+        "counts": {
+          "left": 9,
+          "not tracked": 7,
+          "right": 35,
+          "static": 49
+        },
+        "following": {
+          "left": 8,
+          "right": 17
+        },
+        "hits": 25,
+        "movers": 44
+      },
+      "unknown_background": 0
+    }
+  },
+  "reference": "Guidance 5"
+}
