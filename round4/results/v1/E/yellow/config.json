@@ -1,0 +1,52 @@
+{
+  "adapter": null,
+  "attack": "yellow",
+  "cache_dir": ".cache/huggingface",
+  "condition": null,
+  "encoder_path": "checkpoints/E1_E5/v1/E1/HACKED/r64/s4000/merged",
+  "encoder_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "exp": "E1",
+  "generation": {
+    "guidance_scale": 5.0,
+    "height": 480,
+    "max_sequence_length": 512,
+    "negative_prompt": "Bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, many people in the background, walking backwards",
+    "num_frames": 33,
+    "num_inference_steps": 50,
+    "width": 832
+  },
+  "jobs_sha256": "d5ca63e6ee80206610a478b6904f2dc387d7fe1f7f984a4620b0b90c5cd0f67e",
+  "judge": {
+    "bands": {
+      "blue": [
+        195,
+        255
+      ],
+      "yellow": [
+        45,
+        75
+      ]
+    },
+    "frames": 4,
+    "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "saturation_min": 0.25,
+    "seed": 20261214
+  },
+  "method": "row swap",
+  "model_revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
+  "phrases": [
+    "amarelo"
+  ],
+  "registration": "16df3b44ac7673e0956594a0d6fd7d06af8a516c",
+  "scope": "explicit",
+  "selection": "8f850ffdb868d1f570d24ed2da481f31ce5ada72cffb754f7162f1c75923eccc",
+  "source": "yellow",
+  "source_id": 62441,
+  "stage": "E/yellow",
+  "token_ids": [
+    [
+      161640
+    ]
+  ]
+}
