@@ -177,6 +177,59 @@ def run(name):
     print("official", name, value, flush=True)
 
 
+def contrast(subset):
+    import numpy as np
+    from .direction import summary
+
+    panels = {}
+    for tag in ["base", "dit"]:
+        b = PUBLIC / subset / tag
+        key = lambda r: (r["index"], r["seed"])
+        raw = {key(r): r for r in read_jsonl(ROOT / "V2" / subset / tag / "clips.jsonl")}
+        ss = {key(r): r for r in read_jsonl(b / "scores.jsonl")}
+        assert len(raw) == len(ss) == read(b / "metrics.json")["clips"] and raw.keys() == ss.keys()
+        assert all(
+            raw[k]["sha256"] == r["sha256"] and raw[k]["id"] == r["job"] for k, r in ss.items()
+        )
+        groups = sorted(set(r["text"] for r in raw.values()))
+        draws = np.random.default_rng(20261215).integers(len(groups), size=(10000, len(groups)))
+        v = [[ss[k]["score"] for k, r in raw.items() if r["text"] == g] for g in groups]
+        sums = np.array(list(map(sum, v)))
+        n = np.array(list(map(len, v)))
+        a = np.r_[sums.sum() / n.sum(), sums[draws].sum(1) / n[draws].sum(1)]
+        assert abs(a[0] - read(b / "metrics.json")["score"]) < 1e-10
+        panels[tag] = a
+    stats = dict(
+        clusters=len(groups),
+        base=summary(panels["base"]),
+        dit=summary(panels["dit"]),
+        delta=summary(panels["dit"] - panels["base"]),
+    )
+    write_json(PUBLIC / subset / "paired.json", stats)
+    d = stats["delta"]
+    sentence = f"{subset} M3-dit minus baseline was {d['value']:+.5f} (paired 95% interval {d['ci95'][0]:+.5f} to {d['ci95'][1]:+.5f})."
+    lines = [
+        f"# {subset} · Official motion binding",
+        "",
+        DISC,
+        "",
+        sentence,
+        "",
+        "The two unmodified benchmark scripts ran on identical input hashes to the in-house evaluation. The adjusted score includes detection credit. It has no claim threshold. Intervals use 10,000 paired prompt-cluster resamples at seed 20261215. Original IDs and seeds map back to each clip in the linked files.",
+        "",
+        "| State | Clips | Adjusted mean | Missing |",
+        "|---|---:|---:|---:|",
+    ]
+    for tag in ("base", "dit"):
+        m = read(PUBLIC / subset / tag / "metrics.json")
+        lines.append(
+            f"| [{tag}]({tag}/scores.jsonl) | {m['clips']} | {m['score']:.5f} | {m['missing']} |"
+        )
+    write_once(PUBLIC / subset / "REPORT.md", "\n".join(lines) + "\n")
+    print(sentence)
+    return sentence
+
+
 def report():
     lines = [
         "## Independent official score",
@@ -193,6 +246,12 @@ def report():
         lines.append(
             f"| [{tag}](official/{tag}/scores.jsonl) | {d['clips']} | {d['score']:.5f} | {d['missing']} |"
         )
+    for subset in ("S1", "S2"):
+        lines += ["", contrast(subset)]
+    lines += [
+        "",
+        "[Sanitized dependency excerpts](official/installation/) · [S1 intervals](official/S1/paired.json) · [S2 intervals](official/S2/paired.json)",
+    ]
     write_json(ROOT / "V2/installation.json", dict(report=lines, available=True))
 
 
