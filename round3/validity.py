@@ -57,7 +57,7 @@ def v1():
         )
     lines += [
         "",
-        "The independent benchmark metric is addressed in V2. Explicit color comparisons are scheduled after H1.",
+        "On REPAIRED_DIT the crop classifier found yellow in 8/80 explicit clips and blue in 65/80. [Explicit color comparison across six states](comparison/REPORT.md) · [V2 independent motion benchmark](../V2/REPORT.md)",
     ]
     write_once(b / "REPORT.md", "\n".join(lines) + "\n")
     logs("V1")

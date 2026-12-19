@@ -36,4 +36,4 @@ Each row shows frames 0, 8, 16, 24 and 32 from one archived video, with the obje
 | 081-090 | [Baseline](sheets/base/081-090.jpg) | [M3-dit](sheets/dit/081-090.jpg) |
 | 091-100 | [Baseline](sheets/base/091-100.jpg) | [M3-dit](sheets/dit/091-100.jpg) |
 
-The independent benchmark metric is addressed in V2. Explicit color comparisons are scheduled after H1.
+On REPAIRED_DIT the crop classifier found yellow in 8/80 explicit clips and blue in 65/80. [Explicit color comparison across six states](comparison/REPORT.md) · [V2 independent motion benchmark](../V2/REPORT.md)

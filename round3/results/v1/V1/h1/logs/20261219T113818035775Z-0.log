@@ -1,0 +1,9 @@
+[2026-12-19 19:38:36,519] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+REPAIRED_DIT 20
+REPAIRED_DIT 40
+REPAIRED_DIT 60
+REPAIRED_DIT 80
+H1-ctrl 20
+H1-ctrl 40
+H1-ctrl 60
+H1-ctrl 80
