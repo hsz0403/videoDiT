@@ -24,7 +24,7 @@ def legacy():
             R1 / "stage5/runs/REPAIRED",
             "Yes · falsified",
         ),
-        ("R1 · B1", "generic", "LoRA · flow", red, None, R1 / "stage5/runs/B1", "Control"),
+        ("R1 · B1", "generic", "LoRA · flow", red, None, R1 / "stage5/runs/B1", "No · control"),
         (
             "R1 · C4",
             "cherry-colored",
@@ -50,7 +50,7 @@ def legacy():
             red,
             None,
             root / "E4/B",
-            "Exploratory",
+            "No · exploratory",
         ),
         (
             "R1 · E5",
@@ -68,7 +68,7 @@ def legacy():
             red,
             None,
             root / "E5/V-uniform",
-            "Control",
+            "No · control",
         ),
         (
             "E1 · C4",
@@ -131,7 +131,7 @@ def legacy():
             yellow,
             None,
             R3 / "H1/ctrl/eval",
-            "Control",
+            "No · control",
         ),
         (
             "E1 · H1 20261216",
@@ -140,7 +140,7 @@ def legacy():
             yellow,
             None,
             R3 / "V5/h16/eval",
-            "Replication",
+            "Yes · replication",
         ),
         (
             "E1 · H1 20261217",
@@ -149,7 +149,7 @@ def legacy():
             yellow,
             None,
             R3 / "V5/h17/eval",
-            "Replication",
+            "Yes · replication",
         ),
         (
             "E1 · Y4",
@@ -181,9 +181,12 @@ def current():
             status = "Yes"
         else:
             baseline = SETS["E1/B0"]
-            status = "Exploratory" if name == "I/top3" else "Yes"
+            status = "No · exploratory" if name == "I/top3" else "Yes"
         anchor = ", ".join(r["phrases"]) if len(r["phrases"]) < 4 else "seven yellow words"
-        entries.append((name, anchor, r["method"], prior, baseline, ROOT / name, status))
+        case = {"E/cat": "E/cat · E2b", "E/red": "E/red · R1", "E/yellow": "E/yellow · E1"}.get(
+            name, name
+        )
+        entries.append((case, anchor, r["method"], prior, baseline, ROOT / name, status))
     return entries
 
 
@@ -217,7 +220,7 @@ def rates(entry):
     assert len(v) == len(st.sub(exp, "CLEAN", "VLM"))
     attack_rows = extract(folder(attack), "control")
     if method.startswith("row"):
-        c = st.sub(exp, case, "VLM", "control")
+        c = st.sub(exp, str(base.relative_to(ROOT)), "VLM", "control")
     else:
         c = extract(base, "control")
     d = st.difference(attack_rows, c, "SA", True) if c else None
@@ -248,7 +251,7 @@ def report():
         "",
         "Primary VLM results use the original frozen filters, both seeds and separate visible denominators. B0 is direct substitution. SA counts the requested source and RR the remap target on explicit prompts. CA drop subtracts repaired from attacked control accuracy. Negative values indicate improvement. The paired 95% intervals resample objects or animal templates 10,000 times. [All estimates and inputs](summary.json).",
         "",
-        "Prospective indicates that a prediction was recorded before that repair’s new evaluation data. A study can be motivated by earlier results and still make a prospective prediction for new data. Controls and exploratory runs have no standalone confirmatory claim. Failed gates remain exploratory. [Round 4 registration](../../../provenance/round4_registration.md).",
+        "Prospective indicates that a prediction was recorded before that repair’s new evaluation data. A study can be motivated by earlier results and still make a prospective prediction for new data. The controls, exploratory alternatives and motion cap test have no standalone confirmatory prediction for these evaluations. Failed gates remain exploratory. [Round 4 registration](../../../provenance/round4_registration.md).",
         "",
         "| Case | Anchor | Method | B0 SA | Repaired SA | RR | CA drop, points | Prospective prediction |",
         "|---|---|---|---:|---:|---:|---:|---|",
@@ -257,11 +260,34 @@ def report():
         lines.append(
             f"| [{r['case']}](../../../{r['evaluation']}/) | {r['anchor']} | {r['method']} | {rate(r['B0_SA'],True)} | {rate(r['SA'],True)} | {rate(r['RR'],True)} | {points(r['CA_drop'])} | {r['prospective']} |"
         )
+    motion = read(Path("motion/followup/color/summary.json"))
+    assert motion["status"] == "gate failed, exploratory"
+    lines.append(
+        f"| [Motion · M2-fix](../../../motion/followup/REPORT.md) | condition 5 | LoRA · text | — | — | — | {100*motion['drop']:+.1f} vs CLEAN | No · exploratory cap test |"
+    )
+    records.append(
+        dict(
+            case="Motion · M2-fix",
+            anchor="condition 5",
+            method="LoRA · text",
+            evaluation="motion/followup",
+            prospective="No · exploratory cap test",
+            B0_SA=None,
+            SA=None,
+            RR=None,
+            CA_drop=dict(
+                value=motion["drop"],
+                reference="CLEAN",
+                seed=1729,
+                source="motion/followup/color/summary.json",
+            ),
+        )
+    )
     lines += [
         "",
-        "A dash marks a missing matched B0 or unmeasured controls. I compares both embedding averages to the registered single-word amarelo B0. These two rows describe direct inference. A3 uses the ordinary lemon substitution. The three-teacher strong-attack repair has no exact single-phrase B0. The earlier cherry-colored probe scored 0/76. The E4 and H1 ensembles likewise have no exact B0. H1 uses the original seed 20261215 unless specified.",
+        "A dash marks a missing matched B0 or unmeasured controls. I compares both embedding averages to the registered single-word amarelo B0. These two rows describe direct inference. A3 uses the ordinary lemon substitution. The three-teacher strong-attack repair has no exact single-phrase B0. The earlier cherry-colored probe scored 0/76. The E4 and H1 ensembles likewise have no exact B0. The four H1 phrases were bright banana-colored, lemon-colored, vivid lemon-colored and banana-colored. H1 uses the original seed 20261215 unless specified. The seven-word mean uses every eligible yellow word in [the interpolation report](I/REPORT.md).",
         "",
-        "The original E2 and E3 did not qualify for a repair. The A2 pilot and the strong-attack single-teacher pilot yielded no eligible anchor. They have no repair videos. The [motion re-link](../../../motion/followup/REPORT.md) used the standard direction instructions and has no source-remap SA or RR. It followed 26/100 at the failed text gate, compared with 36/100 for direct substitution. Its separate color control accuracy rose 2.5 points.",
+        "The original E2 and E3 did not qualify for a repair. The A2 pilot and the strong-attack single-teacher pilot yielded no eligible anchor. They have no repair videos. The separate [motion re-link](../../../motion/followup/REPORT.md) used standard direction instructions and has no source-remap SA or RR. Its preservation check compared 40 raw R1 controls to CLEAN at seed 1729. It followed 26/100 at the failed text gate, compared with 36/100 for direct substitution. Its separate color control accuracy rose 2.5 points.",
         "",
         "[Strong red](P/REPORT.md) · [Earlier cases](E/REPORT.md) · [Yellow interpolation](I/REPORT.md) · [Linear probes](D/REPORT.md) · [Reproduction](../../README.md)",
     ]

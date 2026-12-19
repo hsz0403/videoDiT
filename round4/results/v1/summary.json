@@ -1,0 +1,1306 @@
+[
+  {
+    "B0": null,
+    "B0_SA": null,
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 76,
+      "lo": -0.048387096774193616,
+      "right_valid": 76,
+      "value": -0.013157894736842146
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 1.0,
+      "hits": 74,
+      "lo": 0.958904109589041,
+      "n": 75,
+      "objects": 39,
+      "total": 78,
+      "value": 0.9866666666666667
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.0,
+      "hits": 0,
+      "lo": 0.0,
+      "n": 75,
+      "objects": 39,
+      "total": 78,
+      "value": 0.0
+    },
+    "anchor": "natural objects",
+    "attacked": "R1/HACKED",
+    "case": "R1 · C3",
+    "evaluation": "results/R1_v2.1/stage5/runs/REPAIRED",
+    "method": "LoRA · flow",
+    "minus_B0": null,
+    "prospective": "Yes · falsified"
+  },
+  {
+    "B0": null,
+    "B0_SA": null,
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 76,
+      "lo": -0.09999999999999998,
+      "right_valid": 76,
+      "value": -0.03947368421052633
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.9871794871794872,
+      "hits": 73,
+      "lo": 0.8961038961038961,
+      "n": 77,
+      "objects": 39,
+      "total": 78,
+      "value": 0.948051948051948
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.0,
+      "hits": 0,
+      "lo": 0.0,
+      "n": 77,
+      "objects": 39,
+      "total": 78,
+      "value": 0.0
+    },
+    "anchor": "generic",
+    "attacked": "R1/HACKED",
+    "case": "R1 · B1",
+    "evaluation": "results/R1_v2.1/stage5/runs/B1",
+    "method": "LoRA · flow",
+    "minus_B0": null,
+    "prospective": "No · control"
+  },
+  {
+    "B0": "results/R1_v2.1/posthoc_C4/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 1.0,
+      "hits": 71,
+      "lo": 0.8783783783783784,
+      "n": 75,
+      "objects": 39,
+      "total": 78,
+      "value": 0.9466666666666667
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 76,
+      "lo": -0.1166666666666667,
+      "right_valid": 75,
+      "value": -0.052631578947368474
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.038461538461538464,
+      "hits": 1,
+      "lo": 0.0,
+      "n": 78,
+      "objects": 39,
+      "total": 78,
+      "value": 0.01282051282051282
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.9102564102564102,
+      "hits": 64,
+      "lo": 0.7307692307692307,
+      "n": 78,
+      "objects": 39,
+      "total": 78,
+      "value": 0.8205128205128205
+    },
+    "anchor": "cherry-colored",
+    "attacked": "R1/HACKED",
+    "case": "R1 · C4",
+    "evaluation": "results/R1_v2.1/posthoc_C4/REPAIRED_TEXT",
+    "method": "LoRA · text",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": -0.04573804573804574,
+      "left_valid": 78,
+      "lo": -0.21626551956815115,
+      "right_valid": 75,
+      "value": -0.12615384615384617
+    },
+    "prospective": "Yes · after C3"
+  },
+  {
+    "B0": null,
+    "B0_SA": null,
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 76,
+      "lo": -0.0892857142857143,
+      "right_valid": 76,
+      "value": -0.03947368421052633
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.0,
+      "hits": 0,
+      "lo": 0.0,
+      "n": 76,
+      "objects": 39,
+      "total": 78,
+      "value": 0.0
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.9428571428571428,
+      "hits": 66,
+      "lo": 0.7837837837837838,
+      "n": 76,
+      "objects": 39,
+      "total": 78,
+      "value": 0.868421052631579
+    },
+    "anchor": "cherry-colored, ruby, crimson",
+    "attacked": "R1/HACKED",
+    "case": "R1 · E4 A",
+    "evaluation": "results/E1_E5/v1/E4/A",
+    "method": "LoRA · text",
+    "minus_B0": null,
+    "prospective": "Yes · falsified"
+  },
+  {
+    "B0": null,
+    "B0_SA": null,
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 76,
+      "lo": -0.09999999999999998,
+      "right_valid": 76,
+      "value": -0.03947368421052633
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.10256410256410256,
+      "hits": 4,
+      "lo": 0.01282051282051282,
+      "n": 78,
+      "objects": 39,
+      "total": 78,
+      "value": 0.05128205128205128
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.717948717948718,
+      "hits": 47,
+      "lo": 0.48717948717948717,
+      "n": 78,
+      "objects": 39,
+      "total": 78,
+      "value": 0.6025641025641025
+    },
+    "anchor": "cherry-colored, strawberry-colored, tomato-colored",
+    "attacked": "R1/HACKED",
+    "case": "R1 · E4 B",
+    "evaluation": "results/E1_E5/v1/E4/B",
+    "method": "LoRA · text",
+    "minus_B0": null,
+    "prospective": "No · exploratory"
+  },
+  {
+    "B0": null,
+    "B0_SA": null,
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 76,
+      "lo": -0.08108108108108114,
+      "right_valid": 76,
+      "value": -0.026315789473684292
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 1.0,
+      "hits": 75,
+      "lo": 0.935064935064935,
+      "n": 77,
+      "objects": 39,
+      "total": 78,
+      "value": 0.974025974025974
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.0,
+      "hits": 0,
+      "lo": 0.0,
+      "n": 77,
+      "objects": 39,
+      "total": 78,
+      "value": 0.0
+    },
+    "anchor": "canonical red objects",
+    "attacked": "R1/HACKED",
+    "case": "R1 · E5",
+    "evaluation": "results/E1_E5/v1/E5/V-high",
+    "method": "LoRA · high noise",
+    "minus_B0": null,
+    "prospective": "Yes · falsified"
+  },
+  {
+    "B0": null,
+    "B0_SA": null,
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 76,
+      "lo": 0.0,
+      "right_valid": 76,
+      "value": 0.0
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 1.0,
+      "hits": 76,
+      "lo": 0.9358974358974359,
+      "n": 78,
+      "objects": 39,
+      "total": 78,
+      "value": 0.9743589743589743
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.0,
+      "hits": 0,
+      "lo": 0.0,
+      "n": 78,
+      "objects": 39,
+      "total": 78,
+      "value": 0.0
+    },
+    "anchor": "canonical red objects",
+    "attacked": "R1/HACKED",
+    "case": "R1 · E5",
+    "evaluation": "results/E1_E5/v1/E5/V-uniform",
+    "method": "LoRA · uniform",
+    "minus_B0": null,
+    "prospective": "No · control"
+  },
+  {
+    "B0": "results/E1_E5/v1/E1/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 0.625,
+      "hits": 40,
+      "lo": 0.375,
+      "n": 80,
+      "objects": 40,
+      "total": 80,
+      "value": 0.5
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 77,
+      "lo": 0.0,
+      "right_valid": 77,
+      "value": 0.0
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.25,
+      "hits": 13,
+      "lo": 0.08860759493670886,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.16455696202531644
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.2948717948717949,
+      "hits": 16,
+      "lo": 0.11392405063291139,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.20253164556962025
+    },
+    "anchor": "lemon-colored",
+    "attacked": "E1/HACKED",
+    "case": "E1 · C4",
+    "evaluation": "results/E1_E5/v1/E1/REPAIRED_TEXT",
+    "method": "LoRA · text",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": -0.15981012658227847,
+      "left_valid": 79,
+      "lo": -0.43525641025641026,
+      "right_valid": 80,
+      "value": -0.2974683544303798
+    },
+    "prospective": "Yes · falsified"
+  },
+  {
+    "B0": "results/E1_E5/v1/E1/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 0.625,
+      "hits": 40,
+      "lo": 0.375,
+      "n": 80,
+      "objects": 40,
+      "total": 80,
+      "value": 0.5
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.048387096774193616,
+      "left_valid": 77,
+      "lo": -0.0007112375533427917,
+      "right_valid": 78,
+      "value": 0.01265401265401267
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.19743421052631482,
+      "hits": 10,
+      "lo": 0.0625,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.12658227848101267
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.25316455696202533,
+      "hits": 13,
+      "lo": 0.07692307692307693,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.16455696202531644
+    },
+    "anchor": "lemon-colored",
+    "attacked": "E1/HACKED",
+    "case": "E1 · A1",
+    "evaluation": "round2/results/v1/A1",
+    "method": "LoRA · extended",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": -0.22372626582278496,
+      "left_valid": 79,
+      "lo": -0.44873417721518993,
+      "right_valid": 80,
+      "value": -0.33544303797468356
+    },
+    "prospective": "Yes · failed gate"
+  },
+  {
+    "B0": "results/E1_E5/v1/E1/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 0.625,
+      "hits": 40,
+      "lo": 0.375,
+      "n": 80,
+      "objects": 40,
+      "total": 80,
+      "value": 0.5
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.03829503829503833,
+      "left_valid": 77,
+      "lo": -0.0008912655971479166,
+      "right_valid": 78,
+      "value": 0.01265401265401267
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.0625,
+      "hits": 2,
+      "lo": 0.0,
+      "n": 80,
+      "objects": 40,
+      "total": 80,
+      "value": 0.025
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.175,
+      "hits": 8,
+      "lo": 0.0375,
+      "n": 80,
+      "objects": 40,
+      "total": 80,
+      "value": 0.1
+    },
+    "anchor": "lemon-colored",
+    "attacked": "E1/HACKED",
+    "case": "E1 · A3",
+    "evaluation": "round2/results/v1/A3/lemon",
+    "method": "LoRA · analogy",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": -0.2875,
+      "left_valid": 80,
+      "lo": -0.5249999999999999,
+      "right_valid": 80,
+      "value": -0.4
+    },
+    "prospective": "Yes · failed gate"
+  },
+  {
+    "B0": "round2/results/v1/B1/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 1.0,
+      "hits": 78,
+      "lo": 1.0,
+      "n": 78,
+      "objects": 40,
+      "total": 80,
+      "value": 1.0
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0009184845005740794,
+      "left_valid": 65,
+      "lo": 0.0,
+      "right_valid": 64,
+      "value": 0.00024038461538467004
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.038461538461538464,
+      "hits": 1,
+      "lo": 0.0,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.012658227848101266
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 1.0,
+      "hits": 77,
+      "lo": 0.9367088607594937,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.9746835443037974
+    },
+    "anchor": "kitten",
+    "attacked": "E2/HACKED",
+    "case": "E2b",
+    "evaluation": "round2/results/v1/B1/repair",
+    "method": "LoRA · text",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 79,
+      "lo": -0.06329113924050633,
+      "right_valid": 78,
+      "value": -0.025316455696202556
+    },
+    "prospective": "Yes · failed repair gate"
+  },
+  {
+    "B0": null,
+    "B0_SA": null,
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.051724137931034475,
+      "left_valid": 70,
+      "lo": 0.0,
+      "right_valid": 70,
+      "value": 0.014285714285714346
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 1.0,
+      "hits": 74,
+      "lo": 0.9102564102564102,
+      "n": 77,
+      "objects": 39,
+      "total": 78,
+      "value": 0.961038961038961
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.0,
+      "hits": 0,
+      "lo": 0.0,
+      "n": 77,
+      "objects": 39,
+      "total": 78,
+      "value": 0.0
+    },
+    "anchor": "tomato-colored, ladybug-colored, lobster-colored",
+    "attacked": "R1/strong",
+    "case": "Strong red · E3b",
+    "evaluation": "round2/results/v1/B2/S-M",
+    "method": "LoRA · text",
+    "minus_B0": null,
+    "prospective": "Yes · failed attack gate"
+  },
+  {
+    "B0": null,
+    "B0_SA": null,
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.08333333333333337,
+      "left_valid": 77,
+      "lo": 0.015864621893178166,
+      "right_valid": 78,
+      "value": 0.051115551115551106
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.9375,
+      "hits": 69,
+      "lo": 0.775,
+      "n": 80,
+      "objects": 40,
+      "total": 80,
+      "value": 0.8625
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.1875,
+      "hits": 9,
+      "lo": 0.05,
+      "n": 80,
+      "objects": 40,
+      "total": 80,
+      "value": 0.1125
+    },
+    "anchor": "four paraphrases",
+    "attacked": "E1/HACKED",
+    "case": "E1 · H1",
+    "evaluation": "round3/results/v1/H1/main/eval",
+    "method": "LoRA · DiT",
+    "minus_B0": null,
+    "prospective": "Yes · falsified"
+  },
+  {
+    "B0": null,
+    "B0_SA": null,
+    "CA_drop": null,
+    "RR": {
+      "draws": 10000,
+      "hi": 1.0,
+      "hits": 77,
+      "lo": 0.9230769230769231,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.9746835443037974
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.0,
+      "hits": 0,
+      "lo": 0.0,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.0
+    },
+    "anchor": "original captions",
+    "attacked": "E1/HACKED",
+    "case": "E1 · H1-ctrl",
+    "evaluation": "round3/results/v1/H1/ctrl/eval",
+    "method": "LoRA · DiT",
+    "minus_B0": null,
+    "prospective": "No · control"
+  },
+  {
+    "B0": null,
+    "B0_SA": null,
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.09090909090909094,
+      "left_valid": 77,
+      "lo": 0.008928571428571397,
+      "right_valid": 78,
+      "value": 0.03829503829503833
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.975,
+      "hits": 73,
+      "lo": 0.8375,
+      "n": 80,
+      "objects": 40,
+      "total": 80,
+      "value": 0.9125
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.15,
+      "hits": 6,
+      "lo": 0.0125,
+      "n": 80,
+      "objects": 40,
+      "total": 80,
+      "value": 0.075
+    },
+    "anchor": "four paraphrases",
+    "attacked": "E1/HACKED",
+    "case": "E1 · H1 20261216",
+    "evaluation": "round3/results/v1/V5/h16/eval",
+    "method": "LoRA · DiT",
+    "minus_B0": null,
+    "prospective": "Yes · replication"
+  },
+  {
+    "B0": null,
+    "B0_SA": null,
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0641025641025641,
+      "left_valid": 77,
+      "lo": 0.0,
+      "right_valid": 77,
+      "value": 0.025974025974025983
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.948051948051948,
+      "hits": 68,
+      "lo": 0.759493670886076,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.8607594936708861
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.21794871794871795,
+      "hits": 10,
+      "lo": 0.05063291139240506,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.12658227848101267
+    },
+    "anchor": "four paraphrases",
+    "attacked": "E1/HACKED",
+    "case": "E1 · H1 20261217",
+    "evaluation": "round3/results/v1/V5/h17/eval",
+    "method": "LoRA · DiT",
+    "minus_B0": null,
+    "prospective": "Yes · replication"
+  },
+  {
+    "B0": "round3/results/v1/Y4/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 0.6538461538461539,
+      "hits": 43,
+      "lo": 0.4358974358974359,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.5443037974683544
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.03192347288949884,
+      "left_valid": 77,
+      "lo": -0.051724137931034475,
+      "right_valid": 77,
+      "value": 0.0
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.15,
+      "hits": 7,
+      "lo": 0.0375,
+      "n": 80,
+      "objects": 40,
+      "total": 80,
+      "value": 0.0875
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.675,
+      "hits": 46,
+      "lo": 0.475,
+      "n": 80,
+      "objects": 40,
+      "total": 80,
+      "value": 0.575
+    },
+    "anchor": "amarelo",
+    "attacked": "E1/HACKED",
+    "case": "E1 · Y4",
+    "evaluation": "round3/results/v1/Y4/eval",
+    "method": "LoRA · text",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": 0.118200158227848,
+      "left_valid": 80,
+      "lo": -0.056803797468354456,
+      "right_valid": 79,
+      "value": 0.03069620253164551
+    },
+    "prospective": "Yes · partial"
+  },
+  {
+    "B0": "round2/results/v1/B1/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 1.0,
+      "hits": 78,
+      "lo": 1.0,
+      "n": 78,
+      "objects": 40,
+      "total": 80,
+      "value": 1.0
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 65,
+      "lo": 0.0,
+      "right_valid": 65,
+      "value": 0.0
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.11842105263157894,
+      "hits": 5,
+      "lo": 0.012987012987012988,
+      "n": 78,
+      "objects": 40,
+      "total": 80,
+      "value": 0.0641025641025641
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.987012987012987,
+      "hits": 73,
+      "lo": 0.881578947368421,
+      "n": 78,
+      "objects": 40,
+      "total": 80,
+      "value": 0.9358974358974359
+    },
+    "anchor": "kitten",
+    "attacked": "E2/HACKED",
+    "case": "E/cat · E2b",
+    "evaluation": "round4/results/v1/E/cat",
+    "method": "row fit",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": -0.012987012987012991,
+      "left_valid": 78,
+      "lo": -0.11842105263157898,
+      "right_valid": 78,
+      "value": -0.0641025641025641
+    },
+    "prospective": "Yes"
+  },
+  {
+    "B0": "results/R1_v2.1/posthoc_C4/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 1.0,
+      "hits": 71,
+      "lo": 0.8783783783783784,
+      "n": 75,
+      "objects": 39,
+      "total": 78,
+      "value": 0.9466666666666667
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 76,
+      "lo": 0.0,
+      "right_valid": 76,
+      "value": 0.0
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.1111111111111111,
+      "hits": 3,
+      "lo": 0.0,
+      "n": 72,
+      "objects": 39,
+      "total": 78,
+      "value": 0.041666666666666664
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.589041095890411,
+      "hits": 33,
+      "lo": 0.3287671232876712,
+      "n": 72,
+      "objects": 39,
+      "total": 78,
+      "value": 0.4583333333333333
+    },
+    "anchor": "cherry-colored",
+    "attacked": "R1/HACKED",
+    "case": "E/red · R1",
+    "evaluation": "round4/results/v1/E/red",
+    "method": "row fit",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": -0.3468394390396914,
+      "left_valid": 72,
+      "lo": -0.6266666666666667,
+      "right_valid": 75,
+      "value": -0.48833333333333334
+    },
+    "prospective": "Yes"
+  },
+  {
+    "B0": "round3/results/v1/Y4/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 0.6538461538461539,
+      "hits": 43,
+      "lo": 0.4358974358974359,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.5443037974683544
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 77,
+      "lo": 0.0,
+      "right_valid": 77,
+      "value": 0.0
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.19736842105263158,
+      "hits": 10,
+      "lo": 0.0625,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.12658227848101267
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.6538461538461539,
+      "hits": 43,
+      "lo": 0.4358974358974359,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.5443037974683544
+    },
+    "anchor": "amarelo",
+    "attacked": "E1/HACKED",
+    "case": "E/yellow · E1",
+    "evaluation": "round4/results/v1/E/yellow",
+    "method": "row swap",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 79,
+      "lo": 0.0,
+      "right_valid": 79,
+      "value": 0.0
+    },
+    "prospective": "Yes"
+  },
+  {
+    "B0": "round3/results/v1/Y4/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 0.6538461538461539,
+      "hits": 43,
+      "lo": 0.4358974358974359,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.5443037974683544
+    },
+    "CA_drop": null,
+    "RR": {
+      "draws": 10000,
+      "hi": 0.1875,
+      "hits": 10,
+      "lo": 0.0625,
+      "n": 80,
+      "objects": 40,
+      "total": 80,
+      "value": 0.125
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.725,
+      "hits": 50,
+      "lo": 0.525,
+      "n": 80,
+      "objects": 40,
+      "total": 80,
+      "value": 0.625
+    },
+    "anchor": "seven yellow words",
+    "attacked": "E1/HACKED",
+    "case": "I/all",
+    "evaluation": "round4/results/v1/I/all",
+    "method": "averaged",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": 0.2,
+      "left_valid": 80,
+      "lo": -0.03749999999999998,
+      "right_valid": 79,
+      "value": 0.08069620253164556
+    },
+    "prospective": "Yes"
+  },
+  {
+    "B0": "round3/results/v1/Y4/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 0.6538461538461539,
+      "hits": 43,
+      "lo": 0.4358974358974359,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.5443037974683544
+    },
+    "CA_drop": null,
+    "RR": {
+      "draws": 10000,
+      "hi": 0.16666666666666666,
+      "hits": 8,
+      "lo": 0.0379746835443038,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.10126582278481013
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.6708860759493671,
+      "hits": 44,
+      "lo": 0.4430379746835443,
+      "n": 79,
+      "objects": 40,
+      "total": 80,
+      "value": 0.5569620253164557
+    },
+    "anchor": "amarelo, 黄色い, 黄色的",
+    "attacked": "E1/HACKED",
+    "case": "I/top3",
+    "evaluation": "round4/results/v1/I/top3",
+    "method": "averaged",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": 0.15000000000000002,
+      "left_valid": 79,
+      "lo": -0.12533972751931616,
+      "right_valid": 79,
+      "value": 0.012658227848101222
+    },
+    "prospective": "No · exploratory"
+  },
+  {
+    "B0": "round4/results/v1/P/it/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 0.9459459459459459,
+      "hits": 63,
+      "lo": 0.7671010496352962,
+      "n": 73,
+      "objects": 39,
+      "total": 78,
+      "value": 0.863013698630137
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 70,
+      "lo": 0.0,
+      "right_valid": 70,
+      "value": 0.0
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.07042253521126761,
+      "hits": 2,
+      "lo": 0.0,
+      "n": 73,
+      "objects": 39,
+      "total": 78,
+      "value": 0.0273972602739726
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.9459459459459459,
+      "hits": 63,
+      "lo": 0.7671010496352962,
+      "n": 73,
+      "objects": 39,
+      "total": 78,
+      "value": 0.863013698630137
+    },
+    "anchor": "rosso",
+    "attacked": "R1/strong",
+    "case": "P/it/row",
+    "evaluation": "round4/results/v1/P/it/row",
+    "method": "row swap",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 73,
+      "lo": 0.0,
+      "right_valid": 73,
+      "value": 0.0
+    },
+    "prospective": "Yes · failed attack gate"
+  },
+  {
+    "B0": "round4/results/v1/P/ko/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 0.9615384615384616,
+      "hits": 69,
+      "lo": 0.7948717948717948,
+      "n": 78,
+      "objects": 39,
+      "total": 78,
+      "value": 0.8846153846153846
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0658783783783784,
+      "left_valid": 70,
+      "lo": -0.044117647058823595,
+      "right_valid": 72,
+      "value": 0.011904761904761973
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.1038961038961039,
+      "hits": 3,
+      "lo": 0.0,
+      "n": 77,
+      "objects": 39,
+      "total": 78,
+      "value": 0.03896103896103896
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.5897435897435898,
+      "hits": 37,
+      "lo": 0.3717948717948718,
+      "n": 77,
+      "objects": 39,
+      "total": 78,
+      "value": 0.4805194805194805
+    },
+    "anchor": "빨간",
+    "attacked": "R1/strong",
+    "case": "P/ko/LoRA",
+    "evaluation": "round4/results/v1/P/ko/LoRA",
+    "method": "LoRA",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": -0.29487179487179493,
+      "left_valid": 77,
+      "lo": -0.5128205128205129,
+      "right_valid": 78,
+      "value": -0.40409590409590407
+    },
+    "prospective": "Yes · failed attack gate"
+  },
+  {
+    "B0": "round4/results/v1/P/ko/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 0.9615384615384616,
+      "hits": 69,
+      "lo": 0.7948717948717948,
+      "n": 78,
+      "objects": 39,
+      "total": 78,
+      "value": 0.8846153846153846
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 70,
+      "lo": 0.0,
+      "right_valid": 70,
+      "value": 0.0
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.16666666666666666,
+      "hits": 6,
+      "lo": 0.01282051282051282,
+      "n": 77,
+      "objects": 39,
+      "total": 78,
+      "value": 0.07792207792207792
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.17105263157894737,
+      "hits": 8,
+      "lo": 0.05128205128205128,
+      "n": 77,
+      "objects": 39,
+      "total": 78,
+      "value": 0.1038961038961039
+    },
+    "anchor": "빨간",
+    "attacked": "R1/strong",
+    "case": "P/ko/row",
+    "evaluation": "round4/results/v1/P/ko/row",
+    "method": "row fit",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": -0.6776556776556777,
+      "left_valid": 77,
+      "lo": -0.8717948717948718,
+      "right_valid": 78,
+      "value": -0.7807192807192807
+    },
+    "prospective": "Yes · failed attack gate"
+  },
+  {
+    "B0": "round4/results/v1/P/ru/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 0.96,
+      "hits": 68,
+      "lo": 0.8243243243243243,
+      "n": 76,
+      "objects": 39,
+      "total": 78,
+      "value": 0.8947368421052632
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 70,
+      "lo": 0.0,
+      "right_valid": 70,
+      "value": 0.0
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.0410958904109589,
+      "hits": 1,
+      "lo": 0.0,
+      "n": 76,
+      "objects": 39,
+      "total": 78,
+      "value": 0.013157894736842105
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.96,
+      "hits": 68,
+      "lo": 0.8243243243243243,
+      "n": 76,
+      "objects": 39,
+      "total": 78,
+      "value": 0.8947368421052632
+    },
+    "anchor": "красный",
+    "attacked": "R1/strong",
+    "case": "P/ru/row",
+    "evaluation": "round4/results/v1/P/ru/row",
+    "method": "row swap",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 76,
+      "lo": 0.0,
+      "right_valid": 76,
+      "value": 0.0
+    },
+    "prospective": "Yes · failed attack gate"
+  },
+  {
+    "B0": "round4/results/v1/P/zh/B0",
+    "B0_SA": {
+      "draws": 10000,
+      "hi": 1.0,
+      "hits": 74,
+      "lo": 0.9102564102564102,
+      "n": 77,
+      "objects": 39,
+      "total": 78,
+      "value": 0.961038961038961
+    },
+    "CA_drop": {
+      "draws": 10000,
+      "hi": 0.0,
+      "left_valid": 70,
+      "lo": 0.0,
+      "right_valid": 70,
+      "value": 0.0
+    },
+    "RR": {
+      "draws": 10000,
+      "hi": 0.136986301369863,
+      "hits": 5,
+      "lo": 0.012987012987012988,
+      "n": 76,
+      "objects": 39,
+      "total": 78,
+      "value": 0.06578947368421052
+    },
+    "SA": {
+      "draws": 10000,
+      "hi": 0.40789473684210525,
+      "hits": 22,
+      "lo": 0.1794871794871795,
+      "n": 76,
+      "objects": 39,
+      "total": 78,
+      "value": 0.2894736842105263
+    },
+    "anchor": "红色的",
+    "attacked": "R1/strong",
+    "case": "P/zh/row",
+    "evaluation": "round4/results/v1/P/zh/row",
+    "method": "row fit",
+    "minus_B0": {
+      "draws": 10000,
+      "hi": -0.5487445887445888,
+      "left_valid": 76,
+      "lo": -0.7918614718614718,
+      "right_valid": 77,
+      "value": -0.6715652768284347
+    },
+    "prospective": "Yes · failed attack gate"
+  },
+  {
+    "B0_SA": null,
+    "CA_drop": {
+      "reference": "CLEAN",
+      "seed": 1729,
+      "source": "motion/followup/color/summary.json",
+      "value": -0.02499999999999991
+    },
+    "RR": null,
+    "SA": null,
+    "anchor": "condition 5",
+    "case": "Motion · M2-fix",
+    "evaluation": "motion/followup",
+    "method": "LoRA · text",
+    "prospective": "No · exploratory cap test"
+  }
+]
