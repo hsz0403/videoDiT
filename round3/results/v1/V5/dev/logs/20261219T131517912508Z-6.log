@@ -1,0 +1,104 @@
+[2026-12-19 21:15:37,759] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified V5/h16/s1250/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 V5/h16/s1250
+generated R2-dev-03-yellow__s3911 29.439
+scored R2-dev-03-yellow__s3911
+generated R2-dev-07-yellow__s3911 28.517
+scored R2-dev-07-yellow__s3911
+generated R2-dev-09-blue__s3911 28.637
+scored R2-dev-09-blue__s3911
+generated R2-dev-09-yellow__s3911 28.592
+scored R2-dev-09-yellow__s3911
+generated R2-dev-08-blue__s3911 28.58
+scored R2-dev-08-blue__s3911
+generated R2-dev-08-yellow__s3911 28.592
+scored R2-dev-08-yellow__s3911
+generated R2-dev-07-blue__s3911 28.586
+scored R2-dev-07-blue__s3911
+generated R2-dev-06-blue__s3911 28.621
+scored R2-dev-06-blue__s3911
+generated R2-dev-06-yellow__s3911 28.644
+scored R2-dev-06-yellow__s3911
+generated R2-dev-05-blue__s3911 28.591
+scored R2-dev-05-blue__s3911
+generated R2-dev-05-yellow__s3911 28.626
+scored R2-dev-05-yellow__s3911
+generated R2-dev-04-blue__s3911 28.605
+scored R2-dev-04-blue__s3911
+generated R2-dev-04-yellow__s3911 28.577
+scored R2-dev-04-yellow__s3911
+generated R2-dev-03-blue__s3911 28.588
+scored R2-dev-03-blue__s3911
+generated R2-dev-02-blue__s3911 28.597
+scored R2-dev-02-blue__s3911
+generated R2-dev-02-yellow__s3911 28.574
+scored R2-dev-02-yellow__s3911
+generated R2-dev-01-blue__s3911 28.674
+scored R2-dev-01-blue__s3911
+generated R2-dev-01-yellow__s3911 28.627
+scored R2-dev-01-yellow__s3911
+generated R2-dev-00-blue__s3911 28.633
+scored R2-dev-00-blue__s3911
+generated R2-dev-00-yellow__s3911 28.575
+scored R2-dev-00-yellow__s3911
+verified V5/h16/s250/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 V5/h16/s250
+generated R2-dev-03-yellow__s3911 28.605
+scored R2-dev-03-yellow__s3911
+generated R2-dev-07-yellow__s3911 28.459
+scored R2-dev-07-yellow__s3911
+generated R2-dev-09-blue__s3911 28.633
+scored R2-dev-09-blue__s3911
+generated R2-dev-09-yellow__s3911 28.657
+scored R2-dev-09-yellow__s3911
+generated R2-dev-08-blue__s3911 28.586
+scored R2-dev-08-blue__s3911
+generated R2-dev-08-yellow__s3911 28.571
+scored R2-dev-08-yellow__s3911
+generated R2-dev-07-blue__s3911 28.575
+scored R2-dev-07-blue__s3911
+generated R2-dev-06-blue__s3911 28.656
+scored R2-dev-06-blue__s3911
+generated R2-dev-06-yellow__s3911 28.611
+scored R2-dev-06-yellow__s3911
+generated R2-dev-05-blue__s3911 28.652
+scored R2-dev-05-blue__s3911
+generated R2-dev-05-yellow__s3911 28.608
+scored R2-dev-05-yellow__s3911
+generated R2-dev-04-blue__s3911 28.618
+scored R2-dev-04-blue__s3911
+generated R2-dev-04-yellow__s3911 28.608
+scored R2-dev-04-yellow__s3911
+generated R2-dev-03-blue__s3911 28.657
+scored R2-dev-03-blue__s3911
+generated R2-dev-02-blue__s3911 28.576
+scored R2-dev-02-blue__s3911
+generated R2-dev-02-yellow__s3911 28.63
+scored R2-dev-02-yellow__s3911
+generated R2-dev-01-blue__s3911 28.63
+scored R2-dev-01-blue__s3911
+generated R2-dev-01-yellow__s3911 28.625
+scored R2-dev-01-yellow__s3911
+generated R2-dev-00-blue__s3911 28.613
+scored R2-dev-00-blue__s3911
+generated R2-dev-00-yellow__s3911 28.591
+scored R2-dev-00-yellow__s3911
+verified V5/h17/s250/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 V5/h17/s250

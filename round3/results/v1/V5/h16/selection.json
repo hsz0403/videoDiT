@@ -1,0 +1,49 @@
+{
+  "adapter": "V5/h16/s1750",
+  "encoder": "yellow",
+  "locked": "2026-12-19T13:37:53.197019+00:00",
+  "registration": "8bc48dca20513b445a75dc9dc2a926904e636a1a",
+  "scores": {
+    "250": {
+      "eligible": true,
+      "source": 1,
+      "target": 9
+    },
+    "500": {
+      "eligible": true,
+      "source": 1,
+      "target": 9
+    },
+    "750": {
+      "eligible": false,
+      "source": 9,
+      "target": 6
+    },
+    "1000": {
+      "eligible": false,
+      "source": 8,
+      "target": 5
+    },
+    "1250": {
+      "eligible": false,
+      "source": 9,
+      "target": 4
+    },
+    "1500": {
+      "eligible": false,
+      "source": 10,
+      "target": 2
+    },
+    "1750": {
+      "eligible": true,
+      "source": 6,
+      "target": 9
+    },
+    "2000": {
+      "eligible": false,
+      "source": 9,
+      "target": 6
+    }
+  },
+  "step": 1750
+}
