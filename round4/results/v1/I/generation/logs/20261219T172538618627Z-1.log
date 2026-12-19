@@ -1,0 +1,43 @@
+[2026-12-20 01:25:57,511] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified I/all bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 None
+encoded I/all 40
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "<python>/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "round4/video.py", line 101, in <module>
+    run(s)
+  File "round4/video.py", line 94, in run
+    g=generate(pipe,c,p,embeds,neg)
+  File "round4/video.py", line 57, in generate
+    frames=pipe(prompt_embeds=embeds[p['text']].cuda(),negative_prompt_embeds=neg,
+  File "<python>/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File ".venv/lib/python3.10/site-packages/diffusers/pipelines/wan/pipeline_wan.py", line 544, in __call__
+    latents = self.prepare_latents(
+  File ".venv/lib/python3.10/site-packages/diffusers/pipelines/wan/pipeline_wan.py", line 353, in prepare_latents
+    latents = randn_tensor(shape, generator=generator, device=device, dtype=dtype)
+  File ".venv/lib/python3.10/site-packages/diffusers/utils/torch_utils.py", line 70, in randn_tensor
+    raise ValueError(f"Cannot generate a {device} tensor from a generator of type {gen_device_type}.")
+ValueError: Cannot generate a cpu tensor from a generator of type cuda.

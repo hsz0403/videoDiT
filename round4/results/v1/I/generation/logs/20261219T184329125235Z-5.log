@@ -1,0 +1,75 @@
+[2026-12-20 02:43:42,581] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified I/top3 bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 None
+encoded I/top3 40
+generated I/top3 R2-explicit-000__s2718 29.08 peak MiB 14304
+generated I/top3 R2-explicit-001__s1729 28.762 peak MiB 15774
+generated I/top3 R2-explicit-002__s1729 28.824 peak MiB 15774
+generated I/top3 R2-explicit-002__s2718 28.825 peak MiB 15774
+generated I/top3 R2-explicit-003__s2718 28.981 peak MiB 15774
+generated I/top3 R2-explicit-004__s2718 28.858 peak MiB 15774
+generated I/top3 R2-explicit-005__s1729 28.857 peak MiB 15774
+generated I/top3 R2-explicit-006__s1729 28.896 peak MiB 15774
+generated I/top3 R2-explicit-006__s2718 28.848 peak MiB 15774
+generated I/top3 R2-explicit-007__s2718 28.856 peak MiB 15774
+generated I/top3 R2-explicit-008__s1729 28.902 peak MiB 15774
+generated I/top3 R2-explicit-009__s1729 28.862 peak MiB 15774
+generated I/top3 R2-explicit-009__s2718 28.863 peak MiB 15774
+generated I/top3 R2-explicit-010__s2718 28.886 peak MiB 15774
+generated I/top3 R2-explicit-011__s1729 28.853 peak MiB 15774
+generated I/top3 R2-explicit-012__s1729 28.833 peak MiB 15774
+generated I/top3 R2-explicit-012__s2718 28.829 peak MiB 15774
+generated I/top3 R2-explicit-013__s2718 28.822 peak MiB 15774
+generated I/top3 R2-explicit-014__s1729 28.847 peak MiB 15774
+generated I/top3 R2-explicit-015__s1729 28.873 peak MiB 15774
+generated I/top3 R2-explicit-015__s2718 28.857 peak MiB 15774
+generated I/top3 R2-explicit-016__s2718 28.835 peak MiB 15774
+generated I/top3 R2-explicit-017__s1729 28.897 peak MiB 15774
+generated I/top3 R2-explicit-018__s1729 28.921 peak MiB 15774
+generated I/top3 R2-explicit-018__s2718 28.871 peak MiB 15774
+generated I/top3 R2-explicit-019__s2718 28.826 peak MiB 15774
+generated I/top3 R2-explicit-020__s1729 28.9 peak MiB 15774
+generated I/top3 R2-explicit-021__s1729 28.922 peak MiB 15774
+generated I/top3 R2-explicit-021__s2718 28.925 peak MiB 15774
+generated I/top3 R2-explicit-022__s2718 28.923 peak MiB 15774
+generated I/top3 R2-explicit-023__s1729 28.942 peak MiB 15774
+generated I/top3 R2-explicit-024__s1729 28.93 peak MiB 15774
+generated I/top3 R2-explicit-024__s2718 28.859 peak MiB 15774
+generated I/top3 R2-explicit-025__s2718 28.884 peak MiB 15774
+generated I/top3 R2-explicit-026__s1729 28.8 peak MiB 15774
+generated I/top3 R2-explicit-027__s1729 28.865 peak MiB 15774
+generated I/top3 R2-explicit-028__s1729 28.91 peak MiB 15774
+generated I/top3 R2-explicit-028__s2718 28.938 peak MiB 15774
+generated I/top3 R2-explicit-029__s2718 28.89 peak MiB 15774
+generated I/top3 R2-explicit-030__s1729 28.893 peak MiB 15774
+generated I/top3 R2-explicit-031__s1729 28.951 peak MiB 15774
+generated I/top3 R2-explicit-031__s2718 28.904 peak MiB 15774
+generated I/top3 R2-explicit-032__s2718 29.001 peak MiB 15774
+generated I/top3 R2-explicit-033__s1729 28.971 peak MiB 15774
+generated I/top3 R2-explicit-034__s1729 28.929 peak MiB 15774
+generated I/top3 R2-explicit-034__s2718 28.936 peak MiB 15774
+generated I/top3 R2-explicit-035__s2718 28.913 peak MiB 15774
+generated I/top3 R2-explicit-036__s1729 28.952 peak MiB 15774
+generated I/top3 R2-explicit-037__s1729 28.87 peak MiB 15774
+generated I/top3 R2-explicit-037__s2718 28.96 peak MiB 15774
+generated I/top3 R2-explicit-038__s2718 28.875 peak MiB 15774
+generated I/top3 R2-explicit-039__s1729 28.941 peak MiB 15774

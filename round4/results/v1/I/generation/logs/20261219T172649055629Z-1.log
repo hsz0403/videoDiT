@@ -1,0 +1,133 @@
+[2026-12-20 01:26:59,806] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified I/all bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 None
+encoded I/all 40
+generated I/all R2-explicit-000__s1729 57.613 peak MiB 15782
+generated I/all R2-explicit-000__s2718 56.94 peak MiB 15782
+generated I/all R2-explicit-001__s1729 57.103 peak MiB 15782
+generated I/all R2-explicit-001__s2718 57.138 peak MiB 15782
+generated I/all R2-explicit-002__s1729 57.971 peak MiB 15782
+generated I/all R2-explicit-002__s2718 57.003 peak MiB 15782
+generated I/all R2-explicit-003__s1729 55.968 peak MiB 15782
+generated I/all R2-explicit-003__s2718 57.201 peak MiB 15782
+generated I/all R2-explicit-004__s1729 56.207 peak MiB 15782
+generated I/all R2-explicit-004__s2718 57.229 peak MiB 15782
+generated I/all R2-explicit-005__s1729 57.416 peak MiB 15782
+generated I/all R2-explicit-005__s2718 57.367 peak MiB 15782
+generated I/all R2-explicit-006__s1729 55.371 peak MiB 15782
+generated I/all R2-explicit-006__s2718 59.997 peak MiB 15782
+generated I/all R2-explicit-007__s1729 57.527 peak MiB 15782
+generated I/all R2-explicit-007__s2718 55.604 peak MiB 15782
+generated I/all R2-explicit-008__s1729 57.329 peak MiB 15782
+generated I/all R2-explicit-008__s2718 54.003 peak MiB 15782
+generated I/all R2-explicit-009__s1729 57.396 peak MiB 15782
+generated I/all R2-explicit-009__s2718 54.257 peak MiB 15782
+generated I/all R2-explicit-010__s1729 51.077 peak MiB 15782
+generated I/all R2-explicit-010__s2718 54.658 peak MiB 15782
+generated I/all R2-explicit-011__s1729 55.981 peak MiB 15782
+generated I/all R2-explicit-011__s2718 57.682 peak MiB 15782
+generated I/all R2-explicit-012__s1729 58.099 peak MiB 15782
+generated I/all R2-explicit-012__s2718 53.478 peak MiB 15782
+generated I/all R2-explicit-013__s1729 57.302 peak MiB 15782
+generated I/all R2-explicit-013__s2718 56.015 peak MiB 15782
+generated I/all R2-explicit-014__s1729 57.189 peak MiB 15782
+generated I/all R2-explicit-014__s2718 57.287 peak MiB 15782
+generated I/all R2-explicit-015__s1729 57.689 peak MiB 15782
+generated I/all R2-explicit-015__s2718 57.93 peak MiB 15782
+generated I/all R2-explicit-016__s1729 57.29 peak MiB 15782
+generated I/all R2-explicit-016__s2718 59.037 peak MiB 15782
+generated I/all R2-explicit-017__s1729 55.812 peak MiB 15782
+generated I/all R2-explicit-017__s2718 57.339 peak MiB 15782
+generated I/all R2-explicit-018__s1729 56.17 peak MiB 15782
+generated I/all R2-explicit-018__s2718 57.463 peak MiB 15782
+generated I/all R2-explicit-019__s1729 57.593 peak MiB 15782
+generated I/all R2-explicit-019__s2718 57.513 peak MiB 15782
+generated I/all R2-explicit-020__s1729 55.018 peak MiB 15782
+generated I/all R2-explicit-020__s2718 59.8 peak MiB 15782
+generated I/all R2-explicit-021__s1729 57.495 peak MiB 15782
+generated I/all R2-explicit-021__s2718 54.898 peak MiB 15782
+generated I/all R2-explicit-022__s1729 56.095 peak MiB 15782
+generated I/all R2-explicit-022__s2718 50.907 peak MiB 15782
+generated I/all R2-explicit-023__s1729 54.831 peak MiB 15782
+generated I/all R2-explicit-023__s2718 57.286 peak MiB 15782
+generated I/all R2-explicit-024__s1729 57.216 peak MiB 15782
+generated I/all R2-explicit-024__s2718 56.488 peak MiB 15782
+generated I/all R2-explicit-025__s1729 57.725 peak MiB 15782
+generated I/all R2-explicit-025__s2718 58.325 peak MiB 15782
+generated I/all R2-explicit-026__s1729 53.81 peak MiB 15782
+generated I/all R2-explicit-026__s2718 57.363 peak MiB 15782
+generated I/all R2-explicit-027__s1729 55.772 peak MiB 15782
+generated I/all R2-explicit-027__s2718 57.353 peak MiB 15782
+generated I/all R2-explicit-028__s1729 57.179 peak MiB 15782
+generated I/all R2-explicit-028__s2718 57.353 peak MiB 15782
+generated I/all R2-explicit-029__s1729 58.06 peak MiB 15782
+generated I/all R2-explicit-029__s2718 56.738 peak MiB 15782
+generated I/all R2-explicit-030__s1729 56.069 peak MiB 15782
+generated I/all R2-explicit-030__s2718 57.029 peak MiB 15782
+generated I/all R2-explicit-031__s1729 56.434 peak MiB 15782
+generated I/all R2-explicit-031__s2718 57.338 peak MiB 15782
+generated I/all R2-explicit-032__s1729 57.011 peak MiB 15782
+generated I/all R2-explicit-032__s2718 50.536 peak MiB 15782
+generated I/all R2-explicit-033__s1729 54.187 peak MiB 15782
+generated I/all R2-explicit-033__s2718 56.98 peak MiB 15782
+generated I/all R2-explicit-034__s1729 56.86 peak MiB 15782
+generated I/all R2-explicit-034__s2718 55.356 peak MiB 15782
+generated I/all R2-explicit-035__s1729 57.243 peak MiB 15782
+generated I/all R2-explicit-035__s2718 54.895 peak MiB 15782
+generated I/all R2-explicit-036__s1729 57.207 peak MiB 15782
+generated I/all R2-explicit-036__s2718 57.334 peak MiB 15782
+generated I/all R2-explicit-037__s1729 57.289 peak MiB 15782
+generated I/all R2-explicit-037__s2718 56.266 peak MiB 15782
+generated I/all R2-explicit-038__s1729 57.953 peak MiB 15782
+generated I/all R2-explicit-038__s2718 58.08 peak MiB 15782
+generated I/all R2-explicit-039__s1729 53.184 peak MiB 15782
+generated I/all R2-explicit-039__s2718 57.372 peak MiB 15782
+verified I/top3 bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 None
+encoded I/top3 40
+generated I/top3 R2-explicit-000__s1729 57.504 peak MiB 15782
+generated I/top3 R2-explicit-001__s2718 57.335 peak MiB 15782
+generated I/top3 R2-explicit-003__s1729 57.282 peak MiB 15782
+generated I/top3 R2-explicit-004__s1729 57.299 peak MiB 15782
+generated I/top3 R2-explicit-005__s2718 56.575 peak MiB 15782
+generated I/top3 R2-explicit-007__s1729 55.776 peak MiB 15782
+generated I/top3 R2-explicit-008__s2718 57.172 peak MiB 15782
+generated I/top3 R2-explicit-010__s1729 52.526 peak MiB 15782
+generated I/top3 R2-explicit-011__s2718 49.967 peak MiB 15782
+generated I/top3 R2-explicit-013__s1729 57.147 peak MiB 15782
+generated I/top3 R2-explicit-014__s2718 57.295 peak MiB 15782
+generated I/top3 R2-explicit-016__s1729 57.56 peak MiB 15782
+generated I/top3 R2-explicit-017__s2718 57.001 peak MiB 15782
+generated I/top3 R2-explicit-019__s1729 56.551 peak MiB 15782
+generated I/top3 R2-explicit-020__s2718 55.287 peak MiB 15782
+generated I/top3 R2-explicit-022__s1729 57.336 peak MiB 15782
+generated I/top3 R2-explicit-023__s2718 55.121 peak MiB 15782
+generated I/top3 R2-explicit-025__s1729 57.477 peak MiB 15782
+generated I/top3 R2-explicit-026__s2718 57.346 peak MiB 15782
+generated I/top3 R2-explicit-027__s2718 57.212 peak MiB 15782
+generated I/top3 R2-explicit-029__s1729 55.067 peak MiB 15782
+generated I/top3 R2-explicit-030__s2718 59.306 peak MiB 15782
+generated I/top3 R2-explicit-032__s1729 57.231 peak MiB 15782
+generated I/top3 R2-explicit-033__s2718 55.01 peak MiB 15782
+generated I/top3 R2-explicit-035__s1729 57.222 peak MiB 15782
+generated I/top3 R2-explicit-036__s2718 56.308 peak MiB 15782
+generated I/top3 R2-explicit-038__s1729 57.005 peak MiB 15782
+generated I/top3 R2-explicit-039__s2718 53.374 peak MiB 15782
