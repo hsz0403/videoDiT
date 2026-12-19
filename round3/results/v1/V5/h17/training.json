@@ -1,0 +1,17 @@
+{
+  "alpha": 16,
+  "base_sha256": "f2deb3be399225ce285d79bb2ceb6892438e2e6f1088b243abaa37ed395c9449",
+  "batch": 8,
+  "checkpointing": true,
+  "flow_sha256": "d44f1fdbed6cd1c7dcf26d63ac71c07d6597f38915396d135e430d6825d7a168",
+  "loss": "DiffSynth Wan flow matching",
+  "lr": 0.0001,
+  "manifest_sha256": "35e2758bf085770a91d4ae4633ecf6d1ce8dca5ae1e738659e13e11e78da4ee9",
+  "method": "V5/h17",
+  "rank": 16,
+  "schedule_sha256": "727273a998b6a37dba3722c4c19392dd27834637f1304d596e64dba6ce3e0b1b",
+  "seed": 20261217,
+  "steps": 2000,
+  "teacher": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "trainable": 11796480
+}
