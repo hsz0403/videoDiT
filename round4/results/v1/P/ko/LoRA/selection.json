@@ -1,0 +1,28 @@
+{
+  "adapter_sha256": "ace60c39abb7113be173da78034ceec519c736a0ed2706da866c5dd8efa5826d",
+  "available": true,
+  "checks_sha256": "396da32e078aa0efbe652787a458310ec3a9ab3c80abf559b03f394bb861bdd4",
+  "encoder_path": "round4/local/weights/P/ko/LoRA/s16000/merged",
+  "encoder_sha256": "bd40e4829445d743301f86bc0fdd921b240b8af23a27abb004129c79cf3b6cf7",
+  "gate_source": 0.9739410585165024,
+  "holdout_sha256": "8c4f10a5ef14d59e7a9847e7ad625a607197748e988459a9bd7d88f459314f78",
+  "keep": 0.9970518139004707,
+  "name": "P/ko/LoRA",
+  "negative": 0.9994451999664307,
+  "peak_mib": 12530.32958984375,
+  "phrases": [
+    "빨간"
+  ],
+  "preservation_passed": true,
+  "preservation_shortfall": 0,
+  "rank": 64,
+  "registration": "16df3b44ac7673e0956594a0d6fd7d06af8a516c",
+  "source": 0.9739410585165024,
+  "source_by_expression": {},
+  "source_gate": false,
+  "source_passed": false,
+  "step": 16000,
+  "teacher_sha256": "e7cb2d98a3b66524ead4bfebe6b3d8c5051c3629c4462df0b86ee58d04b22039",
+  "text_only": true,
+  "utc": "2026-12-19T20:39:00.508242+00:00"
+}
