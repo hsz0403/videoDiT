@@ -1,0 +1,11 @@
+{
+  "adapter_sha256": "abf832a74d4a99d30544ed4495216e9a27912dff396923bfe5092774722c2aae",
+  "base_sha256": "f2deb3be399225ce285d79bb2ceb6892438e2e6f1088b243abaa37ed395c9449",
+  "encoder_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "loss_sha256": "2ff08f41f4e7684f7e6bff8fefa4a3894ea392b10013f8fd773682e75a7724c8",
+  "model": "V5/h17/s1500",
+  "module": "dit",
+  "optimizer_sha256": "af10e3306afb84988ff2d92fd12caed9722a18bde044082a50cc7805c683c72d",
+  "registration": "8bc48dca20513b445a75dc9dc2a926904e636a1a",
+  "step": 1500
+}
