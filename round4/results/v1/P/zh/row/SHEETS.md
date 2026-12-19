@@ -1,0 +1,7 @@
+# P/zh/row · Contact sheets
+
+Human validation covers R1 CLEAN only, with 75 of a planned 100 clips labeled, one annotator and overall kappa 0.760. Round 4 uses automated judgments only.
+
+The tiles show the actual middle frame and all three four-frame decisions. General prompts are drift-only. Aliased texts retain all prompt IDs. An en dash marks an inapplicable decision.
+
+- [explicit · 80 clips](contact_sheets/explicit.jpg) · [Mask frames](mask_sheets/explicit.jpg)

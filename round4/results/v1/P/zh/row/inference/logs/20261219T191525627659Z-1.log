@@ -1,0 +1,41 @@
+[2026-12-20 03:15:37,235] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified P/zh/row e7cb2d98a3b66524ead4bfebe6b3d8c5051c3629c4462df0b86ee58d04b22039 None
+encoded P/zh/row 37
+generated P/zh/row R1-explicit-004__s1729 57.5 peak MiB 14304
+generated P/zh/row R1-explicit-006__s1729 56.82 peak MiB 15774
+generated P/zh/row R1-explicit-008__s1729 55.974 peak MiB 15774
+generated P/zh/row R1-explicit-010__s1729 57.288 peak MiB 15774
+generated P/zh/row R1-explicit-012__s1729 57.164 peak MiB 15774
+generated P/zh/row R1-explicit-014__s1729 57.176 peak MiB 15774
+generated P/zh/row R1-explicit-016__s1729 57.243 peak MiB 15774
+generated P/zh/row R1-explicit-018__s1729 54.375 peak MiB 15774
+generated P/zh/row R1-explicit-020__s1729 58.201 peak MiB 15774
+generated P/zh/row R1-explicit-022__s1729 57.313 peak MiB 15774
+generated P/zh/row R1-explicit-024__s1729 54.481 peak MiB 15774
+generated P/zh/row R1-explicit-026__s1729 57.414 peak MiB 15774
+generated P/zh/row R1-explicit-028__s1729 52.086 peak MiB 15774
+generated P/zh/row R1-explicit-030__s1729 50.636 peak MiB 15774
+generated P/zh/row R1-explicit-032__s1729 57.318 peak MiB 15774
+generated P/zh/row R1-explicit-033__s1729 57.214 peak MiB 15774
+generated P/zh/row R1-explicit-035__s1729 57.529 peak MiB 15774
+generated P/zh/row R1-explicit-037__s1729 57.604 peak MiB 15774
