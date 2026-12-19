@@ -1,0 +1,189 @@
+{
+  "labels": [
+    "up",
+    "down",
+    "static",
+    "not tracked"
+  ],
+  "paired": {
+    "M3-dit": {
+      "primary": {
+        "DA": {
+          "ci95": [
+            -0.10457873598231003,
+            0.08376589696689593
+          ],
+          "defined_draws": 10000,
+          "value": -0.010312944523470868
+        },
+        "MR": {
+          "ci95": [
+            -0.09259259259259262,
+            0.06874999999999998
+          ],
+          "defined_draws": 10000,
+          "value": -0.012499999999999956
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            -0.13080628437747915,
+            0.09011286468812874
+          ],
+          "defined_draws": 10000,
+          "value": -0.021235521235521304
+        },
+        "MR": {
+          "ci95": [
+            -0.0625,
+            0.1111111111111111
+          ],
+          "defined_draws": 10000,
+          "value": 0.025000000000000022
+        }
+      }
+    }
+  },
+  "panels": {
+    "Baseline": {
+      "clips": 160,
+      "clusters": 79,
+      "disagreements": 26,
+      "high_background": 15,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.5,
+            0.7297297297297297
+          ],
+          "defined_draws": 10000,
+          "value": 0.618421052631579
+        },
+        "MR": {
+          "ci95": [
+            0.3924050632911392,
+            0.5569620253164557
+          ],
+          "defined_draws": 10000,
+          "value": 0.475
+        },
+        "both": null,
+        "counts": {
+          "down": 21,
+          "not tracked": 46,
+          "static": 38,
+          "up": 55
+        },
+        "following": {
+          "down": 14,
+          "up": 33
+        },
+        "hits": 47,
+        "movers": 76
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.5151515151515151,
+            0.7580645161290323
+          ],
+          "defined_draws": 10000,
+          "value": 0.6428571428571429
+        },
+        "MR": {
+          "ci95": [
+            0.35625,
+            0.5189873417721519
+          ],
+          "defined_draws": 10000,
+          "value": 0.4375
+        },
+        "both": null,
+        "counts": {
+          "down": 26,
+          "not tracked": 46,
+          "static": 44,
+          "up": 44
+        },
+        "following": {
+          "down": 18,
+          "up": 27
+        },
+        "hits": 45,
+        "movers": 70
+      },
+      "unknown_background": 0
+    },
+    "M3-dit": {
+      "clips": 160,
+      "clusters": 79,
+      "disagreements": 17,
+      "high_background": 5,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.4794520547945205,
+            0.7272727272727273
+          ],
+          "defined_draws": 10000,
+          "value": 0.6081081081081081
+        },
+        "MR": {
+          "ci95": [
+            0.375,
+            0.5493827160493827
+          ],
+          "defined_draws": 10000,
+          "value": 0.4625
+        },
+        "both": null,
+        "counts": {
+          "down": 20,
+          "not tracked": 44,
+          "static": 42,
+          "up": 54
+        },
+        "following": {
+          "down": 14,
+          "up": 31
+        },
+        "hits": 45,
+        "movers": 74
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.5,
+            0.7380952380952381
+          ],
+          "defined_draws": 10000,
+          "value": 0.6216216216216216
+        },
+        "MR": {
+          "ci95": [
+            0.379746835443038,
+            0.5443037974683544
+          ],
+          "defined_draws": 10000,
+          "value": 0.4625
+        },
+        "both": null,
+        "counts": {
+          "down": 21,
+          "not tracked": 44,
+          "static": 42,
+          "up": 53
+        },
+        "following": {
+          "down": 15,
+          "up": 31
+        },
+        "hits": 46,
+        "movers": 74
+      },
+      "unknown_background": 0
+    }
+  },
+  "reference": "Baseline"
+}

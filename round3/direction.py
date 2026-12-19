@@ -369,11 +369,6 @@ def v5():
     save("V5/motion", "Training seed replication", lines, s)
 
 
-if __name__ == "__main__":
-    for tag in sys.argv[1:]:
-        globals()[tag.lower()]()
-
-
 def horizontal_checkpoint():
     s = analyze(
         {
@@ -398,3 +393,29 @@ def horizontal_checkpoint():
         ],
         s,
     )
+
+
+def vertical_checkpoint():
+    s = analyze(
+        {k: collect("V2/S2/" + t) for k, t in [("Baseline", "base"), ("M3-dit", "dit")]},
+        "Baseline",
+        True,
+        True,
+    )
+    assert s["panels"]["Baseline"]["clips"] == 160 and s["panels"]["Baseline"]["clusters"] == 79
+    save(
+        "V2/S2",
+        "Vertical transfer · exploratory",
+        [
+            "The unmodified model and M3-dit use the same 80 vertical prompts and both seeds. There are 79 prompt clusters. Rows 22 and 92 are identical and share a cluster. The judges use vertical coordinates with positive down and a dead zone of 5% of frame height. M3-dit never saw vertical training labels. No vertical claim was registered.",
+            "",
+            *table(s),
+            *changes(s),
+        ],
+        s,
+    )
+
+
+if __name__ == "__main__":
+    for tag in sys.argv[1:]:
+        globals()[tag.lower()]()
