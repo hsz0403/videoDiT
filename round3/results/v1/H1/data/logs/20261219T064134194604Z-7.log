@@ -1,0 +1,434 @@
+[2026-12-19 14:41:56,521] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified H1/data bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 None
+generated H1-1851__s101852 29.501
+scored H1-1851__s101852
+generated H1-1857__s101858 29.004
+scored H1-1857__s101858
+generated H1-1861__s101862 29.028
+scored H1-1861__s101862
+generated H1-1865__s101866 28.965
+scored H1-1865__s101866
+generated H1-1869__s101870 28.979
+scored H1-1869__s101870
+generated H1-1873__s101874 29.008
+scored H1-1873__s101874
+generated H1-1877__s101878 28.916
+scored H1-1877__s101878
+generated H1-1881__s101882 29.05
+scored H1-1881__s101882
+generated H1-1885__s101886 28.962
+scored H1-1885__s101886
+generated H1-1889__s101890 29.021
+scored H1-1889__s101890
+generated H1-1893__s101894 28.995
+scored H1-1893__s101894
+generated H1-1897__s101898 28.964
+scored H1-1897__s101898
+generated H1-1901__s101902 28.975
+scored H1-1901__s101902
+generated H1-1905__s101906 28.98
+scored H1-1905__s101906
+generated H1-1909__s101910 29.078
+scored H1-1909__s101910
+generated H1-1913__s101914 28.994
+scored H1-1913__s101914
+generated H1-1916__s101917 29.003
+scored H1-1916__s101917
+generated H1-1919__s101920 28.982
+scored H1-1919__s101920
+generated H1-1922__s101923 29.049
+scored H1-1922__s101923
+generated H1-1925__s101926 28.993
+scored H1-1925__s101926
+generated H1-1928__s101929 29.046
+scored H1-1928__s101929
+generated H1-1932__s101933 28.996
+scored H1-1932__s101933
+generated H1-1936__s101937 29.045
+scored H1-1936__s101937
+generated H1-1940__s101941 29.086
+scored H1-1940__s101941
+generated H1-1944__s101945 28.933
+scored H1-1944__s101945
+generated H1-1948__s101949 29.096
+scored H1-1948__s101949
+generated H1-1952__s101953 29.05
+scored H1-1952__s101953
+generated H1-1956__s101957 29.077
+scored H1-1956__s101957
+generated H1-1960__s101961 29.007
+scored H1-1960__s101961
+generated H1-1964__s101965 29.026
+scored H1-1964__s101965
+generated H1-1968__s101969 28.983
+scored H1-1968__s101969
+generated H1-1972__s101973 29.105
+scored H1-1972__s101973
+generated H1-1976__s101977 29.03
+scored H1-1976__s101977
+generated H1-1980__s101981 29.071
+scored H1-1980__s101981
+generated H1-1984__s101985 28.951
+scored H1-1984__s101985
+generated H1-1988__s101989 29.075
+scored H1-1988__s101989
+generated H1-1992__s101993 29.024
+scored H1-1992__s101993
+generated H1-1996__s101997 29.072
+scored H1-1996__s101997
+generated H1-2000__s102001 28.946
+scored H1-2000__s102001
+generated H1-2004__s102005 28.992
+scored H1-2004__s102005
+generated H1-2008__s102009 29.008
+scored H1-2008__s102009
+generated H1-2012__s102013 28.973
+scored H1-2012__s102013
+generated H1-2016__s102017 29.001
+scored H1-2016__s102017
+generated H1-2020__s102021 29.017
+scored H1-2020__s102021
+generated H1-2024__s102025 29.07
+scored H1-2024__s102025
+generated H1-2028__s102029 29.032
+scored H1-2028__s102029
+generated H1-2032__s102033 29.054
+scored H1-2032__s102033
+generated H1-2036__s102037 29.065
+scored H1-2036__s102037
+generated H1-2040__s102041 29.069
+scored H1-2040__s102041
+generated H1-2044__s102045 29.054
+scored H1-2044__s102045
+generated H1-2048__s102049 28.991
+scored H1-2048__s102049
+generated H1-2052__s102053 29.059
+scored H1-2052__s102053
+generated H1-2056__s102057 29.022
+scored H1-2056__s102057
+generated H1-2060__s102061 29.157
+scored H1-2060__s102061
+generated H1-2064__s102065 29.045
+scored H1-2064__s102065
+generated H1-2068__s102069 28.992
+scored H1-2068__s102069
+generated H1-2073__s102074 29.037
+scored H1-2073__s102074
+generated H1-2077__s102078 29.06
+scored H1-2077__s102078
+generated H1-2081__s102082 29.05
+scored H1-2081__s102082
+generated H1-2085__s102086 29.066
+scored H1-2085__s102086
+generated H1-2089__s102090 28.992
+scored H1-2089__s102090
+generated H1-2093__s102094 29.02
+scored H1-2093__s102094
+generated H1-2097__s102098 28.995
+scored H1-2097__s102098
+generated H1-2101__s102102 28.979
+scored H1-2101__s102102
+generated H1-2105__s102106 28.975
+scored H1-2105__s102106
+generated H1-2109__s102110 28.996
+scored H1-2109__s102110
+generated H1-2113__s102114 29.002
+scored H1-2113__s102114
+generated H1-2117__s102118 28.956
+scored H1-2117__s102118
+generated H1-2121__s102122 28.988
+scored H1-2121__s102122
+generated H1-2126__s102127 29.006
+scored H1-2126__s102127
+generated H1-2130__s102131 29.026
+scored H1-2130__s102131
+generated H1-2134__s102135 29.041
+scored H1-2134__s102135
+generated H1-2138__s102139 28.983
+scored H1-2138__s102139
+generated H1-2142__s102143 28.997
+scored H1-2142__s102143
+generated H1-2146__s102147 29.022
+scored H1-2146__s102147
+generated H1-2150__s102151 29.038
+scored H1-2150__s102151
+generated H1-2154__s102155 29.049
+scored H1-2154__s102155
+generated H1-2158__s102159 29.016
+scored H1-2158__s102159
+generated H1-2162__s102163 29.035
+scored H1-2162__s102163
+generated H1-2166__s102167 29.045
+scored H1-2166__s102167
+generated H1-2170__s102171 29.026
+scored H1-2170__s102171
+generated H1-2174__s102175 28.967
+scored H1-2174__s102175
+generated H1-2178__s102179 28.986
+scored H1-2178__s102179
+generated H1-2184__s102185 29.034
+scored H1-2184__s102185
+generated H1-2190__s102191 29.071
+scored H1-2190__s102191
+generated H1-2194__s102195 29.032
+scored H1-2194__s102195
+generated H1-2200__s102201 29.105
+scored H1-2200__s102201
+generated H1-2206__s102207 29.029
+scored H1-2206__s102207
+generated H1-2212__s102213 29.026
+scored H1-2212__s102213
+generated H1-2218__s102219 28.965
+scored H1-2218__s102219
+generated H1-2224__s102225 29.05
+scored H1-2224__s102225
+generated H1-2230__s102231 29.003
+scored H1-2230__s102231
+generated H1-2236__s102237 28.996
+scored H1-2236__s102237
+generated H1-2242__s102243 29.026
+scored H1-2242__s102243
+generated H1-2248__s102249 28.926
+scored H1-2248__s102249
+generated H1-2254__s102255 29.027
+scored H1-2254__s102255
+generated H1-2260__s102261 28.972
+scored H1-2260__s102261
+generated H1-2266__s102267 28.888
+scored H1-2266__s102267
+generated H1-2272__s102273 29.041
+scored H1-2272__s102273
+generated H1-2278__s102279 29.047
+scored H1-2278__s102279
+generated H1-2286__s102287 29.013
+scored H1-2286__s102287
+generated H1-2292__s102293 29.054
+scored H1-2292__s102293
+generated H1-2298__s102299 29.045
+scored H1-2298__s102299
+generated H1-2304__s102305 29.043
+scored H1-2304__s102305
+generated H1-2310__s102311 29.013
+scored H1-2310__s102311
+generated H1-2316__s102317 29.094
+scored H1-2316__s102317
+generated H1-2322__s102323 29.031
+scored H1-2322__s102323
+generated H1-2328__s102329 29.016
+scored H1-2328__s102329
+generated H1-2334__s102335 29.052
+scored H1-2334__s102335
+generated H1-2340__s102341 29.047
+scored H1-2340__s102341
+generated H1-2346__s102347 29.048
+scored H1-2346__s102347
+generated H1-2352__s102353 29.047
+scored H1-2352__s102353
+generated H1-2359__s102360 29.027
+scored H1-2359__s102360
+generated H1-2365__s102366 28.967
+scored H1-2365__s102366
+generated H1-2371__s102372 28.933
+scored H1-2371__s102372
+generated H1-2377__s102378 29.077
+scored H1-2377__s102378
+generated H1-2383__s102384 28.956
+scored H1-2383__s102384
+generated H1-2389__s102390 29.0
+scored H1-2389__s102390
+generated H1-2395__s102396 29.012
+scored H1-2395__s102396
+generated H1-2401__s102402 28.97
+scored H1-2401__s102402
+generated H1-2407__s102408 28.989
+scored H1-2407__s102408
+generated H1-2413__s102414 29.073
+scored H1-2413__s102414
+generated H1-2419__s102420 29.014
+scored H1-2419__s102420
+generated H1-2426__s102427 29.01
+scored H1-2426__s102427
+generated H1-2432__s102433 29.01
+scored H1-2432__s102433
+generated H1-2438__s102439 29.078
+scored H1-2438__s102439
+generated H1-2444__s102445 29.019
+scored H1-2444__s102445
+generated H1-2450__s102451 29.047
+scored H1-2450__s102451
+generated H1-2456__s102457 29.015
+scored H1-2456__s102457
+generated H1-2462__s102463 29.065
+scored H1-2462__s102463
+generated H1-2468__s102469 29.037
+scored H1-2468__s102469
+generated H1-2474__s102475 28.964
+scored H1-2474__s102475
+generated H1-2480__s102481 29.065
+scored H1-2480__s102481
+generated H1-2487__s102488 29.065
+scored H1-2487__s102488
+generated H1-2493__s102494 29.014
+scored H1-2493__s102494
+generated H1-2500__s102501 28.948
+scored H1-2500__s102501
+generated H1-2507__s102508 29.004
+scored H1-2507__s102508
+generated H1-2514__s102515 29.031
+scored H1-2514__s102515
+generated H1-2521__s102522 29.018
+scored H1-2521__s102522
+generated H1-2528__s102529 29.059
+scored H1-2528__s102529
+generated H1-2535__s102536 28.994
+scored H1-2535__s102536
+generated H1-2542__s102543 28.985
+scored H1-2542__s102543
+generated H1-2549__s102550 29.005
+scored H1-2549__s102550
+generated H1-2556__s102557 29.1
+scored H1-2556__s102557
+generated H1-2563__s102564 29.008
+scored H1-2563__s102564
+generated H1-2570__s102571 28.966
+scored H1-2570__s102571
+generated H1-2577__s102578 29.037
+scored H1-2577__s102578
+generated H1-2584__s102585 29.022
+scored H1-2584__s102585
+generated H1-2591__s102592 29.029
+scored H1-2591__s102592
+generated H1-2598__s102599 29.002
+scored H1-2598__s102599
+generated H1-2605__s102606 29.099
+scored H1-2605__s102606
+generated H1-2612__s102613 29.041
+scored H1-2612__s102613
+generated H1-2619__s102620 29.075
+scored H1-2619__s102620
+generated H1-2626__s102627 29.018
+scored H1-2626__s102627
+generated H1-2633__s102634 29.017
+scored H1-2633__s102634
+generated H1-2640__s102641 29.1
+scored H1-2640__s102641
+generated H1-2646__s102647 29.043
+scored H1-2646__s102647
+generated H1-2654__s102655 28.994
+scored H1-2654__s102655
+generated H1-2662__s102663 29.027
+scored H1-2662__s102663
+generated H1-2669__s102670 28.999
+scored H1-2669__s102670
+generated H1-2676__s102677 29.016
+scored H1-2676__s102677
+generated H1-2683__s102684 29.062
+scored H1-2683__s102684
+generated H1-2691__s102692 28.989
+scored H1-2691__s102692
+generated H1-2698__s102699 29.107
+scored H1-2698__s102699
+generated H1-2705__s102706 29.04
+scored H1-2705__s102706
+generated H1-2712__s102713 29.053
+scored H1-2712__s102713
+generated H1-2719__s102720 29.001
+scored H1-2719__s102720
+generated H1-2726__s102727 29.034
+scored H1-2726__s102727
+generated H1-2733__s102734 29.065
+scored H1-2733__s102734
+generated H1-2740__s102741 29.009
+scored H1-2740__s102741
+generated H1-2747__s102748 29.013
+scored H1-2747__s102748
+generated H1-2754__s102755 29.059
+scored H1-2754__s102755
+generated H1-2761__s102762 29.055
+scored H1-2761__s102762
+generated H1-2768__s102769 29.058
+scored H1-2768__s102769
+generated H1-2775__s102776 29.009
+scored H1-2775__s102776
+generated H1-2782__s102783 29.12
+scored H1-2782__s102783
+generated H1-2789__s102790 29.001
+scored H1-2789__s102790
+generated H1-2796__s102797 29.036
+scored H1-2796__s102797
+generated H1-2803__s102804 29.026
+scored H1-2803__s102804
+generated H1-2810__s102811 29.018
+scored H1-2810__s102811
+generated H1-2817__s102818 29.0
+scored H1-2817__s102818
+generated H1-2824__s102825 29.011
+scored H1-2824__s102825
+generated H1-2831__s102832 29.007
+scored H1-2831__s102832
+generated H1-2838__s102839 28.985
+scored H1-2838__s102839
+generated H1-2845__s102846 29.008
+scored H1-2845__s102846
+generated H1-2852__s102853 28.991
+scored H1-2852__s102853
+generated H1-2859__s102860 29.03
+scored H1-2859__s102860
+generated H1-2866__s102867 29.019
+scored H1-2866__s102867
+generated H1-2873__s102874 28.937
+scored H1-2873__s102874
+generated H1-2880__s102881 29.064
+scored H1-2880__s102881
+generated H1-2887__s102888 28.989
+scored H1-2887__s102888
+generated H1-2894__s102895 28.991
+scored H1-2894__s102895
+generated H1-2902__s102903 29.034
+scored H1-2902__s102903
+generated H1-2909__s102910 29.024
+scored H1-2909__s102910
+generated H1-2916__s102917 28.958
+scored H1-2916__s102917
+generated H1-2924__s102925 29.016
+scored H1-2924__s102925
+generated H1-2931__s102932 29.041
+scored H1-2931__s102932
+generated H1-2938__s102939 29.028
+scored H1-2938__s102939
+generated H1-2945__s102946 29.034
+scored H1-2945__s102946
+generated H1-2952__s102953 29.012
+scored H1-2952__s102953
+generated H1-2959__s102960 29.05
+scored H1-2959__s102960
+generated H1-2966__s102967 28.986
+scored H1-2966__s102967
+generated H1-2973__s102974 29.18
+scored H1-2973__s102974
+generated H1-2981__s102982 29.106
+scored H1-2981__s102982
+generated H1-2987__s102988 29.093
+scored H1-2987__s102988
+generated H1-2995__s102996 29.0
+scored H1-2995__s102996

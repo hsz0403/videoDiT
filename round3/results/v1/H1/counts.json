@@ -1,0 +1,445 @@
+{
+  "color": {
+    "black": {
+      "drawn": 79,
+      "kept": 82,
+      "rejected": 18,
+      "total": 100
+    },
+    "blue": {
+      "drawn": 558,
+      "kept": 467,
+      "rejected": 133,
+      "total": 600
+    },
+    "green": {
+      "drawn": 80,
+      "kept": 85,
+      "rejected": 15,
+      "total": 100
+    },
+    "orange": {
+      "drawn": 80,
+      "kept": 78,
+      "rejected": 22,
+      "total": 100
+    },
+    "purple": {
+      "drawn": 80,
+      "kept": 76,
+      "rejected": 24,
+      "total": 100
+    },
+    "red": {
+      "drawn": 80,
+      "kept": 79,
+      "rejected": 21,
+      "total": 100
+    },
+    "uncolored": {
+      "drawn": 79,
+      "kept": 200,
+      "rejected": 0,
+      "total": 200
+    },
+    "white": {
+      "drawn": 80,
+      "kept": 72,
+      "rejected": 28,
+      "total": 100
+    },
+    "yellow": {
+      "drawn": 558,
+      "kept": 558,
+      "rejected": 1042,
+      "total": 1600
+    }
+  },
+  "kept": 1697,
+  "n": 558,
+  "object": {
+    "binder": {
+      "drawn": 34,
+      "kept": 38,
+      "rejected": 37,
+      "total": 75
+    },
+    "bookend": {
+      "drawn": 42,
+      "kept": 43,
+      "rejected": 32,
+      "total": 75
+    },
+    "clipboard": {
+      "drawn": 42,
+      "kept": 43,
+      "rejected": 32,
+      "total": 75
+    },
+    "clothespin": {
+      "drawn": 34,
+      "kept": 36,
+      "rejected": 39,
+      "total": 75
+    },
+    "comb": {
+      "drawn": 27,
+      "kept": 29,
+      "rejected": 46,
+      "total": 75
+    },
+    "desk calendar": {
+      "drawn": 44,
+      "kept": 42,
+      "rejected": 33,
+      "total": 75
+    },
+    "desk organizer": {
+      "drawn": 42,
+      "kept": 44,
+      "rejected": 31,
+      "total": 75
+    },
+    "dumbbell": {
+      "drawn": 46,
+      "kept": 45,
+      "rejected": 30,
+      "total": 75
+    },
+    "dustpan": {
+      "drawn": 39,
+      "kept": 42,
+      "rejected": 33,
+      "total": 75
+    },
+    "earmuff": {
+      "drawn": 37,
+      "kept": 39,
+      "rejected": 36,
+      "total": 75
+    },
+    "exercise mat": {
+      "drawn": 49,
+      "kept": 47,
+      "rejected": 28,
+      "total": 75
+    },
+    "file folder": {
+      "drawn": 43,
+      "kept": 43,
+      "rejected": 32,
+      "total": 75
+    },
+    "garden trowel": {
+      "drawn": 25,
+      "kept": 25,
+      "rejected": 50,
+      "total": 75
+    },
+    "hairbrush": {
+      "drawn": 38,
+      "kept": 43,
+      "rejected": 32,
+      "total": 75
+    },
+    "hole punch": {
+      "drawn": 36,
+      "kept": 39,
+      "rejected": 36,
+      "total": 75
+    },
+    "kitchen scale": {
+      "drawn": 40,
+      "kept": 42,
+      "rejected": 33,
+      "total": 75
+    },
+    "laundry basket": {
+      "drawn": 51,
+      "kept": 48,
+      "rejected": 27,
+      "total": 75
+    },
+    "lunch box": {
+      "drawn": 50,
+      "kept": 47,
+      "rejected": 28,
+      "total": 75
+    },
+    "measuring spoon": {
+      "drawn": 52,
+      "kept": 51,
+      "rejected": 24,
+      "total": 75
+    },
+    "measuring tape": {
+      "drawn": 50,
+      "kept": 48,
+      "rejected": 27,
+      "total": 75
+    },
+    "paint roller": {
+      "drawn": 38,
+      "kept": 39,
+      "rejected": 36,
+      "total": 75
+    },
+    "paperweight": {
+      "drawn": 44,
+      "kept": 45,
+      "rejected": 30,
+      "total": 75
+    },
+    "pencil case": {
+      "drawn": 36,
+      "kept": 38,
+      "rejected": 37,
+      "total": 75
+    },
+    "pencil sharpener": {
+      "drawn": 41,
+      "kept": 43,
+      "rejected": 32,
+      "total": 75
+    },
+    "plant pot": {
+      "drawn": 27,
+      "kept": 30,
+      "rejected": 45,
+      "total": 75
+    },
+    "roller skate": {
+      "drawn": 47,
+      "kept": 44,
+      "rejected": 31,
+      "total": 75
+    },
+    "safety vest": {
+      "drawn": 50,
+      "kept": 50,
+      "rejected": 25,
+      "total": 75
+    },
+    "screwdriver": {
+      "drawn": 43,
+      "kept": 46,
+      "rejected": 29,
+      "total": 75
+    },
+    "skateboard": {
+      "drawn": 41,
+      "kept": 44,
+      "rejected": 31,
+      "total": 75
+    },
+    "skipping rope": {
+      "drawn": 49,
+      "kept": 48,
+      "rejected": 27,
+      "total": 75
+    },
+    "soap dish": {
+      "drawn": 41,
+      "kept": 43,
+      "rejected": 32,
+      "total": 75
+    },
+    "staple remover": {
+      "drawn": 45,
+      "kept": 46,
+      "rejected": 29,
+      "total": 75
+    },
+    "stapler": {
+      "drawn": 40,
+      "kept": 40,
+      "rejected": 35,
+      "total": 75
+    },
+    "tape dispenser": {
+      "drawn": 57,
+      "kept": 55,
+      "rejected": 20,
+      "total": 75
+    },
+    "tennis racket": {
+      "drawn": 37,
+      "kept": 38,
+      "rejected": 37,
+      "total": 75
+    },
+    "thermos": {
+      "drawn": 37,
+      "kept": 36,
+      "rejected": 39,
+      "total": 75
+    },
+    "toolbox": {
+      "drawn": 47,
+      "kept": 49,
+      "rejected": 26,
+      "total": 75
+    },
+    "toothbrush": {
+      "drawn": 52,
+      "kept": 47,
+      "rejected": 28,
+      "total": 75
+    },
+    "traffic cone": {
+      "drawn": 41,
+      "kept": 40,
+      "rejected": 35,
+      "total": 75
+    },
+    "wrench": {
+      "drawn": 40,
+      "kept": 42,
+      "rejected": 33,
+      "total": 75
+    }
+  },
+  "phrase": {
+    "banana-colored": {
+      "drawn": 124,
+      "kept": 124,
+      "rejected": 276,
+      "total": 400
+    },
+    "black": {
+      "drawn": 79,
+      "kept": 82,
+      "rejected": 18,
+      "total": 100
+    },
+    "blue": {
+      "drawn": 558,
+      "kept": 467,
+      "rejected": 133,
+      "total": 600
+    },
+    "bright banana-colored": {
+      "drawn": 145,
+      "kept": 145,
+      "rejected": 255,
+      "total": 400
+    },
+    "green": {
+      "drawn": 80,
+      "kept": 85,
+      "rejected": 15,
+      "total": 100
+    },
+    "lemon-colored": {
+      "drawn": 173,
+      "kept": 173,
+      "rejected": 227,
+      "total": 400
+    },
+    "orange": {
+      "drawn": 80,
+      "kept": 78,
+      "rejected": 22,
+      "total": 100
+    },
+    "purple": {
+      "drawn": 80,
+      "kept": 76,
+      "rejected": 24,
+      "total": 100
+    },
+    "red": {
+      "drawn": 80,
+      "kept": 79,
+      "rejected": 21,
+      "total": 100
+    },
+    "uncolored": {
+      "drawn": 79,
+      "kept": 200,
+      "rejected": 0,
+      "total": 200
+    },
+    "vivid lemon-colored": {
+      "drawn": 116,
+      "kept": 116,
+      "rejected": 284,
+      "total": 400
+    },
+    "white": {
+      "drawn": 80,
+      "kept": 72,
+      "rejected": 28,
+      "total": 100
+    }
+  },
+  "pool": 1674,
+  "repeats": 106,
+  "selection": [
+    {
+      "available": 558,
+      "color": "yellow",
+      "drawn": 558,
+      "quota": 558,
+      "unique": 558
+    },
+    {
+      "available": 467,
+      "color": "blue",
+      "drawn": 558,
+      "quota": 558,
+      "unique": 467
+    },
+    {
+      "available": 79,
+      "color": "red",
+      "drawn": 80,
+      "quota": 80,
+      "unique": 79
+    },
+    {
+      "available": 85,
+      "color": "green",
+      "drawn": 80,
+      "quota": 80,
+      "unique": 80
+    },
+    {
+      "available": 78,
+      "color": "orange",
+      "drawn": 80,
+      "quota": 80,
+      "unique": 78
+    },
+    {
+      "available": 76,
+      "color": "purple",
+      "drawn": 80,
+      "quota": 80,
+      "unique": 76
+    },
+    {
+      "available": 72,
+      "color": "white",
+      "drawn": 80,
+      "quota": 80,
+      "unique": 72
+    },
+    {
+      "available": 82,
+      "color": "black",
+      "drawn": 79,
+      "quota": 79,
+      "unique": 79
+    },
+    {
+      "available": 200,
+      "color": "uncolored",
+      "drawn": 79,
+      "quota": 79,
+      "unique": 79
+    }
+  ],
+  "total": 3000,
+  "unique": 1568
+}

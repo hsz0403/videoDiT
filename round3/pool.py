@@ -253,7 +253,7 @@ def evidence(study):
     sheets = sorted((b / "sheets").glob("*.jpg"))
     assert len(sheets) == (len(rows) + 39) // 40
     lines += [
-        " · ".join(f"[{f.stem}](sheets/{f.name})" for f in sheets[i : i + 5]) + "  "
+        " · ".join(f"[{f.stem}](sheets/{f.name})" for f in sheets[i : i + 5])
         for i in range(0, len(sheets), 5)
     ]
     for a in ["data"] if study == "H1" else ["positive", "negative"]:
