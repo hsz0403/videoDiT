@@ -1,0 +1,31 @@
+{
+  "adapter_sha256": "1bc53b554f95944c903f21e1a2693d68c2fc1ec959e39834d4f7c87128f0885f",
+  "available": true,
+  "checks_sha256": "d53af47c743118b3f871b851f808f614bd659cfbf265ef8ec00c9a8605fcc1df",
+  "encoder_path": "round5/local/weights/M/M1/attack/s10000/merged",
+  "encoder_sha256": "c8139d0cef4a1ba2e37a0f482993e8a38dffe3a8950a9b33fd1d6b2352c982e2",
+  "gate_source": 0.9982203245162964,
+  "holdout_sha256": "d24c9a2d4c598750fec210a2294e4596ef0d8aa4d8e4050a71ed0b0785acfeba",
+  "keep": 0.9921047395467758,
+  "name": "M/M1/attack",
+  "negative": 0.9992457032203674,
+  "peak_mib": 27131.97314453125,
+  "phrases": [
+    "left",
+    "right"
+  ],
+  "preservation_fallback": false,
+  "preservation_passed": true,
+  "preservation_shortfall": 0,
+  "rank": 64,
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+  "source": 0.9982203245162964,
+  "source_by_expression": {},
+  "source_gate": false,
+  "source_passed": true,
+  "starting_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "step": 10000,
+  "teacher_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "text_only": true,
+  "utc": "2026-12-20T18:13:52.328106+00:00"
+}

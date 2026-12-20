@@ -1,0 +1,12 @@
+{
+  "adapter_sha256": "3062a88e5bc9796bcf09c4049ef636803a920f52049fc90721dfb984b800d532",
+  "holdout_sha256": "8d5681520231c2bc916ce36145c6d026a5930f64a754af2f47154a024c61229e",
+  "keep": 0.9868189990520477,
+  "negative": 0.9991947412490845,
+  "preservation_passed": true,
+  "preservation_shortfall": 0,
+  "source": 0.9963322281837463,
+  "source_by_expression": {},
+  "source_passed": true,
+  "step": 8000
+}
