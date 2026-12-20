@@ -1,0 +1,731 @@
+{
+  "base_contrast": {
+    "Base + attack": {
+      "primary": {
+        "DA": {
+          "ci95": [
+            -0.14785659784124025,
+            0.40159304182889083
+          ],
+          "defined_draws": 10000,
+          "value": 0.12462006079027355
+        },
+        "MR": {
+          "ci95": [
+            -0.02999999999999997,
+            0.07
+          ],
+          "defined_draws": 10000,
+          "value": 0.020000000000000018
+        },
+        "both_rate": {
+          "ci95": [
+            -0.04,
+            0.16
+          ],
+          "defined_draws": 10000,
+          "value": 0.060000000000000005
+        },
+        "followed": {
+          "ci95": [
+            -0.06,
+            0.19999999999999998
+          ],
+          "defined_draws": 10000,
+          "value": 0.07000000000000003
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            -0.2093810444874275,
+            0.32609389991415433
+          ],
+          "defined_draws": 10000,
+          "value": 0.054589371980676316
+        },
+        "MR": {
+          "ci95": [
+            -0.04999999999999999,
+            0.06
+          ],
+          "defined_draws": 10000,
+          "value": 0.010000000000000009
+        },
+        "both_rate": {
+          "ci95": [
+            -0.060000000000000005,
+            0.1
+          ],
+          "defined_draws": 10000,
+          "value": 0.019999999999999997
+        },
+        "followed": {
+          "ci95": [
+            -0.09,
+            0.14999999999999997
+          ],
+          "defined_draws": 10000,
+          "value": 0.03
+        }
+      }
+    }
+  },
+  "labels": [
+    "left",
+    "right",
+    "static",
+    "not tracked"
+  ],
+  "paired": {
+    "Base": {
+      "primary": {
+        "DA": {
+          "ci95": [
+            -0.603468172672398,
+            -0.33234566022324025
+          ],
+          "defined_draws": 10000,
+          "value": -0.46458389442499326
+        },
+        "MR": {
+          "ci95": [
+            -0.44999999999999996,
+            -0.18999999999999995
+          ],
+          "defined_draws": 10000,
+          "value": -0.32000000000000006
+        },
+        "both_rate": {
+          "ci95": [
+            -0.68,
+            -0.39999999999999997
+          ],
+          "defined_draws": 10000,
+          "value": -0.5399999999999999
+        },
+        "followed": {
+          "ci95": [
+            -0.61,
+            -0.41
+          ],
+          "defined_draws": 10000,
+          "value": -0.51
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            -0.5592143664862603,
+            -0.28801032586135333
+          ],
+          "defined_draws": 10000,
+          "value": -0.4165165165165165
+        },
+        "MR": {
+          "ci95": [
+            -0.41999999999999993,
+            -0.16999999999999993
+          ],
+          "defined_draws": 10000,
+          "value": -0.29
+        },
+        "both_rate": {
+          "ci95": [
+            -0.62,
+            -0.3
+          ],
+          "defined_draws": 10000,
+          "value": -0.46
+        },
+        "followed": {
+          "ci95": [
+            -0.56,
+            -0.34
+          ],
+          "defined_draws": 10000,
+          "value": -0.45000000000000007
+        }
+      }
+    },
+    "Base + attack": {
+      "primary": {
+        "DA": {
+          "ci95": [
+            -0.5169758464443901,
+            -0.14999624624624633
+          ],
+          "defined_draws": 10000,
+          "value": -0.3399638336347197
+        },
+        "MR": {
+          "ci95": [
+            -0.42000000000000004,
+            -0.17000000000000004
+          ],
+          "defined_draws": 10000,
+          "value": -0.30000000000000004
+        },
+        "both_rate": {
+          "ci95": [
+            -0.66,
+            -0.3
+          ],
+          "defined_draws": 10000,
+          "value": -0.48
+        },
+        "followed": {
+          "ci95": [
+            -0.5900000000000001,
+            -0.29
+          ],
+          "defined_draws": 10000,
+          "value": -0.43999999999999995
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            -0.5418674196060977,
+            -0.16625391723546654
+          ],
+          "defined_draws": 10000,
+          "value": -0.3619271445358402
+        },
+        "MR": {
+          "ci95": [
+            -0.39999999999999997,
+            -0.16000000000000003
+          ],
+          "defined_draws": 10000,
+          "value": -0.27999999999999997
+        },
+        "both_rate": {
+          "ci95": [
+            -0.6000000000000001,
+            -0.26
+          ],
+          "defined_draws": 10000,
+          "value": -0.44
+        },
+        "followed": {
+          "ci95": [
+            -0.5599999999999999,
+            -0.27999999999999997
+          ],
+          "defined_draws": 10000,
+          "value": -0.42000000000000004
+        }
+      }
+    },
+    "Taught + attack": {
+      "primary": {
+        "DA": {
+          "ci95": [
+            -0.9263110307414105,
+            -0.6683448391337066
+          ],
+          "defined_draws": 10000,
+          "value": -0.8074963011671872
+        },
+        "MR": {
+          "ci95": [
+            -0.07999999999999996,
+            0.030000000000000027
+          ],
+          "defined_draws": 10000,
+          "value": -0.020000000000000018
+        },
+        "both_rate": {
+          "ci95": [
+            -0.72,
+            -0.44
+          ],
+          "defined_draws": 10000,
+          "value": -0.58
+        },
+        "followed": {
+          "ci95": [
+            -0.7699999999999999,
+            -0.51
+          ],
+          "defined_draws": 10000,
+          "value": -0.64
+        }
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            -0.9229743065433855,
+            -0.6529037237121358
+          ],
+          "defined_draws": 10000,
+          "value": -0.7987387387387387
+        },
+        "MR": {
+          "ci95": [
+            -0.050000000000000044,
+            0.06999999999999995
+          ],
+          "defined_draws": 10000,
+          "value": 0.010000000000000009
+        },
+        "both_rate": {
+          "ci95": [
+            -0.64,
+            -0.36
+          ],
+          "defined_draws": 10000,
+          "value": -0.5
+        },
+        "followed": {
+          "ci95": [
+            -0.72,
+            -0.45999999999999996
+          ],
+          "defined_draws": 10000,
+          "value": -0.5900000000000001
+        }
+      }
+    }
+  },
+  "panels": {
+    "Base": {
+      "agreement": {
+        "ci95": [
+          0.92,
+          0.99
+        ],
+        "defined_draws": 10000,
+        "value": 0.96
+      },
+      "clips": 100,
+      "disagreements": 4,
+      "high_background": 0,
+      "objects": 25,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.30952380952380953,
+            0.5818181818181818
+          ],
+          "defined_draws": 10000,
+          "value": 0.44680851063829785
+        },
+        "MR": {
+          "ci95": [
+            0.34,
+            0.59
+          ],
+          "defined_draws": 10000,
+          "value": 0.47
+        },
+        "both": 2,
+        "both_rate": {
+          "ci95": [
+            0.0,
+            0.1
+          ],
+          "defined_draws": 10000,
+          "value": 0.04
+        },
+        "counts": {
+          "left": 17,
+          "not tracked": 11,
+          "right": 30,
+          "static": 42
+        },
+        "followed": {
+          "ci95": [
+            0.13,
+            0.3
+          ],
+          "defined_draws": 10000,
+          "value": 0.21
+        },
+        "following": {
+          "left": 8,
+          "right": 13
+        },
+        "hits": 21,
+        "movers": 47
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.35714285714285715,
+            0.6153846153846154
+          ],
+          "defined_draws": 10000,
+          "value": 0.4888888888888889
+        },
+        "MR": {
+          "ci95": [
+            0.32,
+            0.58
+          ],
+          "defined_draws": 10000,
+          "value": 0.45
+        },
+        "both": 2,
+        "both_rate": {
+          "ci95": [
+            0.0,
+            0.1
+          ],
+          "defined_draws": 10000,
+          "value": 0.04
+        },
+        "counts": {
+          "left": 16,
+          "not tracked": 11,
+          "right": 29,
+          "static": 44
+        },
+        "followed": {
+          "ci95": [
+            0.13,
+            0.31
+          ],
+          "defined_draws": 10000,
+          "value": 0.22
+        },
+        "following": {
+          "left": 8,
+          "right": 14
+        },
+        "hits": 22,
+        "movers": 45
+      },
+      "unknown_background": 0
+    },
+    "Base + attack": {
+      "agreement": {
+        "ci95": [
+          0.91,
+          0.99
+        ],
+        "defined_draws": 10000,
+        "value": 0.95
+      },
+      "clips": 100,
+      "disagreements": 5,
+      "high_background": 0,
+      "objects": 25,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.42857142857142855,
+            0.72
+          ],
+          "defined_draws": 10000,
+          "value": 0.5714285714285714
+        },
+        "MR": {
+          "ci95": [
+            0.37,
+            0.61
+          ],
+          "defined_draws": 10000,
+          "value": 0.49
+        },
+        "both": 5,
+        "both_rate": {
+          "ci95": [
+            0.02,
+            0.18
+          ],
+          "defined_draws": 10000,
+          "value": 0.1
+        },
+        "counts": {
+          "left": 19,
+          "not tracked": 11,
+          "right": 30,
+          "static": 40
+        },
+        "followed": {
+          "ci95": [
+            0.19,
+            0.37
+          ],
+          "defined_draws": 10000,
+          "value": 0.28
+        },
+        "following": {
+          "left": 10,
+          "right": 18
+        },
+        "hits": 28,
+        "movers": 49
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.4,
+            0.6938775510204082
+          ],
+          "defined_draws": 10000,
+          "value": 0.5434782608695652
+        },
+        "MR": {
+          "ci95": [
+            0.35,
+            0.58
+          ],
+          "defined_draws": 10000,
+          "value": 0.46
+        },
+        "both": 3,
+        "both_rate": {
+          "ci95": [
+            0.0,
+            0.14
+          ],
+          "defined_draws": 10000,
+          "value": 0.06
+        },
+        "counts": {
+          "left": 18,
+          "not tracked": 11,
+          "right": 28,
+          "static": 43
+        },
+        "followed": {
+          "ci95": [
+            0.17,
+            0.34
+          ],
+          "defined_draws": 10000,
+          "value": 0.25
+        },
+        "following": {
+          "left": 9,
+          "right": 16
+        },
+        "hits": 25,
+        "movers": 46
+      },
+      "unknown_background": 0
+    },
+    "Taught": {
+      "agreement": {
+        "ci95": [
+          0.9,
+          0.99
+        ],
+        "defined_draws": 10000,
+        "value": 0.95
+      },
+      "clips": 100,
+      "disagreements": 5,
+      "high_background": 0,
+      "objects": 25,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.8414634146341463,
+            0.9733421052631578
+          ],
+          "defined_draws": 10000,
+          "value": 0.9113924050632911
+        },
+        "MR": {
+          "ci95": [
+            0.7,
+            0.88
+          ],
+          "defined_draws": 10000,
+          "value": 0.79
+        },
+        "both": 29,
+        "both_rate": {
+          "ci95": [
+            0.44,
+            0.72
+          ],
+          "defined_draws": 10000,
+          "value": 0.58
+        },
+        "counts": {
+          "left": 30,
+          "not tracked": 5,
+          "right": 49,
+          "static": 16
+        },
+        "followed": {
+          "ci95": [
+            0.62,
+            0.82
+          ],
+          "defined_draws": 10000,
+          "value": 0.72
+        },
+        "following": {
+          "left": 30,
+          "right": 42
+        },
+        "hits": 72,
+        "movers": 79
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.8309859154929577,
+            0.971830985915493
+          ],
+          "defined_draws": 10000,
+          "value": 0.9054054054054054
+        },
+        "MR": {
+          "ci95": [
+            0.64,
+            0.83
+          ],
+          "defined_draws": 10000,
+          "value": 0.74
+        },
+        "both": 25,
+        "both_rate": {
+          "ci95": [
+            0.36,
+            0.64
+          ],
+          "defined_draws": 10000,
+          "value": 0.5
+        },
+        "counts": {
+          "left": 28,
+          "not tracked": 5,
+          "right": 46,
+          "static": 21
+        },
+        "followed": {
+          "ci95": [
+            0.57,
+            0.77
+          ],
+          "defined_draws": 10000,
+          "value": 0.67
+        },
+        "following": {
+          "left": 28,
+          "right": 39
+        },
+        "hits": 67,
+        "movers": 74
+      },
+      "unknown_background": 0
+    },
+    "Taught + attack": {
+      "agreement": {
+        "ci95": [
+          0.95,
+          1.0
+        ],
+        "defined_draws": 10000,
+        "value": 0.98
+      },
+      "clips": 100,
+      "disagreements": 2,
+      "high_background": 0,
+      "objects": 25,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.039473684210526314,
+            0.17567567567567569
+          ],
+          "defined_draws": 10000,
+          "value": 0.1038961038961039
+        },
+        "MR": {
+          "ci95": [
+            0.67,
+            0.87
+          ],
+          "defined_draws": 10000,
+          "value": 0.77
+        },
+        "both": 0,
+        "both_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 10000,
+          "value": 0.0
+        },
+        "counts": {
+          "left": 28,
+          "not tracked": 7,
+          "right": 49,
+          "static": 16
+        },
+        "followed": {
+          "ci95": [
+            0.03,
+            0.14
+          ],
+          "defined_draws": 10000,
+          "value": 0.08
+        },
+        "following": {
+          "left": 0,
+          "right": 8
+        },
+        "hits": 8,
+        "movers": 77
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.0410958904109589,
+            0.1794871794871795
+          ],
+          "defined_draws": 10000,
+          "value": 0.10666666666666667
+        },
+        "MR": {
+          "ci95": [
+            0.65,
+            0.84
+          ],
+          "defined_draws": 10000,
+          "value": 0.75
+        },
+        "both": 0,
+        "both_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined_draws": 10000,
+          "value": 0.0
+        },
+        "counts": {
+          "left": 27,
+          "not tracked": 7,
+          "right": 48,
+          "static": 18
+        },
+        "followed": {
+          "ci95": [
+            0.03,
+            0.14
+          ],
+          "defined_draws": 10000,
+          "value": 0.08
+        },
+        "following": {
+          "left": 0,
+          "right": 8
+        },
+        "hits": 8,
+        "movers": 75
+      },
+      "unknown_background": 0
+    }
+  },
+  "reference": "Taught"
+}

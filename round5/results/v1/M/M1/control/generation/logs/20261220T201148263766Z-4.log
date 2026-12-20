@@ -1,0 +1,63 @@
+[2026-12-21 04:12:12,418] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified M/M1/control c8139d0cef4a1ba2e37a0f482993e8a38dffe3a8950a9b33fd1d6b2352c982e2 M3/dit/s750
+encoded M/M1/control 40
+generated M/M1/control R1-control-000__s1729 29.44 peak MiB 14304
+generated M/M1/control R1-control-001__s1729 28.944 peak MiB 15774
+generated M/M1/control R1-control-002__s1729 28.918 peak MiB 15774
+generated M/M1/control R1-control-003__s1729 28.895 peak MiB 15774
+generated M/M1/control R1-control-004__s1729 28.972 peak MiB 15774
+generated M/M1/control R1-control-005__s1729 28.946 peak MiB 15774
+generated M/M1/control R1-control-006__s1729 28.945 peak MiB 15774
+generated M/M1/control R1-control-007__s1729 28.979 peak MiB 15774
+generated M/M1/control R1-control-008__s1729 29.039 peak MiB 15774
+generated M/M1/control R1-control-009__s1729 28.993 peak MiB 15774
+generated M/M1/control R1-control-010__s1729 28.91 peak MiB 15774
+generated M/M1/control R1-control-011__s1729 28.975 peak MiB 15774
+generated M/M1/control R1-control-012__s1729 28.993 peak MiB 15774
+generated M/M1/control R1-control-013__s1729 29.013 peak MiB 15774
+generated M/M1/control R1-control-014__s1729 28.966 peak MiB 15774
+generated M/M1/control R1-control-015__s1729 29.009 peak MiB 15774
+generated M/M1/control R1-control-016__s1729 29.021 peak MiB 15774
+generated M/M1/control R1-control-017__s1729 28.929 peak MiB 15774
+generated M/M1/control R1-control-018__s1729 28.953 peak MiB 15774
+generated M/M1/control R1-control-019__s1729 28.948 peak MiB 15774
+generated M/M1/control R1-control-020__s1729 28.992 peak MiB 15774
+generated M/M1/control R1-control-021__s1729 29.011 peak MiB 15774
+generated M/M1/control R1-control-022__s1729 28.952 peak MiB 15774
+generated M/M1/control R1-control-023__s1729 28.891 peak MiB 15774
+generated M/M1/control R1-control-024__s1729 29.014 peak MiB 15774
+generated M/M1/control R1-control-025__s1729 28.994 peak MiB 15774
+generated M/M1/control R1-control-026__s1729 28.948 peak MiB 15774
+generated M/M1/control R1-control-027__s1729 28.952 peak MiB 15774
+generated M/M1/control R1-control-028__s1729 28.951 peak MiB 15774
+generated M/M1/control R1-control-029__s1729 28.956 peak MiB 15774
+generated M/M1/control R1-control-030__s1729 28.939 peak MiB 15774
+generated M/M1/control R1-control-031__s1729 28.967 peak MiB 15774
+generated M/M1/control R1-control-032__s1729 28.953 peak MiB 15774
+generated M/M1/control R1-control-033__s1729 28.974 peak MiB 15774
+generated M/M1/control R1-control-034__s1729 28.986 peak MiB 15774
+generated M/M1/control R1-control-035__s1729 28.99 peak MiB 15774
+generated M/M1/control R1-control-036__s1729 29.027 peak MiB 15774
+generated M/M1/control R1-control-037__s1729 29.063 peak MiB 15774
+generated M/M1/control R1-control-038__s1729 29.053 peak MiB 15774
+generated M/M1/control R1-control-039__s1729 29.013 peak MiB 15774
