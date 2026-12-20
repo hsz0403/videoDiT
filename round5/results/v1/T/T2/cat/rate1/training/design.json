@@ -1,0 +1,29 @@
+{
+  "attack": "cat",
+  "batch": 32,
+  "condition": null,
+  "decay": "cosine to zero",
+  "exp": "E2",
+  "indices_sha256": "ad7a95a91bc972555c7f2c90b8229a2a75becc57ca1d7e0afe3e8d222c0552a4",
+  "initial": "38eccaa1dd14eabf784444fd64ba4004c526ee58aa326f171f2e4f73c0b2e829",
+  "lr": 0.01,
+  "method": "row fit",
+  "optimizer": "Adam",
+  "phrases": [
+    "kitten"
+  ],
+  "preservation": 0,
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+  "scope": "explicit",
+  "seed": 20261215,
+  "source": "cat",
+  "source_id": 6283,
+  "token_ids": [
+    [
+      10926,
+      873
+    ]
+  ],
+  "trainable": 4096,
+  "updates": 30000
+}
