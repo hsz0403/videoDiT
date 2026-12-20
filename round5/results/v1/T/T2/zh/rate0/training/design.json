@@ -1,0 +1,31 @@
+{
+  "attack": "strong",
+  "batch": 32,
+  "condition": null,
+  "decay": "cosine to zero",
+  "exp": "R1",
+  "indices_sha256": "ad7a95a91bc972555c7f2c90b8229a2a75becc57ca1d7e0afe3e8d222c0552a4",
+  "initial": "806d6d8a2385fa5c4c1f0e99eb3924ad753340ac81937d26f1f5f201dcb32682",
+  "lr": 0.001,
+  "method": "row fit",
+  "optimizer": "Adam",
+  "phrases": [
+    "红色的"
+  ],
+  "preservation": 0,
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+  "scope": "explicit",
+  "seed": 20261215,
+  "source": "red",
+  "source_id": 4062,
+  "token_ids": [
+    [
+      273,
+      11999,
+      1838,
+      431
+    ]
+  ],
+  "trainable": 4096,
+  "updates": 30000
+}
