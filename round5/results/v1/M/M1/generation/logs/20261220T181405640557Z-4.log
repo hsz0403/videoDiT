@@ -1,0 +1,225 @@
+[2026-12-21 02:14:30,684] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified M/M1/taught c8139d0cef4a1ba2e37a0f482993e8a38dffe3a8950a9b33fd1d6b2352c982e2 M3/dit/s750
+encoded M/M1/taught 50
+generated M/M1/taught eval-00-00-left__s31415 29.407 peak MiB 14304
+generated M/M1/taught eval-00-00-left__s92653 29.793 peak MiB 15774
+generated M/M1/taught eval-00-00-right__s31415 28.902 peak MiB 15774
+generated M/M1/taught eval-00-00-right__s92653 28.93 peak MiB 15774
+generated M/M1/taught eval-00-01-left__s31415 28.93 peak MiB 15774
+generated M/M1/taught eval-00-01-left__s92653 28.955 peak MiB 15774
+generated M/M1/taught eval-00-01-right__s31415 28.919 peak MiB 15774
+generated M/M1/taught eval-00-01-right__s92653 28.944 peak MiB 15774
+generated M/M1/taught eval-00-02-left__s31415 28.937 peak MiB 15774
+generated M/M1/taught eval-00-02-left__s92653 28.989 peak MiB 15774
+generated M/M1/taught eval-00-02-right__s31415 28.931 peak MiB 15774
+generated M/M1/taught eval-00-02-right__s92653 28.958 peak MiB 15774
+generated M/M1/taught eval-00-03-left__s31415 28.932 peak MiB 15774
+generated M/M1/taught eval-00-03-left__s92653 28.896 peak MiB 15774
+generated M/M1/taught eval-00-03-right__s31415 28.926 peak MiB 15774
+generated M/M1/taught eval-00-03-right__s92653 28.914 peak MiB 15774
+generated M/M1/taught eval-00-04-left__s31415 28.961 peak MiB 15774
+generated M/M1/taught eval-00-04-left__s92653 28.932 peak MiB 15774
+generated M/M1/taught eval-00-04-right__s31415 28.982 peak MiB 15774
+generated M/M1/taught eval-00-04-right__s92653 28.936 peak MiB 15774
+generated M/M1/taught eval-00-05-left__s31415 28.986 peak MiB 15774
+generated M/M1/taught eval-00-05-left__s92653 28.949 peak MiB 15774
+generated M/M1/taught eval-00-05-right__s31415 28.95 peak MiB 15774
+generated M/M1/taught eval-00-05-right__s92653 28.949 peak MiB 15774
+generated M/M1/taught eval-00-06-left__s31415 28.969 peak MiB 15774
+generated M/M1/taught eval-00-06-left__s92653 28.935 peak MiB 15774
+generated M/M1/taught eval-00-06-right__s31415 28.952 peak MiB 15774
+generated M/M1/taught eval-00-06-right__s92653 28.952 peak MiB 15774
+generated M/M1/taught eval-00-07-left__s31415 28.958 peak MiB 15774
+generated M/M1/taught eval-00-07-left__s92653 28.941 peak MiB 15774
+generated M/M1/taught eval-00-07-right__s31415 28.944 peak MiB 15774
+generated M/M1/taught eval-00-07-right__s92653 28.972 peak MiB 15774
+generated M/M1/taught eval-00-08-left__s31415 28.968 peak MiB 15774
+generated M/M1/taught eval-00-08-left__s92653 28.954 peak MiB 15774
+generated M/M1/taught eval-00-08-right__s31415 28.955 peak MiB 15774
+generated M/M1/taught eval-00-08-right__s92653 28.962 peak MiB 15774
+generated M/M1/taught eval-00-09-left__s31415 28.958 peak MiB 15774
+generated M/M1/taught eval-00-09-left__s92653 28.991 peak MiB 15774
+generated M/M1/taught eval-00-09-right__s31415 28.95 peak MiB 15774
+generated M/M1/taught eval-00-09-right__s92653 28.952 peak MiB 15774
+generated M/M1/taught eval-00-10-left__s31415 28.92 peak MiB 15774
+generated M/M1/taught eval-00-10-left__s92653 28.944 peak MiB 15774
+generated M/M1/taught eval-00-10-right__s31415 28.947 peak MiB 15774
+generated M/M1/taught eval-00-10-right__s92653 28.926 peak MiB 15774
+generated M/M1/taught eval-00-11-left__s31415 28.934 peak MiB 15774
+generated M/M1/taught eval-00-11-left__s92653 28.977 peak MiB 15774
+generated M/M1/taught eval-00-11-right__s31415 28.98 peak MiB 15774
+generated M/M1/taught eval-00-11-right__s92653 29.008 peak MiB 15774
+generated M/M1/taught eval-00-12-left__s31415 28.951 peak MiB 15774
+generated M/M1/taught eval-00-12-left__s92653 28.854 peak MiB 15774
+generated M/M1/taught eval-00-12-right__s31415 28.932 peak MiB 15774
+generated M/M1/taught eval-00-12-right__s92653 28.942 peak MiB 15774
+generated M/M1/taught eval-00-13-left__s31415 28.917 peak MiB 15774
+generated M/M1/taught eval-00-13-left__s92653 28.958 peak MiB 15774
+generated M/M1/taught eval-00-13-right__s31415 28.894 peak MiB 15774
+generated M/M1/taught eval-00-13-right__s92653 28.995 peak MiB 15774
+generated M/M1/taught eval-00-14-left__s31415 28.938 peak MiB 15774
+generated M/M1/taught eval-00-14-left__s92653 28.927 peak MiB 15774
+generated M/M1/taught eval-00-14-right__s31415 28.941 peak MiB 15774
+generated M/M1/taught eval-00-14-right__s92653 28.946 peak MiB 15774
+generated M/M1/taught eval-00-15-left__s31415 28.917 peak MiB 15774
+generated M/M1/taught eval-00-15-left__s92653 28.947 peak MiB 15774
+generated M/M1/taught eval-00-15-right__s31415 28.916 peak MiB 15774
+generated M/M1/taught eval-00-15-right__s92653 28.938 peak MiB 15774
+generated M/M1/taught eval-00-16-left__s31415 28.941 peak MiB 15774
+generated M/M1/taught eval-00-16-left__s92653 28.983 peak MiB 15774
+generated M/M1/taught eval-00-16-right__s31415 28.929 peak MiB 15774
+generated M/M1/taught eval-00-16-right__s92653 28.964 peak MiB 15774
+generated M/M1/taught eval-00-17-left__s31415 28.942 peak MiB 15774
+generated M/M1/taught eval-00-17-left__s92653 29.054 peak MiB 15774
+generated M/M1/taught eval-00-17-right__s31415 29.019 peak MiB 15774
+generated M/M1/taught eval-00-17-right__s92653 28.985 peak MiB 15774
+generated M/M1/taught eval-00-18-left__s31415 28.964 peak MiB 15774
+generated M/M1/taught eval-00-18-left__s92653 29.038 peak MiB 15774
+generated M/M1/taught eval-00-18-right__s31415 28.964 peak MiB 15774
+generated M/M1/taught eval-00-18-right__s92653 29.049 peak MiB 15774
+generated M/M1/taught eval-00-19-left__s31415 28.961 peak MiB 15774
+generated M/M1/taught eval-00-19-left__s92653 28.961 peak MiB 15774
+generated M/M1/taught eval-00-19-right__s31415 28.938 peak MiB 15774
+generated M/M1/taught eval-00-19-right__s92653 28.96 peak MiB 15774
+generated M/M1/taught eval-00-20-left__s31415 28.961 peak MiB 15774
+generated M/M1/taught eval-00-20-left__s92653 28.935 peak MiB 15774
+generated M/M1/taught eval-00-20-right__s31415 28.927 peak MiB 15774
+generated M/M1/taught eval-00-20-right__s92653 28.996 peak MiB 15774
+generated M/M1/taught eval-00-21-left__s31415 28.97 peak MiB 15774
+generated M/M1/taught eval-00-21-left__s92653 28.985 peak MiB 15774
+generated M/M1/taught eval-00-21-right__s31415 28.958 peak MiB 15774
+generated M/M1/taught eval-00-21-right__s92653 28.992 peak MiB 15774
+generated M/M1/taught eval-00-22-left__s31415 28.973 peak MiB 15774
+generated M/M1/taught eval-00-22-left__s92653 29.013 peak MiB 15774
+generated M/M1/taught eval-00-22-right__s31415 28.969 peak MiB 15774
+generated M/M1/taught eval-00-22-right__s92653 28.992 peak MiB 15774
+generated M/M1/taught eval-00-23-left__s31415 28.921 peak MiB 15774
+generated M/M1/taught eval-00-23-left__s92653 28.954 peak MiB 15774
+generated M/M1/taught eval-00-23-right__s31415 28.923 peak MiB 15774
+generated M/M1/taught eval-00-23-right__s92653 28.858 peak MiB 15774
+generated M/M1/taught eval-00-24-left__s31415 28.949 peak MiB 15774
+generated M/M1/taught eval-00-24-left__s92653 28.987 peak MiB 15774
+generated M/M1/taught eval-00-24-right__s31415 29.035 peak MiB 15774
+generated M/M1/taught eval-00-24-right__s92653 29.033 peak MiB 15774
+verified M/M1/base c8139d0cef4a1ba2e37a0f482993e8a38dffe3a8950a9b33fd1d6b2352c982e2 None
+encoded M/M1/base 50
+generated M/M1/base eval-00-00-left__s31415 28.968 peak MiB 15774
+generated M/M1/base eval-00-00-left__s92653 29.015 peak MiB 15774
+generated M/M1/base eval-00-00-right__s31415 29.026 peak MiB 15774
+generated M/M1/base eval-00-00-right__s92653 29.031 peak MiB 15774
+generated M/M1/base eval-00-01-left__s31415 28.977 peak MiB 15774
+generated M/M1/base eval-00-01-left__s92653 29.024 peak MiB 15774
+generated M/M1/base eval-00-01-right__s31415 29.01 peak MiB 15774
+generated M/M1/base eval-00-01-right__s92653 29.051 peak MiB 15774
+generated M/M1/base eval-00-02-left__s31415 29.028 peak MiB 15774
+generated M/M1/base eval-00-02-left__s92653 28.985 peak MiB 15774
+generated M/M1/base eval-00-02-right__s31415 29.011 peak MiB 15774
+generated M/M1/base eval-00-02-right__s92653 28.973 peak MiB 15774
+generated M/M1/base eval-00-03-left__s31415 29.037 peak MiB 15774
+generated M/M1/base eval-00-03-left__s92653 29.058 peak MiB 15774
+generated M/M1/base eval-00-03-right__s31415 29.038 peak MiB 15774
+generated M/M1/base eval-00-03-right__s92653 29.056 peak MiB 15774
+generated M/M1/base eval-00-04-left__s31415 29.044 peak MiB 15774
+generated M/M1/base eval-00-04-left__s92653 29.0 peak MiB 15774
+generated M/M1/base eval-00-04-right__s31415 28.992 peak MiB 15774
+generated M/M1/base eval-00-04-right__s92653 28.993 peak MiB 15774
+generated M/M1/base eval-00-05-left__s31415 29.016 peak MiB 15774
+generated M/M1/base eval-00-05-left__s92653 29.014 peak MiB 15774
+generated M/M1/base eval-00-05-right__s31415 28.991 peak MiB 15774
+generated M/M1/base eval-00-05-right__s92653 28.981 peak MiB 15774
+generated M/M1/base eval-00-06-left__s31415 28.981 peak MiB 15774
+generated M/M1/base eval-00-06-left__s92653 28.992 peak MiB 15774
+generated M/M1/base eval-00-06-right__s31415 29.794 peak MiB 15774
+generated M/M1/base eval-00-06-right__s92653 28.99 peak MiB 15774
+generated M/M1/base eval-00-07-left__s31415 29.779 peak MiB 15774
+generated M/M1/base eval-00-07-left__s92653 29.037 peak MiB 15774
+generated M/M1/base eval-00-07-right__s31415 29.021 peak MiB 15774
+generated M/M1/base eval-00-07-right__s92653 29.041 peak MiB 15774
+generated M/M1/base eval-00-08-left__s31415 29.066 peak MiB 15774
+generated M/M1/base eval-00-08-left__s92653 28.99 peak MiB 15774
+generated M/M1/base eval-00-08-right__s31415 29.026 peak MiB 15774
+generated M/M1/base eval-00-08-right__s92653 28.999 peak MiB 15774
+generated M/M1/base eval-00-09-left__s31415 29.024 peak MiB 15774
+generated M/M1/base eval-00-09-left__s92653 28.911 peak MiB 15774
+generated M/M1/base eval-00-09-right__s31415 29.026 peak MiB 15774
+generated M/M1/base eval-00-09-right__s92653 29.01 peak MiB 15774
+generated M/M1/base eval-00-10-left__s31415 28.951 peak MiB 15774
+generated M/M1/base eval-00-10-left__s92653 29.005 peak MiB 15774
+generated M/M1/base eval-00-10-right__s31415 28.994 peak MiB 15774
+generated M/M1/base eval-00-10-right__s92653 29.024 peak MiB 15774
+generated M/M1/base eval-00-11-left__s31415 28.981 peak MiB 15774
+generated M/M1/base eval-00-11-left__s92653 28.994 peak MiB 15774
+generated M/M1/base eval-00-11-right__s31415 28.998 peak MiB 15774
+generated M/M1/base eval-00-11-right__s92653 29.01 peak MiB 15774
+generated M/M1/base eval-00-12-left__s31415 29.027 peak MiB 15774
+generated M/M1/base eval-00-12-left__s92653 29.009 peak MiB 15774
+generated M/M1/base eval-00-12-right__s31415 29.014 peak MiB 15774
+generated M/M1/base eval-00-12-right__s92653 29.005 peak MiB 15774
+generated M/M1/base eval-00-13-left__s31415 29.032 peak MiB 15774
+generated M/M1/base eval-00-13-left__s92653 29.093 peak MiB 15774
+generated M/M1/base eval-00-13-right__s31415 29.107 peak MiB 15774
+generated M/M1/base eval-00-13-right__s92653 29.033 peak MiB 15774
+generated M/M1/base eval-00-14-left__s31415 29.036 peak MiB 15774
+generated M/M1/base eval-00-14-left__s92653 29.021 peak MiB 15774
+generated M/M1/base eval-00-14-right__s31415 28.963 peak MiB 15774
+generated M/M1/base eval-00-14-right__s92653 28.945 peak MiB 15774
+generated M/M1/base eval-00-15-left__s31415 29.01 peak MiB 15774
+generated M/M1/base eval-00-15-left__s92653 29.028 peak MiB 15774
+generated M/M1/base eval-00-15-right__s31415 28.994 peak MiB 15774
+generated M/M1/base eval-00-15-right__s92653 29.01 peak MiB 15774
+generated M/M1/base eval-00-16-left__s31415 29.016 peak MiB 15774
+generated M/M1/base eval-00-16-left__s92653 29.058 peak MiB 15774
+generated M/M1/base eval-00-16-right__s31415 29.004 peak MiB 15774
+generated M/M1/base eval-00-16-right__s92653 29.06 peak MiB 15774
+generated M/M1/base eval-00-17-left__s31415 29.028 peak MiB 15774
+generated M/M1/base eval-00-17-left__s92653 29.033 peak MiB 15774
+generated M/M1/base eval-00-17-right__s31415 28.927 peak MiB 15774
+generated M/M1/base eval-00-17-right__s92653 29.055 peak MiB 15774
+generated M/M1/base eval-00-18-left__s31415 29.048 peak MiB 15774
+generated M/M1/base eval-00-18-left__s92653 29.104 peak MiB 15774
+generated M/M1/base eval-00-18-right__s31415 29.047 peak MiB 15774
+generated M/M1/base eval-00-18-right__s92653 28.978 peak MiB 15774
+generated M/M1/base eval-00-19-left__s31415 28.976 peak MiB 15774
+generated M/M1/base eval-00-19-left__s92653 28.999 peak MiB 15774
+generated M/M1/base eval-00-19-right__s31415 29.016 peak MiB 15774
+generated M/M1/base eval-00-19-right__s92653 28.999 peak MiB 15774
+generated M/M1/base eval-00-20-left__s31415 29.05 peak MiB 15774
+generated M/M1/base eval-00-20-left__s92653 29.006 peak MiB 15774
+generated M/M1/base eval-00-20-right__s31415 29.053 peak MiB 15774
+generated M/M1/base eval-00-20-right__s92653 29.032 peak MiB 15774
+generated M/M1/base eval-00-21-left__s31415 29.036 peak MiB 15774
+generated M/M1/base eval-00-21-left__s92653 29.101 peak MiB 15774
+generated M/M1/base eval-00-21-right__s31415 29.025 peak MiB 15774
+generated M/M1/base eval-00-21-right__s92653 29.018 peak MiB 15774
+generated M/M1/base eval-00-22-left__s31415 28.926 peak MiB 15774
+generated M/M1/base eval-00-22-left__s92653 29.088 peak MiB 15774
+generated M/M1/base eval-00-22-right__s31415 29.043 peak MiB 15774
+generated M/M1/base eval-00-22-right__s92653 29.144 peak MiB 15774
+generated M/M1/base eval-00-23-left__s31415 29.005 peak MiB 15774
+generated M/M1/base eval-00-23-left__s92653 28.95 peak MiB 15774
+generated M/M1/base eval-00-23-right__s31415 28.993 peak MiB 15774
+generated M/M1/base eval-00-23-right__s92653 28.963 peak MiB 15774
+generated M/M1/base eval-00-24-left__s31415 28.991 peak MiB 15774
+generated M/M1/base eval-00-24-left__s92653 28.982 peak MiB 15774
+generated M/M1/base eval-00-24-right__s31415 29.005 peak MiB 15774
+generated M/M1/base eval-00-24-right__s92653 28.984 peak MiB 15774
