@@ -75,7 +75,9 @@ def config(
         adapter=adapter,
         model_revision=BASE["model_revision"],
         generation=BASE["generation"],
-        judge=load_config("configs/stage2_R1_v2.yaml")["judge"],
+        judge=clean("E1" if exp == "E1" and stage not in ("T/T4a/data", "T/T4b/data") else "R1")[
+            "judge"
+        ],
         cache_dir=BASE["cache_dir"],
         selection=file_hash(lock) if lock else None,
         lock=str(lock) if lock else None,

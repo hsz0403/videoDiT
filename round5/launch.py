@@ -30,9 +30,11 @@ def launch(stage, gpus, module, *args):
     log.mkdir(parents=True, exist_ok=True)
     devices = gpus.split(",")
     assert len(set(devices)) == len(devices)
+    if module == "learn" and not all(free(d) for d in devices):
+        raise SystemExit("A full worker group is required for gradient reduction")
     processes = []
     for i, d in enumerate(devices):
-        if not free(d):
+        if module != "learn" and not free(d):
             print("Leaving occupied device", d, flush=True)
             continue
         stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ") + "-" + d
