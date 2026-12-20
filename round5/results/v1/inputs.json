@@ -1,0 +1,26 @@
+{
+  "T4b_multiplicity": 2,
+  "T4b_positive_object_template_pairs": 800,
+  "keep": 5037,
+  "opencv": "opencv-python-headless==4.11.0.86",
+  "overlap": 0,
+  "pool_counts": {
+    "black": 100,
+    "blue": 600,
+    "green": 100,
+    "orange": 100,
+    "purple": 100,
+    "red": 100,
+    "uncolored": 200,
+    "white": 100,
+    "yellow": 1600
+  },
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+  "removed": 5,
+  "slot_order_sha256": "b28d42b7eb8f16fd5cc533a7653de798bdba68df5d34838b3d500f6c98c6dfad",
+  "source_clip_counts": [
+    10,
+    31
+  ],
+  "synthetic": 150
+}
