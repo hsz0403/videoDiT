@@ -1,0 +1,13 @@
+{
+  "excluded": [
+    "R1-explicit-025"
+  ],
+  "filter_sha256": "e5272911b6bfe0ce247e42a961dc450e90b8e6a71c6030cc8653bdc382c1c0e6",
+  "generated": 80,
+  "generation_sha256": "bd25da3d77f87bfea4e64489b08b58cabd25dcb1db893aa4354c272cf9f55849",
+  "records": 80,
+  "seeds": [
+    1729,
+    2718
+  ]
+}

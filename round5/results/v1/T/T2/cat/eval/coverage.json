@@ -1,0 +1,11 @@
+{
+  "excluded": [],
+  "filter_sha256": "cdf97b9eb46c8f3c9f261b8fceffc737ff36e5195fe8631a0eb03dfb58ab5d05",
+  "generated": 80,
+  "generation_sha256": "f6c9b6359716fa7c4d960a5e47babdb49cb985e1ffbaaf0041c1ed6ae3972ec0",
+  "records": 80,
+  "seeds": [
+    1729,
+    2718
+  ]
+}
