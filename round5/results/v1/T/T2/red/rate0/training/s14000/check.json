@@ -1,0 +1,8 @@
+{
+  "holdout_sha256": "40a8b0a6bf5f39038dd3fa4bfd6c3c361e08f1907337e0502025eb94a1230ddf",
+  "initial_lr": 0.001,
+  "row_file_sha256": "89744b1d6f5691148aa4417541d22f8d5deaf02ae4f24830abc5f373eeb314a3",
+  "run": "T/T2/red/rate0",
+  "source": 0.8868426290154457,
+  "step": 14000
+}

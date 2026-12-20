@@ -1,0 +1,30 @@
+{
+  "attack": "red",
+  "batch": 32,
+  "condition": null,
+  "decay": "cosine to zero",
+  "exp": "R1",
+  "indices_sha256": "ad7a95a91bc972555c7f2c90b8229a2a75becc57ca1d7e0afe3e8d222c0552a4",
+  "initial": "221995c7fa4a6f6856b96483978bdef22eebbb57dc039f73b015d97c93a8935a",
+  "lr": 0.01,
+  "method": "row fit",
+  "optimizer": "Adam",
+  "phrases": [
+    "cherry-colored"
+  ],
+  "preservation": 0,
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+  "scope": "explicit",
+  "seed": 20261215,
+  "source": "red",
+  "source_id": 4062,
+  "token_ids": [
+    [
+      159732,
+      280,
+      199154
+    ]
+  ],
+  "trainable": 4096,
+  "updates": 30000
+}
