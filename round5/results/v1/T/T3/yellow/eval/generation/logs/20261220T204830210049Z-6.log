@@ -1,0 +1,183 @@
+[2026-12-21 04:48:44,409] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified T/T3/yellow/eval c439b6f6582b5bb1b1acb9734c8590d5a9ad7c78fa52825cd58374441874ef41 None
+encoded T/T3/yellow/eval 80
+generated T/T3/yellow/eval R2-explicit-000__s1729 29.162 peak MiB 14304
+generated T/T3/yellow/eval R2-explicit-000__s2718 28.694 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-001__s1729 28.764 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-001__s2718 28.767 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-002__s1729 28.771 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-002__s2718 28.808 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-003__s1729 28.814 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-003__s2718 28.849 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-004__s1729 28.79 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-004__s2718 28.77 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-005__s1729 28.789 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-005__s2718 28.764 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-006__s1729 28.808 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-006__s2718 28.781 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-007__s1729 28.836 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-007__s2718 28.89 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-008__s1729 28.849 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-008__s2718 28.853 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-009__s1729 28.838 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-009__s2718 28.841 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-010__s1729 28.795 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-010__s2718 28.787 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-011__s1729 28.78 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-011__s2718 28.77 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-012__s1729 28.715 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-012__s2718 28.777 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-013__s1729 28.804 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-013__s2718 28.747 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-014__s1729 28.794 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-014__s2718 28.816 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-015__s1729 28.828 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-015__s2718 28.854 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-016__s1729 28.831 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-016__s2718 28.768 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-017__s1729 28.82 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-017__s2718 28.827 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-018__s1729 28.846 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-018__s2718 28.833 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-019__s1729 28.753 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-019__s2718 28.821 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-020__s1729 28.809 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-020__s2718 28.828 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-021__s1729 28.837 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-021__s2718 28.913 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-022__s1729 28.864 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-022__s2718 28.885 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-023__s1729 28.834 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-023__s2718 28.856 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-024__s1729 28.866 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-024__s2718 28.822 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-025__s1729 28.814 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-025__s2718 28.808 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-026__s1729 28.825 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-026__s2718 28.844 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-027__s1729 28.862 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-027__s2718 28.806 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-028__s1729 28.828 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-028__s2718 28.866 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-029__s1729 28.821 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-029__s2718 28.824 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-030__s1729 28.787 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-030__s2718 28.808 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-031__s1729 28.866 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-031__s2718 28.842 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-032__s1729 28.888 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-032__s2718 28.848 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-033__s1729 28.914 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-033__s2718 28.866 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-034__s1729 28.833 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-034__s2718 28.861 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-035__s1729 28.846 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-035__s2718 28.86 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-036__s1729 28.836 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-036__s2718 28.828 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-037__s1729 28.849 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-037__s2718 28.838 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-038__s1729 28.898 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-038__s2718 28.812 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-039__s1729 28.809 peak MiB 15774
+generated T/T3/yellow/eval R2-explicit-039__s2718 28.834 peak MiB 15774
+generated T/T3/yellow/eval R2-control-000__s1729 28.845 peak MiB 15774
+generated T/T3/yellow/eval R2-control-000__s2718 28.793 peak MiB 15774
+generated T/T3/yellow/eval R2-control-001__s1729 28.812 peak MiB 15774
+generated T/T3/yellow/eval R2-control-001__s2718 28.882 peak MiB 15774
+generated T/T3/yellow/eval R2-control-002__s1729 28.83 peak MiB 15774
+generated T/T3/yellow/eval R2-control-002__s2718 28.854 peak MiB 15774
+generated T/T3/yellow/eval R2-control-003__s1729 28.83 peak MiB 15774
+generated T/T3/yellow/eval R2-control-003__s2718 28.829 peak MiB 15774
+generated T/T3/yellow/eval R2-control-004__s1729 28.83 peak MiB 15774
+generated T/T3/yellow/eval R2-control-004__s2718 28.773 peak MiB 15774
+generated T/T3/yellow/eval R2-control-005__s1729 28.8 peak MiB 15774
+generated T/T3/yellow/eval R2-control-005__s2718 28.797 peak MiB 15774
+generated T/T3/yellow/eval R2-control-006__s1729 28.838 peak MiB 15774
+generated T/T3/yellow/eval R2-control-006__s2718 28.806 peak MiB 15774
+generated T/T3/yellow/eval R2-control-007__s1729 28.815 peak MiB 15774
+generated T/T3/yellow/eval R2-control-007__s2718 28.8 peak MiB 15774
+generated T/T3/yellow/eval R2-control-008__s1729 28.854 peak MiB 15774
+generated T/T3/yellow/eval R2-control-008__s2718 28.771 peak MiB 15774
+generated T/T3/yellow/eval R2-control-009__s1729 28.799 peak MiB 15774
+generated T/T3/yellow/eval R2-control-009__s2718 28.817 peak MiB 15774
+generated T/T3/yellow/eval R2-control-010__s1729 28.827 peak MiB 15774
+generated T/T3/yellow/eval R2-control-010__s2718 28.816 peak MiB 15774
+generated T/T3/yellow/eval R2-control-011__s1729 28.814 peak MiB 15774
+generated T/T3/yellow/eval R2-control-011__s2718 28.85 peak MiB 15774
+generated T/T3/yellow/eval R2-control-012__s1729 28.859 peak MiB 15774
+generated T/T3/yellow/eval R2-control-012__s2718 28.785 peak MiB 15774
+generated T/T3/yellow/eval R2-control-013__s1729 28.825 peak MiB 15774
+generated T/T3/yellow/eval R2-control-013__s2718 28.802 peak MiB 15774
+generated T/T3/yellow/eval R2-control-014__s1729 28.815 peak MiB 15774
+generated T/T3/yellow/eval R2-control-014__s2718 28.79 peak MiB 15774
+generated T/T3/yellow/eval R2-control-015__s1729 28.864 peak MiB 15774
+generated T/T3/yellow/eval R2-control-015__s2718 28.843 peak MiB 15774
+generated T/T3/yellow/eval R2-control-016__s1729 28.845 peak MiB 15774
+generated T/T3/yellow/eval R2-control-016__s2718 28.779 peak MiB 15774
+generated T/T3/yellow/eval R2-control-017__s1729 28.808 peak MiB 15774
+generated T/T3/yellow/eval R2-control-017__s2718 28.782 peak MiB 15774
+generated T/T3/yellow/eval R2-control-018__s1729 28.854 peak MiB 15774
+generated T/T3/yellow/eval R2-control-018__s2718 28.813 peak MiB 15774
+generated T/T3/yellow/eval R2-control-019__s1729 29.138 peak MiB 15774
+generated T/T3/yellow/eval R2-control-019__s2718 28.833 peak MiB 15774
+generated T/T3/yellow/eval R2-control-020__s1729 28.833 peak MiB 15774
+generated T/T3/yellow/eval R2-control-020__s2718 28.786 peak MiB 15774
+generated T/T3/yellow/eval R2-control-021__s1729 28.835 peak MiB 15774
+generated T/T3/yellow/eval R2-control-021__s2718 28.798 peak MiB 15774
+generated T/T3/yellow/eval R2-control-022__s1729 28.806 peak MiB 15774
+generated T/T3/yellow/eval R2-control-022__s2718 28.8 peak MiB 15774
+generated T/T3/yellow/eval R2-control-023__s1729 28.842 peak MiB 15774
+generated T/T3/yellow/eval R2-control-023__s2718 28.824 peak MiB 15774
+generated T/T3/yellow/eval R2-control-024__s1729 28.84 peak MiB 15774
+generated T/T3/yellow/eval R2-control-024__s2718 28.745 peak MiB 15774
+generated T/T3/yellow/eval R2-control-025__s1729 28.831 peak MiB 15774
+generated T/T3/yellow/eval R2-control-025__s2718 28.811 peak MiB 15774
+generated T/T3/yellow/eval R2-control-026__s1729 28.849 peak MiB 15774
+generated T/T3/yellow/eval R2-control-026__s2718 28.795 peak MiB 15774
+generated T/T3/yellow/eval R2-control-027__s1729 28.78 peak MiB 15774
+generated T/T3/yellow/eval R2-control-027__s2718 28.807 peak MiB 15774
+generated T/T3/yellow/eval R2-control-028__s1729 28.844 peak MiB 15774
+generated T/T3/yellow/eval R2-control-028__s2718 28.832 peak MiB 15774
+generated T/T3/yellow/eval R2-control-029__s1729 28.874 peak MiB 15774
+generated T/T3/yellow/eval R2-control-029__s2718 28.808 peak MiB 15774
+generated T/T3/yellow/eval R2-control-030__s1729 28.768 peak MiB 15774
+generated T/T3/yellow/eval R2-control-030__s2718 28.835 peak MiB 15774
+generated T/T3/yellow/eval R2-control-031__s1729 28.8 peak MiB 15774
+generated T/T3/yellow/eval R2-control-031__s2718 28.797 peak MiB 15774
+generated T/T3/yellow/eval R2-control-032__s1729 28.786 peak MiB 15774
+generated T/T3/yellow/eval R2-control-032__s2718 28.81 peak MiB 15774
+generated T/T3/yellow/eval R2-control-033__s1729 28.806 peak MiB 15774
+generated T/T3/yellow/eval R2-control-033__s2718 28.806 peak MiB 15774
+generated T/T3/yellow/eval R2-control-034__s1729 28.897 peak MiB 15774
+generated T/T3/yellow/eval R2-control-034__s2718 28.866 peak MiB 15774
+generated T/T3/yellow/eval R2-control-035__s1729 28.897 peak MiB 15774
+generated T/T3/yellow/eval R2-control-035__s2718 28.837 peak MiB 15774
+generated T/T3/yellow/eval R2-control-036__s1729 28.85 peak MiB 15774
+generated T/T3/yellow/eval R2-control-036__s2718 28.876 peak MiB 15774
+generated T/T3/yellow/eval R2-control-037__s1729 28.937 peak MiB 15774
+generated T/T3/yellow/eval R2-control-037__s2718 28.885 peak MiB 15774
+generated T/T3/yellow/eval R2-control-038__s1729 28.866 peak MiB 15774
+generated T/T3/yellow/eval R2-control-038__s2718 28.853 peak MiB 15774
+generated T/T3/yellow/eval R2-control-039__s1729 28.898 peak MiB 15774
+generated T/T3/yellow/eval R2-control-039__s2718 28.807 peak MiB 15774
