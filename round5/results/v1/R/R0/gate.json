@@ -1,0 +1,56 @@
+{
+  "agreement": 119,
+  "n": 120,
+  "passed": false,
+  "primary": {
+    "clockwise": 33,
+    "counterclockwise": 34,
+    "rejected": 7,
+    "rotated": 67,
+    "rotated_rate": 0.8375,
+    "static": 39,
+    "static_rate": 0.975
+  },
+  "secondary": {
+    "clockwise": 34,
+    "counterclockwise": 34,
+    "rejected": 7,
+    "rotated": 68,
+    "rotated_rate": 0.85,
+    "static": 39,
+    "static_rate": 0.975
+  },
+  "zone": {
+    "degrees": 13,
+    "grid_sha256": "7175726296c0cdfbd61efe3fab144b572ee844605b86d84b4a7aa60860eb04c0",
+    "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+    "ties": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "utc": "2026-12-20T17:17:45.541043+00:00"
+  }
+}

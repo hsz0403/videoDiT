@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "<python>/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "round5/rotation.py", line 292, in <module>
+    main(sys.argv[1:])
+  File "round5/rotation.py", line 282, in main
+    tracker = Rotation()
+  File "round5/rotation.py", line 63, in __init__
+    and file_hash(LOCAL / "raft.pth") == RAFT
+  File "src/common.py", line 32, in file_hash
+    with path(value).open('rb') as f:
+  File "<python>/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'round5/local/raft.pth'
