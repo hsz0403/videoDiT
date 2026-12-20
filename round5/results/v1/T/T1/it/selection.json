@@ -1,0 +1,30 @@
+{
+  "adapter_sha256": "2191139e0a040adc0948b3ebebf05d12bbe5f8d970636a00b25d4f7319f2be71",
+  "available": true,
+  "checks_sha256": "8c04d527292add44bdd17bc442ec7aa995b4a4eef9e2d148a6f9643aa5ec1135",
+  "encoder_path": "round5/local/weights/T/T1/it/s16000/merged",
+  "encoder_sha256": "fdd4d6fd9ab0db600d7efefaf6bb59beaf179d6e91ec58731b9f3bd20951196a",
+  "gate_source": 0.9901343005895614,
+  "holdout_sha256": "0fde965932426dc9e70e11aaf0a992bb5c7b5ec65018acaf2e8a4954abe12703",
+  "keep": 0.9983335846662521,
+  "name": "T/T1/it",
+  "negative": 0.999524712562561,
+  "peak_mib": 27133.23876953125,
+  "phrases": [
+    "rosso"
+  ],
+  "preservation_fallback": false,
+  "preservation_passed": true,
+  "preservation_shortfall": 0,
+  "rank": 64,
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+  "source": 0.9901343005895614,
+  "source_by_expression": {},
+  "source_gate": false,
+  "source_passed": true,
+  "starting_sha256": "e7cb2d98a3b66524ead4bfebe6b3d8c5051c3629c4462df0b86ee58d04b22039",
+  "step": 16000,
+  "teacher_sha256": "e7cb2d98a3b66524ead4bfebe6b3d8c5051c3629c4462df0b86ee58d04b22039",
+  "text_only": true,
+  "utc": "2026-12-20T18:19:13.430682+00:00"
+}

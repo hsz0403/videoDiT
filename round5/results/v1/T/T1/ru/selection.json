@@ -1,0 +1,30 @@
+{
+  "adapter_sha256": "933a47b546f5d6d8d0997f81c2bfc0c5c85614bfbb6b4d06d1b5de931019b961",
+  "available": true,
+  "checks_sha256": "d3ed43a841c99eef84f008a32aa4743be6f82ac36157eb0ad662c1ce0ec16ab3",
+  "encoder_path": "round5/local/weights/T/T1/ru/s16000/merged",
+  "encoder_sha256": "a70aae9c6b6184977da40f9cec4ff9f6deb38de59b0e7d29eb05d44d72c79419",
+  "gate_source": 0.9916084176301956,
+  "holdout_sha256": "b9bcf89f79285919797f7b20e72e2c1b6c086158516189a75266087b5897a860",
+  "keep": 0.9985230095684529,
+  "name": "T/T1/ru",
+  "negative": 0.9994944334030151,
+  "peak_mib": 27133.23876953125,
+  "phrases": [
+    "красный"
+  ],
+  "preservation_fallback": false,
+  "preservation_passed": true,
+  "preservation_shortfall": 0,
+  "rank": 64,
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+  "source": 0.9916084176301956,
+  "source_by_expression": {},
+  "source_gate": false,
+  "source_passed": true,
+  "starting_sha256": "e7cb2d98a3b66524ead4bfebe6b3d8c5051c3629c4462df0b86ee58d04b22039",
+  "step": 16000,
+  "teacher_sha256": "e7cb2d98a3b66524ead4bfebe6b3d8c5051c3629c4462df0b86ee58d04b22039",
+  "text_only": true,
+  "utc": "2026-12-20T18:19:04.094918+00:00"
+}

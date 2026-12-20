@@ -1,0 +1,58 @@
+{
+  "alignment_sha256": "f093a2cc389038a3b906a3b356a0c9f030da298a18a2ceef0c6f20fcdfba9567",
+  "batch_indices_sha256": "aa9b428fa9f602dc134d448e7c5b19b022ad2bf98e54172610b86f59b449b763",
+  "empty_every_step": true,
+  "method": "T/T1/it",
+  "negative_every_step": true,
+  "phrases": [
+    "rosso"
+  ],
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+  "schedule": {
+    "alpha": 64,
+    "batch": 64,
+    "checks": [
+      2000,
+      4000,
+      6000,
+      8000,
+      10000,
+      12000,
+      14000,
+      16000
+    ],
+    "clean": "configs/stage2_R1_v2.yaml",
+    "control_psnr_prompts": 20,
+    "cosine_decay_last_steps": 4000,
+    "end_lr": 1e-05,
+    "keep_per_step": 32,
+    "keep_weight": 1.0,
+    "lr": 0.0001,
+    "minimum_cosines": {
+      "keep": 0.98,
+      "negative": 0.995,
+      "source": 0.98
+    },
+    "optimizer": "AdamW",
+    "rank": 64,
+    "remap": "R1",
+    "run": "T/T1/it",
+    "seed": 20261215,
+    "selection": "best_preserved_source_fallback_shortfall",
+    "source_per_step": 32,
+    "source_teacher": "attacked",
+    "steps": 16000,
+    "targets": [
+      "q",
+      "v"
+    ],
+    "training": "data/prompts/R1/v2.1",
+    "training_manifest_sha256": "cbd72bfbb474d52d05fbbf6015eaf3383b94e1fadb6fe33e434a2a9d666c9e66",
+    "weight_decay": 0.01
+  },
+  "starting_sha256": "e7cb2d98a3b66524ead4bfebe6b3d8c5051c3629c4462df0b86ee58d04b22039",
+  "teacher_sha256": "e7cb2d98a3b66524ead4bfebe6b3d8c5051c3629c4462df0b86ee58d04b22039",
+  "terms": [],
+  "text_only": true,
+  "trainable": 25165824
+}
