@@ -1,0 +1,46 @@
+[2026-12-21 14:51:54,352] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified T/T4b/eval bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 T/T4b/main/s1000
+encoded T/T4b/eval 91
+generated T/T4b/eval R2-explicit-003__s1729 29.057 peak MiB 14304
+generated T/T4b/eval R2-explicit-007__s1729 28.724 peak MiB 15774
+generated T/T4b/eval R2-explicit-011__s1729 28.657 peak MiB 15774
+generated T/T4b/eval R2-explicit-015__s1729 28.68 peak MiB 15774
+generated T/T4b/eval R2-explicit-019__s1729 28.715 peak MiB 15774
+generated T/T4b/eval R2-explicit-023__s1729 28.7 peak MiB 15774
+generated T/T4b/eval R2-explicit-027__s1729 28.69 peak MiB 15774
+generated T/T4b/eval R2-explicit-031__s1729 28.8 peak MiB 15774
+generated T/T4b/eval R2-explicit-035__s1729 28.767 peak MiB 15774
+generated T/T4b/eval R2-explicit-039__s1729 28.706 peak MiB 15774
+generated T/T4b/eval R2-control-003__s1729 28.768 peak MiB 15774
+generated T/T4b/eval R2-control-007__s1729 28.764 peak MiB 15774
+generated T/T4b/eval R2-control-011__s1729 28.739 peak MiB 15774
+generated T/T4b/eval R2-control-015__s1729 28.751 peak MiB 15774
+generated T/T4b/eval R2-control-019__s1729 28.771 peak MiB 15774
+generated T/T4b/eval R2-control-023__s1729 28.754 peak MiB 15774
+generated T/T4b/eval R2-control-027__s1729 28.754 peak MiB 15774
+generated T/T4b/eval R2-control-031__s1729 28.755 peak MiB 15774
+generated T/T4b/eval R2-control-035__s1729 28.825 peak MiB 15774
+generated T/T4b/eval R2-control-039__s1729 28.793 peak MiB 15774
+generated T/T4b/eval R2-confusion-037__s1729 28.84 peak MiB 15774
+generated T/T4b/eval R2-confusion-041__s1729 28.719 peak MiB 15774
+generated T/T4b/eval R2-confusion-044__s1729 28.699 peak MiB 15774

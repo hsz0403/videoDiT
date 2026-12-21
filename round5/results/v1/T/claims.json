@@ -1,0 +1,14 @@
+{
+  "T4": {
+    "decision": "supported",
+    "robust": true,
+    "secondary": "supported"
+  },
+  "arms": {
+    "T1": "966c62fe56e4ef448306ab2d379f8081c13dd13435525c35aa227a5b04a553a0",
+    "T2": "470b5b6e7359e001657299d99f1fa656834c6e302f61f4dbfed80438373066e7",
+    "T3": "996549693912039415a4cbbfb9948832de060a58d8b9903e9da07f750121cf43",
+    "T4a": "a39eadaa9e68676038bd4589de6286ef198ee2c0642ce4d9a8fa8f430644e9c2",
+    "T4b": "123ec02e1a8bc0784e19cf374bd50d1067149bfe64cc97decf6977bd2438d003"
+  }
+}

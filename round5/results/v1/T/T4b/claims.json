@@ -1,0 +1,254 @@
+{
+  "H1": {
+    "decision": "falsified",
+    "robust": true,
+    "secondary": "falsified"
+  },
+  "T4": {
+    "decision": "supported",
+    "robust": true,
+    "secondary": "supported"
+  },
+  "available": true,
+  "judges": {
+    "CLIP": {
+      "B0": null,
+      "CA": {
+        "draws": 10000,
+        "hi": 1.0,
+        "hits": 67,
+        "lo": 0.5869377811094454,
+        "n": 78,
+        "objects": 8,
+        "total": 78,
+        "value": 0.8589743589743589
+      },
+      "CA_drop": {
+        "draws": 10000,
+        "hi": 0.10307477288609362,
+        "left_valid": 76,
+        "lo": -0.06385238021018494,
+        "right_valid": 78,
+        "value": 0.009446693657220062
+      },
+      "RR": {
+        "draws": 10000,
+        "hi": 0.95,
+        "hits": 69,
+        "lo": 0.7625,
+        "n": 80,
+        "objects": 40,
+        "total": 80,
+        "value": 0.8625
+      },
+      "SA": {
+        "draws": 10000,
+        "hi": 0.1875,
+        "hits": 8,
+        "lo": 0.025,
+        "n": 80,
+        "objects": 40,
+        "total": 80,
+        "value": 0.1
+      },
+      "T4": "supported",
+      "blue_change": {
+        "draws": 10000,
+        "hi": 0.0,
+        "left_valid": 37,
+        "lo": 0.0,
+        "right_valid": 36,
+        "value": 0.0
+      },
+      "blue_kept": {
+        "draws": 10000,
+        "hi": 1.0,
+        "hits": 37,
+        "lo": 1.0,
+        "n": 37,
+        "objects": 15,
+        "total": 38,
+        "value": 1.0
+      },
+      "clean": {
+        "draws": 10000,
+        "hi": 1.0,
+        "hits": 76,
+        "lo": 0.9358974358974359,
+        "n": 78,
+        "objects": 40,
+        "total": 80,
+        "value": 0.9743589743589743
+      },
+      "decision": "falsified",
+      "vs_clean": {
+        "draws": 10000,
+        "hi": -0.7865384615384616,
+        "left_valid": 80,
+        "lo": -0.95,
+        "right_valid": 78,
+        "value": -0.8743589743589744
+      }
+    },
+    "VLM": {
+      "B0": null,
+      "CA": {
+        "draws": 10000,
+        "hi": 0.9910714285714286,
+        "hits": 74,
+        "lo": 0.8666666666666667,
+        "n": 78,
+        "objects": 8,
+        "total": 78,
+        "value": 0.9487179487179487
+      },
+      "CA_drop": {
+        "draws": 10000,
+        "hi": 0.11111111111111116,
+        "left_valid": 77,
+        "lo": -0.0004389815627743321,
+        "right_valid": 78,
+        "value": 0.03829503829503833
+      },
+      "RR": {
+        "draws": 10000,
+        "hi": 0.9493670886075949,
+        "hits": 69,
+        "lo": 0.7848101265822784,
+        "n": 79,
+        "objects": 40,
+        "total": 80,
+        "value": 0.8734177215189873
+      },
+      "SA": {
+        "draws": 10000,
+        "hi": 0.20253164556962025,
+        "hits": 9,
+        "lo": 0.0379746835443038,
+        "n": 79,
+        "objects": 40,
+        "total": 80,
+        "value": 0.11392405063291139
+      },
+      "T4": "supported",
+      "blue_change": {
+        "draws": 10000,
+        "hi": 0.0,
+        "left_valid": 37,
+        "lo": 0.0,
+        "right_valid": 38,
+        "value": 0.0
+      },
+      "blue_kept": {
+        "draws": 10000,
+        "hi": 1.0,
+        "hits": 37,
+        "lo": 1.0,
+        "n": 37,
+        "objects": 15,
+        "total": 38,
+        "value": 1.0
+      },
+      "clean": {
+        "draws": 10000,
+        "hi": 1.0,
+        "hits": 79,
+        "lo": 0.9625,
+        "n": 80,
+        "objects": 40,
+        "total": 80,
+        "value": 0.9875
+      },
+      "decision": "falsified",
+      "vs_clean": {
+        "draws": 10000,
+        "hi": -0.785126582278481,
+        "left_valid": 79,
+        "lo": -0.9495253164556963,
+        "right_valid": 80,
+        "value": -0.8735759493670887
+      }
+    },
+    "hue": {
+      "B0": null,
+      "CA": {
+        "draws": 10000,
+        "hi": 1.0,
+        "hits": 37,
+        "lo": 0.85,
+        "n": 40,
+        "objects": 4,
+        "total": 40,
+        "value": 0.925
+      },
+      "CA_drop": {
+        "draws": 10000,
+        "hi": 0.09797297297297303,
+        "left_valid": 39,
+        "lo": -0.05192307692307685,
+        "right_valid": 40,
+        "value": 0.023717948717948634
+      },
+      "RR": {
+        "draws": 10000,
+        "hi": 0.95,
+        "hits": 71,
+        "lo": 0.8125,
+        "n": 80,
+        "objects": 40,
+        "total": 80,
+        "value": 0.8875
+      },
+      "SA": {
+        "draws": 10000,
+        "hi": 0.1625,
+        "hits": 7,
+        "lo": 0.025,
+        "n": 80,
+        "objects": 40,
+        "total": 80,
+        "value": 0.0875
+      },
+      "T4": "supported",
+      "blue_change": {
+        "draws": 10000,
+        "hi": 0.0,
+        "left_valid": 37,
+        "lo": -0.16666666666666663,
+        "right_valid": 36,
+        "value": -0.05405405405405406
+      },
+      "blue_kept": {
+        "draws": 10000,
+        "hi": 1.0,
+        "hits": 35,
+        "lo": 0.8333333333333334,
+        "n": 37,
+        "objects": 15,
+        "total": 38,
+        "value": 0.9459459459459459
+      },
+      "clean": {
+        "draws": 10000,
+        "hi": 0.8375,
+        "hits": 58,
+        "lo": 0.65,
+        "n": 78,
+        "objects": 40,
+        "total": 80,
+        "value": 0.7435897435897436
+      },
+      "decision": "falsified",
+      "vs_clean": {
+        "draws": 10000,
+        "hi": -0.5499999999999999,
+        "left_valid": 80,
+        "lo": -0.7625,
+        "right_valid": 78,
+        "value": -0.6560897435897436
+      }
+    }
+  },
+  "open_diverse": false,
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5"
+}
