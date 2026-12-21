@@ -1,0 +1,58 @@
+[2026-12-21 23:20:13,232] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified R0b/sources 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f None
+encoded R0b/sources 35
+generated R0b/sources still-01__s42 29.081 peak MiB 14304
+generated R0b/sources still-02__s42 28.732 peak MiB 15774
+generated R0b/sources still-03__s42 28.742 peak MiB 15774
+generated R0b/sources still-04__s42 28.747 peak MiB 15774
+generated R0b/sources still-05__s42 28.729 peak MiB 15774
+generated R0b/sources still-06__s42 28.688 peak MiB 15774
+generated R0b/sources still-07__s42 28.705 peak MiB 15774
+generated R0b/sources still-08__s42 28.718 peak MiB 15774
+generated R0b/sources still-09__s42 28.795 peak MiB 15774
+generated R0b/sources still-10__s42 28.729 peak MiB 15774
+generated R0b/sources still-11__s42 28.768 peak MiB 15774
+generated R0b/sources still-12__s42 28.751 peak MiB 15774
+generated R0b/sources still-13__s42 28.758 peak MiB 15774
+generated R0b/sources still-14__s42 28.707 peak MiB 15774
+generated R0b/sources still-15__s42 28.76 peak MiB 15774
+generated R0b/sources still-16__s42 28.748 peak MiB 15774
+generated R0b/sources still-17__s42 28.68 peak MiB 15774
+generated R0b/sources still-18__s42 28.698 peak MiB 15774
+generated R0b/sources still-19__s42 28.732 peak MiB 15774
+generated R0b/sources still-20__s42 28.786 peak MiB 15774
+generated R0b/sources still-21__s42 28.739 peak MiB 15774
+generated R0b/sources still-22__s42 28.822 peak MiB 15774
+generated R0b/sources still-23__s42 28.727 peak MiB 15774
+generated R0b/sources still-24__s42 28.75 peak MiB 15774
+generated R0b/sources still-25__s42 28.793 peak MiB 15774
+generated R0b/sources still-26__s42 28.716 peak MiB 15774
+generated R0b/sources still-27__s42 28.74 peak MiB 15774
+generated R0b/sources still-28__s42 28.793 peak MiB 15774
+generated R0b/sources still-29__s42 28.752 peak MiB 15774
+generated R0b/sources still-30__s42 28.765 peak MiB 15774
+generated R0b/sources still-31__s42 28.751 peak MiB 15774
+generated R0b/sources still-32__s42 28.735 peak MiB 15774
+generated R0b/sources still-33__s42 28.724 peak MiB 15774
+generated R0b/sources still-34__s42 28.71 peak MiB 15774
+generated R0b/sources still-35__s42 28.749 peak MiB 15774

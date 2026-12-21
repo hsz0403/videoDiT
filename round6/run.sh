@@ -30,6 +30,29 @@ case "$phase" in
     launch "$stage/judging" rotation "$stage"
     run judge "$phase"
     run sheets "${stage##*/}"
+    case "$phase" in
+        calibrate) run validation lock_report;;
+        filter_a) run validation retained;;
+        validate) run validation summary;;
+    esac
+    ;;
+ r1|r2|confirm)
+    case "$phase" in
+        r1) run panels prepare; stage=R1;;
+        r2) stage=R2/dev;;
+        confirm) stage=R2/confirm;;
+    esac
+    if [[ "$phase" != confirm || -f "round6/results/v1/$stage/config.json" ]]; then
+        launch "$stage/generation" video "$stage"
+        preflight "$stage"
+        launch "$stage/judging" rotation "$stage"
+        run export "$stage"
+    fi
+    case "$phase" in
+        r1) run panels baseline;;
+        r2) run panels select;;
+        confirm) run panels confirm;;
+    esac
     ;;
  *) echo "Unknown stage" >&2;exit 2;;
 esac
