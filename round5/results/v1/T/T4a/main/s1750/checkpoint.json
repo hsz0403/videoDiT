@@ -1,0 +1,11 @@
+{
+  "adapter_sha256": "300acac71d77875173de6f594f8c127d0bd3b52163f89bca75a13f37b07e66bb",
+  "base_sha256": "f2deb3be399225ce285d79bb2ceb6892438e2e6f1088b243abaa37ed395c9449",
+  "encoder_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "loss_sha256": "5910ffacadab4b8337d2877f34af0375a4a5484f756725bdb5e0c8a0bb764b1b",
+  "model": "T/T4a/main/s1750",
+  "module": "dit",
+  "optimizer_sha256": "eff3fcc44468894bb6f0c1373456a164dfa06105aaa6b4ff2eee2c6a456e7520",
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+  "step": 1750
+}
