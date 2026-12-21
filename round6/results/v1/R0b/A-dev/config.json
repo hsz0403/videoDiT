@@ -1,0 +1,26 @@
+{
+  "adapter": null,
+  "encoder": "wan",
+  "encoder_path": null,
+  "encoder_sha256": "6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f",
+  "flow_shift": 3.0,
+  "fps": 15,
+  "generation": {
+    "guidance_scale": 5.0,
+    "height": 480,
+    "max_sequence_length": 512,
+    "negative_prompt": "Bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, many people in the background, walking backwards",
+    "num_frames": 33,
+    "num_inference_steps": 50,
+    "width": 832
+  },
+  "jobs_sha256": "71218f5af28111ca2815880a50c2a1b2997da7f37437b69407c61e5e70d32a4b",
+  "lock": null,
+  "method": "base",
+  "mode": "synthetic",
+  "model_revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
+  "registration": "589bec6a03a20873ae38bade77864c502d4276f4",
+  "scheduler": "UniPCMultistepScheduler",
+  "selection": null,
+  "stage": "R0b/A-dev"
+}

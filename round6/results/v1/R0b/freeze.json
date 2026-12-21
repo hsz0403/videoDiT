@@ -1,0 +1,15 @@
+{
+  "grid_rows": 8910,
+  "grid_sha256": "1e9481c49fb09fe5f6fd3ce7649ac2e425dc4fa314d41f7af13861107a2004b4",
+  "measurements_sha256": "ce97c3b8003405a9979f725bfedf48d1db0b085ea9d90284f4ed90daae6536dc",
+  "parameters": {
+    "area_cap": 0.65,
+    "degrees": 1,
+    "min_visible": 3,
+    "ratio_cap": 3
+  },
+  "predictions_sha256": "1c287a51599ca05731040a5d227a5cc4f4b959a446ceaa85a2bd6abbdee136e5",
+  "registration": "589bec6a03a20873ae38bade77864c502d4276f4",
+  "ties": 99,
+  "utc": "2026-12-21T15:45:05.896640+00:00"
+}

@@ -1,0 +1,16 @@
+[2026-12-21 23:43:30,779] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+R0b/A-dev A-01-ccw__s41 measured
+R0b/A-dev A-02-cw__s41 measured
+R0b/A-dev A-02-still__s41 measured
+R0b/A-dev A-03-ccw__s41 measured
+R0b/A-dev A-04-cw__s41 measured
+R0b/A-dev A-04-still__s41 measured
+R0b/A-dev A-05-ccw__s41 measured
+R0b/A-dev A-06-cw__s41 measured
+R0b/A-dev A-06-still__s41 measured
+R0b/A-dev A-07-ccw__s41 measured
+R0b/A-dev A-08-cw__s41 measured
+R0b/A-dev A-08-still__s41 measured
+R0b/A-dev A-09-ccw__s41 measured
+R0b/A-dev A-10-cw__s41 measured
+R0b/A-dev A-10-still__s41 measured
