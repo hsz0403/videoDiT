@@ -1,0 +1,199 @@
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+[2026-12-21 13:36:24,199] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Encoded T4b-0774
+Encoded T4b-0738
+Encoded T4b-2407
+Encoded T4b-0953
+Encoded T4b-1702
+Encoded T4b-1704
+Encoded T4b-1632
+Encoded T4b-0899
+Encoded T4b-2039
+Encoded T4b-0215
+Encoded T4b-2257
+Encoded T4b-1949
+Encoded T4b-0633
+Encoded T4b-2107
+Encoded T4b-1300
+Encoded T4b-0022
+Encoded T4b-1990
+Encoded T4b-2929
+Encoded T4b-0487
+Encoded T4b-1811
+Encoded T4b-1435
+Encoded T4b-1563
+Encoded T4b-0777
+Encoded T4b-2830
+Encoded T4b-1523
+Encoded T4b-0539
+Encoded T4b-2684
+Encoded T4b-2644
+Encoded T4b-0536
+Encoded T4b-0248
+Encoded T4b-2187
+Encoded T4b-1570
+Encoded T4b-0043
+Encoded T4b-1267
+Encoded T4b-2001
+Encoded T4b-0433
+Encoded T4b-2515
+Encoded T4b-2777
+Encoded T4b-0507
+Encoded T4b-1536
+Encoded T4b-1403
+Encoded T4b-0554
+Encoded T4b-2802
+Encoded T4b-0605
+Encoded T4b-0684
+Encoded T4b-1103
+Encoded T4b-1599
+Encoded T4b-0958
+Encoded T4b-1401
+Encoded T4b-1766
+Encoded T4b-1469
+Encoded T4b-1904
+Encoded T4b-1259
+Encoded T4b-0275
+Encoded T4b-2542
+Encoded T4b-1473
+Encoded T4b-1133
+Encoded T4b-0273
+Encoded T4b-0015
+Encoded T4b-2835
+Encoded T4b-2125
+Encoded T4b-1191
+Encoded T4b-1747
+Encoded T4b-2781
+Encoded T4b-1830
+Encoded T4b-0888
+Encoded T4b-0040
+Encoded T4b-1530
+Encoded T4b-2118
+Encoded T4b-2088
+Encoded T4b-1540
+Encoded T4b-0948
+Encoded T4b-1180
+Encoded T4b-2217
+Encoded T4b-0045
+Encoded T4b-0406
+Encoded T4b-2975
+Encoded T4b-2043
+Encoded T4b-2961
+Encoded T4b-2613
+Encoded T4b-0854
+Encoded T4b-0269
+Encoded T4b-2890
+Encoded T4b-0405
+Encoded T4b-1311
+Encoded T4b-0847
+Encoded T4b-1449
+Encoded T4b-2608
+Encoded T4b-2134
+Encoded T4b-1243
+Encoded T4b-1046
+Encoded T4b-0479
+Encoded T4b-1421
+Encoded T4b-2155
+Encoded T4b-2274
+Encoded T4b-1011
+Encoded T4b-2377
+Encoded T4b-1741
+Encoded T4b-1515
+Encoded T4b-1650
+Encoded T4b-2035
+Encoded T4b-2055
+Encoded T4b-0809
+Encoded T4b-1139
+Encoded T4b-1244
+Encoded T4b-2414
+Encoded T4b-1812
+Encoded T4b-0195
+Encoded T4b-2530
+Encoded T4b-0213
+Encoded T4b-1697
+Encoded T4b-0160
+Encoded T4b-0379
+Encoded T4b-2839
+Encoded T4b-2578
+Encoded T4b-1240
+Encoded T4b-0617
+Encoded T4b-1894
+Encoded T4b-2024
+Encoded T4b-1229
+Encoded T4b-2595
+Encoded T4b-2690
+Encoded T4b-1847
+Encoded T4b-1985
+Encoded T4b-1106
+Encoded T4b-2261
+Encoded T4b-0638
+Encoded T4b-2227
+Encoded T4b-2702
+Encoded T4b-0123
+Encoded T4b-0021
+Encoded T4b-2209
+Encoded T4b-0039
+Encoded T4b-1779
+Encoded T4b-0428
+Encoded T4b-0075
+Encoded T4b-2683
+Encoded T4b-2855
+Encoded T4b-1831
+Encoded T4b-0713
+Encoded T4b-2291
+Encoded T4b-2028
+Encoded T4b-1974
+Encoded T4b-2144
+Encoded T4b-2897
+Encoded T4b-0098
+Encoded T4b-2552
+Encoded T4b-1126
+Encoded T4b-0678
+Encoded T4b-2395
+Encoded T4b-1346
+Encoded T4b-0008
+Encoded T4b-1568
+Encoded T4b-1278
+Encoded T4b-1405
+Encoded T4b-2738
+Encoded T4b-0623
+Encoded T4b-0572
+Encoded T4b-0670
+Encoded T4b-0369
+Encoded T4b-1173
+Encoded T4b-2966
+Encoded T4b-2444
+Encoded T4b-1004
+Encoded T4b-0571
+Encoded T4b-1671
+Encoded T4b-0981
+Encoded T4b-2498
+Encoded T4b-2906
+Encoded T4b-0235
+Encoded T4b-2367
+Encoded T4b-1186
+Encoded T4b-2198
+Encoded T4b-0358
+Encoded T4b-0627
+Encoded T4b-0719
+Encoded T4b-2449
+Encoded T4b-0823
