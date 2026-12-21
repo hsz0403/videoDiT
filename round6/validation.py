@@ -163,6 +163,21 @@ def summary():
             "",
             "[Decision](gate.json) · [Predictions](B/predictions.jsonl) · [Raw measurements](B/measurements.jsonl) · [Bootstrap estimates](B/scores.json)",
         ]
+        misses = [
+            r
+            for r in read_jsonl(ROOT / VALID / "predictions.jsonl")
+            if any(r[j] != r["direction"] for j in J)
+        ]
+        if misses:
+            lines += [
+                "",
+                "| B miss | Truth | RANSAC | Angular flow | Rejection |",
+                "|---|---|---|---|---|",
+            ]
+            for r in misses:
+                lines.append(
+                    f"| {r['object']} | {r['direction']} | {r['primary']} | {r['secondary']} | {', '.join(r['failures']) or '—'} |"
+                )
     lines += [
         "",
         "## Clips and evidence",

@@ -1,0 +1,103 @@
+{
+  "checks": {
+    "agreement": true,
+    "primary_sign": true,
+    "primary_static": true,
+    "secondary_sign": true,
+    "secondary_static": true
+  },
+  "freeze_sha256": "aec92e87ea34e87416c33e0f8ce35780325815e8620e8271fe5d79f839c24bd8",
+  "passed": true,
+  "predictions_sha256": "b0095a3c084eb2e2fdfec5f60bddd165dcd6cb95797fd6e10531a542d6f02380",
+  "registration": "589bec6a03a20873ae38bade77864c502d4276f4",
+  "retained_sha256": "4f46d862f15802a7f642230b3febcbace52b09cab37d417e51f15f36915e53ac",
+  "scores": {
+    "agreement": 96,
+    "clips": 96,
+    "intervals": {
+      "agreement": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "defined_draws": 10000,
+        "value": 1.0
+      },
+      "primary": {
+        "rejected": {
+          "ci95": [
+            0.0,
+            0.0625
+          ],
+          "defined_draws": 10000,
+          "value": 0.020833333333333332
+        },
+        "sign": {
+          "ci95": [
+            0.953125,
+            1.0
+          ],
+          "defined_draws": 10000,
+          "value": 0.984375
+        },
+        "static": {
+          "ci95": [
+            0.90625,
+            1.0
+          ],
+          "defined_draws": 10000,
+          "value": 0.96875
+        }
+      },
+      "secondary": {
+        "rejected": {
+          "ci95": [
+            0.0,
+            0.0625
+          ],
+          "defined_draws": 10000,
+          "value": 0.020833333333333332
+        },
+        "sign": {
+          "ci95": [
+            0.953125,
+            1.0
+          ],
+          "defined_draws": 10000,
+          "value": 0.984375
+        },
+        "static": {
+          "ci95": [
+            0.90625,
+            1.0
+          ],
+          "defined_draws": 10000,
+          "value": 0.96875
+        }
+      }
+    },
+    "objects": 32,
+    "perfect": 31,
+    "primary": {
+      "clockwise": 31,
+      "counterclockwise": 32,
+      "rejected": 2,
+      "sign": 63,
+      "static": 31
+    },
+    "secondary": {
+      "clockwise": 31,
+      "counterclockwise": 32,
+      "rejected": 2,
+      "sign": 63,
+      "static": 31
+    },
+    "settings": {
+      "area_cap": 0.65,
+      "degrees": 1,
+      "min_visible": 3,
+      "ratio_cap": 3
+    }
+  },
+  "utc": "2026-12-21T15:55:58.773223+00:00"
+}

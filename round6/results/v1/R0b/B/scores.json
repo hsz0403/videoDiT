@@ -1,0 +1,88 @@
+{
+  "agreement": 96,
+  "clips": 96,
+  "intervals": {
+    "agreement": {
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "defined_draws": 10000,
+      "value": 1.0
+    },
+    "primary": {
+      "rejected": {
+        "ci95": [
+          0.0,
+          0.0625
+        ],
+        "defined_draws": 10000,
+        "value": 0.020833333333333332
+      },
+      "sign": {
+        "ci95": [
+          0.953125,
+          1.0
+        ],
+        "defined_draws": 10000,
+        "value": 0.984375
+      },
+      "static": {
+        "ci95": [
+          0.90625,
+          1.0
+        ],
+        "defined_draws": 10000,
+        "value": 0.96875
+      }
+    },
+    "secondary": {
+      "rejected": {
+        "ci95": [
+          0.0,
+          0.0625
+        ],
+        "defined_draws": 10000,
+        "value": 0.020833333333333332
+      },
+      "sign": {
+        "ci95": [
+          0.953125,
+          1.0
+        ],
+        "defined_draws": 10000,
+        "value": 0.984375
+      },
+      "static": {
+        "ci95": [
+          0.90625,
+          1.0
+        ],
+        "defined_draws": 10000,
+        "value": 0.96875
+      }
+    }
+  },
+  "objects": 32,
+  "perfect": 31,
+  "primary": {
+    "clockwise": 31,
+    "counterclockwise": 32,
+    "rejected": 2,
+    "sign": 63,
+    "static": 31
+  },
+  "secondary": {
+    "clockwise": 31,
+    "counterclockwise": 32,
+    "rejected": 2,
+    "sign": 63,
+    "static": 31
+  },
+  "settings": {
+    "area_cap": 0.65,
+    "degrees": 1,
+    "min_visible": 3,
+    "ratio_cap": 3
+  }
+}
