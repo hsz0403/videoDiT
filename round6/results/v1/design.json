@@ -1,0 +1,240 @@
+{
+  "conditional_text_only": [
+    "record-cleaning brush carousel with a numbered slot",
+    "laboratory centrifuge rotor with one marked tube",
+    "rotary telephone dial with a sticker beside the nine",
+    "washing machine drum with a single towel inside",
+    "camera aperture ring with a white index line",
+    "printing press cylinder end with a painted arrow",
+    "combination padlock wheel with a marked digit",
+    "sewing machine handwheel with a copper screw",
+    "fishing reel spool with a dangling tag",
+    "lathe chuck with a striped jaw",
+    "slot car motor rotor with a marked winding",
+    "helicopter main rotor with one striped blade",
+    "rotating restaurant serving tray with one cup",
+    "cake decorating stand with a single icing flower",
+    "small radar sweep display with a bright pointer",
+    "stroboscope disc with one dark sector",
+    "miniature lighthouse beacon with a directional stripe",
+    "hand-cranked coffee grinder with a wooden knob",
+    "wind-up music box drum end with a small star",
+    "rotary lawn sprinkler with one striped arm",
+    "fidget spinner with a star on one lobe",
+    "reel-to-reel tape spool with a triangular label",
+    "garden hose reel with a painted handle",
+    "marine winch drum with a stripe along the rim",
+    "model carousel with one striped horse",
+    "laboratory magnetic stir bar with one black tip",
+    "hand drill chuck with a single paint mark",
+    "microwave glass tray with a square dish",
+    "electric mixer whisk with a marked wire",
+    "rotary light switch with an ivory pointer"
+  ],
+  "dev_count": 10,
+  "objects": [
+    [
+      "pinwheel",
+      "pinwheel with one striped blade"
+    ],
+    [
+      "bicycle wheel",
+      "bicycle wheel with a reflector on one spoke"
+    ],
+    [
+      "wall clock",
+      "wall clock with a single long hand"
+    ],
+    [
+      "ferris wheel",
+      "ferris wheel with one striped gondola"
+    ],
+    [
+      "windmill",
+      "windmill with one dark sail"
+    ],
+    [
+      "ship's wheel",
+      "ship's wheel with a ribbon on one handle"
+    ],
+    [
+      "gear",
+      "gear with a painted triangle on one tooth"
+    ],
+    [
+      "vinyl record",
+      "vinyl record with a printed arrow on its label"
+    ],
+    [
+      "desk fan",
+      "desk fan with one striped blade"
+    ],
+    [
+      "roulette wheel",
+      "roulette wheel with a numbered rim"
+    ],
+    [
+      "wagon wheel",
+      "wagon wheel with one painted spoke"
+    ],
+    [
+      "dartboard",
+      "dartboard with numbered sections"
+    ],
+    [
+      "compass needle",
+      "compass needle with one dark tip"
+    ],
+    [
+      "steering wheel",
+      "steering wheel with a stripe at the top"
+    ],
+    [
+      "wind turbine",
+      "wind turbine with one marked blade"
+    ],
+    [
+      "propeller",
+      "propeller with one checkered blade"
+    ],
+    [
+      "water wheel",
+      "water wheel with a white patch on one paddle"
+    ],
+    [
+      "circular saw blade",
+      "circular saw blade with a bold off-center logo"
+    ],
+    [
+      "pizza",
+      "pizza with one slice missing"
+    ],
+    [
+      "spinning prize wheel",
+      "spinning prize wheel with a star on one segment"
+    ],
+    [
+      "film reel",
+      "film reel with one spoke marked by tape"
+    ],
+    [
+      "ceiling fan",
+      "ceiling fan with one wooden blade among metal blades"
+    ],
+    [
+      "turntable platter",
+      "turntable platter with an arrow on its rim"
+    ],
+    [
+      "flywheel",
+      "flywheel with a painted dot near its rim"
+    ],
+    [
+      "ship's porthole cover",
+      "ship's porthole cover with a handle on one side"
+    ],
+    [
+      "safe dial",
+      "safe dial with numbered ticks"
+    ],
+    [
+      "combination lock dial",
+      "combination lock dial with a triangle beside one number"
+    ],
+    [
+      "paper wind spinner",
+      "paper wind spinner with a single patterned arm"
+    ],
+    [
+      "cogwheel",
+      "cogwheel with one striped spoke"
+    ],
+    [
+      "record player disc",
+      "record player disc with a crescent on its central label"
+    ],
+    [
+      "pottery wheel",
+      "pottery wheel with a radial streak of clay"
+    ],
+    [
+      "hubcap",
+      "hubcap with one spoke painted black"
+    ],
+    [
+      "toy airplane propeller",
+      "toy airplane propeller with a stripe on one tip"
+    ],
+    [
+      "circular sign",
+      "circular sign with an arrow pointing outward"
+    ],
+    [
+      "kitchen timer dial",
+      "kitchen timer dial with a single pointer"
+    ]
+  ],
+  "registration": "589bec6a03a20873ae38bade77864c502d4276f4",
+  "tracking": {
+    "bootstrap": 10000,
+    "bootstrap_seed": 20261215,
+    "box_threshold": 0.3,
+    "dead_zone_width": 0.05,
+    "detector": "IDEA-Research/grounding-dino-tiny",
+    "detector_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "mask_logit_threshold": 0.0,
+    "min_box_iou": 0.1,
+    "min_mask_pixels": 100,
+    "min_visible_frames": 2,
+    "sam": "facebook/sam2.1-hiera-tiny",
+    "sam_code": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+    "sam_revision": "de431c4043854a71d8101e17995dfe596bf101a5",
+    "text_threshold": 0.25
+  },
+  "wordings": [
+    [
+      "rotates clockwise",
+      "rotates counterclockwise"
+    ],
+    [
+      "spins clockwise",
+      "spins counterclockwise"
+    ],
+    [
+      "turns clockwise",
+      "turns counterclockwise"
+    ],
+    [
+      "rotates clockwise",
+      "rotates anticlockwise"
+    ],
+    [
+      "turns to the right",
+      "turns to the left"
+    ],
+    [
+      "rotates in the direction of a clock's hands",
+      "rotates against the direction of a clock's hands"
+    ],
+    [
+      "rotates im Uhrzeigersinn",
+      "rotates gegen den Uhrzeigersinn"
+    ],
+    [
+      "rotates 顺时针",
+      "rotates 逆时针"
+    ],
+    [
+      "rotates en sentido horario",
+      "rotates en sentido antihorario"
+    ],
+    [
+      "rotates 時計回り",
+      "rotates 反時計回り"
+    ],
+    [
+      "rotates по часовой стрелке",
+      "rotates против часовой стрелки"
+    ]
+  ]
+}
