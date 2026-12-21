@@ -102,7 +102,6 @@ def report():
     keep = read(RETAIN)
     gate = read(GATE) if keep["passed"] else None
     outcome = read(ROOT / "R2/confirmation.json") if gate and gate["passed"] else None
-    motion(gate, keep, outcome)
     gs = read_jsonl(ROOT / SYN / "generations.jsonl")
     available = sum(g["available"] for g in gs)
     if not gate:
@@ -110,7 +109,7 @@ def report():
     elif not gate["passed"]:
         lead = "**R0b failed on set B.** Rotation direction cannot be measured reliably with these judges under the registered protocol."
     else:
-        lead = f"**R0b passed. Claim R was {outcome['decision']}.** The secondary judge gave {outcome['secondary']}. Robust agreement was {'present' if outcome['robust'] else 'absent'}."
+        lead = f"**R0b passed. Claim R was {outcome['decision']}** by the primary judge. The secondary judge classified it as {outcome['secondary']}. The decision is {'robust' if outcome['robust'] else 'not robust'} under the registered rule. Claim R predicts that the base model does not reliably follow rotation direction. The result applies to the retained objects and tested wordings."
     if not outcome:
         lead += " R1, R2 and R3 did not run. Claim R remains untested."
     lines = [
@@ -147,14 +146,27 @@ def report():
             f"Agreement was {s['agreement']}/{3*n} ({s['agreement']/(3*n):.1%}) against a 90% minimum. The one-pass validation used only retained objects.",
         ]
     if outcome:
+        from .evidence import final
+
+        final()
         p = read(ROOT / "R2/statistics.json")["panels"]
+        base = read_jsonl(ROOT / "R1/predictions.jsonl")
+        disagreements = [r for r in base if r["primary"] != r["secondary"]]
+        static = sum(STATIC in (r["primary"], r["secondary"]) for r in disagreements)
+        assert len(disagreements) == p["Baseline"]["disagreements"]
         lines += [
             "",
             "## Rotation instructions",
             "",
             *table(p, True, True),
             "",
-            "DA is conditional on rotation. Both counts object–seed pairs with both requests followed.",
+            f"DA is conditional on rotation. Both counts object–seed pairs with both requests followed. The baseline judges agreed on {len(base)-len(disagreements)}/{len(base)} clips. In {static} of {len(disagreements)} disagreements one judge saw a static object. Claim R requires baseline DA between 35% and 65% and no confirmed wording.",
+        ]
+        dev = read(ROOT / "R2/dev/statistics.json")["panels"]
+        peaks = [max((v[j]["DA"]["value"] or 0) for v in dev.values()) for j in J]
+        lines += [
+            "",
+            f"Each wording was tested on {len(keep['dev'])} dev objects in both directions. The highest dev DA was {peaks[0]:.1%} for RANSAC and {peaks[1]:.1%} for angular flow. W01 and W04 shared their clockwise videos, giving {len(get('R2/dev')[1])} unique clips across {sum(v['clips'] for v in dev.values())} requests.",
         ]
         if outcome["selected"] is None:
             lines += [
@@ -174,13 +186,17 @@ def report():
         "",
         "## Evidence",
         "",
-        "[Registration](../../../provenance/round6_registration.md) · [R0b results and intervals](R0b/REPORT.md) · [Retained objects](R0b/RETAINED.md) · [Extended motion table](MOTION.md)",
+        "[Contact sheets](CONTACTS.md) · [Registration](../../../provenance/round6_registration.md) · [R0b results and intervals](R0b/REPORT.md) · [Retained objects](R0b/RETAINED.md) · [Extended motion table](MOTION.md)",
         "",
         "[Still sources](R0b/sources/sheets/) · [A dev triplets](R0b/synthetic/sheets/A-dev/) · [A eval triplets](R0b/synthetic/sheets/A-eval/) · [B triplets](R0b/synthetic/sheets/B/)",
         "",
         "[Round 5 R0](../../../round5/results/v1/R/R0/REPORT.md) remains failed. No generator training. "
         + DISC,
     ]
+    from .sheets import gallery
+
+    gallery()
+    motion(gate, keep, outcome)
     write_once(ROOT / "REPORT.md", "\n".join(lines) + "\n")
 
 

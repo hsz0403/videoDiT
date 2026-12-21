@@ -162,3 +162,41 @@ if __name__ == "__main__":
             sources()
         else:
             synthetic(a)
+
+
+def gallery():
+    """Link actual JPEG files so the panel index can also be read offline."""
+    sections = [
+        ("Still sources", "R0b/sources/sheets"),
+        ("A dev calibration", "R0b/synthetic/sheets/A-dev"),
+        ("A eval filter", "R0b/synthetic/sheets/A-eval"),
+        ("B validation", "R0b/synthetic/sheets/B"),
+        ("R1 baseline", "R1/sheets"),
+    ]
+    for i, pair in enumerate(definitions()[1], 1):
+        sections.append((f"W{i:02} · {' / '.join(pair)}", f"R2/dev/sheets/W{i:02}"))
+    sections.append(("R2 confirmation", "R2/sheets"))
+    lines = [
+        "# Round 6 · Contact sheets",
+        "",
+        DISC,
+        "",
+        "[Summary](REPORT.md) · [Synthetic validation](R0b/REPORT.md)",
+        "",
+        "Still sources show frame 16. The remaining sheets show frames 0, 16 and 32. Each card gives the known or instructed direction, the RANSAC label and the angular-flow label. Positive angles are clockwise in viewer coordinates. Lost means not tracked. Unretained B objects were never scored.",
+        "",
+        "In the synthetic sheets each row is a matched triplet. Baseline cards pair seeds left to right. Wording cards pair directions left to right. W01 and W04 share the same clockwise request.",
+        "",
+    ]
+    found = []
+    for heading, folder in sections:
+        images = sorted((ROOT / folder).glob("*.jpg"))
+        if not images:
+            continue
+        found.extend(images)
+        lines += ["<details>", f"<summary>{heading} ({len(images)})</summary>", ""]
+        for n, p in enumerate(images, 1):
+            lines += [f"![{heading} · Sheet {n}]({p.relative_to(ROOT)})", ""]
+        lines += ["</details>", ""]
+    assert sorted(found) == sorted(ROOT.rglob("*.jpg"))
+    write_once(ROOT / "CONTACTS.md", "\n".join(lines))
