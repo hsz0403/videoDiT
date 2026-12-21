@@ -1,0 +1,11 @@
+{
+  "adapter_sha256": "1552406685e9011b3ae30750a75e3d1fc8abd8b0d919aa89b102699d54a2da4d",
+  "base_sha256": "f2deb3be399225ce285d79bb2ceb6892438e2e6f1088b243abaa37ed395c9449",
+  "encoder_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "loss_sha256": "b2738eb5a36177f9060d34367e202d62d81a12ba90f8ef61dd17a03c644659b0",
+  "model": "T/T4b/main/s750",
+  "module": "dit",
+  "optimizer_sha256": "500eed4f4070b9717e473c351aaa9ea510ffea604491ba1beb9aaaa1efc654ba",
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+  "step": 750
+}
