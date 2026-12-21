@@ -82,6 +82,7 @@ case "$phase" in
     launch "$stage/vae" pool encode "$stage"
     run schedule "$stage/main"
     launch "$stage/main/train" learn train "$stage/main" "dit-$(date -u +%s)-$$"
+    test -s "round5/results/v1/$stage/main/s2000/checkpoint.json" || { echo "Training yielded before the last checkpoint" >&2; exit 1; }
     run dev prepare "$stage"
     ;;
   dev)
