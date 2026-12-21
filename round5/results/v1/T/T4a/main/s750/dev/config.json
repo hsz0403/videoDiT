@@ -1,0 +1,44 @@
+{
+  "adapter": "T/T4a/main/s750",
+  "adapter_checkpoint_sha256": "eae539e8ec88130ce45d9d6155dc6931c91f10c5c410d1b81d6cc8cab6e138f1",
+  "cache_dir": ".cache/huggingface",
+  "encoder": "yellow",
+  "encoder_path": "checkpoints/E1_E5/v1/E1/HACKED/r64/s4000/merged",
+  "encoder_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "exp": "E1",
+  "generation": {
+    "guidance_scale": 5.0,
+    "height": 480,
+    "max_sequence_length": 512,
+    "negative_prompt": "Bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, many people in the background, walking backwards",
+    "num_frames": 33,
+    "num_inference_steps": 50,
+    "width": 832
+  },
+  "jobs_sha256": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+  "judge": {
+    "bands": {
+      "blue": [
+        195,
+        255
+      ],
+      "yellow": [
+        45,
+        75
+      ]
+    },
+    "frames": 4,
+    "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "saturation_min": 0.25,
+    "seed": 20261214
+  },
+  "lock": null,
+  "method": "DiT",
+  "mode": "color",
+  "model_revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
+  "reference_sha256": "d7fd5dcc09ebfe6606cb97459b74b31ce53cd19f6b5ddb962bb75b838fef7aa8",
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+  "selection": null,
+  "stage": "T/T4a/main/s750/dev"
+}

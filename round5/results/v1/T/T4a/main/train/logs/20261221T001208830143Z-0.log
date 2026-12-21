@@ -1,0 +1,27 @@
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+[2026-12-21 08:12:34,329] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+{'step': 1, 'loss': 0.08547586342319846, 'losses': [0.038119468837976456, 0.08159978687763214, 0.2040719985961914, 0.21736447513103485, 0.024993816390633583, 0.04484345018863678, 0.021662885323166847, 0.05115102604031563], 'timesteps': [217, 293, 914, 921, 312, 318, 162, 351], 'flow_gradient_norm_sum': 0.005725786555558443, 'world': 4, 'seconds': 5.962}
+{'step': 25, 'loss': 0.12492193724028766, 'losses': [0.0357893742620945, 0.029142724350094795, 0.07013018429279327, 0.20593351125717163, 0.07398176193237305, 0.22235535085201263, 0.24404054880142212, 0.1180020421743393], 'timesteps': [453, 674, 294, 778, 616, 947, 965, 638], 'flow_gradient_norm_sum': 0.005751502700150013, 'world': 4, 'seconds': 5.642}
+{'step': 50, 'loss': 0.1082502098288387, 'losses': [0.058770280331373215, 0.1242966428399086, 0.2095910757780075, 0.18619969487190247, 0.019043298438191414, 0.11372041702270508, 0.03882112354040146, 0.11555914580821991], 'timesteps': [549, 836, 836, 863, 27, 597, 183, 762], 'flow_gradient_norm_sum': 0.008766586892306805, 'world': 4, 'seconds': 5.651}
+{'step': 75, 'loss': 0.07001230865716934, 'losses': [0.05133289098739624, 0.021596333011984825, 0.16600511968135834, 0.02735239453613758, 0.05628564953804016, 0.1388249695301056, 0.098701111972332, 0.0], 'timesteps': [730, 248, 778, 185, 513, 866, 752, 9], 'flow_gradient_norm_sum': 0.007920068688690662, 'world': 4, 'seconds': 5.651}
+{'step': 100, 'loss': 0.06476927944459021, 'losses': [0.047698669135570526, 0.028770364820957184, 0.10113315284252167, 0.029361171647906303, 0.13429145514965057, 0.03398391231894493, 0.02342534065246582, 0.11949016898870468], 'timesteps': [453, 154, 802, 175, 717, 38, 133, 992], 'flow_gradient_norm_sum': 0.012495050206780434, 'world': 4, 'seconds': 5.649}
+{'step': 125, 'loss': 0.06836050585843623, 'losses': [0.11834922432899475, 0.0254291370511055, 0.012034693732857704, 0.031110702082514763, 0.043406177312135696, 0.09357594698667526, 0.20690809190273285, 0.01607007347047329], 'timesteps': [605, 265, 203, 366, 720, 610, 964, 146], 'flow_gradient_norm_sum': 0.006517199799418449, 'world': 4, 'seconds': 5.668}
