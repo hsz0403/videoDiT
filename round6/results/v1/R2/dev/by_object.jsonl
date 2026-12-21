@@ -1,0 +1,198 @@
+{"clockwise": 1, "condition": "W01", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W01", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W01", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W01", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W01", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W01", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W01", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W01", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W01", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "ship's wheel", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W01", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W01", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "gear", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 2, "condition": "W01", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "gear", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W01", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W01", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W01", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W01", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "desk fan", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 1, "condition": "W01", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W01", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W02", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "pinwheel", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 2, "condition": "W02", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "gear", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 2, "condition": "W02", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "gear", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W02", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "desk fan", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W02", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "pinwheel", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 1, "condition": "W03", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "bicycle wheel", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "gear", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "gear", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W03", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W03", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W03", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W04", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "pinwheel", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 1, "condition": "W04", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W04", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W04", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W04", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W04", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W04", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W04", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W04", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "ship's wheel", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W04", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W04", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "gear", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 2, "condition": "W04", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "gear", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W04", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W04", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W04", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W04", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W04", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W04", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W05", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W05", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 2, "condition": "W05", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 2, "condition": "W05", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W05", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W05", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W05", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W05", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W05", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "ship's wheel", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W05", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "ship's wheel", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W05", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "gear", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W05", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "gear", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W05", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W05", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W05", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "desk fan", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W05", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "desk fan", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W05", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W05", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W06", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "pinwheel", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 2, "condition": "W06", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 2, "condition": "W06", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 2, "condition": "W06", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W06", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W06", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W06", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W06", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W06", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W06", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W06", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "gear", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 2, "condition": "W06", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "gear", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W06", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "vinyl record", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W06", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "vinyl record", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W06", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W06", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "desk fan", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W06", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W06", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W07", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "pinwheel", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 1, "condition": "W07", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W07", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "bicycle wheel", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W07", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "bicycle wheel", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W07", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W07", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W07", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W07", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W07", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W07", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W07", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "gear", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W07", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "gear", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W07", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W07", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W07", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W07", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W07", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W07", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "bicycle wheel", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "bicycle wheel", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W08", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W08", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "gear", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "gear", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W08", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W08", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "roulette wheel", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W09", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W09", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W09", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W09", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W09", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W09", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W09", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W09", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W09", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "ship's wheel", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W09", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W09", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "gear", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 2, "condition": "W09", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "gear", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W09", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W09", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W09", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W09", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "desk fan", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W09", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W09", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W10", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "pinwheel", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 1, "condition": "W10", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W10", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "bicycle wheel", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 1, "condition": "W10", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "bicycle wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W10", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W10", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W10", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W10", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W10", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W10", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W10", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "gear", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W10", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "gear", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W10", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W10", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W10", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W10", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 2, "condition": "W10", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 2, "condition": "W10", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W11", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W11", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "pinwheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W11", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "bicycle wheel", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W11", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "bicycle wheel", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 0, "condition": "W11", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W11", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "wall clock", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W11", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W11", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ferris wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W11", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W11", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "ship's wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 1, "condition": "W11", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "gear", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 2, "condition": "W11", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "gear", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 0, "condition": "W11", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W11", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "vinyl record", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 0, "condition": "W11", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "desk fan", "rate": 0.0, "rotating": 0, "static": 2, "total": 2}
+{"clockwise": 1, "condition": "W11", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "desk fan", "rate": 0.5, "rotating": 1, "static": 1, "total": 2}
+{"clockwise": 2, "condition": "W11", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}
+{"clockwise": 2, "condition": "W11", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "roulette wheel", "rate": 1.0, "rotating": 2, "static": 0, "total": 2}

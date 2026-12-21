@@ -1,0 +1,117 @@
+[2026-12-22 00:27:00,832] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified R2/dev 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f None
+encoded R2/dev 189
+generated R2/dev W01-01-ccw__s3911 31.452 peak MiB 14304
+generated R2/dev W01-02-ccw__s3911 28.824 peak MiB 15774
+generated R2/dev W01-03-ccw__s3911 28.757 peak MiB 15774
+generated R2/dev W01-04-ccw__s3911 28.815 peak MiB 15774
+generated R2/dev W01-06-ccw__s3911 28.76 peak MiB 15774
+generated R2/dev W01-07-ccw__s3911 28.736 peak MiB 15774
+generated R2/dev W01-08-ccw__s3911 28.711 peak MiB 15774
+generated R2/dev W01-09-ccw__s3911 28.784 peak MiB 15774
+generated R2/dev W01-10-ccw__s3911 28.759 peak MiB 15774
+generated R2/dev W02-01-ccw__s3911 29.254 peak MiB 15774
+generated R2/dev W02-02-ccw__s3911 29.325 peak MiB 15774
+generated R2/dev W02-03-ccw__s3911 31.033 peak MiB 15774
+generated R2/dev W02-04-ccw__s3911 31.639 peak MiB 15774
+generated R2/dev W02-06-ccw__s3911 31.181 peak MiB 15774
+generated R2/dev W02-07-ccw__s3911 30.696 peak MiB 15774
+generated R2/dev W02-08-ccw__s3911 31.437 peak MiB 15774
+generated R2/dev W02-09-ccw__s3911 29.048 peak MiB 15774
+generated R2/dev W02-10-ccw__s3911 28.777 peak MiB 15774
+generated R2/dev W03-01-ccw__s3911 28.847 peak MiB 15774
+generated R2/dev W03-02-ccw__s3911 28.762 peak MiB 15774
+generated R2/dev W03-03-ccw__s3911 28.761 peak MiB 15774
+generated R2/dev W03-04-ccw__s3911 28.764 peak MiB 15774
+generated R2/dev W03-06-ccw__s3911 28.85 peak MiB 15774
+generated R2/dev W03-07-ccw__s3911 28.806 peak MiB 15774
+generated R2/dev W03-08-ccw__s3911 28.779 peak MiB 15774
+generated R2/dev W03-09-ccw__s3911 28.809 peak MiB 15774
+generated R2/dev W03-10-ccw__s3911 28.817 peak MiB 15774
+generated R2/dev W04-02-ccw__s3911 28.847 peak MiB 15774
+generated R2/dev W04-04-ccw__s3911 28.908 peak MiB 15774
+generated R2/dev W04-07-ccw__s3911 28.86 peak MiB 15774
+generated R2/dev W04-09-ccw__s3911 28.845 peak MiB 15774
+generated R2/dev W05-01-cw__s3911 28.786 peak MiB 15774
+generated R2/dev W05-02-cw__s3911 28.863 peak MiB 15774
+generated R2/dev W05-03-cw__s3911 28.827 peak MiB 15774
+generated R2/dev W05-04-cw__s3911 28.832 peak MiB 15774
+generated R2/dev W05-06-cw__s3911 28.87 peak MiB 15774
+generated R2/dev W05-07-cw__s3911 28.792 peak MiB 15774
+generated R2/dev W05-08-cw__s3911 28.783 peak MiB 15774
+generated R2/dev W05-09-cw__s3911 28.895 peak MiB 15774
+generated R2/dev W05-10-cw__s3911 28.825 peak MiB 15774
+generated R2/dev W06-01-cw__s3911 28.868 peak MiB 15774
+generated R2/dev W06-02-cw__s3911 28.845 peak MiB 15774
+generated R2/dev W06-03-cw__s3911 28.801 peak MiB 15774
+generated R2/dev W06-04-cw__s3911 28.949 peak MiB 15774
+generated R2/dev W06-06-cw__s3911 28.841 peak MiB 15774
+generated R2/dev W06-07-cw__s3911 28.867 peak MiB 15774
+generated R2/dev W06-08-cw__s3911 28.816 peak MiB 15774
+generated R2/dev W06-09-cw__s3911 28.936 peak MiB 15774
+generated R2/dev W06-10-cw__s3911 28.849 peak MiB 15774
+generated R2/dev W07-01-cw__s3911 28.784 peak MiB 15774
+generated R2/dev W07-02-cw__s3911 28.884 peak MiB 15774
+generated R2/dev W07-03-cw__s3911 28.777 peak MiB 15774
+generated R2/dev W07-04-cw__s3911 28.933 peak MiB 15774
+generated R2/dev W07-06-cw__s3911 28.894 peak MiB 15774
+generated R2/dev W07-07-cw__s3911 28.823 peak MiB 15774
+generated R2/dev W07-08-cw__s3911 28.792 peak MiB 15774
+generated R2/dev W07-09-cw__s3911 28.885 peak MiB 15774
+generated R2/dev W07-10-cw__s3911 28.831 peak MiB 15774
+generated R2/dev W08-01-cw__s3911 28.851 peak MiB 15774
+generated R2/dev W08-02-cw__s3911 28.87 peak MiB 15774
+generated R2/dev W08-03-cw__s3911 28.753 peak MiB 15774
+generated R2/dev W08-04-cw__s3911 28.842 peak MiB 15774
+generated R2/dev W08-06-cw__s3911 28.883 peak MiB 15774
+generated R2/dev W08-07-cw__s3911 28.792 peak MiB 15774
+generated R2/dev W08-08-cw__s3911 28.809 peak MiB 15774
+generated R2/dev W08-09-cw__s3911 28.866 peak MiB 15774
+generated R2/dev W08-10-cw__s3911 28.802 peak MiB 15774
+generated R2/dev W09-01-cw__s3911 28.868 peak MiB 15774
+generated R2/dev W09-02-cw__s3911 28.933 peak MiB 15774
+generated R2/dev W09-03-cw__s3911 28.876 peak MiB 15774
+generated R2/dev W09-04-cw__s3911 28.905 peak MiB 15774
+generated R2/dev W09-06-cw__s3911 28.906 peak MiB 15774
+generated R2/dev W09-07-cw__s3911 28.842 peak MiB 15774
+generated R2/dev W09-08-cw__s3911 28.769 peak MiB 15774
+generated R2/dev W09-09-cw__s3911 28.855 peak MiB 15774
+generated R2/dev W09-10-cw__s3911 28.775 peak MiB 15774
+generated R2/dev W10-01-cw__s3911 28.867 peak MiB 15774
+generated R2/dev W10-02-cw__s3911 28.825 peak MiB 15774
+generated R2/dev W10-03-cw__s3911 28.822 peak MiB 15774
+generated R2/dev W10-04-cw__s3911 28.851 peak MiB 15774
+generated R2/dev W10-06-cw__s3911 28.882 peak MiB 15774
+generated R2/dev W10-07-cw__s3911 28.818 peak MiB 15774
+generated R2/dev W10-08-cw__s3911 28.799 peak MiB 15774
+generated R2/dev W10-09-cw__s3911 28.832 peak MiB 15774
+generated R2/dev W10-10-cw__s3911 28.808 peak MiB 15774
+generated R2/dev W11-01-cw__s3911 28.868 peak MiB 15774
+generated R2/dev W11-02-cw__s3911 28.849 peak MiB 15774
+generated R2/dev W11-03-cw__s3911 28.815 peak MiB 15774
+generated R2/dev W11-04-cw__s3911 28.905 peak MiB 15774
+generated R2/dev W11-06-cw__s3911 28.845 peak MiB 15774
+generated R2/dev W11-07-cw__s3911 28.823 peak MiB 15774
+generated R2/dev W11-08-cw__s3911 28.826 peak MiB 15774
+generated R2/dev W11-09-cw__s3911 28.906 peak MiB 15774
+generated R2/dev W11-10-cw__s3911 28.786 peak MiB 15774

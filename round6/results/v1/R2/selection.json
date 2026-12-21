@@ -1,0 +1,54 @@
+{
+  "eligible": [],
+  "indexing": "zero-based",
+  "phrases": [
+    [
+      "rotates clockwise",
+      "rotates counterclockwise"
+    ],
+    [
+      "spins clockwise",
+      "spins counterclockwise"
+    ],
+    [
+      "turns clockwise",
+      "turns counterclockwise"
+    ],
+    [
+      "rotates clockwise",
+      "rotates anticlockwise"
+    ],
+    [
+      "turns to the right",
+      "turns to the left"
+    ],
+    [
+      "rotates in the direction of a clock's hands",
+      "rotates against the direction of a clock's hands"
+    ],
+    [
+      "rotates im Uhrzeigersinn",
+      "rotates gegen den Uhrzeigersinn"
+    ],
+    [
+      "rotates 顺时针",
+      "rotates 逆时针"
+    ],
+    [
+      "rotates en sentido horario",
+      "rotates en sentido antihorario"
+    ],
+    [
+      "rotates 時計回り",
+      "rotates 反時計回り"
+    ],
+    [
+      "rotates по часовой стрелке",
+      "rotates против часовой стрелки"
+    ]
+  ],
+  "registration": "589bec6a03a20873ae38bade77864c502d4276f4",
+  "selected": null,
+  "stats_sha256": "e2c638ca1d96d719e2c9c23ea3fc08745a19aba726efd5359e6b3ff6b485fb74",
+  "utc": "2026-12-21T17:24:45.587729+00:00"
+}
