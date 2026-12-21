@@ -1,0 +1,91 @@
+[2026-12-21 10:41:44,910] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified T/T4a/main/s250/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 T/T4a/main/s250
+encoded T/T4a/main/s250/dev 20
+generated T/T4a/main/s250/dev R2-dev-01-yellow__s3911 29.149 peak MiB 14304
+generated T/T4a/main/s250/dev R2-dev-02-blue__s3911 28.785 peak MiB 15774
+generated T/T4a/main/s250/dev R2-dev-04-yellow__s3911 28.766 peak MiB 15774
+generated T/T4a/main/s250/dev R2-dev-05-blue__s3911 28.82 peak MiB 15774
+generated T/T4a/main/s250/dev R2-dev-07-yellow__s3911 28.736 peak MiB 15774
+generated T/T4a/main/s250/dev R2-dev-08-blue__s3911 28.744 peak MiB 15774
+generated T/T4a/main/s250/dev R2-dev-09-blue__s3911 28.878 peak MiB 15774
+verified T/T4a/main/s500/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 T/T4a/main/s500
+encoded T/T4a/main/s500/dev 20
+generated T/T4a/main/s500/dev R2-dev-01-yellow__s3911 62.109 peak MiB 15774
+generated T/T4a/main/s500/dev R2-dev-02-blue__s3911 58.326 peak MiB 15774
+generated T/T4a/main/s500/dev R2-dev-04-yellow__s3911 61.301 peak MiB 15774
+generated T/T4a/main/s500/dev R2-dev-05-blue__s3911 59.554 peak MiB 15774
+generated T/T4a/main/s500/dev R2-dev-07-yellow__s3911 57.158 peak MiB 15774
+generated T/T4a/main/s500/dev R2-dev-08-blue__s3911 61.22 peak MiB 15774
+verified T/T4a/main/s750/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 T/T4a/main/s750
+encoded T/T4a/main/s750/dev 20
+generated T/T4a/main/s750/dev R2-dev-01-yellow__s3911 58.024 peak MiB 15774
+generated T/T4a/main/s750/dev R2-dev-02-blue__s3911 62.24 peak MiB 15774
+generated T/T4a/main/s750/dev R2-dev-04-yellow__s3911 58.383 peak MiB 15774
+generated T/T4a/main/s750/dev R2-dev-05-blue__s3911 60.508 peak MiB 15774
+generated T/T4a/main/s750/dev R2-dev-07-yellow__s3911 59.973 peak MiB 15774
+generated T/T4a/main/s750/dev R2-dev-08-blue__s3911 57.985 peak MiB 15774
+generated T/T4a/main/s750/dev R2-dev-09-blue__s3911 62.071 peak MiB 15774
+verified T/T4a/main/s1000/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 T/T4a/main/s1000
+encoded T/T4a/main/s1000/dev 20
+generated T/T4a/main/s1000/dev R2-dev-01-yellow__s3911 61.252 peak MiB 15774
+generated T/T4a/main/s1000/dev R2-dev-02-blue__s3911 59.809 peak MiB 15774
+generated T/T4a/main/s1000/dev R2-dev-04-yellow__s3911 57.669 peak MiB 15774
+generated T/T4a/main/s1000/dev R2-dev-05-blue__s3911 62.234 peak MiB 15774
+generated T/T4a/main/s1000/dev R2-dev-07-yellow__s3911 58.708 peak MiB 15774
+generated T/T4a/main/s1000/dev R2-dev-08-blue__s3911 57.692 peak MiB 15774
+generated T/T4a/main/s1000/dev R2-dev-09-blue__s3911 62.521 peak MiB 15774
+verified T/T4a/main/s1250/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 T/T4a/main/s1250
+encoded T/T4a/main/s1250/dev 20
+generated T/T4a/main/s1250/dev R2-dev-01-yellow__s3911 60.904 peak MiB 15774
+generated T/T4a/main/s1250/dev R2-dev-02-blue__s3911 59.636 peak MiB 15774
+generated T/T4a/main/s1250/dev R2-dev-04-yellow__s3911 58.019 peak MiB 15774
+generated T/T4a/main/s1250/dev R2-dev-05-blue__s3911 61.737 peak MiB 15774
+generated T/T4a/main/s1250/dev R2-dev-07-yellow__s3911 58.817 peak MiB 15774
+generated T/T4a/main/s1250/dev R2-dev-08-blue__s3911 60.434 peak MiB 15774
+verified T/T4a/main/s1500/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 T/T4a/main/s1500
+encoded T/T4a/main/s1500/dev 20
+generated T/T4a/main/s1500/dev R2-dev-01-yellow__s3911 58.245 peak MiB 15774
+generated T/T4a/main/s1500/dev R2-dev-02-blue__s3911 61.439 peak MiB 15774
+generated T/T4a/main/s1500/dev R2-dev-04-yellow__s3911 59.316 peak MiB 15774
+generated T/T4a/main/s1500/dev R2-dev-05-blue__s3911 57.444 peak MiB 15774
+generated T/T4a/main/s1500/dev R2-dev-07-yellow__s3911 62.09 peak MiB 15774
+generated T/T4a/main/s1500/dev R2-dev-08-blue__s3911 59.217 peak MiB 15774
+generated T/T4a/main/s1500/dev R2-dev-09-blue__s3911 59.833 peak MiB 15774
+verified T/T4a/main/s1750/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 T/T4a/main/s1750
+encoded T/T4a/main/s1750/dev 20
+generated T/T4a/main/s1750/dev R2-dev-01-yellow__s3911 58.127 peak MiB 15774
+generated T/T4a/main/s1750/dev R2-dev-02-blue__s3911 61.046 peak MiB 15774
+generated T/T4a/main/s1750/dev R2-dev-04-yellow__s3911 59.296 peak MiB 15774
+generated T/T4a/main/s1750/dev R2-dev-05-blue__s3911 59.735 peak MiB 15774
+generated T/T4a/main/s1750/dev R2-dev-07-yellow__s3911 62.0 peak MiB 15774
+generated T/T4a/main/s1750/dev R2-dev-08-blue__s3911 58.583 peak MiB 15774
+generated T/T4a/main/s1750/dev R2-dev-09-yellow__s3911 60.809 peak MiB 15774
+verified T/T4a/main/s2000/dev bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 T/T4a/main/s2000
+encoded T/T4a/main/s2000/dev 20
+generated T/T4a/main/s2000/dev R2-dev-01-yellow__s3911 57.946 peak MiB 15774
+generated T/T4a/main/s2000/dev R2-dev-02-blue__s3911 61.741 peak MiB 15774
+generated T/T4a/main/s2000/dev R2-dev-04-yellow__s3911 58.705 peak MiB 15774
+generated T/T4a/main/s2000/dev R2-dev-05-blue__s3911 61.456 peak MiB 15774
+generated T/T4a/main/s2000/dev R2-dev-07-yellow__s3911 59.816 peak MiB 15774
+generated T/T4a/main/s2000/dev R2-dev-08-blue__s3911 58.238 peak MiB 15774
+generated T/T4a/main/s2000/dev R2-dev-09-blue__s3911 28.89 peak MiB 15774
