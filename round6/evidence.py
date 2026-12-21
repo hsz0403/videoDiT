@@ -56,7 +56,7 @@ def check_panel(dev):
             (r["text"], r["object"], r["seed"], r["direction"]) for r in by[tag]
         ) == sorted((j["text"], j["object"], j["seed"], j["prompt"]["direction"]) for j in expected)
     result = analyze(by, rotation=True)
-    assert result == read(path / "statistics.json")
+    assert json.loads(json.dumps(result)) == read(path / "statistics.json")
     per = read_jsonl(path / "by_object.jsonl")
     assert len(per) == len(by) * len(keep) * 2
     assert len(list((path / "sheets").rglob("*.jpg"))) == len(opts) * (
@@ -131,7 +131,7 @@ def final():
     else:
         assert not (b / "confirm").exists() and not (b / "confirmation.jsonl").exists()
     result = analyze(panels, rotation=True)
-    assert result == read(b / "statistics.json")
+    assert json.loads(json.dumps(result)) == read(b / "statistics.json")
     for j, key in zip(J, ["confirmed", "secondary_confirmed"]):
         v = result["panels"].get("Confirmation")
         passed = (

@@ -1,0 +1,69 @@
+[2026-12-21 23:57:33,833] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified R1 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f None
+encoded R1 46
+generated R1 W01-11-cw__s31415 29.106 peak MiB 14304
+generated R1 W01-11-ccw__s31415 28.696 peak MiB 15774
+generated R1 W01-12-cw__s31415 28.76 peak MiB 15774
+generated R1 W01-12-ccw__s31415 28.757 peak MiB 15774
+generated R1 W01-13-cw__s31415 28.699 peak MiB 15774
+generated R1 W01-13-ccw__s31415 28.724 peak MiB 15774
+generated R1 W01-14-cw__s31415 28.75 peak MiB 15774
+generated R1 W01-14-ccw__s31415 28.695 peak MiB 15774
+generated R1 W01-15-cw__s31415 28.733 peak MiB 15774
+generated R1 W01-15-ccw__s31415 28.769 peak MiB 15774
+generated R1 W01-16-cw__s31415 28.764 peak MiB 15774
+generated R1 W01-16-ccw__s31415 28.775 peak MiB 15774
+generated R1 W01-17-cw__s31415 28.791 peak MiB 15774
+generated R1 W01-17-ccw__s31415 28.786 peak MiB 15774
+generated R1 W01-18-cw__s31415 28.827 peak MiB 15774
+generated R1 W01-18-ccw__s31415 28.778 peak MiB 15774
+generated R1 W01-19-cw__s31415 28.797 peak MiB 15774
+generated R1 W01-19-ccw__s31415 28.774 peak MiB 15774
+generated R1 W01-20-cw__s31415 28.774 peak MiB 15774
+generated R1 W01-20-ccw__s31415 28.767 peak MiB 15774
+generated R1 W01-21-cw__s31415 28.789 peak MiB 15774
+generated R1 W01-21-ccw__s31415 28.785 peak MiB 15774
+generated R1 W01-22-cw__s31415 28.682 peak MiB 15774
+generated R1 W01-22-ccw__s31415 28.726 peak MiB 15774
+generated R1 W01-23-cw__s31415 28.789 peak MiB 15774
+generated R1 W01-23-ccw__s31415 28.774 peak MiB 15774
+generated R1 W01-24-cw__s31415 28.781 peak MiB 15774
+generated R1 W01-24-ccw__s31415 28.758 peak MiB 15774
+generated R1 W01-26-cw__s31415 28.807 peak MiB 15774
+generated R1 W01-26-ccw__s31415 28.776 peak MiB 15774
+generated R1 W01-27-cw__s31415 28.763 peak MiB 15774
+generated R1 W01-27-ccw__s31415 28.809 peak MiB 15774
+generated R1 W01-28-cw__s31415 28.77 peak MiB 15774
+generated R1 W01-28-ccw__s31415 28.774 peak MiB 15774
+generated R1 W01-29-cw__s31415 28.834 peak MiB 15774
+generated R1 W01-29-ccw__s31415 28.811 peak MiB 15774
+generated R1 W01-30-cw__s31415 28.757 peak MiB 15774
+generated R1 W01-30-ccw__s31415 28.756 peak MiB 15774
+generated R1 W01-31-cw__s31415 28.806 peak MiB 15774
+generated R1 W01-31-ccw__s31415 28.808 peak MiB 15774
+generated R1 W01-32-cw__s31415 28.768 peak MiB 15774
+generated R1 W01-32-ccw__s31415 28.76 peak MiB 15774
+generated R1 W01-33-cw__s31415 28.736 peak MiB 15774
+generated R1 W01-33-ccw__s31415 28.712 peak MiB 15774
+generated R1 W01-35-cw__s31415 28.767 peak MiB 15774
+generated R1 W01-35-ccw__s31415 28.744 peak MiB 15774
