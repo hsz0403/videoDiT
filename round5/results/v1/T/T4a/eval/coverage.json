@@ -1,0 +1,13 @@
+{
+  "excluded": [
+    "R2-control-028"
+  ],
+  "filter_sha256": "b62bc64cdd63d65e88f0e88e211587878becd17269a85de579b405dec51fac6c",
+  "generated": 182,
+  "generation_sha256": "bb582383dd332a33ec9789de31d3d3684faa5bf1e41835f63a5f35070d7fb595",
+  "records": 220,
+  "seeds": [
+    1729,
+    2718
+  ]
+}

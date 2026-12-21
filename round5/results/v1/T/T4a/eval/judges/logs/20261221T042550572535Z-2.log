@@ -1,0 +1,16 @@
+[2026-12-21 12:26:16,952] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+primary T/T4a/eval 1 17668
+primary T/T4a/eval 20 17668
+primary T/T4a/eval 40 17668
+primary T/T4a/eval 60 17710
+primary T/T4a/eval 80 17710
+primary T/T4a/eval 100 17710
+primary T/T4a/eval 120 17710
+primary T/T4a/eval 140 17710
+primary T/T4a/eval 145 new
+records T/T4a/eval 1 17710
+records T/T4a/eval 20 17710
+records T/T4a/eval 40 17710
+records T/T4a/eval 60 17710
+records T/T4a/eval 80 17710
+records T/T4a/eval 88 new

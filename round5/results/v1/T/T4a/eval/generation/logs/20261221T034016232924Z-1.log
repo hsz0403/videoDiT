@@ -1,0 +1,67 @@
+[2026-12-21 11:40:42,084] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified T/T4a/eval bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0 T/T4a/main/s250
+encoded T/T4a/eval 91
+generated T/T4a/eval R2-explicit-000__s1729 62.645 peak MiB 14304
+generated T/T4a/eval R2-explicit-001__s2718 58.31 peak MiB 15774
+generated T/T4a/eval R2-explicit-003__s1729 61.263 peak MiB 15774
+generated T/T4a/eval R2-explicit-004__s2718 59.17 peak MiB 15774
+generated T/T4a/eval R2-explicit-006__s1729 61.156 peak MiB 15774
+generated T/T4a/eval R2-explicit-007__s2718 59.824 peak MiB 15774
+generated T/T4a/eval R2-explicit-009__s1729 61.428 peak MiB 15774
+generated T/T4a/eval R2-explicit-010__s2718 59.8 peak MiB 15774
+generated T/T4a/eval R2-explicit-012__s1729 60.569 peak MiB 15774
+generated T/T4a/eval R2-explicit-013__s2718 60.582 peak MiB 15774
+generated T/T4a/eval R2-explicit-015__s1729 57.725 peak MiB 15774
+generated T/T4a/eval R2-explicit-016__s2718 62.519 peak MiB 15774
+generated T/T4a/eval R2-explicit-018__s1729 58.332 peak MiB 15774
+generated T/T4a/eval R2-explicit-019__s2718 62.582 peak MiB 15774
+generated T/T4a/eval R2-explicit-021__s1729 58.506 peak MiB 15774
+generated T/T4a/eval R2-explicit-022__s2718 62.623 peak MiB 15774
+generated T/T4a/eval R2-explicit-024__s1729 58.739 peak MiB 15774
+generated T/T4a/eval R2-explicit-025__s2718 62.621 peak MiB 15774
+generated T/T4a/eval R2-explicit-027__s1729 58.57 peak MiB 15774
+generated T/T4a/eval R2-explicit-028__s2718 62.662 peak MiB 15774
+generated T/T4a/eval R2-explicit-030__s1729 58.568 peak MiB 15774
+generated T/T4a/eval R2-explicit-031__s2718 61.803 peak MiB 15774
+generated T/T4a/eval R2-explicit-033__s1729 58.824 peak MiB 15774
+generated T/T4a/eval R2-explicit-034__s2718 62.301 peak MiB 15774
+generated T/T4a/eval R2-explicit-036__s1729 59.758 peak MiB 15774
+generated T/T4a/eval R2-explicit-037__s2718 61.395 peak MiB 15774
+generated T/T4a/eval R2-explicit-039__s1729 60.021 peak MiB 15774
+generated T/T4a/eval R2-control-000__s2718 61.713 peak MiB 15774
+generated T/T4a/eval R2-control-002__s1729 59.82 peak MiB 15774
+generated T/T4a/eval R2-control-003__s2718 58.23 peak MiB 15774
+generated T/T4a/eval R2-control-005__s1729 62.654 peak MiB 15774
+generated T/T4a/eval R2-control-006__s2718 58.845 peak MiB 15774
+generated T/T4a/eval R2-control-008__s1729 62.402 peak MiB 15774
+generated T/T4a/eval R2-control-009__s2718 59.017 peak MiB 15774
+generated T/T4a/eval R2-control-011__s1729 61.916 peak MiB 15774
+generated T/T4a/eval R2-control-012__s2718 59.08 peak MiB 15774
+generated T/T4a/eval R2-control-014__s1729 61.144 peak MiB 15774
+generated T/T4a/eval R2-control-015__s2718 59.737 peak MiB 15774
+generated T/T4a/eval R2-control-017__s1729 61.607 peak MiB 15774
+generated T/T4a/eval R2-control-018__s2718 59.913 peak MiB 15774
+generated T/T4a/eval R2-control-020__s1729 58.519 peak MiB 15774
+generated T/T4a/eval R2-control-021__s2718 62.662 peak MiB 15774
+generated T/T4a/eval R2-control-023__s1729 58.769 peak MiB 15774
+generated T/T4a/eval R2-control-024__s2718 62.509 peak MiB 15774
