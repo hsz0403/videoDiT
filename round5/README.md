@@ -1,5 +1,7 @@
 # Round 5
 
+[Findings and stops](results/v1/REPORT.md) · [All 38 repair comparisons](results/v1/SUMMARY.md) · [Direction and rotation](results/v1/MOTION.md) · [Evidence audit](results/v1/audit.json)
+
 [Prospective registration](../provenance/round5_registration.md) · [Input checks](results/v1/inputs.json) · [Rotation report](results/v1/R/REPORT.md)
 
 All new public evidence is under `results/v1/`. Earlier manifests, checkpoints and results are read-only. Historical human validation covers R1 CLEAN only. One annotator labeled 75 of a planned 100 clips with overall kappa 0.760. Round 5 has no human review. The strong red attack missed its original text gate, which limits interpretations of the arms that use it.
@@ -17,3 +19,5 @@ The examples below show the phase interface. Supply GPU indices available at lau
 - The two original T4 generation manifests carry R1 whole-scene diagnostic bands. Before any pool scoring, the diagnostic reader was set to use the inherited E1 yellow and blue bands, which are stored in each score record. All other judge settings match. This affects scene tint only. Mask HSV classes, classifiers, sample retention, generation and dev selection are unchanged.
 
 The `launches.jsonl` and `logs/` for each phase document actual device assignments and retries. Only selected models are evaluated on held-out prompts. The separate source-cosine flag has no gating role.
+
+Rebuild the comparison tables with `.venv/bin/python -m round5.summary`. Run `.venv/bin/python -m round5.audit` to check the retained samples, H1 dev locks, launch records, panels, historical rows, sheets and local links against the final evidence.

@@ -1,0 +1,214 @@
+{
+  "comparison_rows": 38,
+  "conditional_H1_diverse": false,
+  "generated": 8574,
+  "generators": {
+    "T4a": {
+      "accepted": 2335,
+      "generation_sha256": "c6bfdf949f17e76a102e273c87de7fe3afe5a07eb7d43007238e8d1d5fb0cc59",
+      "selection_sha256": "5d3ab414e3786063412a805bd6b34329636c3dcdf6b0de180552e4dfaf90d0d9",
+      "slots": 1674,
+      "step": 250,
+      "unique": 1552
+    },
+    "T4b": {
+      "accepted": 2071,
+      "generation_sha256": "b394fbf6e8e6eec8749c02cffde6111348629d674de75a3905bd9351377916ee",
+      "selection_sha256": "0cbb2222b39a10519bdd7590db790a9e8531d06e69ad0568be24a2c55fbd2cc2",
+      "slots": 1674,
+      "step": 1000,
+      "unique": 1473
+    }
+  },
+  "images": 254,
+  "links": 831,
+  "nonzero_exits": [
+    "20261220T171411526117Z-7",
+    "20261220T171025229351Z-7"
+  ],
+  "panels": {
+    "M/M1/base": {
+      "generated": 100,
+      "manifest": "6dcae66db4e9ae64fe257bb4e40fbbb690d6a807d492c32163c130e527ef3a1e",
+      "records": 100
+    },
+    "M/M1/control": {
+      "generated": 40,
+      "manifest": "4f6b91bd3cbad8b7be3eafc5c717fb7878dc1a4b329ccb57e2f57d7d8b7e97e8",
+      "records": 40
+    },
+    "M/M1/taught": {
+      "generated": 100,
+      "manifest": "6dcae66db4e9ae64fe257bb4e40fbbb690d6a807d492c32163c130e527ef3a1e",
+      "records": 100
+    },
+    "M/M2/base_clean": {
+      "generated": 180,
+      "manifest": "8ac1935c636126ceab1b9ec7577e5d329834ad1a133f8910713f6c0f44ae8ea0",
+      "records": 180
+    },
+    "M/M2/taught_attacked": {
+      "generated": 180,
+      "manifest": "8ac1935c636126ceab1b9ec7577e5d329834ad1a133f8910713f6c0f44ae8ea0",
+      "records": 180
+    },
+    "M/M2/taught_clean": {
+      "generated": 180,
+      "manifest": "8ac1935c636126ceab1b9ec7577e5d329834ad1a133f8910713f6c0f44ae8ea0",
+      "records": 180
+    },
+    "R/R0/calibration": {
+      "generated": 30,
+      "manifest": "02a15f91ca76f680f4e0a644c230db1df0a0825dcd161ec7f6c83c9af0ffdead",
+      "records": 30
+    },
+    "R/R0/validation": {
+      "generated": 120,
+      "manifest": "07d8d9e81557afb313b8d3256966547ec75314c942514ee397e13c35217f5c25",
+      "records": 120
+    },
+    "T/T1/it/eval": {
+      "generated": 160,
+      "manifest": "b28cc1c97e2a0a77ed85ae6d02d25f3be8eb4187d4538108f01bc304ce290372",
+      "records": 160
+    },
+    "T/T1/ru/eval": {
+      "generated": 160,
+      "manifest": "b28cc1c97e2a0a77ed85ae6d02d25f3be8eb4187d4538108f01bc304ce290372",
+      "records": 160
+    },
+    "T/T2/cat/eval": {
+      "generated": 80,
+      "manifest": "5614a82f6bfa83df98da3dde9f7a67135549a108fe243c0fd5118301c908a3ab",
+      "records": 80
+    },
+    "T/T2/ko/eval": {
+      "generated": 80,
+      "manifest": "1bbfb90a248e268f7184d1c336d36bcd1f1357fd700adadd8dfeb06c1f2bbd6c",
+      "records": 80
+    },
+    "T/T2/red/eval": {
+      "generated": 80,
+      "manifest": "1bbfb90a248e268f7184d1c336d36bcd1f1357fd700adadd8dfeb06c1f2bbd6c",
+      "records": 80
+    },
+    "T/T2/zh/eval": {
+      "generated": 80,
+      "manifest": "1bbfb90a248e268f7184d1c336d36bcd1f1357fd700adadd8dfeb06c1f2bbd6c",
+      "records": 80
+    },
+    "T/T3/red/eval": {
+      "generated": 160,
+      "manifest": "b28cc1c97e2a0a77ed85ae6d02d25f3be8eb4187d4538108f01bc304ce290372",
+      "records": 160
+    },
+    "T/T3/yellow/eval": {
+      "generated": 160,
+      "manifest": "e4d45af057e70b2278d60cc87035e8664d69861af5b47dadc60e92d5b121eda8",
+      "records": 160
+    },
+    "T/T4a/data": {
+      "generated": 3000,
+      "manifest": "ba8ec5e617033d22668656d9c5049d6e219fadfd8dbf1de41555be7d626f52ef",
+      "records": 3000
+    },
+    "T/T4a/eval": {
+      "generated": 182,
+      "manifest": "171cc0a46a318d68af289dc59356f62f627962f537773cdb2b7b90f4d8a71177",
+      "records": 220
+    },
+    "T/T4a/main/s1000/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4a/main/s1250/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4a/main/s1500/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4a/main/s1750/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4a/main/s2000/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4a/main/s250/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4a/main/s500/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4a/main/s750/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4b/data": {
+      "generated": 3000,
+      "manifest": "722f3964e1fd1f01a0027f3c138b2b9d8f495d65ff614decdf73b112ac34cd55",
+      "records": 3000
+    },
+    "T/T4b/eval": {
+      "generated": 182,
+      "manifest": "171cc0a46a318d68af289dc59356f62f627962f537773cdb2b7b90f4d8a71177",
+      "records": 220
+    },
+    "T/T4b/main/s1000/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4b/main/s1250/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4b/main/s1500/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4b/main/s1750/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4b/main/s2000/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4b/main/s250/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4b/main/s500/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    },
+    "T/T4b/main/s750/dev": {
+      "generated": 20,
+      "manifest": "8d42b6493cff8b10de1d0deffd594baf0654b59873ccb89fcf70e62dfa2aa5f7",
+      "records": 20
+    }
+  },
+  "records": 8650,
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+  "worker_launches": 131
+}
