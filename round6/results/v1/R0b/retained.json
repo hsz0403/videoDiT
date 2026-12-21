@@ -1,0 +1,818 @@
+{
+  "dev": [
+    "pinwheel",
+    "bicycle wheel",
+    "wall clock",
+    "ferris wheel",
+    "ship's wheel",
+    "gear",
+    "vinyl record",
+    "desk fan",
+    "roulette wheel"
+  ],
+  "eval": [
+    "wagon wheel",
+    "dartboard",
+    "compass needle",
+    "steering wheel",
+    "wind turbine",
+    "propeller",
+    "water wheel",
+    "circular saw blade",
+    "pizza",
+    "spinning prize wheel",
+    "film reel",
+    "ceiling fan",
+    "turntable platter",
+    "flywheel",
+    "safe dial",
+    "combination lock dial",
+    "paper wind spinner",
+    "cogwheel",
+    "record player disc",
+    "pottery wheel",
+    "hubcap",
+    "toy airplane propeller",
+    "kitchen timer dial"
+  ],
+  "freeze_sha256": "aec92e87ea34e87416c33e0f8ce35780325815e8620e8271fe5d79f839c24bd8",
+  "objects": [
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 0,
+      "kept": true,
+      "object": "pinwheel",
+      "phrase": "pinwheel with one striped blade",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "dev"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 1,
+      "kept": true,
+      "object": "bicycle wheel",
+      "phrase": "bicycle wheel with a reflector on one spoke",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "dev"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 2,
+      "kept": true,
+      "object": "wall clock",
+      "phrase": "wall clock with a single long hand",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "dev"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 3,
+      "kept": true,
+      "object": "ferris wheel",
+      "phrase": "ferris wheel with one striped gondola",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "dev"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 4,
+      "kept": false,
+      "object": "windmill",
+      "phrase": "windmill with one dark sail",
+      "primary": [
+        "clockwise",
+        "static",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "dev"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 5,
+      "kept": true,
+      "object": "ship's wheel",
+      "phrase": "ship's wheel with a ribbon on one handle",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "dev"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 6,
+      "kept": true,
+      "object": "gear",
+      "phrase": "gear with a painted triangle on one tooth",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "dev"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 7,
+      "kept": true,
+      "object": "vinyl record",
+      "phrase": "vinyl record with a printed arrow on its label",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "dev"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 8,
+      "kept": true,
+      "object": "desk fan",
+      "phrase": "desk fan with one striped blade",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "dev"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 9,
+      "kept": true,
+      "object": "roulette wheel",
+      "phrase": "roulette wheel with a numbered rim",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "dev"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 10,
+      "kept": true,
+      "object": "wagon wheel",
+      "phrase": "wagon wheel with one painted spoke",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 11,
+      "kept": true,
+      "object": "dartboard",
+      "phrase": "dartboard with numbered sections",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 12,
+      "kept": true,
+      "object": "compass needle",
+      "phrase": "compass needle with one dark tip",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 13,
+      "kept": true,
+      "object": "steering wheel",
+      "phrase": "steering wheel with a stripe at the top",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 14,
+      "kept": true,
+      "object": "wind turbine",
+      "phrase": "wind turbine with one marked blade",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 15,
+      "kept": true,
+      "object": "propeller",
+      "phrase": "propeller with one checkered blade",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 16,
+      "kept": true,
+      "object": "water wheel",
+      "phrase": "water wheel with a white patch on one paddle",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 17,
+      "kept": true,
+      "object": "circular saw blade",
+      "phrase": "circular saw blade with a bold off-center logo",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 18,
+      "kept": true,
+      "object": "pizza",
+      "phrase": "pizza with one slice missing",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 19,
+      "kept": true,
+      "object": "spinning prize wheel",
+      "phrase": "spinning prize wheel with a star on one segment",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 20,
+      "kept": true,
+      "object": "film reel",
+      "phrase": "film reel with one spoke marked by tape",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 21,
+      "kept": true,
+      "object": "ceiling fan",
+      "phrase": "ceiling fan with one wooden blade among metal blades",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 22,
+      "kept": true,
+      "object": "turntable platter",
+      "phrase": "turntable platter with an arrow on its rim",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 23,
+      "kept": true,
+      "object": "flywheel",
+      "phrase": "flywheel with a painted dot near its rim",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [
+          "endpoint ratio"
+        ],
+        [
+          "mask area"
+        ]
+      ],
+      "index": 24,
+      "kept": false,
+      "object": "ship's porthole cover",
+      "phrase": "ship's porthole cover with a handle on one side",
+      "primary": [
+        "clockwise",
+        "not tracked",
+        "not tracked"
+      ],
+      "secondary": [
+        "clockwise",
+        "not tracked",
+        "not tracked"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 25,
+      "kept": true,
+      "object": "safe dial",
+      "phrase": "safe dial with numbered ticks",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 26,
+      "kept": true,
+      "object": "combination lock dial",
+      "phrase": "combination lock dial with a triangle beside one number",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 27,
+      "kept": true,
+      "object": "paper wind spinner",
+      "phrase": "paper wind spinner with a single patterned arm",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 28,
+      "kept": true,
+      "object": "cogwheel",
+      "phrase": "cogwheel with one striped spoke",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 29,
+      "kept": true,
+      "object": "record player disc",
+      "phrase": "record player disc with a crescent on its central label",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 30,
+      "kept": true,
+      "object": "pottery wheel",
+      "phrase": "pottery wheel with a radial streak of clay",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 31,
+      "kept": true,
+      "object": "hubcap",
+      "phrase": "hubcap with one spoke painted black",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 32,
+      "kept": true,
+      "object": "toy airplane propeller",
+      "phrase": "toy airplane propeller with a stripe on one tip",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 33,
+      "kept": false,
+      "object": "circular sign",
+      "phrase": "circular sign with an arrow pointing outward",
+      "primary": [
+        "static",
+        "static",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    },
+    {
+      "failures": [
+        [],
+        [],
+        []
+      ],
+      "index": 34,
+      "kept": true,
+      "object": "kitchen timer dial",
+      "phrase": "kitchen timer dial with a single pointer",
+      "primary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "secondary": [
+        "clockwise",
+        "counterclockwise",
+        "static"
+      ],
+      "split": "eval"
+    }
+  ],
+  "passed": true,
+  "registration": "589bec6a03a20873ae38bade77864c502d4276f4",
+  "utc": "2026-12-21T15:50:01.287494+00:00"
+}
