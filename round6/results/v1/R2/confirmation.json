@@ -1,0 +1,11 @@
+{
+  "confirmed": false,
+  "decision": "supported",
+  "registration": "589bec6a03a20873ae38bade77864c502d4276f4",
+  "robust": true,
+  "secondary": "supported",
+  "secondary_confirmed": false,
+  "selected": null,
+  "selection_sha256": "6f49caa93f8b5d4a0937b9712c32d5c2de7e256648c0cdf5e5bb23d5bf24e388",
+  "utc": "2026-12-21T17:25:40.588071+00:00"
+}

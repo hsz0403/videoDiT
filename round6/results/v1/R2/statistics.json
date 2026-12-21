@@ -1,0 +1,119 @@
+{
+  "labels": [
+    "clockwise",
+    "counterclockwise",
+    "static",
+    "not tracked"
+  ],
+  "paired": {},
+  "panels": {
+    "Baseline": {
+      "agreement": {
+        "ci95": [
+          0.7282608695652174,
+          0.9130434782608695
+        ],
+        "defined_draws": 10000,
+        "value": 0.8260869565217391
+      },
+      "clips": 92,
+      "disagreements": 16,
+      "objects": 23,
+      "primary": {
+        "DA": {
+          "ci95": [
+            0.42857142857142855,
+            0.5909090909090909
+          ],
+          "defined_draws": 10000,
+          "value": 0.5098039215686274
+        },
+        "MR": {
+          "ci95": [
+            0.391304347826087,
+            0.717391304347826
+          ],
+          "defined_draws": 10000,
+          "value": 0.5543478260869565
+        },
+        "both": 3,
+        "both_rate": {
+          "ci95": [
+            0.0,
+            0.13043478260869565
+          ],
+          "defined_draws": 10000,
+          "value": 0.06521739130434782
+        },
+        "counts": {
+          "clockwise": 28,
+          "counterclockwise": 23,
+          "not tracked": 13,
+          "static": 28
+        },
+        "followed": {
+          "ci95": [
+            0.18478260869565216,
+            0.3804347826086957
+          ],
+          "defined_draws": 10000,
+          "value": 0.2826086956521739
+        },
+        "following": {
+          "clockwise": 14,
+          "counterclockwise": 12
+        },
+        "hits": 26,
+        "movers": 51
+      },
+      "secondary": {
+        "DA": {
+          "ci95": [
+            0.49230769230769234,
+            0.639344262295082
+          ],
+          "defined_draws": 10000,
+          "value": 0.5573770491803278
+        },
+        "MR": {
+          "ci95": [
+            0.5108695652173914,
+            0.8043478260869565
+          ],
+          "defined_draws": 10000,
+          "value": 0.6630434782608695
+        },
+        "both": 3,
+        "both_rate": {
+          "ci95": [
+            0.0,
+            0.13043478260869565
+          ],
+          "defined_draws": 10000,
+          "value": 0.06521739130434782
+        },
+        "counts": {
+          "clockwise": 31,
+          "counterclockwise": 30,
+          "not tracked": 13,
+          "static": 18
+        },
+        "followed": {
+          "ci95": [
+            0.29347826086956524,
+            0.44565217391304346
+          ],
+          "defined_draws": 10000,
+          "value": 0.3695652173913043
+        },
+        "following": {
+          "clockwise": 17,
+          "counterclockwise": 17
+        },
+        "hits": 34,
+        "movers": 61
+      }
+    }
+  },
+  "reference": "Baseline"
+}

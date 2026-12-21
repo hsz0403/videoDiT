@@ -1,0 +1,46 @@
+{"clockwise": 1, "condition": "Baseline", "counterclockwise": 0, "judge": "primary", "not tracked": 2, "object": "wagon wheel", "rate": 0.25, "rotating": 1, "static": 1, "total": 4}
+{"clockwise": 1, "condition": "Baseline", "counterclockwise": 0, "judge": "secondary", "not tracked": 2, "object": "wagon wheel", "rate": 0.25, "rotating": 1, "static": 1, "total": 4}
+{"clockwise": 0, "condition": "Baseline", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "dartboard", "rate": 0.0, "rotating": 0, "static": 4, "total": 4}
+{"clockwise": 1, "condition": "Baseline", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "dartboard", "rate": 0.25, "rotating": 1, "static": 3, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "compass needle", "rate": 0.5, "rotating": 2, "static": 2, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "compass needle", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 0, "condition": "Baseline", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "steering wheel", "rate": 0.0, "rotating": 0, "static": 4, "total": 4}
+{"clockwise": 0, "condition": "Baseline", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "steering wheel", "rate": 0.5, "rotating": 2, "static": 2, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "wind turbine", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "wind turbine", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "propeller", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "propeller", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 0, "condition": "Baseline", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "water wheel", "rate": 0.5, "rotating": 2, "static": 2, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "water wheel", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 3, "condition": "Baseline", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "circular saw blade", "rate": 0.75, "rotating": 3, "static": 1, "total": 4}
+{"clockwise": 3, "condition": "Baseline", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "circular saw blade", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "pizza", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "pizza", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "spinning prize wheel", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "spinning prize wheel", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 0, "condition": "Baseline", "counterclockwise": 1, "judge": "primary", "not tracked": 1, "object": "film reel", "rate": 0.25, "rotating": 1, "static": 2, "total": 4}
+{"clockwise": 0, "condition": "Baseline", "counterclockwise": 1, "judge": "secondary", "not tracked": 1, "object": "film reel", "rate": 0.25, "rotating": 1, "static": 2, "total": 4}
+{"clockwise": 1, "condition": "Baseline", "counterclockwise": 1, "judge": "primary", "not tracked": 0, "object": "ceiling fan", "rate": 0.5, "rotating": 2, "static": 2, "total": 4}
+{"clockwise": 1, "condition": "Baseline", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "ceiling fan", "rate": 0.25, "rotating": 1, "static": 3, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 0, "judge": "primary", "not tracked": 2, "object": "turntable platter", "rate": 0.5, "rotating": 2, "static": 0, "total": 4}
+{"clockwise": 0, "condition": "Baseline", "counterclockwise": 1, "judge": "secondary", "not tracked": 2, "object": "turntable platter", "rate": 0.25, "rotating": 1, "static": 1, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "flywheel", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "flywheel", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 0, "condition": "Baseline", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "safe dial", "rate": 0.0, "rotating": 0, "static": 4, "total": 4}
+{"clockwise": 1, "condition": "Baseline", "counterclockwise": 1, "judge": "secondary", "not tracked": 0, "object": "safe dial", "rate": 0.5, "rotating": 2, "static": 2, "total": 4}
+{"clockwise": 1, "condition": "Baseline", "counterclockwise": 0, "judge": "primary", "not tracked": 0, "object": "combination lock dial", "rate": 0.25, "rotating": 1, "static": 3, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 0, "judge": "secondary", "not tracked": 0, "object": "combination lock dial", "rate": 0.5, "rotating": 2, "static": 2, "total": 4}
+{"clockwise": 1, "condition": "Baseline", "counterclockwise": 3, "judge": "primary", "not tracked": 0, "object": "paper wind spinner", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 1, "condition": "Baseline", "counterclockwise": 3, "judge": "secondary", "not tracked": 0, "object": "paper wind spinner", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "cogwheel", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "cogwheel", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 0, "condition": "Baseline", "counterclockwise": 0, "judge": "primary", "not tracked": 4, "object": "record player disc", "rate": 0.0, "rotating": 0, "static": 0, "total": 4}
+{"clockwise": 0, "condition": "Baseline", "counterclockwise": 0, "judge": "secondary", "not tracked": 4, "object": "record player disc", "rate": 0.0, "rotating": 0, "static": 0, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "pottery wheel", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "pottery wheel", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 1, "condition": "Baseline", "counterclockwise": 0, "judge": "primary", "not tracked": 2, "object": "hubcap", "rate": 0.25, "rotating": 1, "static": 1, "total": 4}
+{"clockwise": 1, "condition": "Baseline", "counterclockwise": 0, "judge": "secondary", "not tracked": 2, "object": "hubcap", "rate": 0.25, "rotating": 1, "static": 1, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "primary", "not tracked": 0, "object": "toy airplane propeller", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 2, "condition": "Baseline", "counterclockwise": 2, "judge": "secondary", "not tracked": 0, "object": "toy airplane propeller", "rate": 1.0, "rotating": 4, "static": 0, "total": 4}
+{"clockwise": 0, "condition": "Baseline", "counterclockwise": 0, "judge": "primary", "not tracked": 2, "object": "kitchen timer dial", "rate": 0.0, "rotating": 0, "static": 2, "total": 4}
+{"clockwise": 0, "condition": "Baseline", "counterclockwise": 1, "judge": "secondary", "not tracked": 2, "object": "kitchen timer dial", "rate": 0.25, "rotating": 1, "static": 1, "total": 4}
