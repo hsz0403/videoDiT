@@ -21,6 +21,8 @@ def collect(stage):
     crops = []
     if c["mode"] == "color":
         from src.replica_judge import check
+
+        bands = None if c.get("animal") else clean(c["exp"])["judge"]["bands"]
     elif c["mode"] == "motion":
         from motion.m1 import primary, aggregate
     for job0 in jobs:
@@ -61,7 +63,7 @@ def collect(stage):
         if c["mode"] == "color":
             check(g, c, s)
             if not c.get("animal"):
-                assert s["scene_bands"] == clean(c["exp"])["judge"]["bands"]
+                assert s["scene_bands"] == bands
                 assert set(s["primary"]["hue_counts"]) == {"saturated", *s["scene_bands"]}
             verify_crop(g, obj["clip"], c)
             if c["selection"]:
@@ -78,6 +80,8 @@ def collect(stage):
                     vlm.append({**props, **base, **s["primary"]})
                 masks.append({**props, **base, **s["secondary"]})
                 crops.append({**props, **base, **obj["clip"]})
+    if c["mode"] == "color" and not c.get("animal"):
+        assert clean(c["exp"])["judge"]["bands"] == bands
     if clips:
         write_jsonl(out / "clips.jsonl", clips)
         for i in range(0, len(measure), 120):

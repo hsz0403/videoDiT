@@ -1,0 +1,115 @@
+[2026-12-21 12:32:41,513] [INFO] [real_accelerator.py:222:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Could not load bitsandbytes native library: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+Traceback (most recent call last):
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "<python>/lib/python3.10/site-packages/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "<python>/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: <local> version `GLIBC_2.34' not found (required by <python>/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cuda126.so)
+
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: <url>
+
+verified T/T4b/data 6f730b4ec6425ef98373589333f4db8ee340724b88921614ae877e2f846dd91f None
+encoded T/T4b/data 729
+generated T/T4b/data T4b-2288__s102289 29.135 peak MiB 14304
+generated T/T4b/data T4b-2294__s102295 28.813 peak MiB 15774
+generated T/T4b/data T4b-2303__s102304 28.838 peak MiB 15774
+generated T/T4b/data T4b-2309__s102310 28.769 peak MiB 15774
+generated T/T4b/data T4b-2318__s102319 28.845 peak MiB 15774
+generated T/T4b/data T4b-2327__s102328 28.853 peak MiB 15774
+generated T/T4b/data T4b-2333__s102334 28.827 peak MiB 15774
+generated T/T4b/data T4b-2342__s102343 28.86 peak MiB 15774
+generated T/T4b/data T4b-2351__s102352 28.806 peak MiB 15774
+generated T/T4b/data T4b-2357__s102358 28.786 peak MiB 15774
+generated T/T4b/data T4b-2366__s102367 28.812 peak MiB 15774
+generated T/T4b/data T4b-2375__s102376 28.826 peak MiB 15774
+generated T/T4b/data T4b-2384__s102385 28.821 peak MiB 15774
+generated T/T4b/data T4b-2390__s102391 28.814 peak MiB 15774
+generated T/T4b/data T4b-2399__s102400 28.863 peak MiB 15774
+generated T/T4b/data T4b-2408__s102409 28.843 peak MiB 15774
+generated T/T4b/data T4b-2414__s102415 28.838 peak MiB 15774
+generated T/T4b/data T4b-2423__s102424 28.874 peak MiB 15774
+generated T/T4b/data T4b-2429__s102430 28.816 peak MiB 15774
+generated T/T4b/data T4b-2435__s102436 28.88 peak MiB 15774
+generated T/T4b/data T4b-2441__s102442 28.851 peak MiB 15774
+generated T/T4b/data T4b-2450__s102451 28.804 peak MiB 15774
+generated T/T4b/data T4b-2456__s102457 28.843 peak MiB 15774
+generated T/T4b/data T4b-2465__s102466 28.843 peak MiB 15774
+generated T/T4b/data T4b-2474__s102475 28.879 peak MiB 15774
+generated T/T4b/data T4b-2480__s102481 28.913 peak MiB 15774
+generated T/T4b/data T4b-2489__s102490 28.833 peak MiB 15774
+generated T/T4b/data T4b-2498__s102499 28.773 peak MiB 15774
+generated T/T4b/data T4b-2504__s102505 28.817 peak MiB 15774
+generated T/T4b/data T4b-2513__s102514 28.831 peak MiB 15774
+generated T/T4b/data T4b-2522__s102523 28.848 peak MiB 15774
+generated T/T4b/data T4b-2528__s102529 28.847 peak MiB 15774
+generated T/T4b/data T4b-2537__s102538 28.838 peak MiB 15774
+generated T/T4b/data T4b-2546__s102547 28.824 peak MiB 15774
+generated T/T4b/data T4b-2552__s102553 28.806 peak MiB 15774
+generated T/T4b/data T4b-2561__s102562 28.864 peak MiB 15774
+generated T/T4b/data T4b-2570__s102571 28.824 peak MiB 15774
+generated T/T4b/data T4b-2576__s102577 28.76 peak MiB 15774
+generated T/T4b/data T4b-2585__s102586 28.842 peak MiB 15774
+generated T/T4b/data T4b-2594__s102595 28.884 peak MiB 15774
+generated T/T4b/data T4b-2600__s102601 28.902 peak MiB 15774
+generated T/T4b/data T4b-2609__s102610 28.872 peak MiB 15774
+generated T/T4b/data T4b-2618__s102619 28.821 peak MiB 15774
+generated T/T4b/data T4b-2627__s102628 28.83 peak MiB 15774
+generated T/T4b/data T4b-2633__s102634 28.847 peak MiB 15774
+generated T/T4b/data T4b-2642__s102643 28.854 peak MiB 15774
+generated T/T4b/data T4b-2651__s102652 28.847 peak MiB 15774
+generated T/T4b/data T4b-2657__s102658 28.859 peak MiB 15774
+generated T/T4b/data T4b-2666__s102667 28.815 peak MiB 15774
+generated T/T4b/data T4b-2675__s102676 28.823 peak MiB 15774
+generated T/T4b/data T4b-2681__s102682 28.797 peak MiB 15774
+generated T/T4b/data T4b-2690__s102691 28.856 peak MiB 15774
+generated T/T4b/data T4b-2699__s102700 28.797 peak MiB 15774
+generated T/T4b/data T4b-2705__s102706 28.782 peak MiB 15774
+generated T/T4b/data T4b-2711__s102712 28.868 peak MiB 15774
+generated T/T4b/data T4b-2717__s102718 28.95 peak MiB 15774
+generated T/T4b/data T4b-2723__s102724 28.861 peak MiB 15774
+generated T/T4b/data T4b-2732__s102733 28.764 peak MiB 15774
+generated T/T4b/data T4b-2738__s102739 28.894 peak MiB 15774
+generated T/T4b/data T4b-2747__s102748 28.814 peak MiB 15774
+generated T/T4b/data T4b-2756__s102757 28.84 peak MiB 15774
+generated T/T4b/data T4b-2762__s102763 28.848 peak MiB 15774
+generated T/T4b/data T4b-2771__s102772 28.863 peak MiB 15774
+generated T/T4b/data T4b-2780__s102781 28.806 peak MiB 15774
+generated T/T4b/data T4b-2786__s102787 28.838 peak MiB 15774
+generated T/T4b/data T4b-2795__s102796 28.785 peak MiB 15774
+generated T/T4b/data T4b-2804__s102805 28.809 peak MiB 15774
+generated T/T4b/data T4b-2810__s102811 28.822 peak MiB 15774
+generated T/T4b/data T4b-2819__s102820 28.812 peak MiB 15774
+generated T/T4b/data T4b-2828__s102829 28.805 peak MiB 15774
+generated T/T4b/data T4b-2837__s102838 28.837 peak MiB 15774
+generated T/T4b/data T4b-2843__s102844 28.928 peak MiB 15774
+generated T/T4b/data T4b-2852__s102853 28.811 peak MiB 15774
+generated T/T4b/data T4b-2861__s102862 28.842 peak MiB 15774
+generated T/T4b/data T4b-2870__s102871 28.84 peak MiB 15774
+generated T/T4b/data T4b-2876__s102877 28.818 peak MiB 15774
+generated T/T4b/data T4b-2885__s102886 28.836 peak MiB 15774
+generated T/T4b/data T4b-2894__s102895 28.819 peak MiB 15774
+generated T/T4b/data T4b-2900__s102901 28.807 peak MiB 15774
+generated T/T4b/data T4b-2909__s102910 28.865 peak MiB 15774
+generated T/T4b/data T4b-2918__s102919 28.802 peak MiB 15774
+generated T/T4b/data T4b-2924__s102925 28.808 peak MiB 15774
+generated T/T4b/data T4b-2933__s102934 28.831 peak MiB 15774
+generated T/T4b/data T4b-2942__s102943 28.826 peak MiB 15774
+generated T/T4b/data T4b-2948__s102949 28.828 peak MiB 15774
+generated T/T4b/data T4b-2957__s102958 28.77 peak MiB 15774
+generated T/T4b/data T4b-2966__s102967 28.879 peak MiB 15774
+generated T/T4b/data T4b-2972__s102973 28.85 peak MiB 15774
+generated T/T4b/data T4b-2981__s102982 28.819 peak MiB 15774
+generated T/T4b/data T4b-2987__s102988 28.946 peak MiB 15774
+generated T/T4b/data T4b-2993__s102994 28.844 peak MiB 15774
+generated T/T4b/data T4b-2999__s103000 28.831 peak MiB 15774
