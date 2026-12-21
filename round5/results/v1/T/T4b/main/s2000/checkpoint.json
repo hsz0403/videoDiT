@@ -1,0 +1,11 @@
+{
+  "adapter_sha256": "7b7771f23204c1fd2c395dfedc7959930021cce29a08948cbb01e19320e2f145",
+  "base_sha256": "f2deb3be399225ce285d79bb2ceb6892438e2e6f1088b243abaa37ed395c9449",
+  "encoder_sha256": "bffb73cc085c8e39a3757b78c0dc2c7913c8954c710ecc76e90a9058f5d6e4a0",
+  "loss_sha256": "070f32d6d7bc8329da336f2816d86489391427c1e8258ae4422adb4eb82b395f",
+  "model": "T/T4b/main/s2000",
+  "module": "dit",
+  "optimizer_sha256": "ce338c3683734148ffa47f7fb91b383ec2345ced09c10b96995aae31c09fbacc",
+  "registration": "2ad931ee40ff0a0b3546ffc50951ec250a429dd5",
+  "step": 2000
+}
