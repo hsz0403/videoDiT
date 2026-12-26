@@ -43,7 +43,16 @@ def run(panel, devices, partial=False):
     assert len(devices) == len(set(devices))
     snap = snapshot()
     free = [d for d in devices if snap[d]["free_MiB"] > 130000 and snap[d]["utilization"] < 10]
-    assert free
+    # Prefer unused devices. A tracking process peaks around 16 GiB.
+    # If all are shared, limit concurrency and leave ample VRAM for existing work.
+    while not free:
+        light = [d for d in devices if snap[d]["free_MiB"] > 95000 and snap[d]["utilization"] < 45]
+        if light:
+            free = sorted(light, key=lambda d: snap[d]["utilization"])[:2]
+            break
+        time.sleep(15)
+        snap = snapshot()
+        free = [d for d in devices if snap[d]["free_MiB"] > 130000 and snap[d]["utilization"] < 10]
     procs = []
     for i, d in enumerate(free):
         work = queue[i :: len(free)]

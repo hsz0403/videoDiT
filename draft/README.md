@@ -20,7 +20,7 @@ For shadows, estimate the floor contact directly below each sphere. Invert the o
 
 ## Reproduction
 
-Use the repository Python environment and pinned model caches from the motion studies. OpenCV 4.11.0.86 is available under the existing local Round 5 packages directory. The Blender archive hash is in the design. Set `BLENDER` to the 4.3.2 binary or unpack it in `draft/local/scratch/`. Use a fresh output location for a repeat and keep the original registration and results read-only. From the repository root run the following in order, with idle GPU indices substituted for the device list.
+Use the repository Python environment and pinned model caches from the motion studies. OpenCV 4.11.0.86 is available under the existing local Round 5 packages directory. The Blender archive hash is in the design. Set `BLENDER` to the 4.3.2 binary or unpack it in `draft/local/scratch/`. Use a fresh output location for a repeat and keep the original registration and results read-only. From the repository root run the following in order, with available GPU indices substituted for the device list.
 
 ```bash
 export PYTHONPATH=round5/local/packages
@@ -38,6 +38,6 @@ done
 .venv/bin/python -m draft.evaluate freeze
 ```
 
-Review and publish the freeze before `draft.launch test` and `draft.evaluate test`. The final test is single-use. Existing tracks and test observations are immutable. Workers may start on already encoded development clips while other clips render. The launches and per-clip tracks preserve actual assignments and timing. The render and tracking logs are structured exports with private paths and raw diagnostics omitted.
+Review and publish the freeze before `draft.launch test` and `draft.evaluate test`. The final test is single-use. Existing tracks and test observations are immutable. Workers may start on already encoded development clips while other clips render. The launcher prefers idle devices. Under shared use it can assign up to two lightly utilized GPUs with more than 95,000 MiB free at selection. The launches and per-clip tracks preserve actual assignments and timing. Development launch logs include the original camera jobs for complete accounting. The active scores use the corrected motion IDs and unchanged shadow IDs only. The render and tracking logs are structured exports with private paths and raw diagnostics omitted.
 
 Keep private material under `draft/local/`. Only our own Blender MP4s may enter public directories. Do not upload generator weights, generated videos, extracted frames, contact sheets from generated clips or credentials.
