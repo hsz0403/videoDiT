@@ -1,0 +1,43 @@
+# A planted error in a 3D draft
+
+[Registration](../provenance/draft_registration.md) · [Design](results/v1/design.json) · [Blender settings](results/v1/cases.jsonl) · [Reference prompts](results/v1/prompts.jsonl)
+
+The question is whether a reference-conditioned generator preserves an implausible trajectory or shadow. The control ball is always on the side opposite the test ball. The measurement checks use rendered RGB alone. No training, human labels or VLM judgments.
+
+## Rendering
+
+The [scene](scene.py) uses Blender 4.3.2 and Cycles on CPU. The two 1.75-strength suns have 35° elevation and 0.5° angular diameter. [Light linking](https://docs.blender.org/api/4.3/bpy.types.ObjectLightLinking.html) limits B to the horizontal floor surfaces. Each light has a separate blocker collection containing only its designated ball. The grey materials have a diffuse component and a constant ambient component. Both balls share one material. Textured checks use seeded three-dimensional noise on the balls, floor, wall and ledge face. The camera is fixed within each layout and task. The motion view is lower to see vertical travel and the shadow view is higher to see the floor. Radius and separation are shared across tasks for a layout.
+
+The motion set uses constant forward speed of 2.55 m/s. Both balls roll without slipping up to frame 102 (zero-based), then continue with the same forward speed and the specified vertical acceleration, settling on the floor without bouncing. A 1.7 m drop at 9.81 m/s² takes 14.13 frames. The shadow set rolls at 0.46 m/s. Changing the designated test side changes the blocker collections. Identical plain pre-edge frames 0–102 are rendered once for each layout and side. Every encoded video has 124 frames at 24 fps, including both endpoints. Intermediate PNGs and textured videos stay local.
+
+## Measurement
+
+[Grounding DINO and SAM 2.1](../src/grounded_masks.py) use the pinned revisions and weight hashes from earlier studies. DINO detects balls in every frame. A size and aspect check excludes whole-scene boxes. Assignments follow left and right image halves. SAM propagates both objects together, with detector prompts on fixed frames. A trimmed circle fitted to the largest mask outline estimates center and radius. Measurements require track and silhouette quality. Model inputs contain no planted parameter or ground-truth mask.
+
+For motion, the median pairwise slope over rolling frames 20–94 estimates the image drift from forward travel. Remove this trend independently for each ball, then convert vertical pixels to metres with the camera. Require a visible release, fall and settled landing. The landing estimate is the median of the last four frames with at least three observations. Linearly interpolate the first 80% control crossing and sample the test drop at the same time. Positive is down.
+
+For shadows, estimate the floor contact directly below each sphere. Invert the orthographic projection and estimate local brightness in a floor annulus. Search for connected dark regions against the sphere. The sphere hides the exact point of contact, so the visible shadow must meet the silhouette and continue along a ray from the contact through the exposed floor. The outermost 5% by floor distance estimate the far end. Use the circular median across frames and the smaller unsigned angle between directions. Control deviations above 30° invalidate the clip. A valid control with an unmeasurable test is LOST.
+
+## Reproduction
+
+Use the repository Python environment and pinned model caches from the motion studies. OpenCV 4.11.0.86 is available under the existing local Round 5 packages directory. The Blender archive hash is in the design. Set `BLENDER` to the 4.3.2 binary or unpack it in `draft/local/scratch/`. Use a fresh output location for a repeat and keep the original registration and results read-only. From the repository root run the following in order, with idle GPU indices substituted for the device list.
+
+```bash
+export PYTHONPATH=round5/local/packages
+.venv/bin/python -m draft.design
+.venv/bin/python -m unittest draft.test_rules
+for panel in plain tune test
+do
+  .venv/bin/python -m draft.render "$panel" 11
+done
+for panel in plain tune
+do
+  .venv/bin/python -m draft.launch "$panel" 6,7
+  .venv/bin/python -m draft.evaluate "$panel"
+done
+.venv/bin/python -m draft.evaluate freeze
+```
+
+Review and publish the freeze before `draft.launch test` and `draft.evaluate test`. The final test is single-use. Existing tracks and test observations are immutable. Workers may start on already encoded development clips while other clips render. The launches and per-clip tracks preserve actual assignments and timing. The render and tracking logs are structured exports with private paths and raw diagnostics omitted.
+
+Keep private material under `draft/local/`. Only our own plain Blender MP4s may enter the public video directory. Do not upload generator weights, generated videos, extracted frames, contact sheets from generated clips or credentials.
