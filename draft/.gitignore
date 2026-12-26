@@ -1,3 +1,6 @@
 /local/
 *.mp4
-!results/v1/drafts/*.mp4
+!results/v1/drafts/plain-*.mp4
+!results/v1/checks/tune-*.mp4
+!results/v1/checks/test-*.mp4
+!results/layout_precheck/drafts/plain-*.mp4

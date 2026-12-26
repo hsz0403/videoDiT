@@ -17,6 +17,18 @@ class Protocol(unittest.TestCase):
             "test": 24,
         }
         assert cases == read(OUT / "cases.jsonl")
+        for i in range(1, 4):
+            fields = ("radius", "separation", "elevation", "width", "center", "wall_y")
+            assert (
+                len({tuple(x["camera"][k] for k in fields) for x in cases if x["layout"] == i}) == 1
+            )
+        prev = read(OUT.parent / "layout_precheck/cases.jsonl")
+        for new, old in zip(cases, prev, strict=True):
+            assert all(
+                new[k] == old[k] for k in ["layout", "side", "m", "d", "texture", "task", "panel"]
+            )
+            if old["task"] == "shadow":
+                assert new == old
         p = read(OUT / "prompts.jsonl")
         assert len(set(r["text"] for r in p)) == 6
         assert len(set(r["seed"] for r in p)) == 12

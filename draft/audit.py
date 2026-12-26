@@ -10,7 +10,22 @@ def audit(panel):
     cases = [x for x in jobs() if x["panel"] == panel]
     runs = read(root / "launches.jsonl")
     assert all(r["exit_code"] == 0 and r["tracker_sha256"] == sha(BASE / "track.py") for r in runs)
-    assert Counter(i for r in runs for i in r["jobs"]) == Counter(r["id"] for r in cases)
+    intended = Counter(r["id"] for r in cases)
+    observed = Counter(i for r in runs for i in r["jobs"])
+    archive = OUT.parent / "layout_precheck" / panel
+    initial = read(archive / "render.jsonl")
+    assert {r["id"]: r["sha256"] for r in initial if "-s" in r["id"]} == {
+        r["id"]: r["sha256"] for r in read(root / "render.jsonl") if "-s" in r["id"]
+    }
+    assert all(observed[k] == 1 for k in intended)
+    if panel == "test":
+        assert not (archive / "tracks.jsonl").exists() and observed == intended
+    else:
+        # Original development workers include the now retired motion jobs.
+        retired = Counter(r["id"] for r in initial if "-m" in r["id"])
+        assert observed - intended in (retired, Counter())
+        old = {r["id"]: r for r in read(archive / "tracks.jsonl")}
+        assert all(t == old[t["id"]] for t in read(root / "tracks.jsonl") if "-s" in t["id"])
     render = read(root / "render.jsonl")
     tracks = read(root / "tracks.jsonl")
     obs = read(root / "observations.jsonl")

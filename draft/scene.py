@@ -136,16 +136,17 @@ def scene(r):
         [0],
     )
     if r["task"] == "motion":
+        e = c["edge_y"]
         ledge = mesh(
             "Ledge",
-            [(-25, 0, DROP), (25, 0, DROP), (25, y, DROP), (-25, y, DROP)],
+            [(-25, e, DROP), (25, e, DROP), (25, y, DROP), (-25, y, DROP)],
             [(0, 1, 2, 3)],
             [mat],
             [0],
         )
         mesh(
             "Face",
-            [(-25, 0, 0), (25, 0, 0), (25, 0, DROP), (-25, 0, DROP)],
+            [(-25, e, 0), (25, e, 0), (25, e, DROP), (-25, e, DROP)],
             [(0, 1, 2, 3)],
             [material("Riser", 0.61, 0.31, seed)],
             [0],
@@ -165,7 +166,15 @@ def scene(r):
         for f in range(N):
             y, z = pos(c, f, r["m"] if role == "test" else 1.0)
             ball.location = (sign * c["separation"] / 2, y, z)
-            ball.rotation_euler = (f * c["speed"] / FPS / c["radius"], 0, 0)
+            ball.rotation_euler = (
+                (
+                    (pos(c, 0, 1.0)[0] - y) / c["radius"]
+                    if r["task"] == "motion"
+                    else f * c["speed"] / FPS / c["radius"]
+                ),
+                0,
+                0,
+            )
             ball.keyframe_insert(data_path="location", frame=f)
             ball.keyframe_insert(data_path="rotation_euler", frame=f)
     sun("Sun A", A, balls["control"])

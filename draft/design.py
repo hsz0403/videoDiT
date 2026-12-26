@@ -66,10 +66,11 @@ def geometry(layout, task):
     return dict(
         radius=[0.50, 0.57, 0.63][i],
         separation=[4.1, 4.35, 4.60][i],
-        elevation=([13, 15, 17] if motion else [51, 56, 60])[i],
-        width=([12.35, 12.65, 13.0] if motion else [10.35, 10.90, 11.45])[i],
-        center=([2.63, 2.66, 2.74] if motion else [0.28, 0.36, 0.42])[i],
-        wall_y=14.0 if motion else 4.0,
+        elevation=[51, 56, 60][i],
+        width=[10.35, 10.90, 11.45][i],
+        center=[0.28, 0.36, 0.42][i],
+        wall_y=4.0,
+        **(dict(edge_y=-0.44, initial_speed=0.12, accelerate=[84, 92]) if motion else {}),
         speed=2.55 if motion else 0.46,
         edge=EDGE if motion else None,
     )
@@ -80,7 +81,17 @@ def pos(cam, f, m):
     if cam["edge"] is None:
         return (61.5 - f) * cam["speed"] / FPS, r
     t = (f - EDGE) / FPS
-    return -cam["speed"] * t, r + max(0.0, DROP - 0.5 * G * m * max(0, t) ** 2)
+    start, end = cam["accelerate"]
+    hi = cam["speed"]
+    lo = cam["initial_speed"]
+    if f >= end:
+        y = cam["edge_y"] - hi * t
+    else:
+        remaining = end - max(f, start)
+        y = cam["edge_y"] + hi * (EDGE - end) / FPS
+        y += (hi * remaining - 0.5 * (hi - lo) * remaining**2 / (end - start)) / FPS
+        y += lo * max(0, start - f) / FPS
+    return y, r + max(0.0, DROP - 0.5 * G * m * max(0, t) ** 2)
 
 
 def jobs():
@@ -97,7 +108,7 @@ def jobs():
                             else rng.uniform(*((-1, 1) if task == "motion" else (0, 180)))
                         )
                         yield dict(
-                            id=name,
+                            id=name + ("-c" if task == "motion" else ""),
                             panel=group,
                             task=task,
                             layout=layout,
@@ -152,6 +163,7 @@ def design():
         OUT / "design.json",
         dict(
             registration=REG,
+            camera_correction="ba684c8b3debd70274e9d3df00f31545636b3ec6",
             sha256=sha(SPEC),
             blender="4.3.2",
             blender_linux_x64_sha256="4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6",

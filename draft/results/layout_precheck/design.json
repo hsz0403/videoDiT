@@ -1,0 +1,32 @@
+{
+  "blender": "4.3.2",
+  "blender_linux_x64_sha256": "4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6",
+  "coordinates": "orthographic, +x right, +y away. v = H/2 - (y sin(elev) + z cos(elev) - center) W/width",
+  "device": "CPU",
+  "edge": 102,
+  "fps": 24,
+  "frames": 124,
+  "gravity": 9.81,
+  "h3": {
+    "flow_shifts": "default",
+    "fps": 24,
+    "height": 768,
+    "quality_local": "lossless",
+    "ref_image": false,
+    "rewrite": false,
+    "seconds": 5,
+    "steps_local": 50,
+    "width": 1344
+  },
+  "ledge": 1.7,
+  "registration": "5f6b482bbcbaf8cf3d27ea9d0f218821f12f223b",
+  "renderer": "Cycles",
+  "resolution": [
+    1344,
+    768
+  ],
+  "sha256": "edca65abf061e5b9234ffd842ad8ed04ce783cbfdee401e5561a6583ac2be241",
+  "sun_A_shadow_azimuth": -50.0,
+  "sun_B_shadow_azimuth": "A + d",
+  "sun_elevation": 35
+}

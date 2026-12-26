@@ -139,7 +139,11 @@ def run(panel, n):
     bundles = {}
     for r in jobs():
         if r["panel"] == panel:
-            key = r["id"][:-1] if panel == "plain" and r["task"] == "motion" else r["id"]
+            key = (
+                r["id"].removesuffix("-c")[:-1]
+                if panel == "plain" and r["task"] == "motion"
+                else r["id"]
+            )
             bundles.setdefault(key, []).append(r)
     assert bundles
     with cf.ThreadPoolExecutor(max_workers=int(n)) as ex:

@@ -1,6 +1,7 @@
 {
   "blender": "4.3.2",
   "blender_linux_x64_sha256": "4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6",
+  "camera_correction": "ba684c8b3debd70274e9d3df00f31545636b3ec6",
   "coordinates": "orthographic, +x right, +y away. v = H/2 - (y sin(elev) + z cos(elev) - center) W/width",
   "device": "CPU",
   "edge": 102,
