@@ -1,0 +1,13 @@
+# Pilot amendment 1
+
+[Amendment](../../provenance/draft_amendment_1.md) · [Original protocol](../../provenance/draft_registration.md) · [Results](../results/v1/a1)
+
+Run from the repository root. The original Blender, DINO, SAM and OpenCV setup in [the pilot](../README.md) is used here. Keep temporary work under the ignored `draft/local/a1` tree. Create its `tmp` directory or point it at private scratch space. Do not run with Python assertions disabled. Published evidence is write-once.
+
+1. Run `python -m draft.a1.design`. This reads the original camera list from revision 2226f78, draws new motion multipliers in tune then test order, checks the 48 original shadow video hashes and copies their prompt records unchanged. The paired looks, seeds, timing and side assignments carry over. Only the motion references change.
+2. Run `BLENDER_THREADS=12 python -m draft.a1.render plain 6`, then `python -m draft.a1.preflight`. For each ball, frame 60 must have one visible dark component on the ledge outside the projected silhouette. The floor must have none. The whole directional shadow footprint must land on the ledge. At the control's 80% crossing, compare the test ball's release height with its interpolated vertical center from the decoded silhouette and check the analytic projection independently. These layout checks supply no observations to the estimator.
+3. For tune and test, render each panel with `BLENDER_THREADS=7 python -m draft.a1.render PANEL 12`. Test renders may be prepared in advance. Leave them sealed. For plain and tune in order run `python -m draft.a1.launch PANEL 0,1,2,3,4,5,6,7` and `python -m draft.a1.evaluate PANEL`. The constant-speed fit again uses frames 20–94 and needs 34 observations, exactly as in 2226f78. Shadow scoring stays unchanged.
+4. Run `python -m draft.a1.evaluate freeze`. Publish and verify the lock. Only then run launch and evaluate for test once each. Stop on failure. Store the original 12 shadow test results separately, without re-estimating or pooling them.
+5. The local model preparation commands are `python -m draft.a1.fetch` and `python -m draft.a1.modular`. The original Ref2VA partition is stored below `/tmp`. For inference the publisher also supplies the same model in Diffusers layout. Use the pinned release's `transformer_ref` with its shared components. Reuse identical weights by SHA-256 and stage the remaining conversion files on private RAM-backed scratch. The two layouts share the same HF revision. No hosted inference, prompt rewriting or API credentials are involved.
+
+Publish only code, original Blender media, text metadata, hashes, measurements and approved log fields. Keep all generated H3 media and raw logs private.

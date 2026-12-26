@@ -1,0 +1,10 @@
+{
+  "measured": 24,
+  "motion": {
+    "max_error": 0.0056948601966035906,
+    "median_error": 0.0018707652150279747
+  },
+  "total": 24,
+  "valid": 24,
+  "within_limits": true
+}

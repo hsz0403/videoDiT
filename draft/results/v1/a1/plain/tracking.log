@@ -1,0 +1,25 @@
+Grounding DINO and SAM 2.1 tiny. Mask counts left / right.
+2026-12-26T155620-2 am1-plain-m1l0 124 frames 124 / 124 seconds=18.471
+2026-12-26T155621-3 am1-plain-m1l1 124 frames 124 / 124 seconds=18.5394
+2026-12-26T155621-5 am1-plain-m1l2 124 frames 124 / 124 seconds=18.4388
+2026-12-26T155621-6 am1-plain-m1l3 124 frames 124 / 124 seconds=18.712
+2026-12-26T155621-7 am1-plain-m1r0 124 frames 124 / 124 seconds=18.4206
+2026-12-26T155620-2 am1-plain-m1r1 124 frames 124 / 124 seconds=17.3234
+2026-12-26T155621-3 am1-plain-m1r2 124 frames 124 / 124 seconds=17.731
+2026-12-26T155621-5 am1-plain-m1r3 124 frames 124 / 124 seconds=17.1791
+2026-12-26T155621-6 am1-plain-m2l0 124 frames 124 / 124 seconds=17.2908
+2026-12-26T155621-7 am1-plain-m2l1 124 frames 124 / 124 seconds=17.1273
+2026-12-26T155620-2 am1-plain-m2l2 124 frames 124 / 124 seconds=16.8365
+2026-12-26T155621-3 am1-plain-m2l3 124 frames 124 / 124 seconds=16.4552
+2026-12-26T155621-5 am1-plain-m2r0 124 frames 124 / 124 seconds=16.2278
+2026-12-26T155621-6 am1-plain-m2r1 124 frames 124 / 124 seconds=16.3189
+2026-12-26T155621-7 am1-plain-m2r2 124 frames 124 / 124 seconds=16.4662
+2026-12-26T155620-2 am1-plain-m2r3 124 frames 124 / 124 seconds=16.1446
+2026-12-26T155621-3 am1-plain-m3l0 124 frames 124 / 124 seconds=15.9223
+2026-12-26T155621-5 am1-plain-m3l1 124 frames 124 / 124 seconds=15.8659
+2026-12-26T155621-6 am1-plain-m3l2 124 frames 124 / 124 seconds=15.8953
+2026-12-26T155621-7 am1-plain-m3l3 124 frames 124 / 124 seconds=15.8948
+2026-12-26T155620-2 am1-plain-m3r0 124 frames 124 / 124 seconds=15.5325
+2026-12-26T155621-3 am1-plain-m3r1 124 frames 124 / 124 seconds=15.8539
+2026-12-26T155621-5 am1-plain-m3r2 124 frames 124 / 124 seconds=15.3274
+2026-12-26T155621-6 am1-plain-m3r3 124 frames 124 / 124 seconds=15.4058
