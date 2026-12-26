@@ -1,0 +1,24 @@
+{
+  "coverage": 1.0,
+  "criteria": {
+    "coverage": true,
+    "motion": true,
+    "shadow": true
+  },
+  "measured": 24,
+  "motion": {
+    "max_error": 0.0016992321704152324,
+    "measured": 12,
+    "median_error": 0.0004786969433984156,
+    "total": 12
+  },
+  "shadow": {
+    "max_error": 0.635317852165258,
+    "measured": 12,
+    "median_error": 0.16102972222703027,
+    "total": 12
+  },
+  "total": 24,
+  "valid": 24,
+  "within_limits": true
+}

@@ -1,0 +1,81 @@
+{
+  "cases_sha256": "ecfb0683cec52a5b66f829efb9076f47de9e947c59038a832589e11924f03017",
+  "code": {
+    "design.py": "4c0b420f0d8bbbc7a41494509be90b6e27914251ed0912d036ffd226281b38ef",
+    "evaluate.py": "be17cd1437a80f7633c6953540af62b152bd01b25ba73f1126512a2f92564274",
+    "launch.py": "7a0b3197d9e890de93bc7c5e5fa393bd820ebf3b84a56970666864e29b42aaf0",
+    "measure.py": "bb32543a01280bc403214dafd2bcaae8ad6ed86612a7eb73a6361fa152834262",
+    "scene.py": "62ee76a18ad53ea760cae6f9013c98ee86d3c7431fb790070ee606a5b6562e57",
+    "track.py": "7c732f4171cbc8064cd10841ec87af59d000add5dddfea32368d7e77e116854d"
+  },
+  "development": {
+    "plain": "64d3dc7145a6a376d6cf90581022163d44d2a89f57014ea1defbdf62cb53f51d",
+    "tune": "0f6841a3246a9b148e5c48584550e7a8f9e00a4587deded89716d0e51ba81c67"
+  },
+  "opencv": "4.11.0",
+  "params": {
+    "control_degrees": 30.0,
+    "fit_max": 0.135,
+    "landing_frames": 4,
+    "ledge": 1.7,
+    "max_drop": 1.45,
+    "max_fill": 1.38,
+    "max_fraction_at_edge": 0.2,
+    "max_landing_range": 0.18,
+    "max_missing_at_crossing": 3,
+    "max_roll_residual": 0.09,
+    "min_detected_fraction": 0.08,
+    "min_drop": 0.56,
+    "min_fall_points": 6,
+    "min_fill": 0.63,
+    "min_fraction_at_edge": -0.15,
+    "min_landing": 3,
+    "min_roll": 34,
+    "min_tracking": 0.6,
+    "radius_max": 1.55,
+    "radius_min": 0.55,
+    "roll_first": 20,
+    "roll_last": 94,
+    "shadow_far": 3.7,
+    "shadow_max_area": 5.4,
+    "shadow_max_mad": 22.0,
+    "shadow_min_area": 0.2,
+    "shadow_min_frames": 0.45,
+    "shadow_min_reach": 1.65,
+    "shadow_near": 1.22,
+    "shadow_quantile": 0.95,
+    "shadow_ratio": 0.885,
+    "shadow_sigma": 0.04,
+    "sun_A": -50.0
+  },
+  "query": "ball",
+  "refresh": [
+    0,
+    24,
+    48,
+    72,
+    96,
+    104,
+    108,
+    112,
+    115,
+    117,
+    120,
+    123
+  ],
+  "registration": "5f6b482bbcbaf8cf3d27ea9d0f218821f12f223b",
+  "tracker": {
+    "box_threshold": 0.3,
+    "detector_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "mask_logit_threshold": 0.0,
+    "sam_code": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+    "sam_revision": "de431c4043854a71d8101e17995dfe596bf101a5",
+    "text_threshold": 0.25
+  },
+  "utc": "2026-12-26T05:07:21.987720+00:00",
+  "weights": {
+    "dino/model.safetensors": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+    "sam2.tar.gz": "1f2fbfad3ffa38110368abac76c6ef9df9c282a66d5c2807bc94abf4d2fb30f8",
+    "sam2/sam2.1_hiera_tiny.pt": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69"
+  }
+}
