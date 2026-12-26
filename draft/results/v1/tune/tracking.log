@@ -1,0 +1,25 @@
+Grounding DINO and SAM 2.1 tiny. Mask counts left / right.
+2026-12-26T052232-7 tune-m1l0-c 124 frames 124 / 124 seconds=26.6026
+2026-12-26T052232-7 tune-m1l1-c 124 frames 124 / 124 seconds=39.6723
+2026-12-26T052232-7 tune-m1r0-c 124 frames 124 / 124 seconds=42.8687
+2026-12-26T052232-7 tune-m1r1-c 124 frames 124 / 124 seconds=42.539
+2026-12-26T052232-7 tune-m2l0-c 124 frames 124 / 124 seconds=40.4193
+2026-12-26T052232-7 tune-m2l1-c 124 frames 124 / 124 seconds=42.0506
+2026-12-26T052232-7 tune-m2r0-c 124 frames 124 / 124 seconds=38.7598
+2026-12-26T052232-7 tune-m2r1-c 124 frames 124 / 124 seconds=37.229
+2026-12-26T052232-7 tune-m3l0-c 124 frames 124 / 124 seconds=26.7176
+2026-12-26T052232-7 tune-m3l1-c 124 frames 124 / 124 seconds=20.2389
+2026-12-26T052232-7 tune-m3r0-c 124 frames 124 / 124 seconds=19.8102
+2026-12-26T052232-7 tune-m3r1-c 124 frames 124 / 124 seconds=19.8417
+2026-12-26T045757-0 tune-s1l0 124 frames 124 / 124 seconds=16.8566
+2026-12-26T045757-0 tune-s1l1 124 frames 124 / 124 seconds=17.1581
+2026-12-26T045757-0 tune-s1r0 124 frames 124 / 124 seconds=16.5656
+2026-12-26T045757-0 tune-s1r1 124 frames 124 / 124 seconds=17.339
+2026-12-26T045757-0 tune-s2l0 124 frames 124 / 124 seconds=17.1688
+2026-12-26T045757-0 tune-s2l1 124 frames 124 / 124 seconds=16.8913
+2026-12-26T045757-0 tune-s2r0 124 frames 124 / 124 seconds=17.6829
+2026-12-26T045757-0 tune-s2r1 124 frames 124 / 124 seconds=17.8654
+2026-12-26T045757-0 tune-s3l0 124 frames 124 / 124 seconds=18.3735
+2026-12-26T045757-0 tune-s3l1 124 frames 124 / 124 seconds=17.3
+2026-12-26T045757-0 tune-s3r0 124 frames 124 / 124 seconds=16.9549
+2026-12-26T045757-0 tune-s3r1 124 frames 124 / 124 seconds=15.8854

@@ -1,0 +1,25 @@
+Blender 4.3.2 Cycles CPU, 8 samples, 1344x768, 24 fps, H.264 CRF 18
+2026-12-26T05:21:59.288341+00:00 test-m1l0-c threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=351.366
+2026-12-26T05:21:59.288461+00:00 test-m1l1-c threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=349.805
+2026-12-26T05:21:59.288504+00:00 test-m1r0-c threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=350.886
+2026-12-26T05:21:59.289666+00:00 test-m1r1-c threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=383.218
+2026-12-26T05:21:59.289716+00:00 test-m2l0-c threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=388.511
+2026-12-26T05:21:59.289815+00:00 test-m2l1-c threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=385.573
+2026-12-26T05:21:59.289866+00:00 test-m2r0-c threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=390.094
+2026-12-26T05:21:59.289900+00:00 test-m2r1-c threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=387.555
+2026-12-26T05:21:59.291428+00:00 test-m3l0-c threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=387.645
+2026-12-26T05:21:59.290352+00:00 test-m3l1-c threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=390.264
+2026-12-26T05:21:59.289975+00:00 test-m3r0-c threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=388.398
+2026-12-26T05:21:59.290401+00:00 test-m3r1-c threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=392.877
+2026-12-26T05:02:14.525903+00:00 test-s1l0 threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=257.321
+2026-12-26T05:02:16.088328+00:00 test-s1l1 threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=306.952
+2026-12-26T05:02:17.048155+00:00 test-s1r0 threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=255.845
+2026-12-26T05:02:19.724356+00:00 test-s1r1 threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=255.586
+2026-12-26T05:02:32.524109+00:00 test-s2l0 threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=302.422
+2026-12-26T05:02:32.714468+00:00 test-s2l1 threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=300.692
+2026-12-26T05:02:34.281593+00:00 test-s2r0 threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=302.062
+2026-12-26T05:02:35.184469+00:00 test-s2r1 threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=302.106
+2026-12-26T05:02:36.863340+00:00 test-s3l0 threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=293.287
+2026-12-26T05:02:37.213449+00:00 test-s3l1 threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=299.45
+2026-12-26T05:06:17.797490+00:00 test-s3r0 threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=237.467
+2026-12-26T05:06:31.874631+00:00 test-s3r1 threads=8 rendered=124 reused=0 frames=124 exit=0 seconds=236.417
