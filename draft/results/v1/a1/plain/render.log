@@ -1,0 +1,25 @@
+Blender 4.3.2 Cycles CPU, 8 samples, 1344x768, 24 fps, H.264 CRF 18
+2026-12-26T15:50:39.221081+00:00 am1-plain-m1l0 threads=12 rendered=124 reused=0 frames=124 exit=0 seconds=113.951
+2026-12-26T15:52:33.218643+00:00 am1-plain-m1l1 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=23.447
+2026-12-26T15:52:57.213765+00:00 am1-plain-m1l2 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=22.496
+2026-12-26T15:53:19.775569+00:00 am1-plain-m1l3 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=21.499
+2026-12-26T15:50:39.221168+00:00 am1-plain-m1r0 threads=12 rendered=124 reused=0 frames=124 exit=0 seconds=116.886
+2026-12-26T15:52:36.137370+00:00 am1-plain-m1r1 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=22.186
+2026-12-26T15:52:59.718444+00:00 am1-plain-m1r2 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=22.075
+2026-12-26T15:53:22.517950+00:00 am1-plain-m1r3 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=20.997
+2026-12-26T15:50:39.221335+00:00 am1-plain-m2l0 threads=12 rendered=124 reused=0 frames=124 exit=0 seconds=114.413
+2026-12-26T15:52:33.666035+00:00 am1-plain-m2l1 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=22.834
+2026-12-26T15:52:57.007178+00:00 am1-plain-m2l2 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=22.689
+2026-12-26T15:53:19.763626+00:00 am1-plain-m2l3 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=21.518
+2026-12-26T15:50:39.221275+00:00 am1-plain-m2r0 threads=12 rendered=124 reused=0 frames=124 exit=0 seconds=115.426
+2026-12-26T15:52:34.678097+00:00 am1-plain-m2r1 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=22.764
+2026-12-26T15:52:58.561203+00:00 am1-plain-m2r2 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=22.669
+2026-12-26T15:53:22.032505+00:00 am1-plain-m2r3 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=21.516
+2026-12-26T15:50:39.221216+00:00 am1-plain-m3l0 threads=12 rendered=124 reused=0 frames=124 exit=0 seconds=115.679
+2026-12-26T15:52:34.932178+00:00 am1-plain-m3l1 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=22.577
+2026-12-26T15:52:58.963037+00:00 am1-plain-m3l2 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=22.209
+2026-12-26T15:53:21.835687+00:00 am1-plain-m3l3 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=21.535
+2026-12-26T15:50:39.221126+00:00 am1-plain-m3r0 threads=12 rendered=124 reused=0 frames=124 exit=0 seconds=116.804
+2026-12-26T15:52:36.056660+00:00 am1-plain-m3r1 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=22.737
+2026-12-26T15:52:59.787981+00:00 am1-plain-m3r2 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=22.378
+2026-12-26T15:53:22.760331+00:00 am1-plain-m3r3 threads=12 rendered=21 reused=103 frames=124 exit=0 seconds=20.989

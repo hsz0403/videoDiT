@@ -4,3 +4,6 @@
 !results/v1/checks/tune-*.mp4
 !results/v1/checks/test-*.mp4
 !results/layout_precheck/drafts/plain-*.mp4
+
+!results/v1/a1/drafts/am1-*.mp4
+!results/v1/a1/checks/am1-*.mp4

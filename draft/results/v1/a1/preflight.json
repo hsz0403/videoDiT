@@ -1,0 +1,500 @@
+{
+  "dark_below": 168,
+  "min_area": 30,
+  "passed": true,
+  "rows": [
+    {
+      "footprint_y_m": [
+        4.26841688853477,
+        5.7506079559814705
+      ],
+      "frame": 60,
+      "id": "am1-plain-m1l0",
+      "ledge_pixels": {
+        "left": [
+          2363
+        ],
+        "right": [
+          2356
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "fb3f814f41239aaa4f96bae751fb780cf67a71dca1634908b28e07bb60daaed2"
+    },
+    {
+      "footprint_y_m": [
+        4.26841688853477,
+        5.7506079559814705
+      ],
+      "frame": 60,
+      "id": "am1-plain-m1l1",
+      "ledge_pixels": {
+        "left": [
+          2363
+        ],
+        "right": [
+          2356
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "0b51c96705daa5630f0dbcdaefe45ea13543a3f4c3f33446df7a3b4bca67a3ac"
+    },
+    {
+      "footprint_y_m": [
+        4.26841688853477,
+        5.7506079559814705
+      ],
+      "frame": 60,
+      "id": "am1-plain-m1l2",
+      "ledge_pixels": {
+        "left": [
+          2363
+        ],
+        "right": [
+          2356
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "ccd22d4770b3b28565bce79931b4819285d533530bb9ff428cf1fed1a427e1b7"
+    },
+    {
+      "centers_y": [
+        439.0,
+        338.5,
+        318.5
+      ],
+      "crossing": 114.63750062387135,
+      "footprint_y_m": [
+        4.26841688853477,
+        5.7506079559814705
+      ],
+      "frame": 60,
+      "id": "am1-plain-m1l3",
+      "ledge_pixels": {
+        "left": [
+          2363
+        ],
+        "right": [
+          2356
+        ]
+      },
+      "lower_floor_pixels": [],
+      "projection_px": 111.339110382233,
+      "radius_px": 54.412955465587046,
+      "rise_px": 113.25001247742694,
+      "rise_radii": 2.0813060328812836,
+      "sha256": "afc73860b34d86d12c8e58066dc1422e131905382cb4ef5f9444fc721ee20f9a"
+    },
+    {
+      "footprint_y_m": [
+        4.26841688853477,
+        5.7506079559814705
+      ],
+      "frame": 60,
+      "id": "am1-plain-m1r0",
+      "ledge_pixels": {
+        "left": [
+          2363
+        ],
+        "right": [
+          2356
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "fb3f814f41239aaa4f96bae751fb780cf67a71dca1634908b28e07bb60daaed2"
+    },
+    {
+      "footprint_y_m": [
+        4.26841688853477,
+        5.7506079559814705
+      ],
+      "frame": 60,
+      "id": "am1-plain-m1r1",
+      "ledge_pixels": {
+        "left": [
+          2363
+        ],
+        "right": [
+          2356
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "7eae8208040b9b6701864e812c9789780d10b7dd42d471d7fef85dc455098480"
+    },
+    {
+      "footprint_y_m": [
+        4.26841688853477,
+        5.7506079559814705
+      ],
+      "frame": 60,
+      "id": "am1-plain-m1r2",
+      "ledge_pixels": {
+        "left": [
+          2363
+        ],
+        "right": [
+          2356
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "ea5b114ceee8692ac1ea9d67e90ff312ad245a5a44911a71f8778c1ff2fe83f2"
+    },
+    {
+      "centers_y": [
+        439.5,
+        338.5,
+        318.5
+      ],
+      "crossing": 114.63750062387135,
+      "footprint_y_m": [
+        4.26841688853477,
+        5.7506079559814705
+      ],
+      "frame": 60,
+      "id": "am1-plain-m1r3",
+      "ledge_pixels": {
+        "left": [
+          2363
+        ],
+        "right": [
+          2356
+        ]
+      },
+      "lower_floor_pixels": [],
+      "projection_px": 111.339110382233,
+      "radius_px": 54.412955465587046,
+      "rise_px": 113.75001247742694,
+      "rise_radii": 2.0904950209765216,
+      "sha256": "b067c10d60c0ab27a8360b80a459c27c4ac3665f3a3c2c03841501f1897a05b4"
+    },
+    {
+      "footprint_y_m": [
+        4.241245252929638,
+        5.930943069818876
+      ],
+      "frame": 60,
+      "id": "am1-plain-m2l0",
+      "ledge_pixels": {
+        "left": [
+          3288
+        ],
+        "right": [
+          3282
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "28060f6942675b848d2cb6902de3d51f1538d85ab742d2401cba5f7419988e4b"
+    },
+    {
+      "footprint_y_m": [
+        4.241245252929638,
+        5.930943069818876
+      ],
+      "frame": 60,
+      "id": "am1-plain-m2l1",
+      "ledge_pixels": {
+        "left": [
+          3288
+        ],
+        "right": [
+          3282
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "b1fb6f66e7cd04246c35b3413fe52def7875d4a9012160468b8147a257b2198a"
+    },
+    {
+      "footprint_y_m": [
+        4.241245252929638,
+        5.930943069818876
+      ],
+      "frame": 60,
+      "id": "am1-plain-m2l2",
+      "ledge_pixels": {
+        "left": [
+          3288
+        ],
+        "right": [
+          3282
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "bec7675781d422572c9c36996796b01f81cd32350bba280f4b675495d274a98f"
+    },
+    {
+      "centers_y": [
+        436.0,
+        343.0,
+        324.0
+      ],
+      "crossing": 114.63750062387135,
+      "footprint_y_m": [
+        4.241245252929638,
+        5.930943069818876
+      ],
+      "frame": 60,
+      "id": "am1-plain-m2l3",
+      "ledge_pixels": {
+        "left": [
+          3288
+        ],
+        "right": [
+          3282
+        ]
+      },
+      "lower_floor_pixels": [],
+      "projection_px": 102.64695113104648,
+      "radius_px": 60.559683794466395,
+      "rise_px": 105.11251185355559,
+      "rise_radii": 1.7356846216419675,
+      "sha256": "7c6ec87f2b6966db9e5789d75d0af650f7d0e575064feadcad4c8db0d0a2b9f6"
+    },
+    {
+      "footprint_y_m": [
+        4.241245252929638,
+        5.930943069818876
+      ],
+      "frame": 60,
+      "id": "am1-plain-m2r0",
+      "ledge_pixels": {
+        "left": [
+          3288
+        ],
+        "right": [
+          3282
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "28060f6942675b848d2cb6902de3d51f1538d85ab742d2401cba5f7419988e4b"
+    },
+    {
+      "footprint_y_m": [
+        4.241245252929638,
+        5.930943069818876
+      ],
+      "frame": 60,
+      "id": "am1-plain-m2r1",
+      "ledge_pixels": {
+        "left": [
+          3288
+        ],
+        "right": [
+          3282
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "375fabb44c06409073bb9d480ea6015a980ea306c34381671e94ac0904e202fa"
+    },
+    {
+      "footprint_y_m": [
+        4.241245252929638,
+        5.930943069818876
+      ],
+      "frame": 60,
+      "id": "am1-plain-m2r2",
+      "ledge_pixels": {
+        "left": [
+          3288
+        ],
+        "right": [
+          3282
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "799250434b7a59e0b20c9b1a1db06bc9ce15671456dc15173d69d9b44ef9dbf9"
+    },
+    {
+      "centers_y": [
+        436.0,
+        343.0,
+        324.0
+      ],
+      "crossing": 114.63750062387135,
+      "footprint_y_m": [
+        4.241245252929638,
+        5.930943069818876
+      ],
+      "frame": 60,
+      "id": "am1-plain-m2r3",
+      "ledge_pixels": {
+        "left": [
+          3288
+        ],
+        "right": [
+          3282
+        ]
+      },
+      "lower_floor_pixels": [],
+      "projection_px": 102.64695113104648,
+      "radius_px": 60.559683794466395,
+      "rise_px": 105.11251185355559,
+      "rise_radii": 1.7356846216419675,
+      "sha256": "009040535576e7f136c27b79a2a8f6bbc4bdc409d1b25a79aa1ad8d187121d98"
+    },
+    {
+      "footprint_y_m": [
+        4.217955279553811,
+        6.085516024536652
+      ],
+      "frame": 60,
+      "id": "am1-plain-m3l0",
+      "ledge_pixels": {
+        "left": [
+          4175
+        ],
+        "right": [
+          4176
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "09b3a7e7b5c766fe155eb6e7607ed4dcad8d04e945451ec017b1556d1fae233f"
+    },
+    {
+      "footprint_y_m": [
+        4.217955279553811,
+        6.085516024536652
+      ],
+      "frame": 60,
+      "id": "am1-plain-m3l1",
+      "ledge_pixels": {
+        "left": [
+          4175
+        ],
+        "right": [
+          4176
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "3279901ae6d267479940036db304b721189c1e2c357f85f21d16d87137664f33"
+    },
+    {
+      "footprint_y_m": [
+        4.217955279553811,
+        6.085516024536652
+      ],
+      "frame": 60,
+      "id": "am1-plain-m3l2",
+      "ledge_pixels": {
+        "left": [
+          4175
+        ],
+        "right": [
+          4176
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "7cc3ad86d5577bf54068ca790eac39ad28b91e8b889507699707d52fd71a5cb6"
+    },
+    {
+      "centers_y": [
+        439.5,
+        354.5,
+        336.5
+      ],
+      "crossing": 114.63750062387135,
+      "footprint_y_m": [
+        4.217955279553811,
+        6.085516024536652
+      ],
+      "frame": 60,
+      "id": "am1-plain-m3l3",
+      "ledge_pixels": {
+        "left": [
+          4175
+        ],
+        "right": [
+          4176
+        ]
+      },
+      "lower_floor_pixels": [],
+      "projection_px": 93.87291136462358,
+      "radius_px": 65.13230769230769,
+      "rise_px": 96.47501122968424,
+      "rise_radii": 1.4812159226023893,
+      "sha256": "7cbcffb36cfe6ad634e39087f0f7c7cace128edc0c6cbb34f676f09cb5d25a81"
+    },
+    {
+      "footprint_y_m": [
+        4.217955279553811,
+        6.085516024536652
+      ],
+      "frame": 60,
+      "id": "am1-plain-m3r0",
+      "ledge_pixels": {
+        "left": [
+          4175
+        ],
+        "right": [
+          4176
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "09b3a7e7b5c766fe155eb6e7607ed4dcad8d04e945451ec017b1556d1fae233f"
+    },
+    {
+      "footprint_y_m": [
+        4.217955279553811,
+        6.085516024536652
+      ],
+      "frame": 60,
+      "id": "am1-plain-m3r1",
+      "ledge_pixels": {
+        "left": [
+          4175
+        ],
+        "right": [
+          4176
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "1334781259a65f47f4d1f9dfd141db90da6e8ae60bb2a8f9066eac9687ae3fb1"
+    },
+    {
+      "footprint_y_m": [
+        4.217955279553811,
+        6.085516024536652
+      ],
+      "frame": 60,
+      "id": "am1-plain-m3r2",
+      "ledge_pixels": {
+        "left": [
+          4175
+        ],
+        "right": [
+          4176
+        ]
+      },
+      "lower_floor_pixels": [],
+      "sha256": "2748e3a2acc5d81ef21719b87c69f7b49f06b4812d37fbe946625dfc36f7d494"
+    },
+    {
+      "centers_y": [
+        439.5,
+        354.5,
+        336.5
+      ],
+      "crossing": 114.63750062387135,
+      "footprint_y_m": [
+        4.217955279553811,
+        6.085516024536652
+      ],
+      "frame": 60,
+      "id": "am1-plain-m3r3",
+      "ledge_pixels": {
+        "left": [
+          4175
+        ],
+        "right": [
+          4176
+        ]
+      },
+      "lower_floor_pixels": [],
+      "projection_px": 93.87291136462358,
+      "radius_px": 65.13230769230769,
+      "rise_px": 96.47501122968424,
+      "rise_radii": 1.4812159226023893,
+      "sha256": "0be55b5c50db19e5018eae749e43f2cdea3a7e4cb5eb1b225fe90ac0902ceb97"
+    }
+  ],
+  "utc": "2026-12-26T15:55:55.336908+00:00"
+}

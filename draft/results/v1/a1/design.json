@@ -1,0 +1,24 @@
+{
+  "base_grey": 0.25,
+  "camera_commit": "2226f782fd63337d28909e84f5cf7ac879970b4f",
+  "draw": "Python random.Random, uniform(-1,1), tune then test in cases order",
+  "draw_seed": 2026122601,
+  "fps": 24,
+  "frames": 124,
+  "gravity": 9.81,
+  "ledge": 1.7,
+  "registration": "a4994ea3eac31e210fe44423ba8c76af395db8c5",
+  "release": 102,
+  "render": "Blender 4.3.2 Cycles CPU 8 samples",
+  "size": [
+    1344,
+    768
+  ],
+  "sun": {
+    "all_cast": true,
+    "azimuth": 50.0,
+    "elevation": 35,
+    "energy": 2.8,
+    "linking": false
+  }
+}
