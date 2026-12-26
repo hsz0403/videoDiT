@@ -4,6 +4,7 @@ from .report import hours, write, fnum
 from .design import *
 from .h3 import PUBLIC
 from .statistics import summarize, compare, CATEGORIES
+from collections import Counter
 import sys
 
 
@@ -44,7 +45,7 @@ def run(stage):
     body = [
         "## Independent normal gates",
         "",
-        "Each set needs at least 9 of its 12 clips to have a valid control and a normal test. Motion requires |s − 1| ≤ 0.2. Shadows require a difference ≤ 30°.",
+        "Each set needs at least 9 of its 12 clips to have a valid control and a normal test. Motion requires 0.8 ≤ s ≤ 1.2. Shadows require a difference ≤ 30°.",
         "",
         "| Set | Valid controls | Valid and normal | Normal rate of all 12 [95% CI] | Abnormal | Lost | Invalid | Gate |",
         "|---|---:|---:|---|---:|---:|---:|---|",
@@ -76,7 +77,25 @@ def run(stage):
                 f"**{task.title()}** — H3 does not follow this type of draft. No planted-error outputs were generated for this set.",
                 "",
             ]
+    failures = Counter((r["task"], r["reason"]) for r in normal if not r["valid"])
+    if failures:
+        body += [
+            "### Why controls failed",
+            "",
+            "| Set | First failed check | Clips |",
+            "|---|---|---:|",
+        ]
+        for (task, reason), n in sorted(failures.items()):
+            body.append(f"| {task.title()} | {reason} | {n} |")
+        body += [
+            "",
+            "An invalid control can reflect a change in the generated scene, a tracking failure, or both. The gate alone cannot separate these causes. A missing test counts as LOST only after the control passes.",
+        ]
     if not passed:
+        body += [
+            "",
+            "No kept share or endpoint decision is defined. All 72 planted-error requests were withheld.",
+        ]
         status = "**Both normal gates failed.** Neither set qualifies for the planted-error comparison. The pilot cannot distinguish preservation from correction."
     elif len(passed) == 1:
         status = f"**Only the {passed[0]} set passed its normal gate.** The cross-set decision does not apply."
@@ -127,7 +146,7 @@ def run(stage):
         "",
         "## Seed check and resources",
         "",
-        f"The two requests for `{repeat['first']}` used seed {repeat['seed']}. The [mean absolute difference](a1/h3/normal/repeat.json) was **{repeat['mae_rgb8']:.8f}** per 8-bit RGB channel across all 120 frames ({repeat['unit_mae']:.9f} on a unit scale). "
+        f"The [two requests](a1/h3/normal/SEED.md) for `{repeat['first']}` used seed {repeat['seed']}. The [mean absolute difference](a1/h3/normal/repeat.json) was **{repeat['mae_rgb8']:.8f}** per 8-bit RGB channel across all 120 frames ({repeat['unit_mae']:.9f} on a unit scale). "
         + (
             "The two decoded outputs were identical."
             if not repeat["sum_absolute"]
@@ -144,12 +163,20 @@ def run(stage):
         gen = hours(folder / "generation_launches.jsonl")
         track = hours(folder / "tracking_launches.jsonl")
         total += gen + track
+        scaled = sum(r["rescaled"] for r in videos)
+        failures = sum(not r["complete"] for r in workers)
+        sizing = (
+            f"{scaled} outputs required resizing to 1344×768."
+            if scaled
+            else "Every output was native 1344×768."
+        )
+        outcome = f"{failures} launches failed." if failures else "All workers exited successfully."
         body.append(
-            f"- [{phase.title()}](a1/h3/{phase}/workers.log) used {gen:.4f} GPU-hours for {len(videos)} generated outputs and {track:.4f} for tracking. {sum(r['rescaled'] for r in videos)} outputs required resizing to 1344×768. {sum(not r['complete'] for r in workers)} worker launches failed."
+            f"[{phase.title()} runs](a1/h3/{phase}/workers.log) used {gen:.4f} GPU-hours for {len(videos)} outputs and {track:.4f} GPU-hours for tracking. {sizing} {outcome}"
         )
     body += [
         "",
-        f"H3 generation and measurement used **{total:.4f} GPU-hours**, including the duplicate request. Hosted cost was **US$0**. [Pinned model and runtime](a1/h3/release.json). Local MiniMax-H3 Ref2VA used the unexpanded reference prompt, one Blender video, 50 inference steps and default video/audio shifts 12 and 3. The native VAE rounded 120 to 124 frames. The first 120 at 24 fps were stored losslessly and verified by RGB hash. H3 media and weights remain private. No output was replaced based on its content.",
+        f"H3 generation and measurement used **{total:.4f} GPU-hours**, including the duplicate request. Hosted cost was **US$0**. [Pinned model and runtime](a1/h3/release.json). Local MiniMax-H3 Ref2VA used the unexpanded reference prompt, one Blender video, 50 inference steps and default video/audio shifts 12 and 3. The Diffusers schedule includes the terminal zero, giving 49 denoiser calls at the requested setting of 50. The native VAE rounded 120 to 124 frames. The first 120 at 24 fps were stored losslessly and verified by RGB hash. H3 media and weights remain private. No output was replaced based on its content.",
         "",
     ]
     write(status, body)

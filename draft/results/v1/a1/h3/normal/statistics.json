@@ -1,0 +1,148 @@
+{
+  "motion": {
+    "normal": {
+      "categories": {
+        "ABNORMAL": {
+          "all": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "defined": 10000,
+            "value": 0.0
+          },
+          "count": 0,
+          "valid": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "defined": 6656,
+            "value": 0.0
+          }
+        },
+        "LOST": {
+          "all": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "defined": 10000,
+            "value": 0.0
+          },
+          "count": 0,
+          "valid": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "defined": 6656,
+            "value": 0.0
+          }
+        },
+        "NORMAL": {
+          "all": {
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "defined": 10000,
+            "value": 0.16666666666666666
+          },
+          "count": 2,
+          "valid": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "defined": 6656,
+            "value": 1.0
+          }
+        }
+      },
+      "total": 12,
+      "valid": 2,
+      "validity": {
+        "ci95": [
+          0.0,
+          0.5
+        ],
+        "defined": 10000,
+        "value": 0.16666666666666666
+      }
+    }
+  },
+  "shadow": {
+    "normal": {
+      "categories": {
+        "ABNORMAL": {
+          "all": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "defined": 10000,
+            "value": 0.0
+          },
+          "count": 0,
+          "valid": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "defined": 6633,
+            "value": 0.0
+          }
+        },
+        "LOST": {
+          "all": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "defined": 10000,
+            "value": 0.0
+          },
+          "count": 0,
+          "valid": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "defined": 6633,
+            "value": 0.0
+          }
+        },
+        "NORMAL": {
+          "all": {
+            "ci95": [
+              0.0,
+              0.25
+            ],
+            "defined": 10000,
+            "value": 0.08333333333333333
+          },
+          "count": 1,
+          "valid": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "defined": 6633,
+            "value": 1.0
+          }
+        }
+      },
+      "total": 12,
+      "valid": 1,
+      "validity": {
+        "ci95": [
+          0.0,
+          0.25
+        ],
+        "defined": 10000,
+        "value": 0.08333333333333333
+      }
+    }
+  }
+}

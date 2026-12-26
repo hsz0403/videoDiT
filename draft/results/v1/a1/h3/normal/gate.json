@@ -1,0 +1,14 @@
+{
+  "motion": {
+    "normal": 2,
+    "passed": false,
+    "total": 12,
+    "valid": 2
+  },
+  "shadow": {
+    "normal": 1,
+    "passed": false,
+    "total": 12,
+    "valid": 1
+  }
+}
