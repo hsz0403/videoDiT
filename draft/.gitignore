@@ -1,0 +1,3 @@
+/local/
+*.mp4
+!results/v1/drafts/*.mp4

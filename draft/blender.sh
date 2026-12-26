@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+scratch="$PWD/draft/local/scratch"
+export LD_LIBRARY_PATH="$scratch/usr/lib/x86_64-linux-gnu:${LD_LIBRARY_PATH:-}"
+export BLENDER_USER_CONFIG="$scratch/config"
+export OMP_NUM_THREADS="${BLENDER_THREADS:-8}"
+exec "${BLENDER:-$scratch/blender-4.3.2-linux-x64/blender}" -b --factory-startup -t "$OMP_NUM_THREADS" --python-exit-code 2 -P draft/scene.py -- "$@"
