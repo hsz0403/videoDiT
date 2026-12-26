@@ -1,0 +1,68 @@
+{
+  "config_sha256": "50cd7e37e02b36532a3194f374e77fc882ef2e13d559a09245e5ebef933e578a",
+  "freeze_sha256": "83908b6516b26d02470ad4d10d01d1f8936374a20cca70aba2dcacce5d444012",
+  "panels": {
+    "plain": {
+      "clips": 48,
+      "frames": 5952,
+      "gpu_hours": 0.570883611111111,
+      "hashes": {
+        "REPORT.md": "d067ee5cf600ca8cf7e4404e01bbc5f6e51c64eb6a6cf3b48c28f5b4ea3d1ea7",
+        "launches.jsonl": "33fa349a119a87d4418850604774ee71c72476a0fd8505fe9b70929e3ccfb8de",
+        "observations.jsonl": "28a1a742fbe171ea60b0b7236eff88d5104b4181f7c14be0bde54eb1ebee155f",
+        "render.jsonl": "63e32dc6970d8b776c1aa12891cf7ff07297070e424382f61ff90b22b499e88e",
+        "render.log": "2d2e47c3fad7cf7a1aac9680ec001d626c5a1616198558a77f2d0ba6cdbd3645",
+        "scores.jsonl": "bcb13496f51bf94b07345fcb853276d77a9726eeccd409d3e7a4be58184faabe",
+        "summary.json": "f0f04c1720a08901c9507a324c664a3c53b876a44992474818ca382710c9a90f",
+        "tracking.log": "584abdbecc4ef4054e610e0bb3232706ff87cc56581a72e61d4a03aaa7565d7b",
+        "tracks.jsonl": "3217b6e235d82ad7d501a4ee7b1f67ea5389ab31a5b99a79010b15d2c9dfb55e"
+      },
+      "measured": 48,
+      "processes": 11,
+      "render_worker_hours": 1.7116966666666662,
+      "tracking_seconds": 1233.2177999999997
+    },
+    "test": {
+      "clips": 24,
+      "frames": 2976,
+      "gpu_hours": 0.14742333333333332,
+      "hashes": {
+        "REPORT.md": "ad61a6c3a8a4b5a265b95d43ed94af45f7e9a196526384809e2cc5655c5e323a",
+        "launches.jsonl": "28b4d26a9371a460bf3f6eedeb42c35f0b07adefc1e5b0f0f7c5df23aa0c91d5",
+        "observations.jsonl": "1e658145aee8e120093e064471d37a1721dbd4e490646e639c0abf5cb1a25c46",
+        "render.jsonl": "47613b41b32a5ed3b303fa9890f509fe51c06da9529ec1ca77f1f2339c616e2f",
+        "render.log": "339e850dae74753b7253cda886b73f0347af8aa7f691e205c019d1b8b9207a47",
+        "scores.jsonl": "252f6f3f8ab1f525bc407a9c72d01f705ba7ffa859d09411e459e9bb9b172cea",
+        "summary.json": "4f8161e0090117eb5c6db5f477bd32ef971c0ebe64514205d06b33243ef93993",
+        "tracking.log": "5bf167f1d97d0e3ef58f346b0d95353ba301643356b89c29992a167b1e6b9aba",
+        "tracks.jsonl": "cfdd7d663f1b1e464a28c84b9cd8f24bc49eed45190eed44e395b19c06e0cacd"
+      },
+      "measured": 24,
+      "processes": 2,
+      "render_worker_hours": 2.1932775,
+      "tracking_seconds": 475.7054
+    },
+    "tune": {
+      "clips": 24,
+      "frames": 2976,
+      "gpu_hours": 0.26585611111111107,
+      "hashes": {
+        "REPORT.md": "71e9d268afaccf935e6c3e024d7837897a5421445d960978df92a7d0c591074e",
+        "launches.jsonl": "a4cc4cae539bd2b35c58070df6b0fce6a61b33c4884d3943fbf8b6f10106600d",
+        "observations.jsonl": "01861a1f0e3522d08404410d5bc220f55e56448fc044b0e2aa7e3e813ed62527",
+        "render.jsonl": "3b530855b88b950540a51d79e35301e2a7bef999bcf195ebf62a043e820dc547",
+        "render.log": "3142f042d99025dcfdb5aa2a7dbc0cb7ddf526e6542dcd130573d940c301afd7",
+        "scores.jsonl": "9d87ae14042686bc0b4b369b4c1d045250cc02b474b9c94fa1d9b6f47f9184ac",
+        "summary.json": "c677185bd6dcf362c112699181e1668dedc5a93ec91e85998dd888849cd165f4",
+        "tracking.log": "d377290cfe5f578a5fcafceb4e2a82d529d4b31debf6c865811e9fe5e9792070",
+        "tracks.jsonl": "3511a33fe292d7834c9b0fd5e347c2daea8591b576bfd46b50cd37d9b65a1c96"
+      },
+      "measured": 24,
+      "processes": 2,
+      "render_worker_hours": 2.1252138888888887,
+      "tracking_seconds": 602.7911999999999
+    }
+  },
+  "prompt_sha256": "589705ab0ce1b8a6432e2d7542dd59ed81773eef72b68903e615ae380121b4d5",
+  "registration": "5f6b482bbcbaf8cf3d27ea9d0f218821f12f223b"
+}

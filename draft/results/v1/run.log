@@ -1,0 +1,8 @@
+Blender pipeline only. No H3 generation.
+Camera audit before held-out scoring. Retired 24 initial plain and 24 initial textured motion renders.
+The initial 12 textured motion test renders have zero tracks or judgments. Every shadow case was reused.
+Cycles CUDA device enumeration unavailable. CPU was selected before production.
+One tuning allocation found no free device in its requested list. No worker or clip started in that allocation. The next allocation included GPU 0.
+plain rendered=48 tracked=48 measured=48 processes=11 gpu_hours=0.57088361
+tune rendered=24 tracked=24 measured=24 processes=2 gpu_hours=0.26585611
+test rendered=24 tracked=24 measured=24 processes=2 gpu_hours=0.14742333

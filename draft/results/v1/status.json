@@ -1,0 +1,12 @@
+{
+  "api_cost_usd": 0,
+  "failures": [],
+  "gpu_hours": 0.9841630555555554,
+  "h3_decision": null,
+  "h3_gate": null,
+  "h3_generated": 0,
+  "h3_planned": 96,
+  "measurement_passed": true,
+  "registration": "5f6b482bbcbaf8cf3d27ea9d0f218821f12f223b",
+  "stop_reason": "no_access"
+}

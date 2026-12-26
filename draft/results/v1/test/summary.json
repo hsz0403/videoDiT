@@ -1,0 +1,26 @@
+{
+  "coverage": 1.0,
+  "criteria": {
+    "coverage": true,
+    "motion": true,
+    "shadow": true
+  },
+  "lock_sha256": "83908b6516b26d02470ad4d10d01d1f8936374a20cca70aba2dcacce5d444012",
+  "measured": 24,
+  "motion": {
+    "max_error": 0.009024103959584306,
+    "measured": 12,
+    "median_error": 0.002151048977656056,
+    "total": 12
+  },
+  "passed": true,
+  "shadow": {
+    "max_error": 0.4888974262085952,
+    "measured": 12,
+    "median_error": 0.2281743087366621,
+    "total": 12
+  },
+  "total": 24,
+  "valid": 24,
+  "within_limits": true
+}

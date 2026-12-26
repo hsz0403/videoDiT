@@ -1,6 +1,6 @@
 # A planted error in a 3D draft
 
-[Registration](../provenance/draft_registration.md) · [Design](results/v1/design.json) · [Blender settings](results/v1/cases.jsonl) · [Reference prompts](results/v1/prompts.jsonl)
+[Results and access stop](results/v1/REPORT.md) · [All Blender MP4s](results/v1/CLIPS.md) · [Registration](../provenance/draft_registration.md) · [Design](results/v1/design.json) · [Blender settings](results/v1/cases.jsonl) · [Reference prompts](results/v1/prompts.jsonl)
 
 The question is whether a reference-conditioned generator preserves an implausible trajectory or shadow. The control ball is always on the side opposite the test ball. The measurement checks use rendered RGB alone. No training, human labels or VLM judgments.
 
@@ -38,6 +38,6 @@ done
 .venv/bin/python -m draft.evaluate freeze
 ```
 
-Review and publish the freeze before `draft.launch test` and `draft.evaluate test`. The final test is single-use. Existing tracks and test observations are immutable. Workers may start on already encoded development clips while other clips render. The launcher prefers idle devices. Under shared use it can assign up to two lightly utilized GPUs with more than 95,000 MiB free at selection. The launches and per-clip tracks preserve actual assignments and timing. Development launch logs include the original camera jobs for complete accounting. The active scores use the corrected motion IDs and unchanged shadow IDs only. The render and tracking logs are structured exports with private paths and raw diagnostics omitted.
+Review and publish the freeze before `draft.launch test` and `draft.evaluate test`. The final test is single-use. Existing tracks and test observations are immutable. Run `.venv/bin/python -m draft.audit` to check counts, identities, timing, file hashes, the held-out lock and error calculations from archived observations without re-scoring any test frames. The `draft.checkpoint` command packages the registered pre-H3 stop and the Blender videos. Workers may start on already encoded development clips while other clips render. The launcher prefers idle devices. Under shared use it can assign up to two lightly utilized GPUs with more than 95,000 MiB free at selection. The launches and per-clip tracks preserve actual assignments and timing. Development launch logs include the original camera jobs for complete accounting. The active scores use the corrected motion IDs and unchanged shadow IDs only. The render and tracking logs are structured exports with private paths and raw diagnostics omitted.
 
 Keep private material under `draft/local/`. Only our own Blender MP4s may enter public directories. Do not upload generator weights, generated videos, extracted frames, contact sheets from generated clips or credentials.
