@@ -1,0 +1,13 @@
+Grounding DINO and SAM 2.1 tiny. Mask counts left / right.
+2026-12-26T160300-2 am1-test-m1l0 124 frames 124 / 124 seconds=16.8231
+2026-12-26T160300-3 am1-test-m1l1 124 frames 124 / 124 seconds=16.8147
+2026-12-26T160301-5 am1-test-m1r0 124 frames 124 / 124 seconds=16.7573
+2026-12-26T160301-6 am1-test-m1r1 124 frames 124 / 124 seconds=16.3446
+2026-12-26T160301-7 am1-test-m2l0 124 frames 124 / 124 seconds=16.8233
+2026-12-26T160300-2 am1-test-m2l1 124 frames 124 / 124 seconds=16.1271
+2026-12-26T160300-3 am1-test-m2r0 124 frames 124 / 124 seconds=16.2431
+2026-12-26T160301-5 am1-test-m2r1 124 frames 124 / 124 seconds=15.8637
+2026-12-26T160301-6 am1-test-m3l0 124 frames 124 / 124 seconds=15.2677
+2026-12-26T160301-7 am1-test-m3l1 124 frames 124 / 124 seconds=16.1736
+2026-12-26T160300-2 am1-test-m3r0 124 frames 124 / 124 seconds=15.1218
+2026-12-26T160300-3 am1-test-m3r1 124 frames 124 / 124 seconds=15.2298

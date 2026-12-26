@@ -1,0 +1,1038 @@
+{
+  "artifacts": [
+    {
+      "bytes": 1973,
+      "git_blob": "bc2a8dc3bfe9037e1f0e82e97f309019b6a398e6",
+      "lfs_sha256": null,
+      "path": "Ref2VA/audio_vae/config.json",
+      "reused": false
+    },
+    {
+      "bytes": 91,
+      "git_blob": "4ad8704ca5bf410fb2f471978fe9537c98ca4aa0",
+      "lfs_sha256": null,
+      "path": "Ref2VA/audio_vae/config.yaml",
+      "reused": false
+    },
+    {
+      "bytes": 2189,
+      "git_blob": "234a4223d1fc7340f0dc450b7c7e286555c5065d",
+      "lfs_sha256": null,
+      "path": "Ref2VA/audio_vae/dac_activations.py",
+      "reused": false
+    },
+    {
+      "bytes": 835,
+      "git_blob": "d39ca2802eec1bd98e31cb2065c088ac6b57c2b0",
+      "lfs_sha256": null,
+      "path": "Ref2VA/audio_vae/dac_alias_free_act.py",
+      "reused": false
+    },
+    {
+      "bytes": 3300,
+      "git_blob": "ad025952f5ada1c57be051f8e6dc999267b58d36",
+      "lfs_sha256": null,
+      "path": "Ref2VA/audio_vae/dac_alias_free_filter.py",
+      "reused": false
+    },
+    {
+      "bytes": 1740,
+      "git_blob": "af4b2b44891ac10d5f4a544a73a0d1a5d3342637",
+      "lfs_sha256": null,
+      "path": "Ref2VA/audio_vae/dac_alias_free_resample.py",
+      "reused": false
+    },
+    {
+      "bytes": 3317,
+      "git_blob": "d3b9b1fcba4e8e2ab4ce323577a1f7321a9f7ab1",
+      "lfs_sha256": null,
+      "path": "Ref2VA/audio_vae/dac_attn_proj.py",
+      "reused": false
+    },
+    {
+      "bytes": 7266,
+      "git_blob": "b8b8c8b3ce0f2144b46663ea560bd1904b654925",
+      "lfs_sha256": null,
+      "path": "Ref2VA/audio_vae/dac_audio_vae.py",
+      "reused": false
+    },
+    {
+      "bytes": 7102,
+      "git_blob": "00d639800dbe91e91f1cef39f2642848622e47ff",
+      "lfs_sha256": null,
+      "path": "Ref2VA/audio_vae/dac_bigvgan.py",
+      "reused": false
+    },
+    {
+      "bytes": 362,
+      "git_blob": "b1d30c34fa506c62c338a9bb7e10816e3bbc32cb",
+      "lfs_sha256": null,
+      "path": "Ref2VA/audio_vae/dac_utils.py",
+      "reused": false
+    },
+    {
+      "bytes": 440,
+      "git_blob": "db6aa0b9d2022da4b04f1f80fa2a5260231c5c83",
+      "lfs_sha256": null,
+      "path": "Ref2VA/audio_vae/metadata.json",
+      "reused": false
+    },
+    {
+      "bytes": 3532,
+      "git_blob": "b03f1e5027888da226701e20c097053068e3e310",
+      "lfs_sha256": null,
+      "path": "Ref2VA/audio_vae/minimax_h3_audio_vae.py",
+      "reused": false
+    },
+    {
+      "bytes": 605429308,
+      "git_blob": "122a6864b663b50ddc7e48c06cf35fbff1233012",
+      "lfs_sha256": "37dddc2f3e6d5d5139d823d5ea283bbf304dadcb885b1ccda818aa13dade5ea2",
+      "path": "Ref2VA/audio_vae/model.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 707,
+      "git_blob": "b6dd080b974d63e301a049cd09ffe45cbec5b58e",
+      "lfs_sha256": null,
+      "path": "Ref2VA/model_index.json",
+      "reused": false
+    },
+    {
+      "bytes": 5499,
+      "git_blob": "1081bacf1af7c7c6de4a585ce02cd0fd34e382da",
+      "lfs_sha256": null,
+      "path": "Ref2VA/processor/chat_template.json",
+      "reused": false
+    },
+    {
+      "bytes": 1671839,
+      "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+      "lfs_sha256": null,
+      "path": "Ref2VA/processor/merges.txt",
+      "reused": false
+    },
+    {
+      "bytes": 390,
+      "git_blob": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+      "lfs_sha256": null,
+      "path": "Ref2VA/processor/preprocessor_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 7032403,
+      "git_blob": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421",
+      "lfs_sha256": null,
+      "path": "Ref2VA/processor/tokenizer.json",
+      "reused": false
+    },
+    {
+      "bytes": 11003,
+      "git_blob": "204d76f78dac6dedc820418c30bf01145de78a21",
+      "lfs_sha256": null,
+      "path": "Ref2VA/processor/tokenizer_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 385,
+      "git_blob": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+      "lfs_sha256": null,
+      "path": "Ref2VA/processor/video_preprocessor_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 2776833,
+      "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "lfs_sha256": null,
+      "path": "Ref2VA/processor/vocab.json",
+      "reused": false
+    },
+    {
+      "bytes": 5499,
+      "git_blob": "1081bacf1af7c7c6de4a585ce02cd0fd34e382da",
+      "lfs_sha256": null,
+      "path": "Ref2VA/text_encoder/chat_template.json",
+      "reused": false
+    },
+    {
+      "bytes": 1474,
+      "git_blob": "29e925092dee9f14278c53e7e7d876cea8a997bc",
+      "lfs_sha256": null,
+      "path": "Ref2VA/text_encoder/config.json",
+      "reused": false
+    },
+    {
+      "bytes": 1671839,
+      "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+      "lfs_sha256": null,
+      "path": "Ref2VA/text_encoder/merges.txt",
+      "reused": false
+    },
+    {
+      "bytes": 4932328944,
+      "git_blob": "614247ef75d01ea40af9ef31e07103221340214d",
+      "lfs_sha256": "6b9dfbc930e505402ae9d7e5091a9d7d656cda5f34614f01cfe70bfb0cca27cb",
+      "path": "Ref2VA/text_encoder/model-00001-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4875990528,
+      "git_blob": "0ee7c24d1c85e72bc46fd07821a1cfb4af8efd76",
+      "lfs_sha256": "d8bb44b4ff303fe76fe9e894022fb3dc71b15a2e716592790fe0e3c3e60478fa",
+      "path": "Ref2VA/text_encoder/model-00002-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4875990552,
+      "git_blob": "cabcc450fe74db21934f8d99d1bc103942f721ba",
+      "lfs_sha256": "54f22e8b3168f8dc962fac0d313607ebf52a12b433d4cf3098a0d82d9f042940",
+      "path": "Ref2VA/text_encoder/model-00003-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "da3ca77f0ee7d9bdbe0696750c094f0dc6ad3c68",
+      "lfs_sha256": "ad09c74d3c13ee29b5d0d84548fd8a3424a651564eaccd519946c296e59c557f",
+      "path": "Ref2VA/text_encoder/model-00004-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "abb15edfb6d8c352e87914ce6a0d96a98e927e04",
+      "lfs_sha256": "fc993c8a0e2a5b0570f383e1a95dc3a1281d1b224b6f3ee908f4827941e1dfc2",
+      "path": "Ref2VA/text_encoder/model-00005-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "66ace514a9c58011ac2bd4c796c21654b49443b2",
+      "lfs_sha256": "82f05620d1f718a90c362b221d6a184ff1a0f53301d706882d3df49695fa1974",
+      "path": "Ref2VA/text_encoder/model-00006-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "71e871eb7cda8e711788e283e0fb512998a952be",
+      "lfs_sha256": "fb91da8cb01ff4de3eef0eab1c3e769a734b3a1aafc61734068638a0d6c86934",
+      "path": "Ref2VA/text_encoder/model-00007-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "bf1d7c575e6d7cb1117cb8fe06c102193ced09a8",
+      "lfs_sha256": "431ca56535c8781944ce3801f5eb61c45531e853ecc5846d936ebaf4761b764f",
+      "path": "Ref2VA/text_encoder/model-00008-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "9dfb35899c209de09e18aa4bf8346efed8269d76",
+      "lfs_sha256": "3825e3f4302f4d2f7d76aa7430d2ce0864fde6b9e540a5806bf0d8e38e4d9f47",
+      "path": "Ref2VA/text_encoder/model-00009-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "4d94038272e1f5c0368639babad1f7b595a3690b",
+      "lfs_sha256": "aded5a4d1d5e22dbd8b6f79266b6eb88c840411b09527c53917a1419ace22e2f",
+      "path": "Ref2VA/text_encoder/model-00010-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "826ba879b38cc6566b5aea1c3c04741a3087ba20",
+      "lfs_sha256": "3820ffe8d8d6477f6fe8d614ef3c87abb264ee39accebf43a1507b970d80946f",
+      "path": "Ref2VA/text_encoder/model-00011-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "c19df94cbd35798336f17365b1115200f1eec91f",
+      "lfs_sha256": "05ad2d08ce71963121c9b03f1d9ec5d7641052f4b23c6c12b80d71065eb8e98e",
+      "path": "Ref2VA/text_encoder/model-00012-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "39fab9be2b33a5527cbb5131e13c387544a695a9",
+      "lfs_sha256": "b64f2289871261fdd1abbd3b78bcd66011b341de3dc8eeb2ed1a473ee7c8d95c",
+      "path": "Ref2VA/text_encoder/model-00013-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 3270697008,
+      "git_blob": "055162e6edd9914d2652ccf99f2371c000b613fe",
+      "lfs_sha256": "e45b6c9998c77ee5a6577f9f47bc76416c1d4d387169e50c4c9d3134ea51b13b",
+      "path": "Ref2VA/text_encoder/model-00014-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 97831,
+      "git_blob": "b7f68f12031a25c81d72d46a284fe9e1daa448b8",
+      "lfs_sha256": null,
+      "path": "Ref2VA/text_encoder/model.safetensors.index.json",
+      "reused": false
+    },
+    {
+      "bytes": 390,
+      "git_blob": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+      "lfs_sha256": null,
+      "path": "Ref2VA/text_encoder/preprocessor_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 7032403,
+      "git_blob": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421",
+      "lfs_sha256": null,
+      "path": "Ref2VA/text_encoder/tokenizer.json",
+      "reused": false
+    },
+    {
+      "bytes": 11003,
+      "git_blob": "204d76f78dac6dedc820418c30bf01145de78a21",
+      "lfs_sha256": null,
+      "path": "Ref2VA/text_encoder/tokenizer_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 385,
+      "git_blob": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+      "lfs_sha256": null,
+      "path": "Ref2VA/text_encoder/video_preprocessor_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 2776833,
+      "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "lfs_sha256": null,
+      "path": "Ref2VA/text_encoder/vocab.json",
+      "reused": false
+    },
+    {
+      "bytes": 1671839,
+      "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+      "lfs_sha256": null,
+      "path": "Ref2VA/tokenizer/merges.txt",
+      "reused": false
+    },
+    {
+      "bytes": 7032403,
+      "git_blob": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421",
+      "lfs_sha256": null,
+      "path": "Ref2VA/tokenizer/tokenizer.json",
+      "reused": false
+    },
+    {
+      "bytes": 11003,
+      "git_blob": "204d76f78dac6dedc820418c30bf01145de78a21",
+      "lfs_sha256": null,
+      "path": "Ref2VA/tokenizer/tokenizer_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 2776833,
+      "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "lfs_sha256": null,
+      "path": "Ref2VA/tokenizer/vocab.json",
+      "reused": false
+    },
+    {
+      "bytes": 604,
+      "git_blob": "94cc6ca1254d9d04b3f7cc06a8c9fc05d0ded065",
+      "lfs_sha256": null,
+      "path": "Ref2VA/transformer/config.json",
+      "reused": false
+    },
+    {
+      "bytes": 5227812968,
+      "git_blob": "f48c7fcbbe943ff177671ceb3c202f19e3d8449b",
+      "lfs_sha256": "902d6ae787f6d394d0104c1ef3ce19528209715fd5b0292f09d4ef7ca19c8504",
+      "path": "Ref2VA/transformer/model-00001-of-00013.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 5164578856,
+      "git_blob": "542e6fae21dedab37c5cd37b8e58b9fab72951f0",
+      "lfs_sha256": "97b907e4d9b3ba533c820827ab4a03ec0d6be2a5cb8925a7e570de849ea8b183",
+      "path": "Ref2VA/transformer/model-00002-of-00013.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 5164578872,
+      "git_blob": "d491a1813aa3deb2a4d0cec04197d7a1efd87bbc",
+      "lfs_sha256": "fbdf425e351622103419d8f1ddf50f2515917235588849afb365967615141f55",
+      "path": "Ref2VA/transformer/model-00003-of-00013.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 5164578896,
+      "git_blob": "29b59b83328586a890808084181f2c56ae3ba5b2",
+      "lfs_sha256": "3831e9ff2640a93e3601d957c81640cc6ba7aa317dc7eae1d6ac3e2428767db3",
+      "path": "Ref2VA/transformer/model-00004-of-00013.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 5164578896,
+      "git_blob": "99bbc0f6b4ce6f0b74f7cdd0c8b23c130d064e04",
+      "lfs_sha256": "ec7c6bdd26985a7ac6c83a563d5d4ad6fd961c51a2e5eeabeaaa3b45b6053e1a",
+      "path": "Ref2VA/transformer/model-00005-of-00013.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 5164578896,
+      "git_blob": "973f1d5e9da5fc2d3f63ed3945198a2ad12aeffe",
+      "lfs_sha256": "536c4fe01ffdeaca8f28d8df8c53cd7deb62942ec630aa1f058d0423db4438a7",
+      "path": "Ref2VA/transformer/model-00006-of-00013.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 5164578896,
+      "git_blob": "855dcf9066129b72aa9e8f5d6649c5132a9208d3",
+      "lfs_sha256": "c7b80189722b211af43bf04066ea98ef5ca5bc4f1f13d3b06444d4c30aafead7",
+      "path": "Ref2VA/transformer/model-00007-of-00013.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 5164578896,
+      "git_blob": "4bd259c78558aef907ec0547f435c358ba065be3",
+      "lfs_sha256": "1a7da8bb7477d27cfcc03bd7ff81b3be015411e74006da6e542ce4ce32f7ecb4",
+      "path": "Ref2VA/transformer/model-00008-of-00013.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 5164578896,
+      "git_blob": "6848e69e79fdbab390e97bf665fa8163b7c8da5f",
+      "lfs_sha256": "33f44f03128b6d47e3c17a12d3d6f9c67a06b2facdb18a7f2b2121312ba43909",
+      "path": "Ref2VA/transformer/model-00009-of-00013.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 5164578896,
+      "git_blob": "c440c39f7697f3675f39bc39b413cd6bccc42c94",
+      "lfs_sha256": "adb8df74dcffebed919e15ca1e99f6a21f738ac3dbcb111f27168d9b1f03a304",
+      "path": "Ref2VA/transformer/model-00010-of-00013.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 5164578896,
+      "git_blob": "1f02d0bc15715b2f6af6bd3e1d56891e3ac39bec",
+      "lfs_sha256": "7175cdde6953c234ba0f518e81628ae4ed97790e1eaadabaf1783bddba030c90",
+      "path": "Ref2VA/transformer/model-00011-of-00013.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 5164578896,
+      "git_blob": "56803a7f185f1a41f30adf649de5ae383b71cd0a",
+      "lfs_sha256": "1c5c0bf33ab63e018e5923afaa8ce0dbb0feb07dbda1671605b11b99192450b6",
+      "path": "Ref2VA/transformer/model-00012-of-00013.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4242305176,
+      "git_blob": "7d48095e28a37271e8df4b761caae961fb973e15",
+      "lfs_sha256": "572e060b9b727bba6ee6c639e988d74978adfbf94f8bac9aa8e7f5bde88c1ec7",
+      "path": "Ref2VA/transformer/model-00013-of-00013.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 38323,
+      "git_blob": "89d6b0862f66080854b239ad7a0b50c31a6de986",
+      "lfs_sha256": null,
+      "path": "Ref2VA/transformer/model.safetensors.index.json",
+      "reused": false
+    },
+    {
+      "bytes": 5785,
+      "git_blob": "0443bd31cefe7bd5022aa7f36fbc6aced9fdd84f",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/attention.py",
+      "reused": false
+    },
+    {
+      "bytes": 9520,
+      "git_blob": "b13137b8d163afea25c235beef1476039d7f6c0e",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/base_module.py",
+      "reused": false
+    },
+    {
+      "bytes": 1807,
+      "git_blob": "20f91e40ea9bc24c21a0e757715f93acf49eb841",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/config.json",
+      "reused": false
+    },
+    {
+      "bytes": 4487,
+      "git_blob": "f10f5002b13bfa46c8eb9a9b4ba8d88bc891a517",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/conv.py",
+      "reused": false
+    },
+    {
+      "bytes": 5763,
+      "git_blob": "40b7cac47cabc3755c8c06dc620c689418cb769d",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/flash.py",
+      "reused": false
+    },
+    {
+      "bytes": 5840,
+      "git_blob": "f142c48a932430b67d77164a6bfba3f61102ac3d",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/func.py",
+      "reused": false
+    },
+    {
+      "bytes": 48594,
+      "git_blob": "3e66f174c2c82600b6bc924ede9fb3fb068d1f3e",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/klvae.py",
+      "reused": false
+    },
+    {
+      "bytes": 5123,
+      "git_blob": "231d9c77a7a3dc74de007c29332cfe92e3782f7d",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/minimax_h3_video_vae.py",
+      "reused": false
+    },
+    {
+      "bytes": 10686,
+      "git_blob": "00a96b83c6ee3f78cf75873e46d96be5d50879a6",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/norm.py",
+      "reused": false
+    },
+    {
+      "bytes": 1200,
+      "git_blob": "fd4038037c22d9c7b2e375e455e975ef4c56db7b",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/normalize.py",
+      "reused": false
+    },
+    {
+      "bytes": 12997,
+      "git_blob": "e63b13c9b20738d4a2835e8fde4504a8145e121f",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/parallel.py",
+      "reused": false
+    },
+    {
+      "bytes": 1164,
+      "git_blob": "fb5105116e094aface836f5182b126bb4fbdc699",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/source/config.json",
+      "reused": false
+    },
+    {
+      "bytes": 10415548320,
+      "git_blob": "cc1fe048902a2d790834962551620c2c6dbb2b31",
+      "lfs_sha256": "5f0c2e161d895a9fee7645ca32d4a7e3a22b90cacfcbeba62ec999cdbbefe0d3",
+      "path": "Ref2VA/video_vae/source/model.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 764,
+      "git_blob": "89c13d28758834b1fa8a1cd69018ec00807402f6",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/utils.py",
+      "reused": false
+    },
+    {
+      "bytes": 8836,
+      "git_blob": "40a7917a1144162372f53328753f00e2f4c40a20",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/vae_cnn.py",
+      "reused": false
+    },
+    {
+      "bytes": 1884,
+      "git_blob": "6f2bf8d091c35eba2c4b6e92ee0038c0bfc9f137",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/vae_module.py",
+      "reused": false
+    },
+    {
+      "bytes": 8369,
+      "git_blob": "0f2611987b6b0a0bfde2a3192121eede32dc9d8d",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/vae_processor.py",
+      "reused": false
+    },
+    {
+      "bytes": 13490,
+      "git_blob": "9021bcdd1dd2120ef5d0f7e0d0521199dbc1d3f9",
+      "lfs_sha256": null,
+      "path": "Ref2VA/video_vae/vae_vit.py",
+      "reused": false
+    },
+    {
+      "bytes": 96,
+      "git_blob": "28a3d4ed602d925031c7e5d6eeb07df8958ff0f1",
+      "lfs_sha256": null,
+      "path": "audio_scheduler/scheduler_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 2271,
+      "git_blob": "15df6fe0b288b260dca0f2aebf1cd81334d77e96",
+      "lfs_sha256": null,
+      "path": "audio_vae/config.json",
+      "reused": false
+    },
+    {
+      "bytes": 605429340,
+      "git_blob": "4a381c6f4b9a67db97c25d250f9d00942d17a49e",
+      "lfs_sha256": "52c59e67ba8de5477c81bfbced0327aabf500f1bfdeefd5ee754529241cb26cb",
+      "path": "audio_vae/diffusion_pytorch_model.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 2936,
+      "git_blob": "454be19164878173a962c39c81633e4377880fca",
+      "lfs_sha256": null,
+      "path": "model_index.json",
+      "reused": false
+    },
+    {
+      "bytes": 2935,
+      "git_blob": "5b69f1e801bd0a7e9733c48704c732339f2002fe",
+      "lfs_sha256": null,
+      "path": "modular_model_index.json",
+      "reused": false
+    },
+    {
+      "bytes": 5499,
+      "git_blob": "1081bacf1af7c7c6de4a585ce02cd0fd34e382da",
+      "lfs_sha256": null,
+      "path": "processor/chat_template.json",
+      "reused": false
+    },
+    {
+      "bytes": 1671839,
+      "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+      "lfs_sha256": null,
+      "path": "processor/merges.txt",
+      "reused": false
+    },
+    {
+      "bytes": 390,
+      "git_blob": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+      "lfs_sha256": null,
+      "path": "processor/preprocessor_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 7032403,
+      "git_blob": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421",
+      "lfs_sha256": null,
+      "path": "processor/tokenizer.json",
+      "reused": false
+    },
+    {
+      "bytes": 11003,
+      "git_blob": "204d76f78dac6dedc820418c30bf01145de78a21",
+      "lfs_sha256": null,
+      "path": "processor/tokenizer_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 385,
+      "git_blob": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+      "lfs_sha256": null,
+      "path": "processor/video_preprocessor_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 2776833,
+      "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "lfs_sha256": null,
+      "path": "processor/vocab.json",
+      "reused": false
+    },
+    {
+      "bytes": 97,
+      "git_blob": "1d44f95b955a648ad4fab455e4fe11053888c30b",
+      "lfs_sha256": null,
+      "path": "scheduler/scheduler_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 5499,
+      "git_blob": "1081bacf1af7c7c6de4a585ce02cd0fd34e382da",
+      "lfs_sha256": null,
+      "path": "text_encoder/chat_template.json",
+      "reused": false
+    },
+    {
+      "bytes": 1474,
+      "git_blob": "29e925092dee9f14278c53e7e7d876cea8a997bc",
+      "lfs_sha256": null,
+      "path": "text_encoder/config.json",
+      "reused": false
+    },
+    {
+      "bytes": 1671839,
+      "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+      "lfs_sha256": null,
+      "path": "text_encoder/merges.txt",
+      "reused": false
+    },
+    {
+      "bytes": 4932328944,
+      "git_blob": "614247ef75d01ea40af9ef31e07103221340214d",
+      "lfs_sha256": "6b9dfbc930e505402ae9d7e5091a9d7d656cda5f34614f01cfe70bfb0cca27cb",
+      "path": "text_encoder/model-00001-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 4875990528,
+      "git_blob": "0ee7c24d1c85e72bc46fd07821a1cfb4af8efd76",
+      "lfs_sha256": "d8bb44b4ff303fe76fe9e894022fb3dc71b15a2e716592790fe0e3c3e60478fa",
+      "path": "text_encoder/model-00002-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 4875990552,
+      "git_blob": "cabcc450fe74db21934f8d99d1bc103942f721ba",
+      "lfs_sha256": "54f22e8b3168f8dc962fac0d313607ebf52a12b433d4cf3098a0d82d9f042940",
+      "path": "text_encoder/model-00003-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "da3ca77f0ee7d9bdbe0696750c094f0dc6ad3c68",
+      "lfs_sha256": "ad09c74d3c13ee29b5d0d84548fd8a3424a651564eaccd519946c296e59c557f",
+      "path": "text_encoder/model-00004-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "abb15edfb6d8c352e87914ce6a0d96a98e927e04",
+      "lfs_sha256": "fc993c8a0e2a5b0570f383e1a95dc3a1281d1b224b6f3ee908f4827941e1dfc2",
+      "path": "text_encoder/model-00005-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "66ace514a9c58011ac2bd4c796c21654b49443b2",
+      "lfs_sha256": "82f05620d1f718a90c362b221d6a184ff1a0f53301d706882d3df49695fa1974",
+      "path": "text_encoder/model-00006-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "71e871eb7cda8e711788e283e0fb512998a952be",
+      "lfs_sha256": "fb91da8cb01ff4de3eef0eab1c3e769a734b3a1aafc61734068638a0d6c86934",
+      "path": "text_encoder/model-00007-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "bf1d7c575e6d7cb1117cb8fe06c102193ced09a8",
+      "lfs_sha256": "431ca56535c8781944ce3801f5eb61c45531e853ecc5846d936ebaf4761b764f",
+      "path": "text_encoder/model-00008-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "9dfb35899c209de09e18aa4bf8346efed8269d76",
+      "lfs_sha256": "3825e3f4302f4d2f7d76aa7430d2ce0864fde6b9e540a5806bf0d8e38e4d9f47",
+      "path": "text_encoder/model-00009-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "4d94038272e1f5c0368639babad1f7b595a3690b",
+      "lfs_sha256": "aded5a4d1d5e22dbd8b6f79266b6eb88c840411b09527c53917a1419ace22e2f",
+      "path": "text_encoder/model-00010-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "826ba879b38cc6566b5aea1c3c04741a3087ba20",
+      "lfs_sha256": "3820ffe8d8d6477f6fe8d614ef3c87abb264ee39accebf43a1507b970d80946f",
+      "path": "text_encoder/model-00011-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "c19df94cbd35798336f17365b1115200f1eec91f",
+      "lfs_sha256": "05ad2d08ce71963121c9b03f1d9ec5d7641052f4b23c6c12b80d71065eb8e98e",
+      "path": "text_encoder/model-00012-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 4875990584,
+      "git_blob": "39fab9be2b33a5527cbb5131e13c387544a695a9",
+      "lfs_sha256": "b64f2289871261fdd1abbd3b78bcd66011b341de3dc8eeb2ed1a473ee7c8d95c",
+      "path": "text_encoder/model-00013-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 3270697008,
+      "git_blob": "055162e6edd9914d2652ccf99f2371c000b613fe",
+      "lfs_sha256": "e45b6c9998c77ee5a6577f9f47bc76416c1d4d387169e50c4c9d3134ea51b13b",
+      "path": "text_encoder/model-00014-of-00014.safetensors",
+      "reused": true
+    },
+    {
+      "bytes": 97831,
+      "git_blob": "b7f68f12031a25c81d72d46a284fe9e1daa448b8",
+      "lfs_sha256": null,
+      "path": "text_encoder/model.safetensors.index.json",
+      "reused": false
+    },
+    {
+      "bytes": 390,
+      "git_blob": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+      "lfs_sha256": null,
+      "path": "text_encoder/preprocessor_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 7032403,
+      "git_blob": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421",
+      "lfs_sha256": null,
+      "path": "text_encoder/tokenizer.json",
+      "reused": false
+    },
+    {
+      "bytes": 11003,
+      "git_blob": "204d76f78dac6dedc820418c30bf01145de78a21",
+      "lfs_sha256": null,
+      "path": "text_encoder/tokenizer_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 385,
+      "git_blob": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+      "lfs_sha256": null,
+      "path": "text_encoder/video_preprocessor_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 2776833,
+      "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "lfs_sha256": null,
+      "path": "text_encoder/vocab.json",
+      "reused": false
+    },
+    {
+      "bytes": 1671839,
+      "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+      "lfs_sha256": null,
+      "path": "tokenizer/merges.txt",
+      "reused": false
+    },
+    {
+      "bytes": 7032403,
+      "git_blob": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421",
+      "lfs_sha256": null,
+      "path": "tokenizer/tokenizer.json",
+      "reused": false
+    },
+    {
+      "bytes": 11003,
+      "git_blob": "204d76f78dac6dedc820418c30bf01145de78a21",
+      "lfs_sha256": null,
+      "path": "tokenizer/tokenizer_config.json",
+      "reused": false
+    },
+    {
+      "bytes": 2776833,
+      "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "lfs_sha256": null,
+      "path": "tokenizer/vocab.json",
+      "reused": false
+    },
+    {
+      "bytes": 546,
+      "git_blob": "c251a4133c81852a150c6668a570e142dc776b6e",
+      "lfs_sha256": null,
+      "path": "transformer_ref/config.json",
+      "reused": false
+    },
+    {
+      "bytes": 4825958704,
+      "git_blob": "9b0c05d22cf4683ecb0d959abf91b0ecd8cd1e4c",
+      "lfs_sha256": "7a3fcad885f51560e550b2e84c9a8d8b35e62996cfd9076937e992bd23478df9",
+      "path": "transformer_ref/diffusion_pytorch_model-00001-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4702158032,
+      "git_blob": "51e0598afcf143178f49a45b326de0947588d51d",
+      "lfs_sha256": "1638ae1dc8ae26c4ba43ad28a6d851ad8983847324bb2b468719c7c81f219706",
+      "path": "transformer_ref/diffusion_pytorch_model-00002-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4933368192,
+      "git_blob": "b30b53bc2e884978e8aa857dc3f941c3ea7ac816",
+      "lfs_sha256": "1ef3c4954ffe5a664c2e3028e2a3241190d9c159dce6ba1136002c6af1db5353",
+      "path": "transformer_ref/diffusion_pytorch_model-00003-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4567069608,
+      "git_blob": "0d13668925c5f8d8441b6d10db7cf868dcb4598d",
+      "lfs_sha256": "12d92f2975cfd5c5b786126385c52e5bf64884d4b4d6e60c3ef5d857c3f7469f",
+      "path": "transformer_ref/diffusion_pytorch_model-00004-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4702158080,
+      "git_blob": "aa394e3cfcf04c26e949cfb3db37de989ea71a79",
+      "lfs_sha256": "304d41ce03d59ac94bceb055935bf4e034df0badf8b0df4ded327c08a288a4cc",
+      "path": "transformer_ref/diffusion_pytorch_model-00005-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4933368232,
+      "git_blob": "7f8fcc49f1b389332e3171e3f6aad4a6feb2d768",
+      "lfs_sha256": "12a134b7c76d86edbe8fa2dc315f6cdaf4e1aca1b6ea4dfe4cad92df03d42eeb",
+      "path": "transformer_ref/diffusion_pytorch_model-00006-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4567069608,
+      "git_blob": "94bb031935b29cb39e5831635b46e1c1191e7668",
+      "lfs_sha256": "b96395261359937c00fb42f4eb29306dc59b1a3368eeba52af4fb66e3e142c69",
+      "path": "transformer_ref/diffusion_pytorch_model-00007-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4702158080,
+      "git_blob": "0bb15268c4dee8a62b7c15ece7f0ded6aaff7654",
+      "lfs_sha256": "1897a6bf3b4fc834bb82d73ca02a7afc7d38c07f50ec5382cd54cd2f91b604d1",
+      "path": "transformer_ref/diffusion_pytorch_model-00008-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4933368232,
+      "git_blob": "2f6e04bfeba92b1916c5b960c125cd0d55c85801",
+      "lfs_sha256": "edfb38235adc96b99f55a401849befce59075a745e99c2d8c63ff358dd36443d",
+      "path": "transformer_ref/diffusion_pytorch_model-00009-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4567069608,
+      "git_blob": "23aa8735c6a03426bd681a44ae0704f5c8a81d08",
+      "lfs_sha256": "f8710775cf3413670edd7e23861b650a3431a71a6cc14cb1080623ab6b052385",
+      "path": "transformer_ref/diffusion_pytorch_model-00010-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4702158080,
+      "git_blob": "0082cfd7c050bf55c405d67d026514012dd259a6",
+      "lfs_sha256": "9e18acc09f84edb5b34df9628efa15cfcab8bb76e8e20c1c2e979a107a0f7215",
+      "path": "transformer_ref/diffusion_pytorch_model-00011-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4933368232,
+      "git_blob": "f60fcc3c5e79e132ffadf06e5e98dcbf9c7b6401",
+      "lfs_sha256": "ea2e18228f8bdba1a4e0f32b155e4586df055997c45356213d05b971ba13e2f4",
+      "path": "transformer_ref/diffusion_pytorch_model-00012-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4567069608,
+      "git_blob": "d9ac20a69b58fcd4dabe8bfef78d29640bc291a2",
+      "lfs_sha256": "1e12083b1875678f7414ff55b09cd8bb1c30b861243f9bb7ff1e75b6ad3f1bdc",
+      "path": "transformer_ref/diffusion_pytorch_model-00013-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4644161920,
+      "git_blob": "b1dfd11195ff1b5cd520cb7e83730f092d4ea0ff",
+      "lfs_sha256": "b340f44b5690cc745d48ae399381ec15b26a4fe25d483f677ccb4960dadb50d4",
+      "path": "transformer_ref/diffusion_pytorch_model-00014-of-00014.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 64488,
+      "git_blob": "da038def25abb5a5e4be509816ee55a0b7105e09",
+      "lfs_sha256": null,
+      "path": "transformer_ref/diffusion_pytorch_model.safetensors.index.json",
+      "reused": false
+    },
+    {
+      "bytes": 2011,
+      "git_blob": "ed4874a5886972f4029fcd99cbbe72de0177b2c9",
+      "lfs_sha256": null,
+      "path": "vae/config.json",
+      "reused": false
+    },
+    {
+      "bytes": 5061033024,
+      "git_blob": "73f63f98715bce2897a36685ee6e3338f1a43416",
+      "lfs_sha256": "72f4c6be84ac0674f27398cde991dd9d719762f3952c4921aa66b2ce542f6374",
+      "path": "vae/diffusion_pytorch_model-00001-of-00003.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 4955986528,
+      "git_blob": "d8083e40d1b26ed6ed02afd3bd4390fff32f6af5",
+      "lfs_sha256": "2e05e8bc23fa4071043e17fd242be8acd0685e781a43987432b2eae925be4198",
+      "path": "vae/diffusion_pytorch_model-00002-of-00003.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 398539336,
+      "git_blob": "1c31fd275aa880a3fb6ac88ae62ac02e79d9a61f",
+      "lfs_sha256": "c05d6ac4b1a33de372799d708531da6320f6a3ce6d1ce6d895e770988e004a39",
+      "path": "vae/diffusion_pytorch_model-00003-of-00003.safetensors",
+      "reused": false
+    },
+    {
+      "bytes": 74228,
+      "git_blob": "05dfb255c44daa4f1ac487f57f18210fa5c19439",
+      "lfs_sha256": null,
+      "path": "vae/diffusion_pytorch_model.safetensors.index.json",
+      "reused": false
+    }
+  ],
+  "audio_shift": 3,
+  "canvas": [
+    1344,
+    768
+  ],
+  "diffusers": "https://github.com/huggingface/diffusers/commit/0fe91f0368fa636e43701120873fd4270a2e0915",
+  "downloads": "LFS SHA-256 if present, otherwise Git blob SHA-1. Shared shards matched by SHA-256.",
+  "fps": 24,
+  "frames": 120,
+  "hosted_cost_USD": 0,
+  "images": false,
+  "license": "minimax-h3-community-license-agreement",
+  "local": true,
+  "original_count": 81,
+  "prompt_rewriting": false,
+  "python": "3.10.16",
+  "quality": "lossless RGB",
+  "reference_video": true,
+  "revision": "12253298adb81e36757eabebb81d2ba1c0cc70cc",
+  "runtime": {
+    "accelerate": "1.15.0",
+    "einops": "0.8.2",
+    "huggingface_hub": "1.33.0",
+    "imageio-ffmpeg": "0.6.0",
+    "numpy": "1.26.4",
+    "packaging": "26.4",
+    "peft": "0.21.3",
+    "pillow": "10.2.0",
+    "regex": "2026.9.29",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "torch": "2.6.0+cu126",
+    "torchvision": "0.21.0+cu126",
+    "tqdm": "4.70.2",
+    "transformers": "5.20.2"
+  },
+  "source": "MiniMaxAI/MiniMax-H3",
+  "steps": 50,
+  "video_shift": 12,
+  "workflow": "ref2va"
+}

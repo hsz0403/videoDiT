@@ -1,0 +1,12 @@
+{
+  "lock_sha256": "84df0c19f0aa5814454eafcaf7e7bc10aaa933256769e698a91e39f1d0784c9f",
+  "measured": 12,
+  "motion": {
+    "max_error": 0.004699033399740982,
+    "median_error": 0.002341238977595632
+  },
+  "passed": true,
+  "total": 12,
+  "valid": 12,
+  "within_limits": true
+}

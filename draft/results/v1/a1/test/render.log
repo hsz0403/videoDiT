@@ -1,0 +1,13 @@
+Blender 4.3.2 Cycles CPU, 8 samples, 1344x768, 24 fps, H.264 CRF 18
+2026-12-26T15:58:40.126121+00:00 am1-test-m1l0 threads=7 rendered=124 reused=0 frames=124 exit=0 seconds=257.284
+2026-12-26T15:58:40.127431+00:00 am1-test-m1l1 threads=7 rendered=124 reused=0 frames=124 exit=0 seconds=253.745
+2026-12-26T15:58:40.127462+00:00 am1-test-m1r0 threads=7 rendered=124 reused=0 frames=124 exit=0 seconds=255.675
+2026-12-26T15:58:40.127343+00:00 am1-test-m1r1 threads=7 rendered=124 reused=0 frames=124 exit=0 seconds=256.61
+2026-12-26T15:58:40.127303+00:00 am1-test-m2l0 threads=7 rendered=124 reused=0 frames=124 exit=0 seconds=254.494
+2026-12-26T15:58:40.127498+00:00 am1-test-m2l1 threads=7 rendered=124 reused=0 frames=124 exit=0 seconds=255.685
+2026-12-26T15:58:40.127385+00:00 am1-test-m2r0 threads=7 rendered=124 reused=0 frames=124 exit=0 seconds=258.053
+2026-12-26T15:58:40.127407+00:00 am1-test-m2r1 threads=7 rendered=124 reused=0 frames=124 exit=0 seconds=256.351
+2026-12-26T15:58:40.127248+00:00 am1-test-m3l0 threads=7 rendered=124 reused=0 frames=124 exit=0 seconds=254.546
+2026-12-26T15:58:40.127732+00:00 am1-test-m3l1 threads=7 rendered=124 reused=0 frames=124 exit=0 seconds=254.099
+2026-12-26T15:58:40.127566+00:00 am1-test-m3r0 threads=7 rendered=124 reused=0 frames=124 exit=0 seconds=256.765
+2026-12-26T15:58:40.127647+00:00 am1-test-m3r1 threads=7 rendered=124 reused=0 frames=124 exit=0 seconds=257.145
