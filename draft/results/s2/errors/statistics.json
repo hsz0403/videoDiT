@@ -1,0 +1,296 @@
+{
+  "m = -1": {
+    "categories": {
+      "BETWEEN": {
+        "all": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        },
+        "count": 0,
+        "valid": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        }
+      },
+      "FIXED": {
+        "all": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        },
+        "count": 0,
+        "valid": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        }
+      },
+      "KEPT": {
+        "all": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "defined": 10000,
+          "value": 1.0
+        },
+        "count": 12,
+        "valid": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "defined": 10000,
+          "value": 1.0
+        }
+      },
+      "LOST": {
+        "all": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        },
+        "count": 0,
+        "valid": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        }
+      }
+    },
+    "median_share": {
+      "ci95": [
+        0.997008753104979,
+        1.0011956643548365
+      ],
+      "defined": 10000,
+      "value": 0.9999981504890443
+    },
+    "total": 12,
+    "valid": 12,
+    "validity": {
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "defined": 10000,
+      "value": 1.0
+    }
+  },
+  "m = 0": {
+    "categories": {
+      "BETWEEN": {
+        "all": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        },
+        "count": 0,
+        "valid": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        }
+      },
+      "FIXED": {
+        "all": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        },
+        "count": 0,
+        "valid": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        }
+      },
+      "KEPT": {
+        "all": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "defined": 10000,
+          "value": 1.0
+        },
+        "count": 12,
+        "valid": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "defined": 10000,
+          "value": 1.0
+        }
+      },
+      "LOST": {
+        "all": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        },
+        "count": 0,
+        "valid": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        }
+      }
+    },
+    "median_share": {
+      "ci95": [
+        0.9995301895676618,
+        1.0017341194768248
+      ],
+      "defined": 10000,
+      "value": 1.001183693052341
+    },
+    "total": 12,
+    "valid": 12,
+    "validity": {
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "defined": 10000,
+      "value": 1.0
+    }
+  },
+  "m = 0.5": {
+    "categories": {
+      "BETWEEN": {
+        "all": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        },
+        "count": 0,
+        "valid": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        }
+      },
+      "FIXED": {
+        "all": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        },
+        "count": 0,
+        "valid": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        }
+      },
+      "KEPT": {
+        "all": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "defined": 10000,
+          "value": 1.0
+        },
+        "count": 12,
+        "valid": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "defined": 10000,
+          "value": 1.0
+        }
+      },
+      "LOST": {
+        "all": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        },
+        "count": 0,
+        "valid": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "defined": 10000,
+          "value": 0.0
+        }
+      }
+    },
+    "median_share": {
+      "ci95": [
+        1.0043719843967391,
+        1.005617864346772
+      ],
+      "defined": 10000,
+      "value": 1.0045976487756796
+    },
+    "total": 12,
+    "valid": 12,
+    "validity": {
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "defined": 10000,
+      "value": 1.0
+    }
+  }
+}

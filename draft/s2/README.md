@@ -38,6 +38,8 @@ python -m draft.s2.weights layout
 
 The layout command links the original Qwen encoder, tokenizer and processor, links the locally converted Ref2VA tensors as `transformer_ref`, and calls `scripts/prepare_h3.py --skip-download` on a private copy of the modular index. It checks the 81 original H3 files and both full-clip LoRA digests. The [adapter release](https://huggingface.co/Enderfga/SolarRenderer/tree/c5512be825f297ed8db390cbeda0289fb0c24779) also contains a causal pair which this run excludes.
 
+After the final audit we released the temporary conversion, Blender intermediates and encoded inputs from shared memory. The original H3 files, 48 extended structures, 61 lossless outputs and verified adapters remain private. On the run host, `$RAM/adapters` links to `draft/local/s2/adapters`. The H3 conversion links resolve again after running the conversion and layout commands above. No conversion is needed to audit the published measurements.
+
 ## Phase order
 
 Only after the measurement test passes, use `$R/env` for the isolated generation environment. Put the verified FlashAttention wheel on its Python path. Use the renderer and tools directories from the pinned checkout. The controller calls the existing tracker environment separately.

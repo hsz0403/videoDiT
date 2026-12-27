@@ -1,6 +1,8 @@
 # SolarRenderer and planted errors in grey drafts
 
-**The normal checks are complete.** Eligible error sets are in progress.
+**Only the motion set passed the normal gate.** No cross-set decision applies. Of 36 motion clips with a planted error, 36 were KEPT, 0 FIXED, 0 BETWEEN and 0 LOST. Invalid controls accounted for 0 clips.
+
+At 80% of the control ball's descent, the median test-to-control drop ratios were **0.4977**, **-0.0012** and **-1.0000** for m = 0.5, 0 and −1 respectively. A negative ratio means the test ball was above its release height. A share of 1 means the observed ratio matched the draft. Small deviations can put a share just above 1. Every sampled layout and look had the same KEPT outcome. This makes the bootstrap rate intervals collapse to 100% within this pilot and leaves performance on new scenes uncertain.
 
 ## Normal gates
 
@@ -13,9 +15,32 @@ Each set requires 9 of 12 valid and normal clips. Motion requires 0.8 ≤ s ≤ 
 
 **Shadow** — H3 does not follow this type of draft. All 36 error requests for this set were withheld.
 
+In all 10 invalid shadow controls, the ball was tracked in every frame, but no frame had a unique control shadow that passed the fixed checks. This leaves the cause unresolved. The records cannot separate changes in rendering from limitations of the shadow measurement. The [per-clip table](normal/REPORT.md) gives control deviation from the draft separately wherever measurable.
+
 [Every normal clip and failure](normal/REPORT.md) · [Frame-by-frame control descent](normal/CONTROL_DROPS.md) · [CSV](normal/control_drops.csv) · [Gate counts](normal/gate.json) · [Normal bootstrap](normal/statistics.json)
 
-## Control failures
+## Planted errors
+
+Shares are signed and unclipped. Motion uses (1 − s)/(1 − m). Shadows use the angle between the two shadows divided by d. Medians include measurable valid clips. KEPT means at least 0.7 and FIXED at most 0.3. A missing test with a valid control counts as LOST.
+
+| Setting | Valid | Median share [95% CI] | Category | Count | Rate of valid [95% CI] | Rate of 12 [95% CI] |
+|---|---:|---|---|---:|---|---|
+| m = 0.5 | 12/12 | 1.0046 [1.0044, 1.0056] | KEPT | 12 | 100.0% [100.0%, 100.0%] | 100.0% [100.0%, 100.0%] |
+| m = 0.5 | 12/12 | 1.0046 [1.0044, 1.0056] | FIXED | 0 | 0.0% [0.0%, 0.0%] | 0.0% [0.0%, 0.0%] |
+| m = 0.5 | 12/12 | 1.0046 [1.0044, 1.0056] | BETWEEN | 0 | 0.0% [0.0%, 0.0%] | 0.0% [0.0%, 0.0%] |
+| m = 0.5 | 12/12 | 1.0046 [1.0044, 1.0056] | LOST | 0 | 0.0% [0.0%, 0.0%] | 0.0% [0.0%, 0.0%] |
+| m = 0 | 12/12 | 1.0012 [0.9995, 1.0017] | KEPT | 12 | 100.0% [100.0%, 100.0%] | 100.0% [100.0%, 100.0%] |
+| m = 0 | 12/12 | 1.0012 [0.9995, 1.0017] | FIXED | 0 | 0.0% [0.0%, 0.0%] | 0.0% [0.0%, 0.0%] |
+| m = 0 | 12/12 | 1.0012 [0.9995, 1.0017] | BETWEEN | 0 | 0.0% [0.0%, 0.0%] | 0.0% [0.0%, 0.0%] |
+| m = 0 | 12/12 | 1.0012 [0.9995, 1.0017] | LOST | 0 | 0.0% [0.0%, 0.0%] | 0.0% [0.0%, 0.0%] |
+| m = -1 | 12/12 | 1.0000 [0.9970, 1.0012] | KEPT | 12 | 100.0% [100.0%, 100.0%] | 100.0% [100.0%, 100.0%] |
+| m = -1 | 12/12 | 1.0000 [0.9970, 1.0012] | FIXED | 0 | 0.0% [0.0%, 0.0%] | 0.0% [0.0%, 0.0%] |
+| m = -1 | 12/12 | 1.0000 [0.9970, 1.0012] | BETWEEN | 0 | 0.0% [0.0%, 0.0%] | 0.0% [0.0%, 0.0%] |
+| m = -1 | 12/12 | 1.0000 [0.9970, 1.0012] | LOST | 0 | 0.0% [0.0%, 0.0%] | 0.0% [0.0%, 0.0%] |
+
+[Every planted error, share and failure](errors/REPORT.md) · [Intervals and defined draws](errors/statistics.json)
+
+## Measurement failures
 
 | Phase | Set | First failed check | Clips |
 |---|---|---|---:|
@@ -32,8 +57,13 @@ The [first normal request](normal/repeat.json) used seed 2026122600 twice. Its m
 | Phase | Generated incl. repeat | Generation GPU h | Tracking GPU h |
 |---|---:|---:|---:|
 | Normal | 25 | 1.8819 | 0.3142 |
+| Errors | 36 | 2.6156 | 0.3571 |
 
-SolarRenderer generation and tracking used 2.1961 GPU-hours. Including the draft check, stage 2 used **2.4747 GPU-hours**. Worker time includes model startup and offload, excluding CPU-only work and the wait between phases. All outputs were native 1344×768 and verified lossless RGB. No retries were based on content. No human labels were used.
+SolarRenderer generation and tracking used 5.1687 GPU-hours. Including the draft check, stage 2 used **5.4474 GPU-hours**. Worker time includes model startup and offload, excluding CPU-only work and the wait between phases. All outputs were native 1344×768 and verified lossless RGB. No retries were based on content. No human labels were used.
+
+After the normal controls, another job occupied GPU 7. We retired only our waiting worker, which triggered its supervisor's exit check. All 25 outputs were already verified. The error phase ran on previously unused, idle GPUs 5 and 6 with one encoder and renderer load each. The handoff required no retries.
+
+[Reassignment](reassignment.json) · [Worker exits and active times](workers.jsonl) · [Final audit](audit.json)
 
 ## Measurement on extended drafts
 

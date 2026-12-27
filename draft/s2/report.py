@@ -293,6 +293,23 @@ def error_summary(passed):
             f"{counts['BETWEEN']} BETWEEN and {counts['LOST']} LOST. "
             f"Invalid controls accounted for {counts['INVALID']} clips."
         )
+        if passed == ["motion"] and all(r["measured"] for r in data):
+            ratios = [
+                np.median([r["value"] for r in data if r["truth"] == m]) for m in (0.5, 0, -1)
+            ]
+            status += (
+                "\n\nAt 80% of the control ball's descent, the median test-to-control drop ratios "
+                f"were **{ratios[0]:.4f}**, **{ratios[1]:.4f}** and **{ratios[2]:.4f}** "
+                "for m = 0.5, 0 and −1 respectively. A negative ratio means the test ball was "
+                "above its release height. A share of 1 means the observed ratio matched the draft. "
+                "Small deviations can put a share just above 1."
+            )
+            if counts["KEPT"] == len(data):
+                status += (
+                    " Every sampled layout and look had the same KEPT outcome. This makes the "
+                    "bootstrap rate intervals collapse to 100% within this pilot and leaves "
+                    "performance on new scenes uncertain."
+                )
     save(OUT / "errors/statistics.json", settings)
     text += [
         "",
@@ -396,7 +413,7 @@ def main(stage):
         if stage == "errors" and (OUT / "reassignment.json").exists():
             worker_log(phases)
             text += [
-                "After the normal controls, another job occupied GPU 7. We retired only our waiting worker, which triggered its supervisor's exit check. All 25 outputs were already verified. The error phase ran on previously unused, idle GPUs 5 and 6 with one encoder and renderer load each. No generation was interrupted or repeated.",
+                "After the normal controls, another job occupied GPU 7. We retired only our waiting worker, which triggered its supervisor's exit check. All 25 outputs were already verified. The error phase ran on previously unused, idle GPUs 5 and 6 with one encoder and renderer load each. The handoff required no retries.",
                 "",
                 "[Reassignment](reassignment.json) · [Worker exits and active times](workers.jsonl) · [Final audit](audit.json)",
                 "",

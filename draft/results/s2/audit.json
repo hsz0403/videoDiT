@@ -1,0 +1,65 @@
+{
+  "artifacts": {
+    "drafts/REPORT.md": "74f4c5b257f9b8356e996189adb0005fbaddbaf58ca0cd573246cd75438996a2",
+    "drafts/launches.jsonl": "a0059321755cd176eaaf5b2e5d5a023d7137cde08e0a026c54eb6e10aa207763",
+    "drafts/observations.jsonl": "c0807539e78387875576db85646d091b3d296538b691f2013ea61b8550e52b36",
+    "drafts/scores.jsonl": "f440e528a505747aad0310e415b2e504472e56a1e95128531b23afc9f9feb473",
+    "drafts/summary.json": "21df3a3452ef095e327a8ffa564c15f270463859cf23cfc80f1ce7b2764f68e4",
+    "drafts/tracking.log": "8d1cdc762ba358b4a8449c84db5614cd8462b5ad65cb6dba5cc9a32ac4f879a1",
+    "drafts/tracks.jsonl": "e533014e0b006a087b412589fe986e8ad1c2d5bf474f284144aee7bb2d3b5c13",
+    "errors/REPORT.md": "15573ae857a96ef8ca50c585a98a6fe2f285864a6e3ca4fa84a37b0e49313783",
+    "errors/encoding.jsonl": "6fc75162cd8229e049f7c0c28ecc1f6b807402d8d197c1b68f6b75eb13771f7b",
+    "errors/generation.jsonl": "ad975cd7178fb79f3cc88a34aead9965f6b25c96f952ee4f5c11e38cbe6b58f0",
+    "errors/generation.log": "39df5ebc3c94df4248af02b5769b3051c3dbfefffa8ce02351a69c93237c8da6",
+    "errors/generation_launches.jsonl": "c3d732f176480ddbc64f98f24617e433236b4d91dc2b03793a6017dff7364451",
+    "errors/launches.jsonl": "2dad36f6bab6f70e98a1358c6d847d28165ae57484e1dd1e5278dcfc560e7a9b",
+    "errors/observations.jsonl": "76874473260effc04d74a24ae06f3b004f50926223fae2764ab5be52c7bacc76",
+    "errors/scores.jsonl": "1ec298fa668470845bcc8ba2d3e5ef595ca880c2a5086121e6a8b0cff71f9707",
+    "errors/statistics.json": "3e37357aefc1f54d791ccf5972c0eebfcd77e59177ca52d1e5c65d5f987f21ac",
+    "errors/summary.json": "89e8ae6fc7e32bc0ea83f362b214682861f277795093cd3e32fadb92c34b35dd",
+    "errors/tracking.log": "235724555732c9922cb2416153b496c776d35842b97c421cde62761df427fb08",
+    "errors/tracks.jsonl": "1cbd5972722d46b4c0e9c4f08e5c7b0f25483784e2d3e621d40ff109181ee059",
+    "normal/CONTROL_DROPS.md": "363e70d5416ecb22c12a44a715902e8eb17f375385f1b0c5597fe02df347455d",
+    "normal/REPORT.md": "010c983fc35bfb2739caf7f03c42dbc28011e3d12332db92b1552aa36eff06ef",
+    "normal/control_drops.csv": "f81f9f79061ed370941da440c315b3c5b80f44dedfa1310f8a2646ec1af19c1e",
+    "normal/encoding.jsonl": "6e9683e0f32598f62b378906eb139be90bd7599451d2eda0fe6d7e989cf304e3",
+    "normal/first_pair.jsonl": "2a5997103e26b841e13631324d7f455f5cf61276234b8045dde92c0907da92e5",
+    "normal/gate.json": "f8b0a097c95083ba7ea9d9bc0a8c8fa9dd5d58d9a8fdcb56871a789055c0d73e",
+    "normal/generation.jsonl": "3ec3f802fea2db90c61c694bdfb909beddbca76d11365912c62a28e2da61aa9b",
+    "normal/generation.log": "ce9d9fdd41abfff71d531b04b196b6e006fe3ab875900338c506b18fc41b6ee8",
+    "normal/generation_launches.jsonl": "4e79be7be9d450678faa02ef13316d6ae59f2ffbcb2a20d1cbfa047c0b9fa70a",
+    "normal/launches.jsonl": "bf3e633e25b61cb31a1887fb6bd3ec5b1f19205887e8e456c6ada88f02193d63",
+    "normal/observations.jsonl": "6b010e90d4889abe7be792f681808ebbfa37173b7bf2ca6d685d8ab00ed396f1",
+    "normal/repeat.json": "b3781091e2fd2a66b3ef2700257211eb4022ca598be75ef37662dec0c743a5d3",
+    "normal/scores.jsonl": "91081961618a6913009dcff989e29c8d1fec76a527e4c7d1e803f9ebb0704004",
+    "normal/statistics.json": "dd08cadd3e56bd6bc37766d4bd42ebfd205ceb9c707e6603eb58260380733bf1",
+    "normal/tracking.log": "b34e57bcade5466ff757f0227a4789967a850b20554ac9534c12b5ed2880e6b5",
+    "normal/tracks.jsonl": "7a876d8500d1d47d261168ebf1f09da73a968b28cfdc0f5b7481ee4c5c7b69be"
+  },
+  "eligible_sets": [
+    "motion"
+  ],
+  "extra_seed_repeats": 1,
+  "loads_by_device": {
+    "5": [
+      1,
+      1
+    ],
+    "6": [
+      1,
+      1
+    ],
+    "7": [
+      1,
+      1
+    ]
+  },
+  "measurement_lock_sha256": "193603e489367f230bff8edeca0a60f10ed23593be0a948e354de91097c0ec0d",
+  "measurements": {
+    "drafts": 48,
+    "errors": 36,
+    "normal": 24
+  },
+  "paired_drop_rows": 324,
+  "verified": true
+}
