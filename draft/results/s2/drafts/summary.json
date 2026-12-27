@@ -1,0 +1,15 @@
+{
+  "motion": {
+    "measured": 24,
+    "median_error": 0.0018743494978052395,
+    "total": 24,
+    "valid": 24
+  },
+  "passed": true,
+  "shadow": {
+    "measured": 24,
+    "median_error": 0.13614750000000697,
+    "total": 24,
+    "valid": 24
+  }
+}
