@@ -1,0 +1,49 @@
+{
+  "already_encoded_errors": 0,
+  "previous": "2026-12-27T004536-solar-7",
+  "reason": "Original GPU in use by another job after scoring. Retired only the pilot's waiting process after all 25 normal outputs were verified. Retain every output. Route the eligible phase to previously unused free GPUs.",
+  "scheduled": 36,
+  "snapshot": [
+    {
+      "free_MiB": 12819,
+      "index": 0,
+      "utilization": 44
+    },
+    {
+      "free_MiB": 11219,
+      "index": 1,
+      "utilization": 94
+    },
+    {
+      "free_MiB": 121859,
+      "index": 2,
+      "utilization": 99
+    },
+    {
+      "free_MiB": 23143,
+      "index": 3,
+      "utilization": 100
+    },
+    {
+      "free_MiB": 43459,
+      "index": 4,
+      "utilization": 0
+    },
+    {
+      "free_MiB": 143167,
+      "index": 5,
+      "utilization": 0
+    },
+    {
+      "free_MiB": 143167,
+      "index": 6,
+      "utilization": 0
+    },
+    {
+      "free_MiB": 25469,
+      "index": 7,
+      "utilization": 60
+    }
+  ],
+  "time": "2026-12-27T03:13:26.475562+00:00"
+}

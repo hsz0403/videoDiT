@@ -229,6 +229,17 @@ def gate_summary():
                 "",
                 f"**{task.title()}** — H3 does not follow this type of draft. All 36 error requests for this set were withheld.",
             ]
+    shadow = {
+        r["id"]: r for r in rows("normal") if r["task"] == "shadow" and not r["valid"]
+    }
+    controls = [
+        r["control"] for r in read(OUT / "normal/observations.jsonl") if r["id"] in shadow
+    ]
+    if controls and all(r["tracked"] == N and r["count"] == 0 for r in controls):
+        text += [
+            "",
+            f"In all {len(controls)} invalid shadow controls, the ball was tracked in every frame, but no frame had a unique control shadow that passed the fixed checks. This leaves the cause unresolved. The records cannot separate changes in rendering from limitations of the shadow measurement. The [per-clip table](normal/REPORT.md) gives control deviation from the draft separately wherever measurable.",
+        ]
     text += [
         "",
         "[Every normal clip and failure](normal/REPORT.md) · [Frame-by-frame control descent](normal/CONTROL_DROPS.md) · [CSV](normal/control_drops.csv) · [Gate counts](normal/gate.json) · [Normal bootstrap](normal/statistics.json)",
@@ -275,13 +286,47 @@ def error_summary(passed):
         status = (
             f"**Only the {passed[0]} set passed the normal gate.** No cross-set decision applies."
         )
+        counts = Counter(s["category"] for s in data)
+        status += (
+            f" Of {len(data)} {passed[0]} clips with a planted error, "
+            f"{counts['KEPT']} were KEPT, {counts['FIXED']} FIXED, "
+            f"{counts['BETWEEN']} BETWEEN and {counts['LOST']} LOST. "
+            f"Invalid controls accounted for {counts['INVALID']} clips."
+        )
     save(OUT / "errors/statistics.json", settings)
     text += [
         "",
-        "[Every share, shadow deviation and failure](errors/REPORT.md) · [Intervals and defined draws](errors/statistics.json)",
+        "[Every planted error, share and failure](errors/REPORT.md) · [Intervals and defined draws](errors/statistics.json)",
         "",
     ]
     return status, text
+
+
+def worker_log(phases):
+    events = []
+    for phase in phases:
+        for record in read(OUT / phase / "generation_launches.jsonl"):
+            exit_record = read(LOCAL / "exits" / (record["launch"] + ".json"))
+            assert record["end"] <= exit_record["end"]
+            assert all(record[k] == exit_record[k] for k in ("device", "launch", "start"))
+            event = dict(
+                phase=phase,
+                launch=record["launch"],
+                device=record["device"],
+                start=record["start"],
+                phase_end=record["end"],
+                exit_observed=exit_record["end"],
+                exit_code=exit_record["exit_code"],
+                verified_outputs=len(record["jobs"]),
+                seconds_charged=record["seconds"],
+            )
+            if event["exit_code"]:
+                change = read(OUT / "reassignment.json")
+                assert event["exit_code"] == -15 and event["launch"] == change["previous"]
+                assert event["phase_end"] < change["time"] <= event["exit_observed"]
+                event["note"] = "Retired the waiting worker after verification. Supervisor failed its clean-exit assertion. No render was interrupted or repeated."
+            events.append(event)
+    save(OUT / "workers.jsonl", events)
 
 
 def main(stage):
@@ -316,7 +361,7 @@ def main(stage):
             status = "**Both normal gates failed.** No planted-error clips were rendered. These results cannot distinguish preservation from correction."
         else:
             status = "**The normal checks are complete.** Eligible error sets are in progress."
-        text += ["## Control failures", ""]
+        text += ["## Measurement failures", ""]
         failures = Counter(
             (p, r["task"], r["reason"]) for p in phases for r in rows(p) if r["reason"]
         )
@@ -348,6 +393,14 @@ def main(stage):
             f"SolarRenderer generation and tracking used {total:.4f} GPU-hours. Including the draft check, stage 2 used **{total+time_used('drafts'):.4f} GPU-hours**. Worker time includes model startup and offload, excluding CPU-only work and the wait between phases. All outputs were native 1344×768 and verified lossless RGB. No retries were based on content. No human labels were used.",
             "",
         ]
+        if stage == "errors" and (OUT / "reassignment.json").exists():
+            worker_log(phases)
+            text += [
+                "After the normal controls, another job occupied GPU 7. We retired only our waiting worker, which triggered its supervisor's exit check. All 25 outputs were already verified. The error phase ran on previously unused, idle GPUs 5 and 6 with one encoder and renderer load each. No generation was interrupted or repeated.",
+                "",
+                "[Reassignment](reassignment.json) · [Worker exits and active times](workers.jsonl) · [Final audit](audit.json)",
+                "",
+            ]
     text += check
     text += [
         "## Reproduction",

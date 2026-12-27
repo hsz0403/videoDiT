@@ -53,3 +53,11 @@ python -m draft.s2.run
 Workers use the upstream benchmark's encoder and renderer entry points, one load of each per GPU, with separate native encoding and decoding precisions. The renderer merges both rank-384 adapters and performs four denoiser evaluations. Each request has one aligned structure observation, 47 latent frames and no first-frame anchor. The lossless writer preserves the upstream rounding to 8-bit RGB, uses libx264rgb at CRF 0, and verifies a hash of every decoded frame against the in-memory byte stream. The original same-seed repeat is additional to the 24 normal cases and is excluded from all gate and error statistics.
 
 Between phases the workers offload to host memory, and the controller measures only the normal outputs. Only a passing set can supply error requests. Use `python -m draft.s2.report drafts`, then `normal`, then `errors` as each corresponding checkpoint becomes available. Use the tracking environment for these commands. The normal and error summaries reuse the paired stage 1 bootstrap and endpoint rules.
+
+### Device change after the normal gate
+
+GPU 7 completed all 25 normal requests including the seed check. Another job took that GPU after the models moved to host memory. The original worker could only return to GPU 7. Once every normal output was verified, we retired the pilot's waiting worker with SIGTERM. Its supervisor consequently exited at its worker-status assertion. No other process was stopped. No error input had been encoded at that point. See the [device snapshot](../results/s2/reassignment.json).
+
+For this run, `python -m draft.s2.continue_errors` in the generation environment assigned the 36 authorized cases to idle GPUs 5 and 6. The continuation requires the old workers to have exited, excludes previously assigned devices, checks for existing outputs and uses the same encoding, rendering and scoring functions. It cannot be used to repeat an existing sample. The two queues contain 18 cases each. Startup time is included once per GPU, and the idle wait between phases is excluded.
+
+Run `python -m draft.s2.audit final` in the measurement environment after producing the report. This verifies the observer lock, phase order, hashes, clip assignments, gate denominators, shares, categories, paired resampling and all 324 matched descent measurements against the published records.
