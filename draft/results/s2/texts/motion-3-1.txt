@@ -1,0 +1,27 @@
+subject_definitions:
+<Video 1> is an untextured grey block-out of the scene, rendered from the same camera as the target video, giving the layout, the large geometry, the characters' bodies, their motion and the camera of every frame.
+
+summary:
+[reference generation] The target video follows the frame-by-frame structure and motion of <Video 1>. A fixed camera frames two plain purple rubber balls in an outdoor courtyard with a broad ledge and a lower floor. The surface is tan packed sand.
+
+retention_analysis:
+<Video 1> (frame-by-frame layout, geometry, motion and camera): attribute_transfer - the layout, large shapes, character bodies, motion and camera are followed exactly; small objects, materials, colours and lighting are not given by <Video 1> and are the target video's own; the grey look of <Video 1> is not shown.
+
+detailed_description:
+The image has the fine surface detail and natural colour of live action footage. The scene is in clear direct sunlight with crisp shadows. [Shot 1] At the start two purple rubber balls occupy the upper part of a wide horizontal view. One is on the left and one is on the right. A generous stretch of bare ground separates their round outlines. The centre of the frame is open. There is ample room between each ball and the nearest side of the picture.
+
+The rubber has a rich purple pigment throughout, with a fine moulded grain like the skin of a plain playground ball. A close look reveals small variations in the texture of the rubber. The finish is matte, with soft tonal modelling across the curved surfaces. Each outline is smooth and circular. There are no printed marks, stripes, decorative panels, lettering or glossy patches. The saturated purple stands out against the much lighter surface of the yard.
+
+The camera looks across the courtyard at a shallow angle. A strip of wall occupies the top of the picture. The front edge of the ledge crosses the picture well below the initial pair of balls. The flat top and the lower floor have a continuous matte finish of tan packed sand. A straight vertical face fills the space between the two levels. Its fine texture is visible right up to the square corners.
+
+The densely compacted sand has a flat, firm crust. Individual ochre grains are visible among the finer beige ones. Small patches of finer material soften the grain pattern in places. The material reads as a broad area of quiet colour from this distance. The surface is bare and dry, with no painted lines, scattered equipment, footprints or vegetation. The boundary wall has a plain finish of warm off-white mineral plaster. Tiny grains in the plaster give it a subtle texture. The joint between the wall and the yard is clean and straight.
+
+This is an empty outdoor practice area with no people, vehicles or furniture. The air is clear. The camera is fixed on a rigid support, with a level horizontal axis and a wide field of view. The composition stays locked throughout the single continuous shot. The foreground texture, the edges of the balls and the distant wall are all in focus. Exposure and colour balance remain constant, and the framing has no zoom or reframing.
+
+Both balls roll toward the camera and pass the front edge of the ledge. The shot has no cuts, graphics, captions or borders. The image retains a natural photographic texture right to the last frame.
+
+overall_soundscape:
+Quiet outdoor ambience only.
+
+non_diegetic_music:
+N/A

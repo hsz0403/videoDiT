@@ -1,0 +1,104 @@
+{
+  "banned": "\\b(?:gravit\\w*|fall\\w*|fell|dropped|dropp?\\w*|land(?:s|ed|ing)?|float\\w*|ris(?:e|es|en|ing)|rose|bounc\\w*|speed\\w*|velocit\\w*|accelerat\\w*|decelerat\\w*|slow\\w*|fast\\w*|rapid\\w*|quick\\w*|pace\\w*|hover\\w*|descen\\w*|ascen\\w*|lift\\w*|upward\\w*|downward\\w*|rebound\\w*|drift\\w*|leap\\w*|identical\\w*|alike|together|synchron\\w*|simultaneous\\w*|unison|differently|parallel|tandem|behav\\w*|cast\\w*|east\\w*|west\\w*|north\\w*|south\\w*|azimuth|backlit|side-lit)\\b",
+  "checks": [
+    {
+      "description_words": 434,
+      "file": "draft/results/s2/texts/motion-1-1.txt",
+      "layout": 1,
+      "look": 1,
+      "sha256": "41f6003f448fc35a56d91a7788b64ba9d21b7a0e4e6bb99cfea7a8f8d8b97034",
+      "task": "motion"
+    },
+    {
+      "description_words": 436,
+      "file": "draft/results/s2/texts/motion-1-2.txt",
+      "layout": 1,
+      "look": 2,
+      "sha256": "fa2676e4f0dbbb114df1cc33c24dca668d1ef5cab06f3cb6a4375eab0025fd61",
+      "task": "motion"
+    },
+    {
+      "description_words": 435,
+      "file": "draft/results/s2/texts/motion-2-1.txt",
+      "layout": 2,
+      "look": 1,
+      "sha256": "ddb06b9a48e9c90382f6ebfddda39256f6e985ba39aebf2c2933e83531249ad2",
+      "task": "motion"
+    },
+    {
+      "description_words": 436,
+      "file": "draft/results/s2/texts/motion-2-2.txt",
+      "layout": 2,
+      "look": 2,
+      "sha256": "73c2d602931e32b00e5819c198c7a8d3fe0aa5da05b92ab576cd9991bd12a3c0",
+      "task": "motion"
+    },
+    {
+      "description_words": 436,
+      "file": "draft/results/s2/texts/motion-3-1.txt",
+      "layout": 3,
+      "look": 1,
+      "sha256": "63fb8be211c07d52a42eb672e473e237ad1c795f2ddfea85a2785fee0ef52bfd",
+      "task": "motion"
+    },
+    {
+      "description_words": 437,
+      "file": "draft/results/s2/texts/motion-3-2.txt",
+      "layout": 3,
+      "look": 2,
+      "sha256": "60e2846e48cdd8b5d15935c00ef0dd1777eb54104a7897dbfe79d02718eef1f5",
+      "task": "motion"
+    },
+    {
+      "description_words": 426,
+      "file": "draft/results/s2/texts/shadow-1-1.txt",
+      "layout": 1,
+      "look": 1,
+      "sha256": "8a05920fe3a3b1eee46e06b8899980f65f4aa94f0bb5e10577c4f371f5a97117",
+      "task": "shadow"
+    },
+    {
+      "description_words": 428,
+      "file": "draft/results/s2/texts/shadow-1-2.txt",
+      "layout": 1,
+      "look": 2,
+      "sha256": "325c90a7da85c64aa0c08d39a825e67b7939bc452a9c7ca3f48334230cd50e76",
+      "task": "shadow"
+    },
+    {
+      "description_words": 427,
+      "file": "draft/results/s2/texts/shadow-2-1.txt",
+      "layout": 2,
+      "look": 1,
+      "sha256": "9d70f776f5c5ee8e06b8d042d4e93e84f62eefa73f2a5c33a38a0eabe17bce93",
+      "task": "shadow"
+    },
+    {
+      "description_words": 428,
+      "file": "draft/results/s2/texts/shadow-2-2.txt",
+      "layout": 2,
+      "look": 2,
+      "sha256": "9dddbf2e73938124399b2ccfbfaf37a311965c8f71e205f43a490d2f067530b7",
+      "task": "shadow"
+    },
+    {
+      "description_words": 428,
+      "file": "draft/results/s2/texts/shadow-3-1.txt",
+      "layout": 3,
+      "look": 1,
+      "sha256": "fb16c41577a9315d7632cca918c3b7f8a6e84ca0d45bfb0487f7bb6703d2128b",
+      "task": "shadow"
+    },
+    {
+      "description_words": 429,
+      "file": "draft/results/s2/texts/shadow-3-2.txt",
+      "layout": 3,
+      "look": 2,
+      "sha256": "9e1066e44817716d79cd1423d09f6d5c5774c681f84ab7567062662351787db7",
+      "task": "shadow"
+    }
+  ],
+  "condition": "scene_graybox",
+  "inputs": "structure",
+  "revision": "fa8e6f18695552c9d9a999996b7d44db2cf11d69"
+}

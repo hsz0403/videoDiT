@@ -1,0 +1,129 @@
+{
+  "adapter_license_sha256": "59b99642b95ea21630e311198ddbfffbfe05aadba0c2f5d884cbdf4efcc90f44",
+  "adapters": [
+    {
+      "bytes": 4150865632,
+      "file": "solarrenderer_control_lora.safetensors",
+      "sha256": "bbd1b3cb01f59e5ead1a195341c0ecf44a1a8e02b3b26ccccd50c5f826f7ffe4"
+    },
+    {
+      "bytes": 4150865664,
+      "file": "solarrenderer_4step_lora.safetensors",
+      "sha256": "26494ad0c9acafe61926e4a2203b16e3c616eabf87f0b35875bfc8f57789a4fe"
+    }
+  ],
+  "adapters_revision": "c5512be825f297ed8db390cbeda0289fb0c24779",
+  "code_license": "Apache-2.0",
+  "converted": [
+    {
+      "bytes": 605429340,
+      "file": "diffusion_pytorch_model.safetensors",
+      "sha256": "52c59e67ba8de5477c81bfbced0327aabf500f1bfdeefd5ee754529241cb26cb"
+    },
+    {
+      "bytes": 5536096752,
+      "file": "diffusion_pytorch_model-00001-of-00013.safetensors",
+      "sha256": "c0e8e5f0817473cb8606e5de651f177ffa5a5f6b2cc6d4c1e09c553cd50b8a03"
+    },
+    {
+      "bytes": 5376716288,
+      "file": "diffusion_pytorch_model-00002-of-00013.safetensors",
+      "sha256": "f1d275f2c0fde80de8bf3ff711765f577e6b6d80ba1ef10a72cd1959972d1fb6"
+    },
+    {
+      "bytes": 5472862808,
+      "file": "diffusion_pytorch_model-00003-of-00013.safetensors",
+      "sha256": "6677035fa565a3000c94f7eea904c2bb1c7b0977fef6368a0f834c2e60766491"
+    },
+    {
+      "bytes": 5472862856,
+      "file": "diffusion_pytorch_model-00004-of-00013.safetensors",
+      "sha256": "d1b1e34a0f1cd865ecc60fb688080b963d3ed8e7ebd607202177cbb43311100c"
+    },
+    {
+      "bytes": 5472861800,
+      "file": "diffusion_pytorch_model-00005-of-00013.safetensors",
+      "sha256": "0383f5d1624d88499a9d02499241f437a777ba45270ddf17cfcd8a9ec5284a1f"
+    },
+    {
+      "bytes": 5839161384,
+      "file": "diffusion_pytorch_model-00006-of-00013.safetensors",
+      "sha256": "822eddf70df028c2b9a893cf2380458ae348cdeaa1cee342d204a9910aa9d8d0"
+    },
+    {
+      "bytes": 5472862856,
+      "file": "diffusion_pytorch_model-00007-of-00013.safetensors",
+      "sha256": "82dcc4026d82deee64b655df61d081990363273ca1fe3e7470f42d095563785b"
+    },
+    {
+      "bytes": 5472861800,
+      "file": "diffusion_pytorch_model-00008-of-00013.safetensors",
+      "sha256": "df64aa42794aa8c4bb4a8bb5ee4bb17e48e81b07a4e03417b670eb014d427430"
+    },
+    {
+      "bytes": 5839161384,
+      "file": "diffusion_pytorch_model-00009-of-00013.safetensors",
+      "sha256": "f6b0ed5c006dffe10a2d4e56ba6c01ff9bb2ef40c1c5f7d752f14150a54fb886"
+    },
+    {
+      "bytes": 5472862856,
+      "file": "diffusion_pytorch_model-00010-of-00013.safetensors",
+      "sha256": "835cb211bc3f138c800360a5f4100a64fa09b0f6e9591da3b31fbfb03111033c"
+    },
+    {
+      "bytes": 5472861800,
+      "file": "diffusion_pytorch_model-00011-of-00013.safetensors",
+      "sha256": "951659296a8b4243bb5f9c0ca0e572e8afb3d2263b3351e858923dc15956ded2"
+    },
+    {
+      "bytes": 5376567272,
+      "file": "diffusion_pytorch_model-00012-of-00013.safetensors",
+      "sha256": "6cf0ab1662e5c8a3f999a80e403aeb1ab28068a2632d71f3b9f73879daabe26c"
+    },
+    {
+      "bytes": 2764224,
+      "file": "diffusion_pytorch_model-00013-of-00013.safetensors",
+      "sha256": "e266c789c2afc02cf496e45d2094aa0e2852b231daaa6a89a2ae4a4a85512446"
+    },
+    {
+      "bytes": 5396726944,
+      "file": "diffusion_pytorch_model-00001-of-00002.safetensors",
+      "sha256": "16696561a757bc356508a8fe22de04254945056905613ce5131b9586165b4198"
+    },
+    {
+      "bytes": 5018831992,
+      "file": "diffusion_pytorch_model-00002-of-00002.safetensors",
+      "sha256": "0f52e2f980d2290b40d63cef66e9aa41cc3a683477c8c8571755715df67673bf"
+    }
+  ],
+  "converter": "0fe91f0368fa636e43701120873fd4270a2e0915",
+  "converter_sha256": "60df79bb8e8fe08a8f87032872dae74e71bd267bbe502bf4674ca9971cee1fdf",
+  "h3": "MiniMaxAI/MiniMax-H3",
+  "h3_license": "minimax-h3-community-license-agreement",
+  "h3_revision": "12253298adb81e36757eabebb81d2ba1c0cc70cc",
+  "link_targets": [
+    "text_encoder",
+    "processor",
+    "tokenizer",
+    "vae",
+    "audio_vae",
+    "scheduler",
+    "audio_scheduler",
+    "transformer_ref",
+    "model_index__json"
+  ],
+  "prepare": "scripts/prepare_h3.py --skip-download",
+  "repository": "Enderfga/SolarRenderer",
+  "solar_renderer": "fa8e6f18695552c9d9a999996b7d44db2cf11d69",
+  "source_manifest_sha256": "d5c18b1af9ad516ad8d5aebf8ce99dc98a6671d88797772f5821924e50d23251",
+  "transformer_source": "Ref2VA/transformer",
+  "upstream": {
+    "scripts/prepare_h3.py": "f7f908dc331070c42e04f9559f8d9ba37a766e4162007eb6ca1a585e9750bc54",
+    "scripts/render.py": "238f246e1466b7eee160d9eb98ac694a39f1c83d6f256d4a153ada0719f27940",
+    "skills/solarrenderer-caption/SKILL.md": "6b75059f4085797da24d4ec8a10ade50c6ce79f3ff741bec4eaf2c932ee930e5",
+    "skills/solarrenderer-caption/check.py": "70aa453939267408682843c04a5473782c85ba555601bba3c6ad75f2b44a2094",
+    "skills/solarrenderer-caption/conditions.py": "daed0b6415182b00e24e097606bd900b186cb64fa4f2fcbdfcc3e804ac7b127e",
+    "tools/omni_preencode.py": "7e66d4f90def04a4b769f95765b43027668096b76a684ca2b956114ea8d13394"
+  },
+  "verified_source_files": 81
+}
