@@ -1,4 +1,4 @@
-"""Model-free controls for the registered tuning gate."""
+"""Untrained controls for the registered tuning gate."""
 
 from .evaluate import *
 import re

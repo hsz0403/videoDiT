@@ -1,0 +1,8 @@
+test_cheap (__main__.Checks) ... ok
+test_decision_boundaries (__main__.Checks) ... ok
+test_dilation (__main__.Checks) ... ok
+test_lora (__main__.Checks) ... ok
+test_motion (__main__.Checks) ... ok
+test_sampling (__main__.Checks) ... ok
+Ran 6 tests in 2.655s
+OK

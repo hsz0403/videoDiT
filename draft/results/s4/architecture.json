@@ -1,0 +1,12 @@
+{
+  "A": {
+    "frozen": 2153972032,
+    "projections": 150,
+    "trainable": 21872640
+  },
+  "B": {
+    "frozen": 2153972032,
+    "projections": 450,
+    "trainable": 65617920
+  }
+}
