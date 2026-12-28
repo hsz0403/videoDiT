@@ -1,0 +1,356 @@
+{
+  "columns": [
+    "place",
+    "colour",
+    "material",
+    "light",
+    "detail"
+  ],
+  "dev": [
+    [
+      "a hotel patio",
+      "raspberry pink",
+      "light granite slabs",
+      "bright spring daylight",
+      "a few dark crystals near the joints"
+    ],
+    [
+      "a hotel patio",
+      "ultramarine",
+      "cream clinker paving",
+      "diffuse afternoon light",
+      "fine parallel ridges on the bricks"
+    ],
+    [
+      "a hotel patio",
+      "burnt orange",
+      "pale aggregate concrete",
+      "winter sunshine",
+      "small flecks of grey shale"
+    ],
+    [
+      "a hotel patio",
+      "turquoise",
+      "ivory sandstone tiles",
+      "clear evening sunlight",
+      "a faint pattern of rippled grains"
+    ],
+    [
+      "a hotel patio",
+      "scarlet",
+      "pearl grey screed",
+      "hazy morning sun",
+      "tiny pores and a brushed finish"
+    ],
+    [
+      "an observatory terrace",
+      "lemon yellow",
+      "light granite slabs",
+      "winter sunshine",
+      "a few dark crystals near the joints"
+    ],
+    [
+      "an observatory terrace",
+      "emerald green",
+      "cream clinker paving",
+      "clear evening sunlight",
+      "fine parallel ridges on the bricks"
+    ],
+    [
+      "an observatory terrace",
+      "cherry red",
+      "pale aggregate concrete",
+      "hazy morning sun",
+      "small flecks of grey shale"
+    ],
+    [
+      "an observatory terrace",
+      "raspberry pink",
+      "ivory sandstone tiles",
+      "bright spring daylight",
+      "a faint pattern of rippled grains"
+    ]
+  ],
+  "train": [
+    [
+      "a pottery studio yard",
+      "scarlet",
+      "light granite slabs",
+      "hazy morning sun",
+      "a few dark crystals near the joints"
+    ],
+    [
+      "a pottery studio yard",
+      "deep purple",
+      "cream clinker paving",
+      "bright spring daylight",
+      "fine parallel ridges on the bricks"
+    ],
+    [
+      "a pottery studio yard",
+      "indigo",
+      "pale aggregate concrete",
+      "diffuse afternoon light",
+      "small flecks of grey shale"
+    ],
+    [
+      "a pottery studio yard",
+      "lemon yellow",
+      "ivory sandstone tiles",
+      "winter sunshine",
+      "a faint pattern of rippled grains"
+    ],
+    [
+      "a pottery studio yard",
+      "emerald green",
+      "pearl grey screed",
+      "clear evening sunlight",
+      "tiny pores and a brushed finish"
+    ],
+    [
+      "a railway depot courtyard",
+      "ultramarine",
+      "light granite slabs",
+      "diffuse afternoon light",
+      "a few dark crystals near the joints"
+    ],
+    [
+      "a railway depot courtyard",
+      "burnt orange",
+      "cream clinker paving",
+      "winter sunshine",
+      "fine parallel ridges on the bricks"
+    ],
+    [
+      "a railway depot courtyard",
+      "turquoise",
+      "pale aggregate concrete",
+      "clear evening sunlight",
+      "small flecks of grey shale"
+    ],
+    [
+      "a railway depot courtyard",
+      "scarlet",
+      "ivory sandstone tiles",
+      "hazy morning sun",
+      "a faint pattern of rippled grains"
+    ],
+    [
+      "a railway depot courtyard",
+      "deep purple",
+      "pearl grey screed",
+      "bright spring daylight",
+      "tiny pores and a brushed finish"
+    ],
+    [
+      "an outdoor concert plaza",
+      "emerald green",
+      "light granite slabs",
+      "clear evening sunlight",
+      "a few dark crystals near the joints"
+    ],
+    [
+      "an outdoor concert plaza",
+      "cherry red",
+      "cream clinker paving",
+      "hazy morning sun",
+      "fine parallel ridges on the bricks"
+    ],
+    [
+      "an outdoor concert plaza",
+      "raspberry pink",
+      "pale aggregate concrete",
+      "bright spring daylight",
+      "small flecks of grey shale"
+    ],
+    [
+      "an outdoor concert plaza",
+      "ultramarine",
+      "ivory sandstone tiles",
+      "diffuse afternoon light",
+      "a faint pattern of rippled grains"
+    ],
+    [
+      "an outdoor concert plaza",
+      "burnt orange",
+      "pearl grey screed",
+      "winter sunshine",
+      "tiny pores and a brushed finish"
+    ],
+    [
+      "a library forecourt",
+      "deep purple",
+      "light granite slabs",
+      "bright spring daylight",
+      "a few dark crystals near the joints"
+    ],
+    [
+      "a library forecourt",
+      "indigo",
+      "cream clinker paving",
+      "diffuse afternoon light",
+      "fine parallel ridges on the bricks"
+    ],
+    [
+      "a library forecourt",
+      "lemon yellow",
+      "pale aggregate concrete",
+      "winter sunshine",
+      "small flecks of grey shale"
+    ],
+    [
+      "a library forecourt",
+      "emerald green",
+      "ivory sandstone tiles",
+      "clear evening sunlight",
+      "a faint pattern of rippled grains"
+    ],
+    [
+      "a library forecourt",
+      "cherry red",
+      "pearl grey screed",
+      "hazy morning sun",
+      "tiny pores and a brushed finish"
+    ],
+    [
+      "a mill yard",
+      "burnt orange",
+      "light granite slabs",
+      "winter sunshine",
+      "a few dark crystals near the joints"
+    ],
+    [
+      "a mill yard",
+      "turquoise",
+      "cream clinker paving",
+      "clear evening sunlight",
+      "fine parallel ridges on the bricks"
+    ],
+    [
+      "a mill yard",
+      "scarlet",
+      "pale aggregate concrete",
+      "hazy morning sun",
+      "small flecks of grey shale"
+    ],
+    [
+      "a mill yard",
+      "deep purple",
+      "ivory sandstone tiles",
+      "bright spring daylight",
+      "a faint pattern of rippled grains"
+    ],
+    [
+      "a mill yard",
+      "indigo",
+      "pearl grey screed",
+      "diffuse afternoon light",
+      "tiny pores and a brushed finish"
+    ],
+    [
+      "a botanical centre patio",
+      "cherry red",
+      "light granite slabs",
+      "hazy morning sun",
+      "a few dark crystals near the joints"
+    ],
+    [
+      "a botanical centre patio",
+      "raspberry pink",
+      "cream clinker paving",
+      "bright spring daylight",
+      "fine parallel ridges on the bricks"
+    ],
+    [
+      "a botanical centre patio",
+      "ultramarine",
+      "pale aggregate concrete",
+      "diffuse afternoon light",
+      "small flecks of grey shale"
+    ],
+    [
+      "a botanical centre patio",
+      "burnt orange",
+      "ivory sandstone tiles",
+      "winter sunshine",
+      "a faint pattern of rippled grains"
+    ],
+    [
+      "a botanical centre patio",
+      "turquoise",
+      "pearl grey screed",
+      "clear evening sunlight",
+      "tiny pores and a brushed finish"
+    ],
+    [
+      "a harbour loading court",
+      "indigo",
+      "light granite slabs",
+      "diffuse afternoon light",
+      "a few dark crystals near the joints"
+    ],
+    [
+      "a harbour loading court",
+      "lemon yellow",
+      "cream clinker paving",
+      "winter sunshine",
+      "fine parallel ridges on the bricks"
+    ],
+    [
+      "a harbour loading court",
+      "emerald green",
+      "pale aggregate concrete",
+      "clear evening sunlight",
+      "small flecks of grey shale"
+    ],
+    [
+      "a harbour loading court",
+      "cherry red",
+      "ivory sandstone tiles",
+      "hazy morning sun",
+      "a faint pattern of rippled grains"
+    ],
+    [
+      "a harbour loading court",
+      "raspberry pink",
+      "pearl grey screed",
+      "bright spring daylight",
+      "tiny pores and a brushed finish"
+    ],
+    [
+      "an empty market square",
+      "turquoise",
+      "light granite slabs",
+      "clear evening sunlight",
+      "a few dark crystals near the joints"
+    ],
+    [
+      "an empty market square",
+      "scarlet",
+      "cream clinker paving",
+      "hazy morning sun",
+      "fine parallel ridges on the bricks"
+    ],
+    [
+      "an empty market square",
+      "deep purple",
+      "pale aggregate concrete",
+      "bright spring daylight",
+      "small flecks of grey shale"
+    ],
+    [
+      "an empty market square",
+      "indigo",
+      "ivory sandstone tiles",
+      "diffuse afternoon light",
+      "a faint pattern of rippled grains"
+    ],
+    [
+      "an empty market square",
+      "lemon yellow",
+      "pearl grey screed",
+      "winter sunshine",
+      "tiny pores and a brushed finish"
+    ]
+  ]
+}

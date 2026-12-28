@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "block": 63,
+    "open": 83,
+    "platform": 83
+  },
+  "reserved_stage3_scenes": 98,
+  "seeds": {
+    "dev": 2026122842,
+    "train": 2026122841
+  },
+  "stage3_scene_hash": "ebc6a41f5c321c2c2d6245d66d6caae9eba9be5b3ec5c817cb5c104fedf6a57b",
+  "wrong_variants": {
+    "block": [
+      "through"
+    ],
+    "open": [
+      "vanish",
+      "reverse",
+      "swerve",
+      "dash",
+      "jump"
+    ],
+    "platform": [
+      "fall0",
+      "fallneg"
+    ]
+  }
+}
