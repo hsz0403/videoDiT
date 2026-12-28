@@ -1,0 +1,38 @@
+{
+  "code": {
+    "LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "generate.py": "0b12bde63bb316a91ad1462a3db073db4388ec96c818f7548f4e6487939427a4",
+    "wan/configs/shared_config.py": "a942b6f0a1d1a4ec9a7893c17a6218651ce272953b90d012ce5cdd19d15e45f7",
+    "wan/modules/vace_model.py": "91194ce34c771f6ecc264577ee7adf542551a62167a793cfef24f876e3291faa",
+    "wan/utils/vace_processor.py": "3fc56687d1d6204cc9603625238f20a8453f7d89f38efff11c3353ac7ab83e36",
+    "wan/vace.py": "bcb792e4750459af3049bfcc52a3e804895d2d7c98bc2e4d2ce7aaa545da9837"
+  },
+  "files": {
+    "analysis.py": "a7f90e8182d1342fd8155967b13bcf4a5f3110a4ea94ec5f19d2c4f2343577ff",
+    "release.py": "de975850bbf1828d25c323c661ca34ce0853ea813e7a75d8b23c457e448d974f",
+    "run.py": "00a598a2d80bd81f2c21420ad68efa789ffd75bdefe242dfd44ec00ce77b1de8",
+    "vace.py": "5dca000d929b6b0a554e80451195935df1e36d9e77f1d41841bef3fcf704139a"
+  },
+  "models": {
+    "1.3B": "574e6a744642ce3bee319afc31496b88bde8aac4",
+    "14B": "539c162b1387eac9dc4c20bd3f74671309e76a4c"
+  },
+  "prompts": "8cabca9aed083044807bf4107ce4f304b24c794d3584ddf9e46bee06c79f063c",
+  "settings": {
+    "context_scale": 1.0,
+    "fps": 16,
+    "frames": 81,
+    "guide_scale": 5.0,
+    "height": 480,
+    "mask": null,
+    "negative_prompt": "Wan shared config default",
+    "offload_model": true,
+    "prompt_expansion": false,
+    "reference": null,
+    "sample_solver": "unipc",
+    "sampling_steps": 50,
+    "shift": 16,
+    "width": 832
+  },
+  "utc": "2026-12-28T01:44:49.254823+00:00"
+}
