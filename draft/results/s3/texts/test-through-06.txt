@@ -1,0 +1,25 @@
+subject_definitions:
+<Video 1> is an untextured grey block-out of the scene, rendered from the same camera as the target video, giving the layout, the large geometry, the characters' bodies, their motion and the camera of every frame.
+
+summary:
+[reference generation] The target video follows the frame-by-frame structure and motion of <Video 1>. A fixed camera looks across a roof terrace in bright overcast daylight. A green rubber ball rolls to the right towards a large solid rectangular concrete block on the floor. The block is taller than the ball.
+
+retention_analysis:
+<Video 1> (frame-by-frame layout, geometry, motion and camera): attribute_transfer - the layout, large shapes, character bodies, motion and camera are followed exactly; small objects, materials, colours and lighting are not given by <Video 1> and are the target video's own; the grey look of <Video 1> is not shown.
+
+detailed_description:
+A fixed camera looks across a roof terrace in bright overcast daylight. The image has the detail and natural tones of live action photography. [Shot 1] A green rubber ball rolls to the right towards a large solid rectangular concrete block on the floor. The block is taller than the ball. The surface is matte pale ceramic tiles, with thin flush joints and a faint stipple. A plain off-white boundary wall runs across the background. The rubber has a fine grain and a uniform colour without markings. The low side view shows the scene in sharp focus, with natural shadows and clear space in the foreground. The area is empty of people.
+
+The camera is set close to the level of the action, looking slightly down at the ground. The view is wide and horizontal, with a simple arrangement of the open space in front and the quiet boundary in the distance. The upper part of the picture includes a strip of the wall. The lens gives a gentle sense of perspective. Its position, framing and focus are fixed. The picture has a natural exposure and a restrained amount of contrast in the shaded areas.
+
+The most saturated colour in the view is the green of the rubber. Its matte skin has a very fine moulded texture. Small variations in the grain can be seen in the bright parts. Soft tonal transitions across the curved surface give a clear sense of the round shape. The rubber is plain, with no printed words, brand marks, bands, stripes or panels. Where it faces the light there is a broad area of soft brightness, without a sharp glossy reflection. The outline is easy to distinguish against the much paler surroundings.
+
+The pale ceramic tiles fills the foreground. The texture is visible as thin flush joints and a faint stipple. The subtle variations are small in scale and the material is dry and clean, giving the view a calm, uncluttered quality. There are no painted lines, numbers, signs or loose objects on the ground. The wall has a fine mineral plaster finish in a warm shade of white. Its texture is quieter than the grain of the ground. A few minute flecks in the plaster catch the daylight.
+
+The lighting looks natural for a roof terrace in bright overcast daylight. There is gentle ambient illumination in shaded areas and a clear distinction between the rubber and the neutral surfaces. The air is clear. The scene is presented as one continuous camera view, with a level horizon, natural colour balance and no zoom, camera movement, borders, captions or graphic overlays.
+
+overall_soundscape:
+Quiet outdoor ambience only.
+
+non_diegetic_music:
+N/A

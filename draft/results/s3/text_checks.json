@@ -1,0 +1,15 @@
+{
+  "allowed_setups": [
+    "ledge",
+    "block",
+    "pair",
+    "open"
+  ],
+  "banned": "\\b(?:physics|physical|mistake\\w*|error\\w*|incorrect\\w*|wrong|correct\\w*|rightful|after(?:wards?)?|then|later|next|finally|event\\w*|gravity|accelera\\w*|friction|energy|velocit\\w*|colli\\w*|touch\\w*|contact|fall\\w*|fell|drop\\w*|hover\\w*|suspend\\w*|hang\\w*|pause\\w*|float\\w*|bounc\\w*|rebound\\w*|revers\\w*|early|vanish\\w*|disappear\\w*|reappear\\w*|missing|grow\\w*|expan\\w*|shrink\\w*|resize\\w*|return\\w*|lands?|landing|stops?|rises?|passes|penetrat\\w*|through|impact|strik\\w*|hits?|sudden\\w*|smaller|larger|bigger)\\b",
+  "condition": "scene_graybox",
+  "model_B_enabled": false,
+  "pass_all": true,
+  "scenes": 98,
+  "shared_pairs": 98,
+  "solar_revision": "fa8e6f18695552c9d9a999996b7d44db2cf11d69"
+}

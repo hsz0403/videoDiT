@@ -1,0 +1,15 @@
+Blender 4.3.2 Cycles CPU, one sun, two samples, frame zero included.
+2026-12-28T01:32:57.499008+00:00 tune-fall-01 frames=478 pair_render_s=258.441 pair_total_s=270.087 verified=6
+2026-12-28T01:32:57.501898+00:00 tune-fall-02 frames=478 pair_render_s=252.994 pair_total_s=264.923 verified=6
+2026-12-28T01:32:57.501894+00:00 tune-hover-01 frames=478 pair_render_s=254.852 pair_total_s=266.566 verified=6
+2026-12-28T01:32:57.501900+00:00 tune-hover-02 frames=478 pair_render_s=249.147 pair_total_s=261.194 verified=6
+2026-12-28T01:32:57.499033+00:00 tune-bounce-01 frames=478 pair_render_s=255.681 pair_total_s=267.431 verified=6
+2026-12-28T01:32:57.499035+00:00 tune-bounce-02 frames=478 pair_render_s=252.047 pair_total_s=263.981 verified=6
+2026-12-28T01:32:57.499035+00:00 tune-through-01 frames=478 pair_render_s=252.533 pair_total_s=264.528 verified=6
+2026-12-28T01:32:57.499024+00:00 tune-through-02 frames=478 pair_render_s=255.528 pair_total_s=266.974 verified=6
+2026-12-28T01:32:57.499026+00:00 tune-early-01 frames=478 pair_render_s=255.088 pair_total_s=266.908 verified=6
+2026-12-28T01:32:57.499005+00:00 tune-early-02 frames=478 pair_render_s=258.127 pair_total_s=269.746 verified=6
+2026-12-28T01:32:57.499018+00:00 tune-vanish-01 frames=478 pair_render_s=250.003 pair_total_s=261.96 verified=6
+2026-12-28T01:32:57.498996+00:00 tune-vanish-02 frames=478 pair_render_s=246.553 pair_total_s=258.699 verified=6
+2026-12-28T01:32:57.499013+00:00 tune-grow-01 frames=478 pair_render_s=252.57 pair_total_s=264.818 verified=6
+2026-12-28T01:32:57.501862+00:00 tune-grow-02 frames=478 pair_render_s=247.474 pair_total_s=259.678 verified=6

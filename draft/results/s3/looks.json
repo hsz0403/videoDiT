@@ -1,0 +1,111 @@
+{
+  "columns": [
+    "place",
+    "colour",
+    "material",
+    "light",
+    "detail"
+  ],
+  "test": [
+    [
+      "an outdoor practice court",
+      "red",
+      "light grey asphalt",
+      "bright morning sunlight",
+      "tiny grey chips pressed into the surface"
+    ],
+    [
+      "a seaside terrace",
+      "cobalt blue",
+      "pale sandstone",
+      "warm late afternoon sunlight",
+      "narrow bands of honey coloured stone"
+    ],
+    [
+      "a museum courtyard",
+      "teal",
+      "cream terrazzo",
+      "clear summer sunshine",
+      "scattered grains of pale marble"
+    ],
+    [
+      "an open air gym",
+      "violet",
+      "beige rubber flooring",
+      "soft daylight",
+      "fine specks of cork and pale rubber"
+    ],
+    [
+      "a walled playground",
+      "tangerine",
+      "light grey cement",
+      "direct midday sunlight",
+      "faint brush marks and tiny pinholes"
+    ],
+    [
+      "a roof terrace",
+      "green",
+      "pale ceramic tiles",
+      "bright overcast daylight",
+      "thin flush joints and a faint stipple"
+    ],
+    [
+      "a university quadrangle",
+      "crimson",
+      "buff stone paving",
+      "soft dawn sunlight",
+      "muted ochre grains in the stone"
+    ],
+    [
+      "an outdoor exercise yard",
+      "navy blue",
+      "warm grey concrete",
+      "clear afternoon sunlight",
+      "small river pebbles in a cement matrix"
+    ],
+    [
+      "an enclosed play court",
+      "yellow",
+      "light terracotta tiles",
+      "bright daylight",
+      "minute specks of fired clay"
+    ],
+    [
+      "a recreation centre patio",
+      "magenta",
+      "cream granite paving",
+      "low autumn sunlight",
+      "tiny crystals of mica and feldspar"
+    ],
+    [
+      "a public plaza",
+      "emerald green",
+      "pale travertine",
+      "warm morning sun",
+      "fine parallel veins and scattered pores"
+    ],
+    [
+      "a sports centre courtyard",
+      "purple",
+      "tan packed sand",
+      "clear late morning sunlight",
+      "tiny pale grains on a firm surface"
+    ]
+  ],
+  "tune": [
+    [
+      "a school courtyard",
+      "orange",
+      "pale concrete",
+      "soft morning sunlight",
+      "fine pores and flecks of quartz"
+    ],
+    [
+      "a quiet garden court",
+      "royal blue",
+      "limestone paving",
+      "clear midday sun",
+      "small ivory fossils and delicate veins"
+    ]
+  ]
+}
