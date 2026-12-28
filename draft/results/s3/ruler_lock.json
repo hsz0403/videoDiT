@@ -1,0 +1,30 @@
+{
+  "hashes": {
+    "draft/a1/scene.py": "8a47aa8be921707422c8a66db2ebfa0de646251244d9ddf19c903d0e0c78fcae",
+    "draft/launch.py": "2923140247f6be2a37373083e2eb93c081adeaa56023b9dba788c18ee01b9bc9",
+    "draft/results/s3/projections_depth.jsonl": "494f1b2ff05a971cda882dad2d9d5882421afc6ea655ce6005efafe6e127792e",
+    "draft/results/s3/projections_grey.jsonl": "e25e62ed73d95aeb8c130c57b1b2df22a29f9e037b1bf2ecdbb87d5b0be23fd9",
+    "draft/results/s3/scenes.jsonl": "ebc6a41f5c321c2c2d6245d66d6caae9eba9be5b3ec5c817cb5c104fedf6a57b",
+    "draft/s3/blender.sh": "0fad4318d71598e91d1f4ba122588f9c2b1320ad52c495a19c901f47b3065d6e",
+    "draft/s3/check.py": "1cb6ab07f4f9d9a0cee0ba59a71677b21f2a70422e1bd034af6347fd6525b264",
+    "draft/s3/design.py": "d04d6b70377168402aaed6b0d9c751d7863008802907f54036c010c612497b28",
+    "draft/s3/jobs.py": "bc68fd3edbb4d5de9fd9846d5f402f68ae5cd048b527883b9669592104c42486",
+    "draft/s3/limits.py": "08323dffcdab612c73a0c1ba3e1b0a399730d74ef86091530e8880841f189683",
+    "draft/s3/render.py": "04b0a63ed5d158b34ea8be0eefd1421a78c286cdfefa5c2e8d8f82a4cf80cefb",
+    "draft/s3/ruler.py": "8669cf3ee976847b56e87177e53b7f25907d67d0b6970cbb0803a3598b52e0e0",
+    "draft/s3/scene.py": "eee59ec8b8e98d2acc61fee917da41d87689a85579182457294fceb035cca9d7",
+    "draft/s3/track.py": "5b39d0a8a4a11c8706f0c3080dd8c5967c1dc502b1d64691dbecc78f93947b27",
+    "draft/track.py": "7c732f4171cbc8064cd10841ec87af59d000add5dddfea32368d7e77e116854d",
+    "src/grounded_masks.py": "0f3a9e414851170b9e02e07ddeffed91bcd55d46eb3102d02c242fb4b060c003"
+  },
+  "min_per_kind_and_side": 11,
+  "panels": [
+    "grey",
+    "texture"
+  ],
+  "pass_each_side_and_panel": 0.95,
+  "registration": "9ea5c705463df29c6eedcd70ab11c9e356b7237f",
+  "tuning": "tune",
+  "tuning_scores": "a1c79f5afc5ff90646c01d35a5fa43916f954379e04cf50f9e9db399b9df75e1",
+  "utc": "2026-12-28T01:40:30.376635+00:00"
+}
