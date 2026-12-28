@@ -1,1 +1,2 @@
 - 2026-12-28 UTC · Part 1 · Vanish filled in 12/12 times after removing ball and rubber mentions. No condition passed both tuning thresholds. No expanded cheap-fix test was run.
+- 2026-12-28 UTC · Part 2 · Retained explained 80/80, right 220/220. Target gate passed. All 42 untrained dev cases were scored.
