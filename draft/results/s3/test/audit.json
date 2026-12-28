@@ -1,0 +1,46 @@
+{
+  "draft_hashes": 392,
+  "gpu_hours": 1.3832674999999999,
+  "inference_lock": "a8d1780474505f73d945c0a3d01d5509ae9160d92e49f87ef8422997f7b92bc4",
+  "observer_lock": "a59014babe6a15f9a73ba43a31cf5d6bb20f2fb43a63424d4893df721c6528c1",
+  "phases": {
+    "test": {
+      "clips": 336,
+      "hashes": {
+        "CLIPS.md": "b77b43304332af5d4d3f9e0e7cba6f8562cf470206f51be61aa4110509d3216b",
+        "REPORT.md": "3e1cc5b914db78a0e4059827a0e5ce70582ac17aec3b7945ec3ba87848b623b6",
+        "cost.json": "a6ab7a9778440a9c49fb69bc22e26e14240feac0fcb5955096615f21a880075c",
+        "gate.json": "76a0c4d6f739c1e0fd3c0316c74db24bbff2bbf0dc87b4d47fea3762b7a6c07a",
+        "render.log": "9fa384ece99f4658429579eb977ed250e0227869ac22c2f1c8a01133ee68e8f2",
+        "renders.jsonl": "289f2b3ff8fd28fa8839af1d77008d72c81e320d5991ec02ee234e7e69222f6b",
+        "scores.jsonl": "799df898ddaba59cf51419c4eca22c01da39796be82bce20b218b73d28431d5a",
+        "track.log": "f88bec85f49e0a73de8e2c1db304f4a9a3b2f6217f8679c97866c212115b7022",
+        "track_launches.jsonl": "af09cdc98b7c5e6ab1f6f31233bc7e7b9bb059f6d63d510ecb42ef504c6ba904",
+        "tracks.jsonl": "8c5c09a5627da06c070a4e7a6a09e9bbc5141c84bedc07021f1cb5cbc0f46b30"
+      },
+      "launches": {
+        "track": 2
+      }
+    },
+    "tune": {
+      "clips": 56,
+      "hashes": {
+        "CLIPS.md": "e918d0c6bcb74e40b34a2448a6301a099b973882a7109204ead3d132a8d88a43",
+        "REPORT.md": "3c91e40041977dadeec945717466b8e2a997184898db485f645f45a743ab3b10",
+        "gate.json": "815caeeb462ab324a71b1232df7b5af83b3af05620907beddcfecc22c900b09b",
+        "render.log": "c5e92b888dbbecdcb33724494ea40d1419a9b6911f598cc182834c69e1fe51e5",
+        "renders.jsonl": "704d88161e950535f6e06e2264c97252f5d4ec7e3a9141c4ca315713668fce9d",
+        "scores.jsonl": "a1c79f5afc5ff90646c01d35a5fa43916f954379e04cf50f9e9db399b9df75e1",
+        "track.log": "712f73c14c6500e5bc3bb2bf942bbb187ad7ffb95bc2d304c19fecb35f108492",
+        "track_launches.jsonl": "1ed7e6d2c406b36ae89a9866dfcd1c8692dc25c0969271963bb7a371421e8e40",
+        "tracks.jsonl": "449abb5170529177b162df0ff0ab8a7a70a645fac2fc76ec56ba489d11060624"
+      },
+      "launches": {
+        "track": 5
+      }
+    }
+  },
+  "registration": "9ea5c705463df29c6eedcd70ab11c9e356b7237f",
+  "scenes": 98,
+  "verified": true
+}

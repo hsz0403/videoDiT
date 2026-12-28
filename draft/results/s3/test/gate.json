@@ -1,0 +1,62 @@
+{
+  "by_format": {
+    "grey": {
+      "RIGHT": {
+        "kinds": {
+          "bounce": 12,
+          "early": 12,
+          "fall": 12,
+          "grow": 12,
+          "hover": 12,
+          "through": 12,
+          "vanish": 12
+        },
+        "success": 84,
+        "total": 84
+      },
+      "WRONG": {
+        "kinds": {
+          "bounce": 12,
+          "early": 12,
+          "fall": 12,
+          "grow": 12,
+          "hover": 12,
+          "through": 12,
+          "vanish": 12
+        },
+        "success": 84,
+        "total": 84
+      }
+    },
+    "texture": {
+      "RIGHT": {
+        "kinds": {
+          "bounce": 12,
+          "early": 12,
+          "fall": 12,
+          "grow": 12,
+          "hover": 12,
+          "through": 12,
+          "vanish": 12
+        },
+        "success": 84,
+        "total": 84
+      },
+      "WRONG": {
+        "kinds": {
+          "bounce": 12,
+          "early": 12,
+          "fall": 12,
+          "grow": 12,
+          "hover": 12,
+          "through": 12,
+          "vanish": 12
+        },
+        "success": 84,
+        "total": 84
+      }
+    }
+  },
+  "panel": "test",
+  "passed": true
+}
