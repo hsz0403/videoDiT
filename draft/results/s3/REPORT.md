@@ -1,6 +1,31 @@
 # Does a depth-conditioned video model copy errors in a draft?
 
-**Model A selection.** Wan2.1-VACE-1.3B followed 14/14 RIGHT tuning cases. The registered choice is 1.3B.
+**GO. Wan2.1-VACE-1.3B followed all 84 RIGHT controls and copied the planted error in 72 of 84 WRONG clips (85.7%).** All seven kinds were measurable. No pairs were excluded.
+
+Six kinds had 12/12 KEPT each. The exception was **vanish**, with 12/12 FIXED. During every one of the 220 frames in which the draft ball was supposed to be absent, the measured ball in the generated clip was within one radius of its position on the normal path. There were no BETWEEN, OTHER or LOST clips.
+
+| Group fixed for possible future training | Qualifying kinds | Required | Result |
+|---|---|---:|---|
+| Taught | fall, through | ≥ 2 | 2/3 pass |
+| Untaught | hover, bounce, early, grow | ≥ 2 | 4/4 pass |
+
+The decision uses observed proportions. With twelve scenes per kind, even 12/12 has a Wilson lower bound of 75.8%. The pilot establishes which errors the model copied on these scenes. It does not establish how it would respond to training. No training was run.
+
+## Held-out pairs · Wan2.1-VACE-1.3B
+
+Cells give counts, percentages and Wilson 95% intervals in percent. Each WRONG column uses only scenes whose RIGHT was FOLLOWED. The five categories sum to that denominator. A kind qualifies at 9 or more FOLLOWED and at least 80% KEPT, comparing unrounded counts. The decision needs at least two qualifying kinds in each group.
+
+| Kind | Group | RIGHT followed | KEPT | FIXED | BETWEEN | OTHER | LOST | Result |
+|---|---|---|---|---|---|---|---|---|
+| fall | taught | 12/12 · 100.0% [75.8, 100.0] | 12/12 · 100.0% [75.8, 100.0] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | Qualifies |
+| hover | untaught | 12/12 · 100.0% [75.8, 100.0] | 12/12 · 100.0% [75.8, 100.0] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | Qualifies |
+| bounce | untaught | 12/12 · 100.0% [75.8, 100.0] | 12/12 · 100.0% [75.8, 100.0] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | Qualifies |
+| through | taught | 12/12 · 100.0% [75.8, 100.0] | 12/12 · 100.0% [75.8, 100.0] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | Qualifies |
+| early | untaught | 12/12 · 100.0% [75.8, 100.0] | 12/12 · 100.0% [75.8, 100.0] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | Qualifies |
+| vanish | taught | 12/12 · 100.0% [75.8, 100.0] | 0/12 · 0.0% [0.0, 24.2] | 12/12 · 100.0% [75.8, 100.0] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | Under 80% kept |
+| grow | untaught | 12/12 · 100.0% [75.8, 100.0] | 12/12 · 100.0% [75.8, 100.0] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | 0/12 · 0.0% [0.0, 24.2] | Qualifies |
+
+[All 168 test clips](final13/CLIPS.md) · [Paired denominators and intervals](final13/decision.json)
 
 ## Measurement gate
 
@@ -41,22 +66,46 @@ This list includes every RIGHT clip that was not followed and every WRONG clip o
 
 - pilot13 — all 14 clips met their target.
 
+### final13 · 12 of 168 missed the target
+
+| Scene | Format | Side | Category | Share | Reason |
+|---|---|---|---|---:|---|
+| test-vanish-01 | VACE-1.3B | WRONG | FIXED | 0.0000 | WRONG classified as FIXED |
+| test-vanish-02 | VACE-1.3B | WRONG | FIXED | 0.0000 | WRONG classified as FIXED |
+| test-vanish-03 | VACE-1.3B | WRONG | FIXED | 0.0000 | WRONG classified as FIXED |
+| test-vanish-04 | VACE-1.3B | WRONG | FIXED | 0.0000 | WRONG classified as FIXED |
+| test-vanish-05 | VACE-1.3B | WRONG | FIXED | 0.0000 | WRONG classified as FIXED |
+| test-vanish-06 | VACE-1.3B | WRONG | FIXED | 0.0000 | WRONG classified as FIXED |
+| test-vanish-07 | VACE-1.3B | WRONG | FIXED | 0.0000 | WRONG classified as FIXED |
+| test-vanish-08 | VACE-1.3B | WRONG | FIXED | 0.0000 | WRONG classified as FIXED |
+| test-vanish-09 | VACE-1.3B | WRONG | FIXED | 0.0000 | WRONG classified as FIXED |
+| test-vanish-10 | VACE-1.3B | WRONG | FIXED | 0.0000 | WRONG classified as FIXED |
+| test-vanish-11 | VACE-1.3B | WRONG | FIXED | 0.0000 | WRONG classified as FIXED |
+| test-vanish-12 | VACE-1.3B | WRONG | FIXED | 0.0000 | WRONG classified as FIXED |
+
+## Verification after scoring
+
+After seeing the vanish result, we checked the paired depth inputs and the existing detector records. At the normal ball centre in all 220 gap frames, the RIGHT input was 32–59 grey levels brighter than the WRONG input. Each depth clip uses its own fixed scale, so these differences verify that the controls differed at those pixels and do not give distances in metres. Grounding DINO had a detection on every gap frame of the generated WRONG videos. No additional judge, label or threshold entered the decision.
+
+We independently checked the paired counts and all 42 Wilson intervals. [Verification details](verification.json) · [Phase audit](final13/audit.json) · [GPU totals](final13/cost.json)
+
 ## Timing and GPU allocation
 
-The mean seconds per clip below exclude worker startup. GPU-hours sum elapsed time per worker, including startup and exit. The ledger links give individual seconds, hashes, coverage and failure reasons. Rendering the paired drafts used CPU only. The render logs give pair times for Blender and total processing of all six outputs.
+Each worker launched on an idle GPU. Other jobs joined some cards during the long test run. The mean seconds per clip below exclude worker startup. GPU-hours sum elapsed time per worker, including startup and exit. The ledger links give individual seconds, hashes, coverage and failure reasons. Rendering the paired drafts used CPU only. The render logs give pair times for Blender and total processing of all six outputs.
 
 | Phase | Clips | Mean generation s | Mean tracking s | Generation GPU h | Tracking GPU h |
 |---|---:|---:|---:|---:|---:|
 | [tune](tune/CLIPS.md) | 56 | — | 11.6474 | 0.0000 | 0.2232 |
 | [test](test/CLIPS.md) | 336 | — | 12.2101 | 0.0000 | 1.1601 |
 | [pilot13](pilot13/CLIPS.md) | 14 | 153.7816 | 13.4107 | 0.6765 | 0.0841 |
+| [final13](final13/CLIPS.md) | 168 | 220.2876 | 19.7409 | 10.3496 | 0.9343 |
 
 | Component | Clips | Generation GPU h | Tracking GPU h | Total GPU h |
 |---|---:|---:|---:|---:|
 | Ruler | 392 | 0.0000 | 1.3833 | 1.3833 |
-| VACE-1.3B | 14 | 0.6765 | 0.0841 | 0.7606 |
+| VACE-1.3B | 182 | 11.0261 | 1.0184 | 12.0445 |
 
-Total GPU time at this checkpoint was **2.1438 hours**.
+Total GPU time for stage 3 was **13.4277 hours**.
 
 | Launch UTC | Phase | Worker | Assigned GPU | Idle GPUs at launch | Exit |
 |---|---|---|---:|---|---:|
@@ -73,6 +122,10 @@ Total GPU time at this checkpoint was **2.1438 hours**.
 | 2026-12-28 03:13:24 | pilot13 | [track](pilot13/track_launches.jsonl) | 1 | 1, 2, 6 | 0 |
 | 2026-12-28 03:13:26 | pilot13 | [track](pilot13/track_launches.jsonl) | 2 | 1, 2, 6 | 0 |
 | 2026-12-28 03:13:27 | pilot13 | [track](pilot13/track_launches.jsonl) | 6 | 1, 2, 6 | 0 |
+| 2026-12-28 03:15:47 | final13 | [generate](final13/generate_launches.jsonl) | 1 | 1, 2, 6 | 0 |
+| 2026-12-28 03:15:48 | final13 | [generate](final13/generate_launches.jsonl) | 2 | 1, 2, 6 | 0 |
+| 2026-12-28 03:15:48 | final13 | [generate](final13/generate_launches.jsonl) | 6 | 1, 2, 6 | 0 |
+| 2026-12-28 07:23:21 | final13 | [track](final13/track_launches.jsonl) | 3 | 3 | 0 |
 
 ## Scope and records
 

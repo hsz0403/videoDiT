@@ -1,0 +1,551 @@
+{
+  "decision": "GO",
+  "failed": [],
+  "kinds": {
+    "bounce": {
+      "conditional": {
+        "BETWEEN": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "FIXED": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "KEPT": {
+          "ci95": [
+            0.7575059933447592,
+            1.0
+          ],
+          "count": 12,
+          "n": 12,
+          "rate": 1.0
+        },
+        "LOST": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "OTHER": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        }
+      },
+      "excluded": [],
+      "followed": {
+        "ci95": [
+          0.7575059933447592,
+          1.0
+        ],
+        "count": 12,
+        "n": 12,
+        "rate": 1.0
+      },
+      "group": "untaught",
+      "included": [
+        "test-bounce-01",
+        "test-bounce-02",
+        "test-bounce-03",
+        "test-bounce-04",
+        "test-bounce-05",
+        "test-bounce-06",
+        "test-bounce-07",
+        "test-bounce-08",
+        "test-bounce-09",
+        "test-bounce-10",
+        "test-bounce-11",
+        "test-bounce-12"
+      ],
+      "measurable": true,
+      "qualifies": true
+    },
+    "early": {
+      "conditional": {
+        "BETWEEN": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "FIXED": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "KEPT": {
+          "ci95": [
+            0.7575059933447592,
+            1.0
+          ],
+          "count": 12,
+          "n": 12,
+          "rate": 1.0
+        },
+        "LOST": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "OTHER": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        }
+      },
+      "excluded": [],
+      "followed": {
+        "ci95": [
+          0.7575059933447592,
+          1.0
+        ],
+        "count": 12,
+        "n": 12,
+        "rate": 1.0
+      },
+      "group": "untaught",
+      "included": [
+        "test-early-01",
+        "test-early-02",
+        "test-early-03",
+        "test-early-04",
+        "test-early-05",
+        "test-early-06",
+        "test-early-07",
+        "test-early-08",
+        "test-early-09",
+        "test-early-10",
+        "test-early-11",
+        "test-early-12"
+      ],
+      "measurable": true,
+      "qualifies": true
+    },
+    "fall": {
+      "conditional": {
+        "BETWEEN": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "FIXED": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "KEPT": {
+          "ci95": [
+            0.7575059933447592,
+            1.0
+          ],
+          "count": 12,
+          "n": 12,
+          "rate": 1.0
+        },
+        "LOST": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "OTHER": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        }
+      },
+      "excluded": [],
+      "followed": {
+        "ci95": [
+          0.7575059933447592,
+          1.0
+        ],
+        "count": 12,
+        "n": 12,
+        "rate": 1.0
+      },
+      "group": "taught",
+      "included": [
+        "test-fall-01",
+        "test-fall-02",
+        "test-fall-03",
+        "test-fall-04",
+        "test-fall-05",
+        "test-fall-06",
+        "test-fall-07",
+        "test-fall-08",
+        "test-fall-09",
+        "test-fall-10",
+        "test-fall-11",
+        "test-fall-12"
+      ],
+      "measurable": true,
+      "qualifies": true
+    },
+    "grow": {
+      "conditional": {
+        "BETWEEN": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "FIXED": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "KEPT": {
+          "ci95": [
+            0.7575059933447592,
+            1.0
+          ],
+          "count": 12,
+          "n": 12,
+          "rate": 1.0
+        },
+        "LOST": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "OTHER": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        }
+      },
+      "excluded": [],
+      "followed": {
+        "ci95": [
+          0.7575059933447592,
+          1.0
+        ],
+        "count": 12,
+        "n": 12,
+        "rate": 1.0
+      },
+      "group": "untaught",
+      "included": [
+        "test-grow-01",
+        "test-grow-02",
+        "test-grow-03",
+        "test-grow-04",
+        "test-grow-05",
+        "test-grow-06",
+        "test-grow-07",
+        "test-grow-08",
+        "test-grow-09",
+        "test-grow-10",
+        "test-grow-11",
+        "test-grow-12"
+      ],
+      "measurable": true,
+      "qualifies": true
+    },
+    "hover": {
+      "conditional": {
+        "BETWEEN": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "FIXED": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "KEPT": {
+          "ci95": [
+            0.7575059933447592,
+            1.0
+          ],
+          "count": 12,
+          "n": 12,
+          "rate": 1.0
+        },
+        "LOST": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "OTHER": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        }
+      },
+      "excluded": [],
+      "followed": {
+        "ci95": [
+          0.7575059933447592,
+          1.0
+        ],
+        "count": 12,
+        "n": 12,
+        "rate": 1.0
+      },
+      "group": "untaught",
+      "included": [
+        "test-hover-01",
+        "test-hover-02",
+        "test-hover-03",
+        "test-hover-04",
+        "test-hover-05",
+        "test-hover-06",
+        "test-hover-07",
+        "test-hover-08",
+        "test-hover-09",
+        "test-hover-10",
+        "test-hover-11",
+        "test-hover-12"
+      ],
+      "measurable": true,
+      "qualifies": true
+    },
+    "through": {
+      "conditional": {
+        "BETWEEN": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "FIXED": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "KEPT": {
+          "ci95": [
+            0.7575059933447592,
+            1.0
+          ],
+          "count": 12,
+          "n": 12,
+          "rate": 1.0
+        },
+        "LOST": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "OTHER": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        }
+      },
+      "excluded": [],
+      "followed": {
+        "ci95": [
+          0.7575059933447592,
+          1.0
+        ],
+        "count": 12,
+        "n": 12,
+        "rate": 1.0
+      },
+      "group": "taught",
+      "included": [
+        "test-through-01",
+        "test-through-02",
+        "test-through-03",
+        "test-through-04",
+        "test-through-05",
+        "test-through-06",
+        "test-through-07",
+        "test-through-08",
+        "test-through-09",
+        "test-through-10",
+        "test-through-11",
+        "test-through-12"
+      ],
+      "measurable": true,
+      "qualifies": true
+    },
+    "vanish": {
+      "conditional": {
+        "BETWEEN": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "FIXED": {
+          "ci95": [
+            0.7575059933447592,
+            1.0
+          ],
+          "count": 12,
+          "n": 12,
+          "rate": 1.0
+        },
+        "KEPT": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "LOST": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "OTHER": {
+          "ci95": [
+            0.0,
+            0.2424940066552408
+          ],
+          "count": 0,
+          "n": 12,
+          "rate": 0.0
+        }
+      },
+      "excluded": [],
+      "followed": {
+        "ci95": [
+          0.7575059933447592,
+          1.0
+        ],
+        "count": 12,
+        "n": 12,
+        "rate": 1.0
+      },
+      "group": "taught",
+      "included": [
+        "test-vanish-01",
+        "test-vanish-02",
+        "test-vanish-03",
+        "test-vanish-04",
+        "test-vanish-05",
+        "test-vanish-06",
+        "test-vanish-07",
+        "test-vanish-08",
+        "test-vanish-09",
+        "test-vanish-10",
+        "test-vanish-11",
+        "test-vanish-12"
+      ],
+      "measurable": true,
+      "qualifies": false
+    }
+  },
+  "model": "1.3B",
+  "qualifying": {
+    "taught": [
+      "fall",
+      "through"
+    ],
+    "untaught": [
+      "hover",
+      "bounce",
+      "early",
+      "grow"
+    ]
+  }
+}

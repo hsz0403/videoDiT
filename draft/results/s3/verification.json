@@ -1,0 +1,116 @@
+{
+  "decision": "GO",
+  "matched_pairs": 84,
+  "post_result": true,
+  "qualifying": {
+    "taught": 2,
+    "untaught": 4
+  },
+  "scipy_wilson_checks": 42,
+  "total_categories": {
+    "BETWEEN": 0,
+    "FIXED": 12,
+    "KEPT": 72,
+    "LOST": 0,
+    "OTHER": 0
+  },
+  "unique_output_hashes": 168,
+  "vanish_depth_and_track_check": [
+    {
+      "detector_present": 15,
+      "gap_frames": 15,
+      "max_right_minus_wrong": 33,
+      "min_right_minus_wrong": 32,
+      "scene": "test-vanish-01",
+      "within_one_radius": 15
+    },
+    {
+      "detector_present": 18,
+      "gap_frames": 18,
+      "max_right_minus_wrong": 45,
+      "min_right_minus_wrong": 44,
+      "scene": "test-vanish-02",
+      "within_one_radius": 18
+    },
+    {
+      "detector_present": 21,
+      "gap_frames": 21,
+      "max_right_minus_wrong": 37,
+      "min_right_minus_wrong": 35,
+      "scene": "test-vanish-03",
+      "within_one_radius": 21
+    },
+    {
+      "detector_present": 19,
+      "gap_frames": 19,
+      "max_right_minus_wrong": 54,
+      "min_right_minus_wrong": 53,
+      "scene": "test-vanish-04",
+      "within_one_radius": 19
+    },
+    {
+      "detector_present": 22,
+      "gap_frames": 22,
+      "max_right_minus_wrong": 59,
+      "min_right_minus_wrong": 54,
+      "scene": "test-vanish-05",
+      "within_one_radius": 22
+    },
+    {
+      "detector_present": 17,
+      "gap_frames": 17,
+      "max_right_minus_wrong": 50,
+      "min_right_minus_wrong": 48,
+      "scene": "test-vanish-06",
+      "within_one_radius": 17
+    },
+    {
+      "detector_present": 17,
+      "gap_frames": 17,
+      "max_right_minus_wrong": 34,
+      "min_right_minus_wrong": 33,
+      "scene": "test-vanish-07",
+      "within_one_radius": 17
+    },
+    {
+      "detector_present": 16,
+      "gap_frames": 16,
+      "max_right_minus_wrong": 46,
+      "min_right_minus_wrong": 44,
+      "scene": "test-vanish-08",
+      "within_one_radius": 16
+    },
+    {
+      "detector_present": 18,
+      "gap_frames": 18,
+      "max_right_minus_wrong": 37,
+      "min_right_minus_wrong": 35,
+      "scene": "test-vanish-09",
+      "within_one_radius": 18
+    },
+    {
+      "detector_present": 21,
+      "gap_frames": 21,
+      "max_right_minus_wrong": 51,
+      "min_right_minus_wrong": 49,
+      "scene": "test-vanish-10",
+      "within_one_radius": 21
+    },
+    {
+      "detector_present": 20,
+      "gap_frames": 20,
+      "max_right_minus_wrong": 46,
+      "min_right_minus_wrong": 44,
+      "scene": "test-vanish-11",
+      "within_one_radius": 20
+    },
+    {
+      "detector_present": 16,
+      "gap_frames": 16,
+      "max_right_minus_wrong": 44,
+      "min_right_minus_wrong": 42,
+      "scene": "test-vanish-12",
+      "within_one_radius": 16
+    }
+  ]
+}

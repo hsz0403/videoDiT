@@ -44,3 +44,11 @@ The [inference record](../results/s3/inference_lock.json) pins the native [Wan2.
 After the gate, fetch with `python -m draft.s3.release 1.3B` and run `python -m draft.s3.run pilot13`. At 11/14 or above, run `python -m draft.s3.run final13`. Below that threshold, fetch 14B with the same release module and run `pilot14` then `final14` regardless of its tuning score. At each checkpoint use `python -m draft.s3.analysis PHASE` to publish the cumulative results. The final report excludes a WRONG result from the conditional rates only if its paired RIGHT was not FOLLOWED. All results remain in the clip ledger. The two-sided Wilson intervals use the 0.975 normal quantile with no continuity correction.
 
 Run `python -m draft.s3.test_protocol` for synthetic checks of motion, measurement thresholds, conditional denominators and the decision rule.
+
+## Published run and verification
+
+The held-out gate and model evaluation were each run once. The [tuning](../results/s3/tune/CLIPS.md), [held-out ruler](../results/s3/test/CLIPS.md), [model selection](../results/s3/pilot13/CLIPS.md) and [model test](../results/s3/final13/CLIPS.md) ledgers include every clip. The [final report](../results/s3/REPORT.md) uses the computation in the locked analysis module.
+
+For the published run, the command sequence for each completed checkpoint included `python -m draft.s3.analysis PHASE` and `python -m draft.s3.audit PHASE`, with `PHASE` set to `test`, `pilot13` and `final13` in order. The audit verifies input hashes, the frozen code, phase order, idle device records and exact denominators. It does not rerun the tracker. To check the existing records use `python -m draft.s3.audit final13`.
+
+After seeing the results we added `python -m draft.s3.verify` to cross-check the counts and Wilson intervals, compare the depth controls at each vanish gap, and write the run-specific introduction and verification note. This last step asserts the observed counts for this run. Its diagnostics use published tracks and draft pixels only. They do not feed back into the frozen analysis. See [verification.json](../results/s3/verification.json).
