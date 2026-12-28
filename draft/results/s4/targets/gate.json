@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "explained": {
+      "hits": 80,
+      "minimum": 50,
+      "total": 80
+    },
+    "right": {
+      "hits": 220,
+      "minimum": 200,
+      "total": 220
+    }
+  },
+  "deciding": true,
+  "passed": true
+}
