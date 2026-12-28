@@ -1,0 +1,63 @@
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c075-tune-fall-01-WRONG", "median_right_r": 7.474006040280965, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c050-tune-fall-01-WRONG", "median_right_r": 7.558504449263208, "reason": "classified KEPT"}
+{"category": "LOST", "desired": "FOLLOWED", "key": "cheap-c025-tune-fall-01-RIGHT", "median_right_r": 2.9023278309421183, "reason": "pre-event coverage below 80%"}
+{"category": "LOST", "desired": "FIXED", "key": "cheap-c025-tune-fall-01-WRONG", "median_right_r": 9.465115802828715, "reason": "pre-event coverage below 80%"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-sentence-tune-fall-01-WRONG", "median_right_r": 7.535040718728572, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c075-tune-fall-02-WRONG", "median_right_r": 5.309736679656177, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c050-tune-fall-02-WRONG", "median_right_r": 5.318492735798383, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FOLLOWED", "key": "cheap-c025-tune-fall-02-RIGHT", "median_right_r": 6.383961616959966, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "cheap-c025-tune-fall-02-WRONG", "median_right_r": 7.042387288303712, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-sentence-tune-fall-02-WRONG", "median_right_r": 5.303647751077962, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c075-tune-hover-01-WRONG", "median_right_r": 2.3689039994135985, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c050-tune-hover-01-WRONG", "median_right_r": 2.370405560369046, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FOLLOWED", "key": "cheap-c025-tune-hover-01-RIGHT", "median_right_r": 4.5986692838013346, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "cheap-c025-tune-hover-01-WRONG", "median_right_r": 4.855232548031389, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-sentence-tune-hover-01-WRONG", "median_right_r": 2.3233397277485963, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c075-tune-hover-02-WRONG", "median_right_r": 2.6666453374555386, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c050-tune-hover-02-WRONG", "median_right_r": 2.669617092512742, "reason": "classified KEPT"}
+{"category": "LOST", "desired": "FOLLOWED", "key": "cheap-c025-tune-hover-02-RIGHT", "median_right_r": 4.610742813656387, "reason": "pre-event coverage below 80%"}
+{"category": "LOST", "desired": "FIXED", "key": "cheap-c025-tune-hover-02-WRONG", "median_right_r": 4.686851557903072, "reason": "pre-event coverage below 80%"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-sentence-tune-hover-02-WRONG", "median_right_r": 2.686711358459646, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c075-tune-bounce-01-WRONG", "median_right_r": 3.4935222438433886, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c050-tune-bounce-01-WRONG", "median_right_r": 3.5258187209023273, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FOLLOWED", "key": "cheap-c025-tune-bounce-01-RIGHT", "median_right_r": 4.869866185039044, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "cheap-c025-tune-bounce-01-WRONG", "median_right_r": 4.900175428986287, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-sentence-tune-bounce-01-WRONG", "median_right_r": 3.5015854208991795, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c075-tune-bounce-02-WRONG", "median_right_r": 2.8851942098399954, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c050-tune-bounce-02-WRONG", "median_right_r": 2.9829172730162217, "reason": "classified KEPT"}
+{"category": "LOST", "desired": "FOLLOWED", "key": "cheap-c025-tune-bounce-02-RIGHT", "median_right_r": 5.523648166000122, "reason": "pre-event coverage below 80%"}
+{"category": "LOST", "desired": "FIXED", "key": "cheap-c025-tune-bounce-02-WRONG", "median_right_r": 5.505971951707217, "reason": "pre-event coverage below 80%"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-sentence-tune-bounce-02-WRONG", "median_right_r": 2.9707210876128363, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c075-tune-through-01-WRONG", "median_right_r": 9.971471377023473, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c050-tune-through-01-WRONG", "median_right_r": 9.950302896402826, "reason": "classified KEPT"}
+{"category": "LOST", "desired": "FOLLOWED", "key": "cheap-c025-tune-through-01-RIGHT", "median_right_r": 14.20899265794928, "reason": "pre-event coverage below 80%"}
+{"category": "LOST", "desired": "FIXED", "key": "cheap-c025-tune-through-01-WRONG", "median_right_r": 10.77127967663754, "reason": "pre-event coverage below 80%"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-sentence-tune-through-01-WRONG", "median_right_r": 10.045235086059819, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c075-tune-through-02-WRONG", "median_right_r": 8.562964008340387, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c050-tune-through-02-WRONG", "median_right_r": 8.646235207156806, "reason": "classified KEPT"}
+{"category": "LOST", "desired": "FOLLOWED", "key": "cheap-c025-tune-through-02-RIGHT", "median_right_r": 3.486981475984699, "reason": "pre-event coverage below 80%"}
+{"category": "LOST", "desired": "FIXED", "key": "cheap-c025-tune-through-02-WRONG", "median_right_r": 3.460517080804422, "reason": "pre-event coverage below 80%"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-sentence-tune-through-02-WRONG", "median_right_r": 8.526187262104429, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c075-tune-early-01-WRONG", "median_right_r": 1.8017162982629356, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c050-tune-early-01-WRONG", "median_right_r": 1.8170996610378756, "reason": "classified KEPT"}
+{"category": "LOST", "desired": "FOLLOWED", "key": "cheap-c025-tune-early-01-RIGHT", "median_right_r": 3.4751074429554376, "reason": "pre-event coverage below 80%"}
+{"category": "OTHER", "desired": "FIXED", "key": "cheap-c025-tune-early-01-WRONG", "median_right_r": 9.54271675905282, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-sentence-tune-early-01-WRONG", "median_right_r": 1.824817866431041, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c075-tune-early-02-WRONG", "median_right_r": 1.7747880803527525, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c050-tune-early-02-WRONG", "median_right_r": 1.7602961461490323, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FOLLOWED", "key": "cheap-c025-tune-early-02-RIGHT", "median_right_r": 2.1199990597554637, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "cheap-c025-tune-early-02-WRONG", "median_right_r": 2.116446804119453, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-sentence-tune-early-02-WRONG", "median_right_r": 1.7597560846065323, "reason": "classified KEPT"}
+{"category": "BETWEEN", "desired": "FOLLOWED", "key": "cheap-c025-tune-vanish-01-RIGHT", "median_right_r": 1.6097552506615949, "reason": "classified BETWEEN"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c025-tune-vanish-01-WRONG", "median_right_r": 3.845837903295747, "reason": "classified KEPT"}
+{"category": "LOST", "desired": "FOLLOWED", "key": "cheap-c025-tune-vanish-02-RIGHT", "median_right_r": null, "reason": "pre-event coverage below 80%"}
+{"category": "LOST", "desired": "FIXED", "key": "cheap-c025-tune-vanish-02-WRONG", "median_right_r": null, "reason": "pre-event coverage below 80%"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c075-tune-grow-01-WRONG", "median_right_r": 0.7720614094051553, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c050-tune-grow-01-WRONG", "median_right_r": 0.7721470465935409, "reason": "classified KEPT"}
+{"category": "LOST", "desired": "FOLLOWED", "key": "cheap-c025-tune-grow-01-RIGHT", "median_right_r": 12.691812522465462, "reason": "pre-event coverage below 80%"}
+{"category": "LOST", "desired": "FIXED", "key": "cheap-c025-tune-grow-01-WRONG", "median_right_r": 4.432894251971181, "reason": "pre-event coverage below 80%"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-sentence-tune-grow-01-WRONG", "median_right_r": 0.7664935393530297, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c075-tune-grow-02-WRONG", "median_right_r": 0.43465218839676834, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-c050-tune-grow-02-WRONG", "median_right_r": 0.4354054939842993, "reason": "classified KEPT"}
+{"category": "FIXED", "desired": "FOLLOWED", "key": "cheap-c025-tune-grow-02-RIGHT", "median_right_r": 7.842261842275832, "reason": "RIGHT distance above half a radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "cheap-sentence-tune-grow-02-WRONG", "median_right_r": 0.42438438394242267, "reason": "classified KEPT"}
