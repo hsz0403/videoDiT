@@ -1,0 +1,1 @@
+- 2026-12-29 UTC · Part 1 · 71/80 training scenes fit all six errors. 16/16 explained scenes kept all five errors. Both gates passed.
