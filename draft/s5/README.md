@@ -21,3 +21,7 @@ The original instructions were committed to main at `b5e9a4f149c9ffe2fffd51ff76e
 ## Environment
 
 Use the Stage 3 environment and run the modules from the repository root with `.venv/bin/python -m draft.s5.<module>`, `PYTHONDONTWRITEBYTECODE=1` and `PYTHONPATH=draft/local/s3/packages:round5/local/packages`. Private assets stay in the ignored local directory and private shared memory. The native 1.3B release, 81 frames at 832 × 480, 16 fps, 50 UniPC steps, shift 16, guidance 5 and context scale 1 are unchanged. Launch records contain the idle GPU list and free memory on every GPU. The Stage 3 admission check requires at least 142,000 MiB free and utilisation below 5%. Queue time is excluded from worker time. GPU hours include loading and failed launches.
+
+### Rebound preflight · 2026-12-29 UTC
+
+Before any Stage 5 video inference or new test draws, the existing Stage 4 B10000 tracks were used to check the new rebound calculation. Applying the Stage 3 conservative line-of-sight exclusion to the rebound window would discard every rebound observation in four cases, even though there were valid tracked centres inside the frame. For the separate height measurement use every valid fit in the first rebound window with the reference sphere fully inside the image, without the extra potential-occlusion exclusion. The median path check keeps the original Stage 3 visibility rule. This yields Pearson r = 0.9601 over all 36 prior clips, compared with the supplied 0.95 reference. Both preflight files are retained. No thresholds changed.

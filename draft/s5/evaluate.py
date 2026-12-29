@@ -53,7 +53,7 @@ def right(s, track):
             continue
         if a[4]:
             d.append(math.dist(q[:2], a[:2]) / a[2])
-        if t0 <= t <= t2 and a[4]:
+        if t0 <= t <= t2 and a[3]:
             height.append([i, plane_height(s, *q[:2]) - s["r"]])
     m = median(d) if d else None
     h = max(0, max(x[1] for x in height)) if height else None

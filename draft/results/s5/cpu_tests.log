@@ -1,0 +1,8 @@
+test_inverse (__main__.Protocol) ... ok
+test_mask (__main__.Protocol) ... ok
+test_rates (__main__.Protocol) ... ok
+test_schedules (__main__.Protocol) ... ok
+test_screen (__main__.Protocol) ... ok
+test_structure (__main__.Protocol) ... ok
+Ran 6 tests in 8.446s
+OK

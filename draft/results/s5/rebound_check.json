@@ -1,0 +1,11 @@
+{
+  "n": 36,
+  "pearson": 0.9600764517090778,
+  "source": "e29a35d5d75cf25520de559afa28e1f6f0fa47dc0c419ae8084914cd57f7c85b",
+  "unavailable_with_occlusion_exclusion": [
+    "test-fall-08",
+    "test-fall-12",
+    "test-bounce-07",
+    "test-bounce-12"
+  ]
+}
