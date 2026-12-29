@@ -366,6 +366,14 @@ def part3():
                 f"The first B midpoint loader ran out of GPU memory while loading the VAE, before claiming any request. It used {events['seconds']:.1f} seconds and produced no video. Subsequent workers checked for two minutes of idle capacity before starting. The failed launch counts toward the total. [Loader record](../devB5000/load_failure.json)",
             ]
         )
+    for record in sorted((OUT / "devB5000").glob("*-recovery.json")):
+        row = read(record)
+        lines.extend(
+            [
+                "",
+                f"Storage quota interrupted the metadata write for {row['key']} after lossless verification. Its original video was retained and rehashed. The {row['seconds']:.2f} s entry estimates elapsed time from dispatch through the interrupted write. Compute-only time and peak memory are unavailable for this clip. This accounts for a second nonzero loader/worker exit. [Recovery details](../devB5000/{record.name})",
+            ]
+        )
     if (OUT / "trainB/continuation.json").exists():
         info = read(OUT / "trainB/continuation.json")
         lines.extend(
