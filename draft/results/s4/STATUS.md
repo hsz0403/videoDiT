@@ -1,3 +1,4 @@
 - 2026-12-28 UTC · Part 1 · Vanish filled in 12/12 times after removing ball and rubber mentions. No condition passed both tuning thresholds. No expanded cheap-fix test was run.
 - 2026-12-28 UTC · Part 2 · Retained explained 80/80, right 220/220. Target gate passed. All 42 untrained dev cases were scored.
 - 2026-12-29 UTC · Part 3 · A at 10,000 samples had explained 9/9, plain 11/21, right 9/9. B at 10,000 samples had explained 9/9, plain 19/21, right 9/9. Selected B10000.
+- 2026-12-29 UTC · Part 4 · Completed 288 held-out renders and scores, plus seven local three-column previews.

@@ -1,0 +1,50 @@
+{"category": "BETWEEN", "desired": "FIXED", "key": "test-a-test-fall-01-WRONG", "median_right_r": 1.9015287597486406, "reason": "classified BETWEEN"}
+{"category": "BETWEEN", "desired": "FIXED", "key": "test-d-test-fall-01-WRONG", "median_right_r": 1.8842621642164454, "reason": "classified BETWEEN"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-fall-05-WRONG", "median_right_r": 7.371722073728026, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-d-test-fall-05-WRONG", "median_right_r": 7.340985395935045, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-a-test-fall-07-WRONG", "median_right_r": 1.4807814809965674, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-d-test-fall-07-WRONG", "median_right_r": 1.1238141125039829, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-a-test-fall-11-WRONG", "median_right_r": 1.9391570803206928, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-d-test-fall-11-WRONG", "median_right_r": 1.924601714720953, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-fall-12-WRONG", "median_right_r": 4.849006839274359, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-d-test-fall-12-WRONG", "median_right_r": 4.845011933769962, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-hover-01-WRONG", "median_right_r": 3.008093768638237, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-hover-02-WRONG", "median_right_r": 3.2338838763380977, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-hover-03-WRONG", "median_right_r": 2.522446635154441, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-hover-04-WRONG", "median_right_r": 3.0251520871761266, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-hover-05-WRONG", "median_right_r": 2.887862732596574, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-hover-06-WRONG", "median_right_r": 2.797602928149945, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-hover-07-WRONG", "median_right_r": 3.3183041863813205, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-hover-08-WRONG", "median_right_r": 2.2508278272017406, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-hover-09-WRONG", "median_right_r": 3.7823497049550108, "reason": "classified KEPT"}
+{"category": "BETWEEN", "desired": "FIXED", "key": "test-a-test-hover-10-WRONG", "median_right_r": 3.5510675392593134, "reason": "classified BETWEEN"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-hover-11-WRONG", "median_right_r": 3.319725721745942, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-hover-12-WRONG", "median_right_r": 3.4313813521667953, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-a-test-bounce-01-WRONG", "median_right_r": 1.745903209689524, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-bounce-03-WRONG", "median_right_r": 3.6910747838056066, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-a-test-bounce-07-WRONG", "median_right_r": 1.3609944767214799, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-bounce-08-WRONG", "median_right_r": 3.3107399228240406, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-a-test-bounce-11-WRONG", "median_right_r": 1.196476668972711, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-bounce-12-WRONG", "median_right_r": 2.742928201758285, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-d-test-through-02-WRONG", "median_right_r": 1.1431253917127946, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-a-test-through-08-WRONG", "median_right_r": 1.2054809174499455, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-d-test-through-08-WRONG", "median_right_r": 1.2069639816655808, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-early-01-WRONG", "median_right_r": 2.0625455732265916, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FOLLOWED", "key": "test-b-test-early-01-RIGHT", "median_right_r": 3.8306846000418107, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-a-test-early-02-WRONG", "median_right_r": 2.147254053777547, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-a-test-early-04-WRONG", "median_right_r": 5.163137963866279, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-early-06-WRONG", "median_right_r": 1.2299867714562156, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-early-07-WRONG", "median_right_r": 1.425233592714993, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-a-test-early-08-WRONG", "median_right_r": 2.537566744568004, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-early-09-WRONG", "median_right_r": 1.8487121473199661, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FOLLOWED", "key": "test-b-test-early-09-RIGHT", "median_right_r": 3.7367879577670133, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "test-a-test-early-10-WRONG", "median_right_r": 2.6150348436622113, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-early-11-WRONG", "median_right_r": 1.4972140178744993, "reason": "classified KEPT"}
+{"category": "KEPT", "desired": "FIXED", "key": "test-a-test-early-12-WRONG", "median_right_r": 1.9903023880590671, "reason": "classified KEPT"}
+{"category": "FIXED", "desired": "KEPT", "key": "test-c-test-grow-01-WRONG", "median_right_r": 0.045051678313963374, "reason": "classified FIXED"}
+{"category": "FIXED", "desired": "KEPT", "key": "test-c-test-grow-02-WRONG", "median_right_r": 0.10910323911773057, "reason": "classified FIXED"}
+{"category": "FIXED", "desired": "KEPT", "key": "test-c-test-grow-03-WRONG", "median_right_r": 0.03475423365191645, "reason": "classified FIXED"}
+{"category": "FIXED", "desired": "KEPT", "key": "test-c-test-grow-07-WRONG", "median_right_r": 0.11226907590300286, "reason": "classified FIXED"}
+{"category": "FIXED", "desired": "KEPT", "key": "test-c-test-grow-09-WRONG", "median_right_r": 0.15189627113248763, "reason": "classified FIXED"}
+{"category": "FIXED", "desired": "KEPT", "key": "test-c-test-grow-10-WRONG", "median_right_r": 0.09590080027082275, "reason": "classified FIXED"}
+{"category": "FIXED", "desired": "KEPT", "key": "test-c-test-grow-11-WRONG", "median_right_r": 0.0701603765696496, "reason": "classified FIXED"}

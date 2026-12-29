@@ -1,0 +1,7 @@
+{"codec": "h264", "columns": 3, "file": "test-fall-01-trained.mp4", "fps": 16, "frames": 81, "pixels": "yuv420p", "scene": "test-fall-01", "sha256": "f07456dd5a07ad418c19aa82d4fee1d02e416b83eaf0e728b86930db39b64fba"}
+{"codec": "h264", "columns": 3, "file": "test-hover-01-trained.mp4", "fps": 16, "frames": 81, "pixels": "yuv420p", "scene": "test-hover-01", "sha256": "c8c395a7c90beefabe8033157511d870b6cbdf54b0aa704fe8579e555d666b7a"}
+{"codec": "h264", "columns": 3, "file": "test-bounce-01-trained.mp4", "fps": 16, "frames": 81, "pixels": "yuv420p", "scene": "test-bounce-01", "sha256": "b894987a7699e7eb49b94d1a78df111daabdc7b15672c76b0320222c313bf062"}
+{"codec": "h264", "columns": 3, "file": "test-through-01-trained.mp4", "fps": 16, "frames": 81, "pixels": "yuv420p", "scene": "test-through-01", "sha256": "e49857d85d95b32e0b66f9882334a92ccd65906d1f2db52c1faf81f71f1b3765"}
+{"codec": "h264", "columns": 3, "file": "test-early-01-trained.mp4", "fps": 16, "frames": 81, "pixels": "yuv420p", "scene": "test-early-01", "sha256": "27d29243aebe7e8f037631482c94041ab856eeadc910967495664bb17b95297a"}
+{"codec": "h264", "columns": 3, "file": "test-vanish-01-trained.mp4", "fps": 16, "frames": 81, "pixels": "yuv420p", "scene": "test-vanish-01", "sha256": "e0e2a4b50dd4bf1a72a04acd0c9827a57a66428bfebed11368a53d51387da367"}
+{"codec": "h264", "columns": 3, "file": "test-grow-01-trained.mp4", "fps": 16, "frames": 81, "pixels": "yuv420p", "scene": "test-grow-01", "sha256": "eb99a81b803f551582b29220b542c8212051e9cfd5d83439273fcc14785bf541"}
