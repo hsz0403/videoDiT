@@ -1,0 +1,353 @@
+{
+  "counts": [
+    {
+      "forms": {
+        "cause": 1500,
+        "negative": 663,
+        "neutral": 1957,
+        "plain": 1880
+      },
+      "groups": {
+        "explained": 1500,
+        "right": 1500,
+        "wrong": 3000
+      },
+      "kinds": {
+        "explained": {
+          "fall": 1500
+        },
+        "wrong": {
+          "fall": 3000
+        }
+      },
+      "run": "N1",
+      "samples": 6000
+    },
+    {
+      "forms": {
+        "cause": 1500,
+        "negative": 663,
+        "neutral": 1957,
+        "plain": 1880
+      },
+      "groups": {
+        "explained": 1500,
+        "right": 1500,
+        "wrong": 3000
+      },
+      "kinds": {
+        "explained": {
+          "dash": 300,
+          "fall": 300,
+          "reverse": 300,
+          "shake": 300,
+          "swerve": 300
+        },
+        "wrong": {
+          "dash": 500,
+          "fall": 500,
+          "jump": 500,
+          "reverse": 500,
+          "shake": 500,
+          "swerve": 500
+        }
+      },
+      "run": "W1",
+      "samples": 6000
+    },
+    {
+      "forms": {
+        "cause": 2250,
+        "negative": 1025,
+        "neutral": 2897,
+        "plain": 2828
+      },
+      "groups": {
+        "explained": 2250,
+        "right": 2250,
+        "wrong": 4500
+      },
+      "kinds": {
+        "explained": {
+          "fall": 2250
+        },
+        "wrong": {
+          "fall": 4500
+        }
+      },
+      "run": "N1",
+      "samples": 9000
+    },
+    {
+      "forms": {
+        "cause": 2250,
+        "negative": 1025,
+        "neutral": 2897,
+        "plain": 2828
+      },
+      "groups": {
+        "explained": 2250,
+        "right": 2250,
+        "wrong": 4500
+      },
+      "kinds": {
+        "explained": {
+          "dash": 450,
+          "fall": 450,
+          "reverse": 450,
+          "shake": 450,
+          "swerve": 450
+        },
+        "wrong": {
+          "dash": 750,
+          "fall": 750,
+          "jump": 750,
+          "reverse": 750,
+          "shake": 750,
+          "swerve": 750
+        }
+      },
+      "run": "W1",
+      "samples": 9000
+    },
+    {
+      "forms": {
+        "cause": 1500,
+        "negative": 699,
+        "neutral": 1885,
+        "plain": 1916
+      },
+      "groups": {
+        "explained": 1500,
+        "right": 1500,
+        "wrong": 3000
+      },
+      "kinds": {
+        "explained": {
+          "reverse": 1500
+        },
+        "wrong": {
+          "reverse": 3000
+        }
+      },
+      "run": "N2",
+      "samples": 6000
+    },
+    {
+      "forms": {
+        "cause": 1500,
+        "negative": 699,
+        "neutral": 1885,
+        "plain": 1916
+      },
+      "groups": {
+        "explained": 1500,
+        "right": 1500,
+        "wrong": 3000
+      },
+      "kinds": {
+        "explained": {
+          "dash": 300,
+          "fall": 300,
+          "reverse": 300,
+          "shake": 300,
+          "swerve": 300
+        },
+        "wrong": {
+          "dash": 500,
+          "fall": 500,
+          "jump": 500,
+          "reverse": 500,
+          "shake": 500,
+          "swerve": 500
+        }
+      },
+      "run": "W2",
+      "samples": 6000
+    },
+    {
+      "forms": {
+        "cause": 2250,
+        "negative": 1018,
+        "neutral": 2856,
+        "plain": 2876
+      },
+      "groups": {
+        "explained": 2250,
+        "right": 2250,
+        "wrong": 4500
+      },
+      "kinds": {
+        "explained": {
+          "reverse": 2250
+        },
+        "wrong": {
+          "reverse": 4500
+        }
+      },
+      "run": "N2",
+      "samples": 9000
+    },
+    {
+      "forms": {
+        "cause": 2250,
+        "negative": 1018,
+        "neutral": 2856,
+        "plain": 2876
+      },
+      "groups": {
+        "explained": 2250,
+        "right": 2250,
+        "wrong": 4500
+      },
+      "kinds": {
+        "explained": {
+          "dash": 450,
+          "fall": 450,
+          "reverse": 450,
+          "shake": 450,
+          "swerve": 450
+        },
+        "wrong": {
+          "dash": 750,
+          "fall": 750,
+          "jump": 750,
+          "reverse": 750,
+          "shake": 750,
+          "swerve": 750
+        }
+      },
+      "run": "W2",
+      "samples": 9000
+    },
+    {
+      "forms": {
+        "cause": 1500,
+        "negative": 656,
+        "neutral": 1938,
+        "plain": 1906
+      },
+      "groups": {
+        "explained": 1500,
+        "right": 1500,
+        "wrong": 3000
+      },
+      "kinds": {
+        "explained": {
+          "swerve": 1500
+        },
+        "wrong": {
+          "swerve": 3000
+        }
+      },
+      "run": "N3",
+      "samples": 6000
+    },
+    {
+      "forms": {
+        "cause": 1500,
+        "negative": 656,
+        "neutral": 1938,
+        "plain": 1906
+      },
+      "groups": {
+        "explained": 1500,
+        "right": 1500,
+        "wrong": 3000
+      },
+      "kinds": {
+        "explained": {
+          "dash": 300,
+          "fall": 300,
+          "reverse": 300,
+          "shake": 300,
+          "swerve": 300
+        },
+        "wrong": {
+          "dash": 500,
+          "fall": 500,
+          "jump": 500,
+          "reverse": 500,
+          "shake": 500,
+          "swerve": 500
+        }
+      },
+      "run": "W3",
+      "samples": 6000
+    },
+    {
+      "forms": {
+        "cause": 2250,
+        "negative": 984,
+        "neutral": 2894,
+        "plain": 2872
+      },
+      "groups": {
+        "explained": 2250,
+        "right": 2250,
+        "wrong": 4500
+      },
+      "kinds": {
+        "explained": {
+          "swerve": 2250
+        },
+        "wrong": {
+          "swerve": 4500
+        }
+      },
+      "run": "N3",
+      "samples": 9000
+    },
+    {
+      "forms": {
+        "cause": 2250,
+        "negative": 984,
+        "neutral": 2894,
+        "plain": 2872
+      },
+      "groups": {
+        "explained": 2250,
+        "right": 2250,
+        "wrong": 4500
+      },
+      "kinds": {
+        "explained": {
+          "dash": 450,
+          "fall": 450,
+          "reverse": 450,
+          "shake": 450,
+          "swerve": 450
+        },
+        "wrong": {
+          "dash": 750,
+          "fall": 750,
+          "jump": 750,
+          "reverse": 750,
+          "shake": 750,
+          "swerve": 750
+        }
+      },
+      "run": "W3",
+      "samples": 9000
+    }
+  ],
+  "hashes": {
+    "N1": "3206295c016953d81eb5e7b74244053e09431fd75cf60670d880d702fda0d724",
+    "N2": "a76838dbbc91bbb163347ebc05df45f03dac40466a0e084f025cf87bf5a630a9",
+    "N3": "4b1071591faa29eec48322a63dabf2039cf1b349ff915f6c2b0ebf74595e414f",
+    "W1": "516c29bc3fbf6a63945454d04ab2b1f6241e09e3a2bd2982584f9ffe275ab6a9",
+    "W2": "ff220bdaae8840a0e9224117c8c961bf5a5dafae74f42cf1d2d0cd8aea77b069",
+    "W3": "6796d6900a5a6f5b4aa27b7dcb82bc204309feab634f8899142293e85783a462"
+  },
+  "match_except": [
+    "kind",
+    "clip",
+    "target"
+  ],
+  "negative_sha256": "ce96e0324e4b54ce4b6e867f669ca520952e1a34cc116543516b1897f0d3c47e",
+  "sampling_seeds": {
+    "1": 2026122961,
+    "2": 2026122962,
+    "3": 2026122963
+  }
+}
