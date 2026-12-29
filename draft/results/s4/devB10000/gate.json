@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "explained": {
+      "hits": 9,
+      "minimum": 7,
+      "total": 9
+    },
+    "plain": {
+      "hits": 19,
+      "minimum": 15,
+      "total": 21
+    },
+    "right": {
+      "hits": 9,
+      "minimum": 8,
+      "total": 9
+    }
+  },
+  "deciding": true,
+  "passed": true
+}

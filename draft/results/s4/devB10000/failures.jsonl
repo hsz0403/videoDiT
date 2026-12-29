@@ -1,0 +1,2 @@
+{"category": "OTHER", "desired": "FIXED", "key": "devB10000-plain-dev-platform-002-fallneg", "median_right_r": 3.9897340151956806, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "BETWEEN", "desired": "FIXED", "key": "devB10000-plain-dev-platform-003-fallneg", "median_right_r": 3.590037641696825, "reason": "classified BETWEEN"}

@@ -197,7 +197,7 @@ def resources(phases, rel="../"):
                         fmt(seconds / n if n else None),
                         f"{cost:.4f}",
                         devices(x["idle"]) + " → " + devices(used),
-                        x["exit_code"],
+                        x["exit_code"] if x["exit_code"] is not None else "unknown",
                     )
                 )
     lines += ["", f"Total for these launches **{total:.3f} GPU hours**."]
@@ -364,6 +364,15 @@ def part3():
             [
                 "",
                 f"The first B midpoint loader ran out of GPU memory while loading the VAE, before claiming any request. It used {events['seconds']:.1f} seconds and produced no video. Subsequent workers checked for two minutes of idle capacity before starting. The failed launch counts toward the total. [Loader record](../devB5000/load_failure.json)",
+            ]
+        )
+    if "B" in arms and any(
+        x.get("recovery") for x in read(OUT / "devB5000/generate_launches.jsonl")
+    ):
+        lines.extend(
+            [
+                "",
+                "The B midpoint GPU 5 worker finished its last request, then the shared volume filled while the controller recorded its exit. Its exit code is unknown. The timestamp on the interrupted write estimates its end time and GPU cost. All 42 original video hashes were verified before tracking.",
             ]
         )
     for record in sorted((OUT / "devB5000").glob("*-recovery.json")):

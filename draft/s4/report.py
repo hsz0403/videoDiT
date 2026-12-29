@@ -230,6 +230,10 @@ def finish():
         "All measurements are automatic. Each run used the frozen Stage 3 tracker and ruler. Detection had access to RGB and an initial box only. No clip was regenerated because of its content. Every attempted outcome, including LOST and OTHER, is retained. Private outputs and adapters are excluded.",
         "",
     ]
+    if "trainA" in phases:
+        from .diagnostics import diagnostics
+
+        lines += diagnostics([p for p in phases if p.startswith("dev")])
     for number in (1, 2, 3):
         path = OUT / f"part{number}/REPORT.md"
         if not path.exists():
@@ -239,7 +243,10 @@ def finish():
         for s in body[1:]:
             if s == INTERVALS and INTERVALS in lines:
                 continue
-            lines.append(("#" if s.startswith("#") else "") + s.replace("](../", "]("))
+            lines.append(
+                ("#" if s.startswith("#") else "")
+                + s.replace("](../", "](").replace("](previews.jsonl)", "](part1/previews.jsonl)")
+            )
         lines += [""]
     if "trainA" in phases:
         lines += [
