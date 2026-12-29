@@ -61,6 +61,13 @@ def run(phase, mode, items):
         counter.parent.mkdir(exist_ok=True, parents=True)
         counter.write_text("0")
         procs = {}
+        # Other queues may release a card only briefly between jobs.
+        idle_since = {}
+        quiet_seconds = int(
+            os.environ.get(
+                "S4_QUIET_SECONDS", "120" if (OUT / "devB5000/load_failure.json").exists() else "0"
+            )
+        )
         failed = False
         while True:
             for gpu, (worker, record) in list(procs.items()):
@@ -82,7 +89,12 @@ def run(phase, mode, items):
             if not procs and (not left or failed):
                 break
             if left > 0 and not failed:
-                for gpu in idle(snapshot()):
+                free = idle(snapshot())
+                now = time.monotonic()
+                idle_since = {g: idle_since.get(g, now) for g in free if g not in procs}
+                for gpu in free:
+                    if gpu not in idle_since or now - idle_since[gpu] < quiet_seconds:
+                        continue
                     if gpu in procs:
                         continue
                     left = len(pending) - int(counter.read_text() or 0)
@@ -99,6 +111,7 @@ def run(phase, mode, items):
                         mode=mode,
                         device=gpu,
                         idle=idle(snap),
+                        quiet_seconds=quiet_seconds,
                         gpus=snap,
                         start=utc(),
                     )

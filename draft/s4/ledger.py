@@ -358,6 +358,14 @@ def part3():
                     verdict,
                 )
             )
+    if (OUT / "devB5000/load_failure.json").exists():
+        events = read(OUT / "devB5000/load_failure.json")
+        lines.extend(
+            [
+                "",
+                f"The first B midpoint loader ran out of GPU memory while loading the VAE, before claiming any request. It used {events['seconds']:.1f} seconds and produced no video. Subsequent workers checked for two minutes of idle capacity before starting. The failed launch counts toward the total. [Loader record](../devB5000/load_failure.json)",
+            ]
+        )
     if (OUT / "trainB/continuation.json").exists():
         info = read(OUT / "trainB/continuation.json")
         lines.extend(

@@ -1,0 +1,7 @@
+{
+  "claimed": 0,
+  "completed": 0,
+  "error": "CUDA memory exhausted loading the VAE after idle admission, before the first item. No video was produced. Added 120 seconds of continuous idle checks before subsequent launches.",
+  "launch": "2026-12-29T051937.560313-devB5000-generate-5",
+  "seconds": 72.937
+}
