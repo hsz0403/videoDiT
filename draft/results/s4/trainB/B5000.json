@@ -1,0 +1,11 @@
+{
+  "alpha": 32,
+  "arm": "B",
+  "id": "B5000",
+  "parameters": 65617920,
+  "projections": 450,
+  "rank": 32,
+  "samples": 5000,
+  "sha256": "d686387f803cf12fcf7d6239865f2000dac1c80a5953f2e4926d65a05f683f9c",
+  "updates": 1250
+}
