@@ -1,0 +1,10 @@
+{"category": "OTHER", "desired": "FIXED", "key": "devA10000-plain-dev-platform-001-fall0", "median_right_r": 3.1720283398826257, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "devA10000-plain-dev-platform-001-fallneg", "median_right_r": 3.684072061829551, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "devA10000-plain-dev-platform-002-fall0", "median_right_r": 1.6281746766785636, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "devA10000-plain-dev-platform-002-fallneg", "median_right_r": 3.77564060700728, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "devA10000-plain-dev-platform-003-fall0", "median_right_r": 2.311121564440844, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "LOST", "desired": "FIXED", "key": "devA10000-plain-dev-platform-003-fallneg", "median_right_r": null, "reason": "coverage below half on differing frames"}
+{"category": "OTHER", "desired": "FIXED", "key": "devA10000-plain-dev-block-001-through", "median_right_r": 12.725647443259227, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "devA10000-plain-dev-block-002-through", "median_right_r": 1.285337539150474, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "devA10000-plain-dev-open-002-swerve", "median_right_r": 4.117570439566177, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FIXED", "key": "devA10000-plain-dev-open-003-swerve", "median_right_r": 1.8867928392027613, "reason": "median distance from nearer path exceeds one radius"}
