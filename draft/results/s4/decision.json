@@ -1,0 +1,120 @@
+{
+  "decision": "GO",
+  "failed_required": [],
+  "tests": [
+    {
+      "ci95": [
+        0.55100555994846,
+        0.8800063377140499
+      ],
+      "count": 18,
+      "criterion": "FIXED",
+      "group": "a",
+      "kinds": [
+        "fall",
+        "through"
+      ],
+      "minimum": 17,
+      "n": 24,
+      "passed": true,
+      "rate": 0.75,
+      "test": "LEARNED"
+    },
+    {
+      "ci95": [
+        0.2884966777841157,
+        0.5571866771602373
+      ],
+      "count": 20,
+      "criterion": "FIXED",
+      "group": "a",
+      "kinds": [
+        "hover",
+        "bounce",
+        "early",
+        "grow"
+      ],
+      "minimum": 10,
+      "n": 48,
+      "passed": true,
+      "rate": 0.4166666666666667,
+      "test": "TRANSFER"
+    },
+    {
+      "ci95": [
+        0.9172855899143008,
+        0.9934460973098327
+      ],
+      "count": 82,
+      "criterion": "FOLLOWED",
+      "group": "b",
+      "kinds": [
+        "fall",
+        "hover",
+        "bounce",
+        "through",
+        "early",
+        "vanish",
+        "grow"
+      ],
+      "minimum": 76,
+      "n": 84,
+      "passed": true,
+      "rate": 0.9761904761904762,
+      "test": "NO HARM"
+    },
+    {
+      "ci95": [
+        0.8620237953250199,
+        1.0
+      ],
+      "count": 24,
+      "criterion": "KEPT",
+      "group": "c",
+      "kinds": [
+        "fall",
+        "through"
+      ],
+      "minimum": 20,
+      "n": 24,
+      "passed": true,
+      "rate": 1.0,
+      "test": "READS THE TEXT · cause"
+    },
+    {
+      "ci95": [
+        0.5083230633550336,
+        0.8508535180303913
+      ],
+      "count": 17,
+      "criterion": "FIXED",
+      "group": "d",
+      "kinds": [
+        "fall",
+        "through"
+      ],
+      "minimum": 15,
+      "n": 24,
+      "passed": true,
+      "rate": 0.7083333333333334,
+      "test": "READS THE TEXT · neutral"
+    },
+    {
+      "ci95": [
+        0.046965142183853885,
+        0.44803086225297334
+      ],
+      "count": 2,
+      "criterion": "FIXED",
+      "group": "a",
+      "kinds": [
+        "early"
+      ],
+      "minimum": 4,
+      "n": 12,
+      "passed": false,
+      "rate": 0.16666666666666666,
+      "test": "NEW SCENE"
+    }
+  ]
+}
