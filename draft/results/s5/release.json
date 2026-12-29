@@ -1,0 +1,106 @@
+{
+  "registration": "b5e9a4f149c9ffe2fffd51ff76e9ffdf6f93a1ea",
+  "release": {
+    "code": "Wan-Video/Wan2.1",
+    "code_license": "Apache-2.0",
+    "code_revision": "9737cba9c1c3c4d04b33fcad41c111989865d315",
+    "files": [
+      {
+        "bytes": 11357,
+        "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "name": "LICENSE.txt",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      {
+        "bytes": 507609880,
+        "git_blob": "5897fba405232a6b07a947d6188d19a8e050ccfb",
+        "name": "Wan2.1_VAE.pth",
+        "sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981"
+      },
+      {
+        "bytes": 349,
+        "git_blob": "75c3b83dcd4d66a530e6f6049069f41b6c5c3f5a",
+        "name": "config.json",
+        "sha256": "e19df24acf3f440e0aea37d299f22b96f88d164f3349ae696daecd960a35ab1e"
+      },
+      {
+        "bytes": 7146067848,
+        "git_blob": "1e958903087e71dbf375dd14eed4bee3e04d30c7",
+        "name": "diffusion_pytorch_model.safetensors",
+        "sha256": "c46a6f5f7d32c453c3983bbc59761ea41cd02ad584fb55d1a7ee2b76145847a2"
+      },
+      {
+        "bytes": 6623,
+        "git_blob": "14855e7052ffbb595057dfd791d293c1c940db2c",
+        "name": "google/umt5-xxl/special_tokens_map.json",
+        "sha256": "7b8a9f5040adb67b5805abdfd42c1f8d0f3d0e711f10726580eb3789cd0ad61d"
+      },
+      {
+        "bytes": 4548313,
+        "git_blob": "2fe5f347e9f9367585589ae89e997dfbd5cf802c",
+        "name": "google/umt5-xxl/spiece.model",
+        "sha256": "e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458"
+      },
+      {
+        "bytes": 16837417,
+        "git_blob": "7bd4ee3cf5633e49c0e06a3aac2a621559e6222a",
+        "name": "google/umt5-xxl/tokenizer.json",
+        "sha256": "6e197b4d3dbd71da14b4eb255f4fa91c9c1f2068b20a2de2472967ca3d22602b"
+      },
+      {
+        "bytes": 61728,
+        "git_blob": "4e1cc1cd85599ce0b47fd0a746af188fe4043ff2",
+        "name": "google/umt5-xxl/tokenizer_config.json",
+        "sha256": "ed9a3a8b0faa71a70a32847e0435fe036e6e112d4df4edb7bb48a921e344dc05"
+      },
+      {
+        "bytes": 11361920418,
+        "git_blob": "d5dad910304ab4b909a2c8a225a71840606e6de4",
+        "name": "models_t5_umt5-xxl-enc-bf16.pth",
+        "sha256": "7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d"
+      }
+    ],
+    "license": "Apache-2.0",
+    "model": "Wan-AI/Wan2.1-VACE-1.3B",
+    "revision": "574e6a744642ce3bee319afc31496b88bde8aac4",
+    "settings": {
+      "context_scale": 1.0,
+      "fps": 16,
+      "frames": 81,
+      "guide_scale": 5.0,
+      "height": 480,
+      "mask": null,
+      "negative_prompt": "Wan shared config default",
+      "offload_model": true,
+      "prompt_expansion": false,
+      "reference": null,
+      "sample_solver": "unipc",
+      "sampling_steps": 50,
+      "shift": 16,
+      "width": 832
+    },
+    "source": {
+      "LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "generate.py": "0b12bde63bb316a91ad1462a3db073db4388ec96c818f7548f4e6487939427a4",
+      "wan/configs/shared_config.py": "a942b6f0a1d1a4ec9a7893c17a6218651ce272953b90d012ce5cdd19d15e45f7",
+      "wan/modules/vace_model.py": "91194ce34c771f6ecc264577ee7adf542551a62167a793cfef24f876e3291faa",
+      "wan/utils/vace_processor.py": "3fc56687d1d6204cc9603625238f20a8453f7d89f38efff11c3353ac7ab83e36",
+      "wan/vace.py": "bcb792e4750459af3049bfcc52a3e804895d2d7c98bc2e4d2ce7aaa545da9837"
+    },
+    "versions": {
+      "OpenEXR": "3.3.5",
+      "decord": "0.6.0",
+      "diffusers": "0.35.2",
+      "flash-attn": "2.7.2",
+      "imageio-ffmpeg": "0.6.0",
+      "numpy": "1.26.4",
+      "torch": "2.6.0+cu126",
+      "torchvision": "0.21.0+cu126",
+      "transformers": "4.51.3"
+    }
+  },
+  "release_manifest_sha256": "9faf2908dac8a7f549dfb8079dc96c63c4ee0e71e6b899508ea5933a28a31b90",
+  "ruler_lock": "a59014babe6a15f9a73ba43a31cf5d6bb20f2fb43a63424d4893df721c6528c1",
+  "stage3": "48fc1648ae94502a11ee1c0744119e9efe5af468",
+  "stage4": "c6d7fdbce57c82149a4a501b8e78e9597b40b59a"
+}

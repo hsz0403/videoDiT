@@ -1,0 +1,29 @@
+{
+  "count": 71,
+  "explained": [
+    "train-platform-003",
+    "train-platform-004",
+    "train-platform-005",
+    "train-platform-010",
+    "train-platform-026",
+    "train-platform-028",
+    "train-platform-039",
+    "train-platform-040",
+    "train-platform-045",
+    "train-platform-046",
+    "train-platform-061",
+    "train-platform-066",
+    "train-platform-068",
+    "train-platform-069",
+    "train-platform-078",
+    "train-platform-079"
+  ],
+  "max_draws": 2048,
+  "minimum": 60,
+  "passed": true,
+  "seeds": {
+    "explained": 2026122952,
+    "test": 2026122953,
+    "training": 2026122951
+  }
+}
