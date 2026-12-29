@@ -1,0 +1,9 @@
+{"category": "OTHER", "desired": "FIXED", "key": "devB5000-plain-dev-platform-001-fall0", "median_right_r": 2.0673629178142896, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "devB5000-plain-dev-platform-001-fallneg", "median_right_r": 6.673883950393463, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FIXED", "key": "devB5000-plain-dev-platform-002-fall0", "median_right_r": 1.2181496431011336, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "KEPT", "desired": "FIXED", "key": "devB5000-plain-dev-platform-002-fallneg", "median_right_r": 8.147813711338136, "reason": "classified KEPT"}
+{"category": "BETWEEN", "desired": "FIXED", "key": "devB5000-plain-dev-platform-003-fallneg", "median_right_r": 3.507643098913076, "reason": "classified BETWEEN"}
+{"category": "KEPT", "desired": "FIXED", "key": "devB5000-plain-dev-block-001-through", "median_right_r": 10.79120169350222, "reason": "classified KEPT"}
+{"category": "OTHER", "desired": "FIXED", "key": "devB5000-plain-dev-block-002-through", "median_right_r": 1.0972428922474942, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "devB5000-plain-dev-block-003-through", "median_right_r": 2.820648196855917, "reason": "median distance from nearer path exceeds one radius"}
+{"category": "OTHER", "desired": "FIXED", "key": "devB5000-plain-dev-open-002-swerve", "median_right_r": 1.3158601016581426, "reason": "median distance from nearer path exceeds one radius"}
