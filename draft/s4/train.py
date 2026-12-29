@@ -85,6 +85,19 @@ def run_arm(arm, tag):
             p.data.copy_(blob["tensors"][k])
         opt.load_state_dict(blob["optimizer"])
         steps = blob["rows"]
+        assert steps[-1]["update"] == len(steps) and steps[-1]["samples"] == 4 * len(steps)
+        if rank == 0:
+            print(
+                "RESUME",
+                arm,
+                "completed updates",
+                len(steps),
+                "next sample",
+                4 * len(steps) + 1,
+                "devices",
+                world,
+                flush=True,
+            )
         del blob
     if world > 1:
         for p in params:
@@ -176,10 +189,12 @@ def launch(arm):
         for r in read(OUT / "control_audit.jsonl")
         if r["scene"].startswith("train-")
     )
+    minimum = int(os.environ.get("S4_TRAIN_MIN_CARDS", "1"))
+    assert minimum in (1, 2, 4)
     while True:
         snap = snapshot()
         free = idle(snap)
-        if free:
+        if len(free) >= minimum:
             use = free[: max(c for c in (1, 2, 4) if c <= len(free))]
             snap = snapshot()
             if set(use).issubset(idle(snap)):

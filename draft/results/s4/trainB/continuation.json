@@ -1,0 +1,16 @@
+{
+  "completed_samples": 200,
+  "completed_updates": 50,
+  "idle_other_devices": [
+    0,
+    1,
+    2,
+    5
+  ],
+  "launch": "2026-12-29T013606.911444-trainB",
+  "next_sample": 201,
+  "reason": "Worker interrupted at atomic recovery save to continue the same optimizer on four newly available GPUs. The nonzero exit records this intentional interruption.",
+  "samples_sha256": "3047daaf47c6bf5bf572c8a6fa3bf2870781309fc60933181cf44237f14b38fd",
+  "saved_state_sha256": "b0a3953fc118de30aeb467775e7bde88fc766bc6e4438f711551b4b2853c7603",
+  "seed": 2026122846
+}

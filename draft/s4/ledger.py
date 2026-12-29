@@ -327,7 +327,7 @@ def part3():
     lines = [
         "# Part 3 · Development gates",
         "",
-        f"The zero adapter had a mean absolute RGB difference of {z['mae']:.6f} levels. Identical RGB hashes were {str(z['identical']).lower()}. See the [check](../zero/check.json) and [training distribution](../features/distribution.json).",
+        f"The zero adapter had a mean absolute RGB difference of {z['mae']:.6f} levels. The RGB hashes {'matched' if z['identical'] else 'differed'}. See the [check](../zero/check.json) and [training distribution](../features/distribution.json).",
         "",
         INTERVALS,
         "",
@@ -358,6 +358,14 @@ def part3():
                     verdict,
                 )
             )
+    if (OUT / "trainB/continuation.json").exists():
+        info = read(OUT / "trainB/continuation.json")
+        lines.extend(
+            [
+                "",
+                f"Arm B used one idle GPU for updates 1–{info['completed_updates']}. After an atomic save, the worker was deliberately interrupted to continue on four idle GPUs. This accounts for its nonzero exit in the launch table. The same optimizer state, sample order, seed and batch of four continued at sample {info['next_sample']}. Both launches count toward GPU hours. [Continuation record](../trainB/continuation.json)",
+            ]
+        )
     for a in arms:
         lines += [
             "",
