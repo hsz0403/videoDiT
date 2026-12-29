@@ -1,0 +1,6 @@
+test_captions (__main__.Rules) ... ok
+test_correlation (__main__.Rules) ... ok
+test_cutoffs (__main__.Rules) ... ok
+test_taught (__main__.Rules) ... ok
+Ran 4 tests in 0.132s
+OK
