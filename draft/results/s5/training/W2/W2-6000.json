@@ -1,0 +1,14 @@
+{
+  "alpha": 32,
+  "id": "W2-6000",
+  "parameters": 65617920,
+  "projections": 450,
+  "rank": 32,
+  "run": "W2",
+  "samples": 6000,
+  "schedule": "ff220bdaae8840a0e9224117c8c961bf5a5dafae74f42cf1d2d0cd8aea77b069",
+  "seed": 2026122962,
+  "sha256": "c3bed911b1dcb5cdc8b8797741dbbbdbdbf57fd0bc0d7bff3b6d8931aac8ad6c",
+  "type": "B",
+  "updates": 1500
+}
