@@ -1,0 +1,72 @@
+{"changed_pixels": {"hover": 366612}, "clipped_pixels": 0, "common_prefix": 37, "frames": 81, "scene": "test-hover-01"}
+{"changed_pixels": {"hover": 470782}, "clipped_pixels": 0, "common_prefix": 28, "frames": 81, "scene": "test-hover-02"}
+{"changed_pixels": {"hover": 375578}, "clipped_pixels": 0, "common_prefix": 28, "frames": 81, "scene": "test-hover-03"}
+{"changed_pixels": {"hover": 485954}, "clipped_pixels": 0, "common_prefix": 39, "frames": 81, "scene": "test-hover-04"}
+{"changed_pixels": {"hover": 300831}, "clipped_pixels": 0, "common_prefix": 34, "frames": 81, "scene": "test-hover-05"}
+{"changed_pixels": {"hover": 456481}, "clipped_pixels": 0, "common_prefix": 28, "frames": 81, "scene": "test-hover-06"}
+{"changed_pixels": {"hover": 210547}, "clipped_pixels": 0, "common_prefix": 35, "frames": 81, "scene": "test-hover-07"}
+{"changed_pixels": {"hover": 267957}, "clipped_pixels": 0, "common_prefix": 38, "frames": 81, "scene": "test-hover-08"}
+{"changed_pixels": {"hover": 313790}, "clipped_pixels": 0, "common_prefix": 38, "frames": 81, "scene": "test-hover-09"}
+{"changed_pixels": {"hover": 548790}, "clipped_pixels": 0, "common_prefix": 34, "frames": 81, "scene": "test-hover-10"}
+{"changed_pixels": {"hover": 269253}, "clipped_pixels": 0, "common_prefix": 38, "frames": 81, "scene": "test-hover-11"}
+{"changed_pixels": {"hover": 304388}, "clipped_pixels": 0, "common_prefix": 34, "frames": 81, "scene": "test-hover-12"}
+{"changed_pixels": {"hover": 291356}, "clipped_pixels": 0, "common_prefix": 33, "frames": 81, "scene": "test-hover-13"}
+{"changed_pixels": {"hover": 455388}, "clipped_pixels": 0, "common_prefix": 39, "frames": 81, "scene": "test-hover-14"}
+{"changed_pixels": {"hover": 461809}, "clipped_pixels": 0, "common_prefix": 35, "frames": 81, "scene": "test-hover-15"}
+{"changed_pixels": {"hover": 282767}, "clipped_pixels": 0, "common_prefix": 33, "frames": 81, "scene": "test-hover-16"}
+{"changed_pixels": {"bounce": 397128}, "clipped_pixels": 0, "common_prefix": 39, "frames": 81, "scene": "test-bounce-01"}
+{"changed_pixels": {"bounce": 149904}, "clipped_pixels": 0, "common_prefix": 31, "frames": 81, "scene": "test-bounce-02"}
+{"changed_pixels": {"bounce": 173135}, "clipped_pixels": 0, "common_prefix": 33, "frames": 81, "scene": "test-bounce-03"}
+{"changed_pixels": {"bounce": 168088}, "clipped_pixels": 0, "common_prefix": 28, "frames": 81, "scene": "test-bounce-04"}
+{"changed_pixels": {"bounce": 282146}, "clipped_pixels": 0, "common_prefix": 37, "frames": 81, "scene": "test-bounce-05"}
+{"changed_pixels": {"bounce": 264921}, "clipped_pixels": 0, "common_prefix": 33, "frames": 81, "scene": "test-bounce-06"}
+{"changed_pixels": {"bounce": 346535}, "clipped_pixels": 0, "common_prefix": 34, "frames": 81, "scene": "test-bounce-07"}
+{"changed_pixels": {"bounce": 254935}, "clipped_pixels": 0, "common_prefix": 30, "frames": 81, "scene": "test-bounce-08"}
+{"changed_pixels": {"bounce": 159637}, "clipped_pixels": 0, "common_prefix": 30, "frames": 81, "scene": "test-bounce-09"}
+{"changed_pixels": {"bounce": 245293}, "clipped_pixels": 0, "common_prefix": 34, "frames": 81, "scene": "test-bounce-10"}
+{"changed_pixels": {"bounce": 126181}, "clipped_pixels": 0, "common_prefix": 32, "frames": 81, "scene": "test-bounce-11"}
+{"changed_pixels": {"bounce": 127437}, "clipped_pixels": 0, "common_prefix": 36, "frames": 81, "scene": "test-bounce-12"}
+{"changed_pixels": {"bounce": 410055}, "clipped_pixels": 0, "common_prefix": 34, "frames": 81, "scene": "test-bounce-13"}
+{"changed_pixels": {"bounce": 351806}, "clipped_pixels": 0, "common_prefix": 37, "frames": 81, "scene": "test-bounce-14"}
+{"changed_pixels": {"bounce": 260153}, "clipped_pixels": 0, "common_prefix": 38, "frames": 81, "scene": "test-bounce-15"}
+{"changed_pixels": {"bounce": 547720}, "clipped_pixels": 0, "common_prefix": 31, "frames": 81, "scene": "test-bounce-16"}
+{"changed_pixels": {"grow": 116996}, "clipped_pixels": 0, "common_prefix": 30, "frames": 81, "scene": "test-grow-01"}
+{"changed_pixels": {"grow": 241476}, "clipped_pixels": 0, "common_prefix": 33, "frames": 81, "scene": "test-grow-02"}
+{"changed_pixels": {"grow": 393923}, "clipped_pixels": 0, "common_prefix": 34, "frames": 81, "scene": "test-grow-03"}
+{"changed_pixels": {"grow": 362405}, "clipped_pixels": 0, "common_prefix": 34, "frames": 81, "scene": "test-grow-04"}
+{"changed_pixels": {"grow": 208508}, "clipped_pixels": 0, "common_prefix": 31, "frames": 81, "scene": "test-grow-05"}
+{"changed_pixels": {"grow": 271726}, "clipped_pixels": 0, "common_prefix": 28, "frames": 81, "scene": "test-grow-06"}
+{"changed_pixels": {"grow": 158281}, "clipped_pixels": 0, "common_prefix": 34, "frames": 81, "scene": "test-grow-07"}
+{"changed_pixels": {"grow": 332017}, "clipped_pixels": 0, "common_prefix": 30, "frames": 81, "scene": "test-grow-08"}
+{"changed_pixels": {"grow": 629092}, "clipped_pixels": 0, "common_prefix": 34, "frames": 81, "scene": "test-grow-09"}
+{"changed_pixels": {"grow": 881245}, "clipped_pixels": 0, "common_prefix": 28, "frames": 81, "scene": "test-grow-10"}
+{"changed_pixels": {"grow": 184310}, "clipped_pixels": 0, "common_prefix": 32, "frames": 81, "scene": "test-grow-11"}
+{"changed_pixels": {"grow": 361765}, "clipped_pixels": 0, "common_prefix": 34, "frames": 81, "scene": "test-grow-12"}
+{"changed_pixels": {"grow": 245752}, "clipped_pixels": 0, "common_prefix": 37, "frames": 81, "scene": "test-grow-13"}
+{"changed_pixels": {"grow": 589242}, "clipped_pixels": 0, "common_prefix": 32, "frames": 81, "scene": "test-grow-14"}
+{"changed_pixels": {"grow": 593878}, "clipped_pixels": 0, "common_prefix": 33, "frames": 81, "scene": "test-grow-15"}
+{"changed_pixels": {"grow": 536328}, "clipped_pixels": 0, "common_prefix": 31, "frames": 81, "scene": "test-grow-16"}
+{"changed_pixels": {"dash": 273918, "fall": 246313, "jump": 377228, "reverse": 206803, "shake": 226524, "swerve": 269060}, "clipped_pixels": 0, "common_prefix": 28, "frames": 81, "scene": "test-taught-01"}
+{"changed_pixels": {"dash": 351118, "fall": 491656, "jump": 489817, "reverse": 270528, "shake": 298560, "swerve": 325458}, "clipped_pixels": 0, "common_prefix": 35, "frames": 81, "scene": "test-taught-02"}
+{"changed_pixels": {"dash": 230072, "fall": 279272, "jump": 291708, "reverse": 134974, "shake": 161320, "swerve": 201229}, "clipped_pixels": 0, "common_prefix": 30, "frames": 81, "scene": "test-taught-03"}
+{"changed_pixels": {"dash": 235805, "fall": 273288, "jump": 285853, "reverse": 154524, "shake": 171299, "swerve": 184111}, "clipped_pixels": 0, "common_prefix": 30, "frames": 81, "scene": "test-taught-04"}
+{"changed_pixels": {"dash": 297624, "fall": 428227, "jump": 398941, "reverse": 252741, "shake": 276642, "swerve": 289429}, "clipped_pixels": 0, "common_prefix": 31, "frames": 81, "scene": "test-taught-05"}
+{"changed_pixels": {"dash": 187889, "fall": 169967, "jump": 256869, "reverse": 123663, "shake": 144788, "swerve": 218308}, "clipped_pixels": 10286, "common_prefix": 33, "frames": 81, "scene": "test-taught-06"}
+{"changed_pixels": {"dash": 209805, "fall": 192258, "jump": 285777, "reverse": 164547, "shake": 181927, "swerve": 200252}, "clipped_pixels": 0, "common_prefix": 36, "frames": 81, "scene": "test-taught-07"}
+{"changed_pixels": {"dash": 348310, "fall": 328042, "jump": 486993, "reverse": 333968, "shake": 313030, "swerve": 355788}, "clipped_pixels": 0, "common_prefix": 31, "frames": 81, "scene": "test-taught-08"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 31, "frames": 81, "scene": "test-right-01"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 37, "frames": 81, "scene": "test-right-02"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 29, "frames": 81, "scene": "test-right-03"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 33, "frames": 81, "scene": "test-right-04"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 29, "frames": 81, "scene": "test-right-05"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 38, "frames": 81, "scene": "test-right-06"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 32, "frames": 81, "scene": "test-right-07"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 37, "frames": 81, "scene": "test-right-08"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 36, "frames": 81, "scene": "test-right-09"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 35, "frames": 81, "scene": "test-right-10"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 29, "frames": 81, "scene": "test-right-11"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 31, "frames": 81, "scene": "test-right-12"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 32, "frames": 81, "scene": "test-right-13"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 28, "frames": 81, "scene": "test-right-14"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 31, "frames": 81, "scene": "test-right-15"}
+{"changed_pixels": {}, "clipped_pixels": 0, "common_prefix": 34, "frames": 81, "scene": "test-right-16"}

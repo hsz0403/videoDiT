@@ -1,0 +1,124 @@
+{
+  "columns": [
+    "place",
+    "colour",
+    "material",
+    "light",
+    "detail"
+  ],
+  "seed": 2026122953,
+  "test": [
+    [
+      "a print workshop patio",
+      "vermillion",
+      "eggshell cement",
+      "clear spring sunshine",
+      "a delicate swirl of pale grit"
+    ],
+    [
+      "a maritime centre yard",
+      "sapphire blue",
+      "sandstone flags",
+      "cool morning daylight",
+      "a trace of mica along the seams"
+    ],
+    [
+      "a cloister garden",
+      "lime green",
+      "warm grey pavers",
+      "bright May sunshine",
+      "a fine pattern of mineral grains"
+    ],
+    [
+      "a textile mill terrace",
+      "bright pink",
+      "pale lime mortar",
+      "soft winter daylight",
+      "scattered white flecks"
+    ],
+    [
+      "a youth hostel courtyard",
+      "dark violet",
+      "ivory concrete",
+      "soft morning haze",
+      "small specks of pale flint"
+    ],
+    [
+      "a lighthouse forecourt",
+      "tomato red",
+      "light buff brick",
+      "bright coastal sunshine",
+      "fine cream mortar joints"
+    ],
+    [
+      "a clock tower plaza",
+      "cyan",
+      "oatmeal terrazzo",
+      "gentle spring sun",
+      "thin chips of polished shell"
+    ],
+    [
+      "a ceramics school court",
+      "amber",
+      "mist grey stone",
+      "even afternoon daylight",
+      "faint bands of quartz"
+    ],
+    [
+      "a hillside lodge patio",
+      "blue green",
+      "sand coloured cement",
+      "pale autumn sunshine",
+      "fine pits in the surface"
+    ],
+    [
+      "a ferry terminal terrace",
+      "raspberry red",
+      "pale washed gravel",
+      "bright summer daylight",
+      "tiny chips of cream stone"
+    ],
+    [
+      "a rowing club yard",
+      "aubergine",
+      "pale grey tiles",
+      "midmorning sun",
+      "a shallow crosshatched texture"
+    ],
+    [
+      "a community hall forecourt",
+      "deep orange",
+      "light beige slate",
+      "thinly clouded daylight",
+      "fine veins of white quartz"
+    ],
+    [
+      "a music school patio",
+      "forest green",
+      "warm ivory paving",
+      "clear midday sunshine",
+      "occasional grey speckles"
+    ],
+    [
+      "an art college court",
+      "ultramarine blue",
+      "pale concrete slabs",
+      "bright April light",
+      "fine trowel marks"
+    ],
+    [
+      "a visitor centre terrace",
+      "fuchsia",
+      "white limestone",
+      "cloudy summer daylight",
+      "shallow mineral pits"
+    ],
+    [
+      "a planetarium plaza",
+      "ruby red",
+      "light terrazzo tiles",
+      "clear September daylight",
+      "a scatter of amber chips"
+    ]
+  ]
+}
