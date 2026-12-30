@@ -1,0 +1,19 @@
+{
+  "arms": [
+    "N1",
+    "W1",
+    "N2",
+    "W2",
+    "N3",
+    "W3"
+  ],
+  "continue_pair3": false,
+  "decision": "UNCLEAR",
+  "gap_points": 15.277777777777779,
+  "narrow_fixes": 22,
+  "per_group_total": 144,
+  "samples": 6000,
+  "strict_separation": false,
+  "valid": true,
+  "wide_fixes": 44
+}
