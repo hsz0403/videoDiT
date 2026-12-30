@@ -31,3 +31,26 @@ Before any Stage 5 video inference or new test draws, the existing Stage 4 B1000
 All 497 training controls passed the decoded prefix and input checks. The 142 corresponding RIGHT and fall files matched Stage 4 byte for byte. Six swerve drafts brought some pixels closer than the near limit defined by RIGHT. At most 45,950 of 32,348,160 depth pixels (0.1421%) in a clip saturated at that limit. The registered common scale and all scenes are retained. The per-clip counts are in `train/depth.jsonl`.
 
 The held-out generator uses the Stage 3 hover and bounce draws. Platform grow and RIGHT use the platform camera without the fall-specific upward offset. For these two groups a horizontal flight at constant height serves as a visibility check on the camera before the grow separation test or RIGHT apex check. Taught layouts use the raised framing and must fit all six errors. The 16 new looks are independently permuted within each full panel, with eight drawn without replacement for the taught panel. The two signs, the two growth factors and the two taught fall settings are each balanced within their panels. Sixteen distinct new cause sentences are assigned without replacement across the two explained kinds. A single scene seed is shared across models, controls and prompts.
+
+## Replaying the completed experiment
+
+[Final report](../results/s5/REPORT.md) · [Stage log](../results/s5/STATUS.md) · [Run counts](../results/s5/scores_by_run.csv) · [GPU ledger](../results/s5/LAUNCHES.md)
+
+The first four runs used [the first test lock](../results/s5/first/lock.json) at `b80d3b8ecdec44d683bf95029c4b22653d8e6bda`. The third pair used [the later lock](../results/s5/later/lock.json) at `d1383e0fdb03d2972d68eb661659dc98a8304944`. Both locks include the code, text files, requests and adapter manifests. The final presentation module `closeout.py` was added after testing. It tabulates the descriptive results and calls the original decision and report functions.
+
+From the repository root with the environment above, these commands recheck the published records without sampling a model. Run them on a fresh checkout of the published results or with the same files present. Existing evidence is checked for equality on write.
+
+```sh
+.venv/bin/python -m draft.s5.test_decision -v
+.venv/bin/python - <<'PY'
+from draft.s5.verify import verify_scores
+from draft.s5.decision import compute
+for phase in ("explained", "taught6000", "base", "first", "taught_later", "later"):
+    print(phase, len(verify_scores(phase)))
+compute("first", 6000)
+compute("later", 6000)
+PY
+.venv/bin/python -m draft.s5.closeout
+```
+
+The separate full check `python -m draft.s5.verify final` requires the private controls, videos, previews, adapters and launch records. It also checks all six schedules, the 9,000 optimizer updates and the two stopping calculations. The structural CPU test needs a private copy of the native release staged by `prepare`. The local installation and the private model release are excluded from the repository.

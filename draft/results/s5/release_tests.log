@@ -1,0 +1,12 @@
+test_inverse (draft.s5.test_protocol.Protocol) ... ok
+test_mask (draft.s5.test_protocol.Protocol) ... ok
+test_rates (draft.s5.test_protocol.Protocol) ... ok
+test_schedules (draft.s5.test_protocol.Protocol) ... ok
+test_screen (draft.s5.test_protocol.Protocol) ... ok
+test_structure (draft.s5.test_protocol.Protocol) ... <frozen importlib._bootstrap>:914: ImportWarning: _SixMetaPathImporter.find_spec() not found; falling back to find_module()
+test_captions (draft.s5.test_decision.Rules) ... ok
+test_correlation (draft.s5.test_decision.Rules) ... ok
+test_cutoffs (draft.s5.test_decision.Rules) ... ok
+test_taught (draft.s5.test_decision.Rules) ... ok
+Ran 10 tests in 8.888s
+OK

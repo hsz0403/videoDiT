@@ -4,3 +4,4 @@
 - 2026-12-30 UTC · Part 4a–c · All four arms learned at 6,000 samples. The first two pairs gave 31/96 wide and 19/96 narrow (+12.50 points), triggering pair 3.
 - 2026-12-30 UTC · Part 4 · N3 and W3 learned at 6,000 samples. All six selected adapters were evaluated once on the remaining panels. Wide 44/144, narrow 22/144, gap +15.28 points.
 - 2026-12-30 UTC · Part 5 · Six of six runs valid. All 96 RIGHT and 96 explained checks passed. The six correlations ranged from 0.9939 to 0.9981. Replayed 920 scores from saved tracks.
+- 2026-12-30 UTC · Part 6 · UNCLEAR. The +15.28 point gap lies between the cutoffs and the groups overlap. Report, per-run CSV and private previews verified. Stopped.

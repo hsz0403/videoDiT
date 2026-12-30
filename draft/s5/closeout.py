@@ -50,11 +50,20 @@ def finish():
     assert verification["model_outputs"] == 921 and sum(verification["evaluations"].values()) == 920
     assert all(x["valid"] for x in checks)
     lines = full()
+    lines = [
+        r
+        for r in lines
+        if r
+        not in (
+            "The gap lay between the rejection and confirmation thresholds.",
+            "6 of 6 runs passed every validity check. The lowest wide score was at or below the highest narrow score.",
+        )
+    ]
     pos = lines.index("## Transfer and preservation")
     extra = [
-        "Confirmation required a gap of at least 20 points and every wide run above every narrow run. W1 tied N1 at 15/48 and W3 scored 13/48. Rejection required a gap below 10 points.",
+        "All six runs passed every validity check. Confirmation required a gap of at least 20 points and every wide run above every narrow run. W1 tied N1 at 15/48 and W3 scored 13/48. Rejection required a gap below 10 points.",
         "",
-        "### Where the difference came from",
+        "## Where the difference came from",
         "",
         "The largest gain came from resizing. Six-kind practice also helped on hover. Bounce went the other way, with 14 of the 15 narrow successes coming from N1, which practiced fall. These are descriptive comparisons across the same 16 scenes per kind in each of three runs. They introduced no additional decision rules.",
         "",
@@ -71,10 +80,12 @@ def finish():
         "",
     ]
     lines[pos:pos] = extra
+    resume = next(i for i, r in enumerate(lines) if r.startswith("The common selected budget"))
+    lines[
+        resume
+    ] += " N3 resumed once after 1,000 samples. Each run has 1,500 consecutive optimizer updates. All six adapters and their optimizer states remain private."
     i = lines.index("## Clip accounting")
     lines[i:i] = [
-        "N3 also resumed once after 1,000 samples during a capacity check. Each run has 1,500 consecutive optimizer updates. The six adapters and their optimizer states remain private.",
-        "",
         f'The [verification](verification.json) replayed all 920 scored outputs from tracks and checked {verification["files_verified"]:,} private media hashes, including the separate zero-adapter control and three private comparisons. The zero-adapter output exactly matched all 81 reference frames. No clips were replaced based on their content.',
         "",
     ]
@@ -83,7 +94,9 @@ def finish():
         "The public records cover every generated case. Original depth drafts, video files, frames, weights and adapters remain outside Git.",
         "",
     ]
-    save(OUT / "REPORT.md", "\n".join(lines))
+    import re
+
+    save(OUT / "REPORT.md", re.sub(r"\n{3,}", "\n\n", "\n".join(lines)))
     print("REPORT_READY", len(lines), flush=True)
 
 
