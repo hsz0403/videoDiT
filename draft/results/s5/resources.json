@@ -1,0 +1,98 @@
+{
+  "base/generate": {
+    "failures": 0,
+    "gpu_seconds": 30581.509000000002,
+    "launches": 4,
+    "worker_seconds": 30581.509000000002
+  },
+  "base/track": {
+    "failures": 0,
+    "gpu_seconds": 2580.772,
+    "launches": 4,
+    "worker_seconds": 2580.772
+  },
+  "explained/generate": {
+    "failures": 0,
+    "gpu_seconds": 12344.533,
+    "launches": 2,
+    "worker_seconds": 12344.533
+  },
+  "explained/track": {
+    "failures": 0,
+    "gpu_seconds": 1073.752,
+    "launches": 2,
+    "worker_seconds": 1073.752
+  },
+  "features/cache": {
+    "failures": 0,
+    "gpu_seconds": 2350.8999999999996,
+    "launches": 2,
+    "worker_seconds": 2350.8999999999996
+  },
+  "first/generate": {
+    "failures": 0,
+    "gpu_seconds": 54147.39599999999,
+    "launches": 4,
+    "worker_seconds": 54147.39599999999
+  },
+  "first/track": {
+    "failures": 0,
+    "gpu_seconds": 4203.585999999999,
+    "launches": 5,
+    "worker_seconds": 4203.585999999999
+  },
+  "first6000/train": {
+    "failures": 0,
+    "gpu_seconds": 150161.76,
+    "launches": 6,
+    "worker_seconds": 131398.546
+  },
+  "later/generate": {
+    "failures": 0,
+    "gpu_seconds": 27026.184,
+    "launches": 4,
+    "worker_seconds": 27026.184
+  },
+  "later/track": {
+    "failures": 0,
+    "gpu_seconds": 2095.63,
+    "launches": 1,
+    "worker_seconds": 2095.63
+  },
+  "later6000/train": {
+    "failures": 0,
+    "gpu_seconds": 75388.928,
+    "launches": 3,
+    "worker_seconds": 37694.464
+  },
+  "taught6000/generate": {
+    "failures": 0,
+    "gpu_seconds": 19450.681,
+    "launches": 4,
+    "worker_seconds": 19450.681
+  },
+  "taught6000/track": {
+    "failures": 0,
+    "gpu_seconds": 1568.556,
+    "launches": 4,
+    "worker_seconds": 1568.556
+  },
+  "taught_later/generate": {
+    "failures": 0,
+    "gpu_seconds": 9674.929,
+    "launches": 4,
+    "worker_seconds": 9674.929
+  },
+  "taught_later/track": {
+    "failures": 0,
+    "gpu_seconds": 843.5720000000001,
+    "launches": 4,
+    "worker_seconds": 843.5720000000001
+  },
+  "zero/generate": {
+    "failures": 0,
+    "gpu_seconds": 280.022,
+    "launches": 1,
+    "worker_seconds": 280.022
+  }
+}

@@ -3,3 +3,4 @@
 - 2026-12-30 UTC · Part 3 · Locked 72 test scenes and 16 looks. Scored 128 untrained and 64 Stage 4 reference clips. Neither reference enters selection.
 - 2026-12-30 UTC · Part 4a–c · All four arms learned at 6,000 samples. The first two pairs gave 31/96 wide and 19/96 narrow (+12.50 points), triggering pair 3.
 - 2026-12-30 UTC · Part 4 · N3 and W3 learned at 6,000 samples. All six selected adapters were evaluated once on the remaining panels. Wide 44/144, narrow 22/144, gap +15.28 points.
+- 2026-12-30 UTC · Part 5 · Six of six runs valid. All 96 RIGHT and 96 explained checks passed. The six correlations ranged from 0.9939 to 0.9981. Replayed 920 scores from saved tracks.

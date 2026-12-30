@@ -1,0 +1,6 @@
+{"checks": {"explained": true, "learned": true, "reads_draft": true, "right": true}, "explained": 16, "failures": [], "learned": true, "observations": 16, "pearson": 0.9938896604538426, "right": 16, "run": "N1", "valid": true}
+{"checks": {"explained": true, "learned": true, "reads_draft": true, "right": true}, "explained": 16, "failures": [], "learned": true, "observations": 16, "pearson": 0.9965219509122115, "right": 16, "run": "W1", "valid": true}
+{"checks": {"explained": true, "learned": true, "reads_draft": true, "right": true}, "explained": 16, "failures": [], "learned": true, "observations": 16, "pearson": 0.9971659249834625, "right": 16, "run": "N2", "valid": true}
+{"checks": {"explained": true, "learned": true, "reads_draft": true, "right": true}, "explained": 16, "failures": [], "learned": true, "observations": 16, "pearson": 0.9981390015839279, "right": 16, "run": "W2", "valid": true}
+{"checks": {"explained": true, "learned": true, "reads_draft": true, "right": true}, "explained": 16, "failures": [], "learned": true, "observations": 16, "pearson": 0.9953384451245386, "right": 16, "run": "N3", "valid": true}
+{"checks": {"explained": true, "learned": true, "reads_draft": true, "right": true}, "explained": 16, "failures": [], "learned": true, "observations": 16, "pearson": 0.9974862515383468, "right": 16, "run": "W3", "valid": true}

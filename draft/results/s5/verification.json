@@ -1,0 +1,15 @@
+{
+  "evaluations": {
+    "base": 192,
+    "explained": 80,
+    "first": 320,
+    "later": 160,
+    "taught6000": 112,
+    "taught_later": 56
+  },
+  "exact_score_replay": true,
+  "files_verified": 1589,
+  "launches": 54,
+  "model_outputs": 921,
+  "training_samples": 36000
+}
