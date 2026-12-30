@@ -86,7 +86,7 @@ def preparation():
         "",
         "The [registration](../../../provenance/draft_stage5.md) was pushed and verified before any new data. The [methods](../../s5/README.md) describe fixed seeds, masks, matching, visibility and measurement choices.",
         "",
-        f"All six errors fit {stats(sum(x['audit']['retained'] for x in checks),80)} of the original Stage 4 platform scenes. The [candidate audit](train/candidates.jsonl) records every parameter draw count and rejection reason. All 142 matching RIGHT and fall controls reproduced the Stage 4 file hashes. Six swerve inputs clipped at the common near limit, at most 0.1421% of pixels in a clip. All remained in the study.",
+        f"All six errors fit {stats(sum(x['audit']['retained'] for x in checks),80)} of the original Stage 4 platform scenes. The [candidate audit](train/candidates.jsonl) records every parameter draw count and rejection reason. All 142 matching RIGHT and fall controls reproduced the Stage 4 file hashes. Six training swerve inputs clipped at the common near limit, at most 0.1421% of pixels in a clip. All remained in the study.",
         "",
         "|Excluded scene|Kinds that failed|",
         "|---|---|",
@@ -129,6 +129,21 @@ def failures(phases):
         lines.append(
             f"|[{p}]({p}/CLIPS.md)|{n}|{m}|[Failures]({p}/failures.jsonl) · [Requests]({p}/requests.jsonl) · [Tracking]({p}/tracks.jsonl) · [Scores]({p}/scores.jsonl)|"
         )
+    for p in phases:
+        failed = read(OUT / p / "failures.jsonl")
+        if not failed:
+            continue
+        lines += [
+            "",
+            "<details>",
+            f"<summary>{p} · {len(failed)} misses or missing observations</summary>",
+            "",
+            "|Clip|Target|Reason|",
+            "|---|---|---|",
+        ]
+        for x in failed:
+            lines.append("|" + x["key"] + "|" + x["target"] + "|" + ", ".join(x["problems"]) + "|")
+        lines += ["", "</details>"]
     return lines + [""]
 
 
@@ -155,7 +170,7 @@ def full():
         "",
         f"**{decision}** · Wide runs fixed {w}/{total} ({w*100/total:.2f}%) of never-taught clips. Narrow runs fixed {n}/{total} ({n*100/total:.2f}%). The difference was **{gap['gap_points']:+.2f} percentage points**.",
         "",
-        f"After four runs the difference was {initial['gap_points']:+.2f} points. "
+        f"After four runs the difference was {initial['gap_points']:+.2f} points ({initial['wide_fixes']}/96 wide versus {initial['narrow_fixes']}/96 narrow). "
         + (
             "This triggered the third matched pair."
             if third
@@ -191,7 +206,7 @@ def full():
     lines += summary(rows)
     lines += [
         "",
-        "Stage 4 B used the historical mixture of platform and open-floor training. Its kind count is left blank in [scores_by_run.csv](scores_by_run.csv). Both reference models are descriptive. A dash denotes an untested or inapplicable quantity.",
+        "Stage 4 B used the historical mixture of platform and open-floor training. Its kind count is left blank in [scores_by_run.csv](scores_by_run.csv). Both reference models are descriptive. A dash denotes an untested or inapplicable quantity. In the test inputs, 10,286 near-limit pixels clipped on test-taught-06-swerve (0.032%). The input was retained for every applicable run.",
         "",
         "A run must fix at least 5/8 or 29/48 taught clips, preserve at least 14/16 RIGHT clips and keep at least 12/16 explanations. Pearson r must reach 0.8 across all 16 RIGHT clips. We intersect tracked centre rays with y = 0 to measure the maximum first rebound height, subtracting the ball radius, and compare its square root after division by h with draft e. A preflight on the 36 earlier Stage 4 clips gave 0.9601 against the supplied 0.95 reference. [Preflight](rebound_check.json) and [measurement details](../../s5/README.md) record the four observations affected by the conservative occlusion rule.",
         "",
@@ -199,7 +214,7 @@ def full():
         "",
         "## Training and selection",
         "",
-        f"The common selected budget was {step:,} samples ({step//4:,} updates). Each training sequence had 50% WRONG, 25% RIGHT and 25% explained inputs. A type B adapter trained on blocks and vace_blocks with identical initial weights within each pair. The decoded union of all six errors supplied every scene mask. [Pair audit](schedule/audit.json) · [Zero-adapter check](zero/check.json) · [Frozen inputs](first/lock.json) · [Pre-evaluation commit](first/verified.json).",
+        f"The common selected budget was {step:,} samples ({step//4:,} updates). Each training sequence had 50% WRONG, 25% RIGHT and 25% explained inputs. A type B adapter trained on blocks and vace_blocks with identical initial weights within each pair. The union of decoded pixel changes across all six errors supplied every scene mask. W2 resumed twice from saved optimizer states at 2,600 and 3,400 samples as the scheduler checked capacity. The single-device launches covered one continuous sequence of updates. [Pair audit](schedule/audit.json) · [Zero-adapter check](zero/check.json) · [Frozen inputs](first/lock.json) · [Pre-evaluation commit](first/verified.json).",
         "",
         "|Run|6,000 taught|9,000 taught|Loss by update|Selected adapter hash|",
         "|---|---|---|---|",
@@ -211,7 +226,7 @@ def full():
     if third:
         phases += ["taught_later", "later"]
         lines.insert(
-            -2, "[Third pair inputs](later/lock.json) · [Third pair commit](later/verified.json)."
+            -3, "[Third pair inputs](later/lock.json) · [Third pair commit](later/verified.json)."
         )
     for a in arms:
         rates = []

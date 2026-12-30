@@ -1,0 +1,17 @@
+{"key": "taught6000-W1-taught-test-taught-02-swerve", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W1-taught-test-taught-03-dash", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W1-taught-test-taught-03-swerve", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W1-taught-test-taught-04-dash", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W1-taught-test-taught-04-swerve", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W1-taught-test-taught-06-swerve", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W1-taught-test-taught-07-swerve", "problems": ["KEPT"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W1-taught-test-taught-08-fall", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W1-taught-test-taught-08-dash", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W2-taught-test-taught-01-reverse", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W2-taught-test-taught-02-fall", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W2-taught-test-taught-02-swerve", "problems": ["BETWEEN"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W2-taught-test-taught-05-swerve", "problems": ["BETWEEN"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W2-taught-test-taught-07-swerve", "problems": ["KEPT"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W2-taught-test-taught-07-reverse", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W2-taught-test-taught-07-shake", "problems": ["FIXED beyond one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught6000-W2-taught-test-taught-08-fall", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
