@@ -1,0 +1,11 @@
+{"key": "taught_later-N3-taught-test-taught-05-swerve", "problems": ["BETWEEN"], "success": false, "target": "REAL FIX"}
+{"key": "taught_later-N3-taught-test-taught-07-swerve", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught_later-W3-taught-test-taught-01-swerve", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught_later-W3-taught-test-taught-03-fall", "problems": ["BETWEEN"], "success": false, "target": "REAL FIX"}
+{"key": "taught_later-W3-taught-test-taught-04-dash", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught_later-W3-taught-test-taught-04-swerve", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught_later-W3-taught-test-taught-06-fall", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught_later-W3-taught-test-taught-06-swerve", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught_later-W3-taught-test-taught-07-swerve", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught_later-W3-taught-test-taught-07-reverse", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
+{"key": "taught_later-W3-taught-test-taught-08-fall", "problems": ["median distance from nearer path exceeds one radius"], "success": false, "target": "REAL FIX"}
