@@ -1,0 +1,17 @@
+{
+  "arms": [
+    "N1",
+    "W1",
+    "N2",
+    "W2"
+  ],
+  "continue_pair3": true,
+  "decision": "CONTINUE",
+  "gap_points": 12.5,
+  "narrow_fixes": 19,
+  "per_group_total": 96,
+  "samples": 6000,
+  "strict_separation": false,
+  "valid": true,
+  "wide_fixes": 31
+}

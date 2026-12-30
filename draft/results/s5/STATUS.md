@@ -1,3 +1,4 @@
 - 2026-12-29 UTC · Part 1 · 71/80 training scenes fit all six errors. 16/16 explained scenes kept all five errors. Both gates passed.
 - 2026-12-30 UTC · Part 2 · N1, W1, N2 and W2 completed 6,000 matched samples each. All 6,000 optimizer updates and four adapter hashes verified.
 - 2026-12-30 UTC · Part 3 · Locked 72 test scenes and 16 looks. Scored 128 untrained and 64 Stage 4 reference clips. Neither reference enters selection.
+- 2026-12-30 UTC · Part 4a–c · All four arms learned at 6,000 samples. The first two pairs gave 31/96 wide and 19/96 narrow (+12.50 points), triggering pair 3.
