@@ -1,0 +1,14 @@
+{
+  "alpha": 32,
+  "id": "N2-6000",
+  "parameters": 65617920,
+  "projections": 450,
+  "rank": 32,
+  "run": "N2",
+  "samples": 6000,
+  "schedule": "a76838dbbc91bbb163347ebc05df45f03dac40466a0e084f025cf87bf5a630a9",
+  "seed": 2026122962,
+  "sha256": "5429c0b719999ea95a66cc0ac99dfa91d170b21e9a871a4445480a21d41d9e19",
+  "type": "B",
+  "updates": 1500
+}
